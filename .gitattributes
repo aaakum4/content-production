@@ -1,0 +1,18 @@
+# Text files use LF line endings on macOS and Windows.
+* text=auto eol=lf
+
+# Windows scripts need CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# SVGs are text.
+*.svg text
+
+# Never alter binary files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary

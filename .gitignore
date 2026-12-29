@@ -1,0 +1,85 @@
+# Policy: Git holds documentation, scripts, settings and small graphics.
+# Video, audio, fonts and finished exports are stored outside Git because of
+# their size and licensing.
+
+# --- System files ---
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# --- Obsidian: layout files that change constantly (other settings are kept) ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# --- Credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+client_secret*.json
+token*.json
+
+# --- Video (any folder) ---
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.mts
+*.m2ts
+*.mxf
+*.braw
+*.r3d
+
+# --- Audio (any folder) ---
+*.mp3
+*.wav
+*.aif
+*.aiff
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.wma
+
+# --- Fonts (any folder) ---
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+
+# --- Large image and design files (PNG, JPG, WebP, GIF and SVG are kept) ---
+*.psd
+*.psb
+*.tif
+*.tiff
+*.exr
+*.dng
+*.cr2
+*.cr3
+*.nef
+*.arw
+
+# --- Folders whose contents stay out of Git (.gitkeep keeps the folder) ---
+/exports/*
+!/exports/.gitkeep
+/assets/music/*
+!/assets/music/.gitkeep
+/assets/sound-effects/*
+!/assets/sound-effects/.gitkeep
+/assets/fonts/*
+!/assets/fonts/.gitkeep
