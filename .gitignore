@@ -16,6 +16,7 @@ $RECYCLE.BIN/
 
 # --- Credentials ---
 .env
+.venv
 .env.*
 !.env.example
 *.pem
