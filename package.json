@@ -1,0 +1,11 @@
+{
+  "name": "content-production",
+  "private": true,
+  "description": "Pinned tools for the video pipeline. Installed on GitHub Actions, not locally.",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "hyperframes": "0.10.81"
+  }
+}

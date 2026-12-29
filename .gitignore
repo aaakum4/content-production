@@ -84,3 +84,6 @@ token*.json
 !/assets/sound-effects/.gitkeep
 /assets/fonts/*
 !/assets/fonts/.gitkeep
+
+# --- Installed packages ---
+node_modules/
