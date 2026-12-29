@@ -28,8 +28,9 @@ Built so far: stage 1.
   them here.
 - Never commit or upload credentials. Upload licensed music, sound effects or
   fonts only if their licence allows redistribution. Everything here is public.
+- Long-form YouTube videos come first. The old `reel-style.md` is not reused; it
+  was made for Roblox shorts.
 
 ## Open questions
-- **Style rules**: `reel-style.md` from the original setup is still to be added.
-- `tools/check.sh` was written from the original guide's requirements, because
-  the original script was not available.
+- **Style guide**: a new one is being written. Templates and media fetching wait
+  until it is agreed.

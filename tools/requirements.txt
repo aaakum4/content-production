@@ -1,3 +1,6 @@
 # Python tools for the video pipeline. Installed on GitHub Actions, not locally.
+# The extra index offers the CPU build of PyTorch, which is much smaller on Linux.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
 openai-whisper==20250625
 edge-tts==7.4.3

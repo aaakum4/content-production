@@ -41,22 +41,47 @@ if command -v ffprobe >/dev/null &&
   ffmpeg -loglevel error -f lavfi -i testsrc=size=320x240:rate=30:duration=1 \
     -c:v libx264 -pix_fmt yuv420p "$work/test.mp4" 2>/dev/null &&
   ffprobe -v error "$work/test.mp4"; then
-  pass "FFmpeg can encode H.264 video"
+  pass "FFmpeg $(ffmpeg -version | head -n 1 | cut -d' ' -f3), encodes H.264 video"
 else
   fail "FFmpeg with H.264 support is needed"
 fi
 
-if [ -n "$python" ] && "$python" -c 'import whisper' 2>/dev/null; then
-  pass "Whisper loads"
-else
-  fail "Whisper (openai-whisper) is missing or broken"
-fi
+# Runs a short Python test of a package, then compares the installed version
+# with the one pinned in tools/requirements.txt.
+check_package() {
+  label="$1" package="$2" test_code="$3"
+  if [ -z "$python" ]; then
+    fail "$label needs Python"
+  elif result="$("$python" - "$package" "$test_code" 2>"$work/error.txt" <<'PY'
+import re
+import sys
+from importlib.metadata import version
 
-if [ -n "$python" ] && "$python" -c 'import edge_tts' 2>/dev/null; then
-  pass "Edge TTS loads"
-else
-  fail "Edge TTS (edge-tts) is missing or broken"
-fi
+package, test_code = sys.argv[1:]
+exec(test_code)
+installed = version(package)
+with open("tools/requirements.txt", encoding="utf-8") as file:
+    pinned = re.search(rf"^{re.escape(package)}==(\S+)", file.read(), re.M)
+if not pinned:
+    sys.exit(f"{package} is not pinned in tools/requirements.txt")
+# "2.16.0+cpu" is the CPU build of 2.16.0.
+if installed.split("+")[0] != pinned[1]:
+    sys.exit(f"version {installed} is installed, but {pinned[1]} is expected")
+print(installed)
+PY
+  )"; then
+    pass "$label $result"
+  else
+    fail "$label: $(tail -n 1 "$work/error.txt")"
+  fi
+}
+
+check_package "PyTorch" torch \
+  'import torch; assert torch.ones(2, 2).sum().item() == 4, "calculation failed"'
+check_package "Whisper" openai-whisper \
+  'import whisper; assert whisper.available_models(), "no models listed"'
+check_package "Edge TTS" edge-tts \
+  'import edge_tts; edge_tts.Communicate("Test")'
 
 hyperframes="node_modules/.bin/hyperframes"
 if version="$("$hyperframes" --version 2>/dev/null)"; then
