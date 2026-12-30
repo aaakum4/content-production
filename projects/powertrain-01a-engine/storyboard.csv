@@ -23,7 +23,7 @@ scene,take,seconds,look,setup,on_screen
 04-four-strokes,6,9.7,drawing,"four strokes in a ring, two crank turns beside it",One push in four
 04-four-strokes,7,13.7,cylinder,t=338 day size=260 y=-210,Why squeeze?
 04-four-strokes,8,17.0,chart,pressure falling as the piston does its work,Heat becomes movement
-04-four-strokes,9,8.1,photo,early-engines-04,"1860: 18 litres, about 2 hp"
+04-four-strokes,9,8.1,drawing,an old gas engine towers over ours,"1860: 18 litres, about 2 hp"
 04-four-strokes,10,6.7,engine,full v=home,That is how a petrol engine works
 04-four-strokes,11,6.1,cylinder,t=400 water=0 oil=0 heatflow=1 night,It would last a minute
 05-the-block,1,8.4,engine,block v=home look=block label=block,What holds it all together?
@@ -118,7 +118,7 @@ scene,take,seconds,look,setup,on_screen
 16-cooling,10,11.4,drawing,pressure cap: bubbles vanish as pressure rises,"Under pressure, it boils later"
 17-exhaust,1,10.7,engine,full v=home look=exhaust,How does it breathe out?
 17-exhaust,2,9.7,engine,full v=home look=exhaust label=exhaust size=5 ty=2 warm=1,Exhaust manifold
-17-exhaust,3,9.7,photo,fuel-exhaust-01,Catalytic converter
+17-exhaust,3,9.7,drawing,a canister cut open: a honeycomb with a silvery coat,Catalytic converter
 17-exhaust,4,15.4,chart,"three bad gases in, three harmless ones out",About 90 percent cleaned
 17-exhaust,5,13.0,drawing,sound waves bounce between chambers and cancel,The silencer
 18-the-outside,1,9.4,engine,full v=front look=drive,What are these for?

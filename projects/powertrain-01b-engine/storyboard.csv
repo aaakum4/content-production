@@ -81,8 +81,8 @@ scene,take,seconds,look,setup,on_screen
 12-hybrids,4,17.7,chart,"power down, efficiency up, motor fills the gap","About 41 percent, at its best"
 12-hybrids,5,8.4,chart,needle held in the sweet spot,Kept near its sweet spot
 12-hybrids,6,15.4,car,brakes: energy runs back to the battery,Energy comes back
-13-history,1,12.1,photo,early-engines-04,1860: 4 percent
-13-history,2,12.7,photo,early-engines-01,1876: heading for 15 percent
+13-history,1,12.1,drawing,"Lenoir's engine, drawn: flat, open flywheel",1860: 4 percent
+13-history,2,12.7,drawing,"Otto's engine, drawn: the four strokes appear",1876: heading for 15 percent
 13-history,3,13.0,photo,car-factory-10,Today: about 35 percent at best
 13-history,4,19.3,photo,f1-cars-04,"Formula One: 29, 44, 50"
 13-history,5,11.1,card,"50 percent, split in half",The other half is still heat
