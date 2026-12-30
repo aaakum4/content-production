@@ -55,13 +55,15 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
   `tools/narrator/voice.json`, so every video uses the same voice.
 - **Narration:** `narrate.py` on the Mac, and `check-narration.yml` on GitHub.
 - **Claude skill:** `.claude/skills/narration/` tells Claude how to run this stage.
+- **Style guide:** `.agents/rules/style-guide.md`, with a detailed 3D example in
+  `templates/longform/detailed-3d/`.
 - **Test project:** `projects/narration-test/` has been through the GitHub word check.
 
 ## Main rules
 
 - This repository is public, so scripts and narration can be seen before a video is out.
-- Use open footage and images first, then 2D diagrams, then simple 3D. Render detailed 3D
-  only when nothing else can show the point.
+- Use open footage and images first, then 2D diagrams, then simple 3D. Save detailed 3D
+  for showing how something works.
 - Use only media whose licence allows reposting. Never commit passwords or keys.
 - The narrator's voice model is licensed for non-commercial use. Change it before monetising.
 - The narrator is an AI voice, so select **Yes** under "AI use" on every YouTube upload.
@@ -69,10 +71,9 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
 
 ## Next
 
-1. Agree the style guide.
-2. Define the storyboard, source and asset files.
-3. Build the scene, preview and final render workflows.
-4. Make a 60 to 90 second pilot before the first full video.
+1. Define the storyboard, source and asset files.
+2. Build the scene, preview and final render workflows.
+3. Make a 60 to 90 second pilot, then the first full video.
 
 Decisions and their reasons are in [docs/pipeline.md](docs/pipeline.md). Instructions for Claude
 are in [CLAUDE.md](CLAUDE.md).

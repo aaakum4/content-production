@@ -1,0 +1,57 @@
+# Style guide
+
+Agreed with the channel owner on 30 December 2026. Clean and minimal, but never bland.
+
+## Always the same
+
+- **Font:** Archivo (open licence). Titles heavy and wide, labels semi-bold.
+- **Labels:** short words on a thin line ending in a dot on the part itself. They appear on the
+  word that names the part and leave when the narration moves on.
+- **Colour means something:** blue `#1b4dff` is "look here", orange `#ff9d00` to `#ff5a00` is heat
+  or force. Nothing else gets a highlight colour.
+- **Live number:** when a video is about a quantity, keep it on screen and let it change.
+- **Narrator:** the voice in `tools/narrator/voice.json`, at the speed set there.
+
+## Changes with the subject
+
+- **Background:** pale `#eef1f3`, near-black `#0e1216`, or a full-screen photo or clip. Change it
+  when the subject changes, so no two scenes in a row feel the same.
+- **Photos and clips fill the whole frame.** Never put them on a grey or white page. Labels go
+  straight on top. Leave out images too small to look sharp at 1920x1080.
+
+## Choosing a visual
+
+Use the first one that shows the point properly:
+
+1. Open footage or photo, full screen, labelled if needed
+2. 2D diagram, chart or sketch
+3. Simple 3D
+4. Detailed 3D, only for how something works: one or two key moments in a video, about 60 to
+   90 seconds in total
+
+Mechanisms must be correct. Parts push each other the way they do in reality; check this against
+a source before building. Say when movement is exaggerated or a number is illustrative.
+
+## Pace
+
+- Open on a claim or question in the first line. No greeting and no channel intro.
+- Something is nearly always moving, usually a slow camera move.
+- Hold and move slowly to explain. Cut faster, about every 3 to 5 seconds, for real footage.
+- Visuals follow the narrator's words, using `timings.json`.
+- The last line answers the first.
+
+## Credits
+
+Nothing on screen. Log every outside image, clip, sound and model in `projects/<name>/credits.csv`
+with these columns: `file,title,creator,licence,source_url,used_at`. Build the credits in the video
+description from that file. If an asset is not in the log, it does not go in the video.
+
+## Reference videos
+
+These are for technique only. Never copy their art, layouts or scripts.
+
+| Channel | What to learn |
+| --- | --- |
+| Kurzgesagt | Strong first line, constant motion, one meter running through a video |
+| Animagraffs | Continuous camera, everything faded except the part being explained |
+| Formula 1, "F1 Car vs Road Car" | Footage and diagrams sharing one label style, ending that answers the opening |

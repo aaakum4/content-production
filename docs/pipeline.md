@@ -43,9 +43,8 @@ Built so far: stages 1 and 3.
 - Narration uses VoiceStudio's default engine, OmniVoice. Its weights are licensed
   for non-commercial use, which is acceptable while the channel is not monetised.
   Before monetising, switch to an engine such as VoxCPM2.
-- Open footage and images come first. Render 3D only when no open asset, 2D diagram
-  or simple 3D can show the point.
+- Open footage and images come first. Detailed 3D is for how something works, not for filling time.
 
-## Open questions
-- **Style guide**: a new one is being written. Templates and media fetching wait
-  until it is agreed.
+- The look is set in `.agents/rules/style-guide.md`. It is a starting point: update it after
+  each published video, based on what the owner and the audience respond to.
+- The narrator speaks at 0.9 speed. At full speed he was faster than every reference video.

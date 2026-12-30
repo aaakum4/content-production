@@ -4,7 +4,7 @@
   "engine": "omnivoice",
   "monetised": false,
   "language": "en",
-  "speed": 1.0,
+  "speed": 0.9,
   "seed": 7,
   "steps": 16,
   "rest_seconds": 3,
