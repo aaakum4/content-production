@@ -1,7 +1,8 @@
 """Finds photos and films that may be used in monetised videos, and lists them.
 
 Runs on GitHub (find-media.yml). Reads assets/library/topics.csv and writes, for each topic,
-assets/library/found/<topic>.csv and a numbered preview sheet <topic>.jpg.
+assets/library/found/<topic>.csv and a numbered preview sheet <topic>.jpg. Look at the sheet,
+then use keep.py to move the good ones into the catalogue.
 
     python3 tools/media/find.py            only topics that have no list yet
     python3 tools/media/find.py clutch     these topics again
@@ -185,11 +186,15 @@ def main():
     with (LIBRARY / "topics.csv").open(encoding="utf-8", newline="") as file:
         for row in csv.DictReader(file):
             topics.setdefault(row["topic"], []).append((row["source"], row["search"]))
-    found = LIBRARY / "found"
+    found, catalogue = LIBRARY / "found", LIBRARY / "catalogue.csv"
+    done = set()  # topics already sorted into the catalogue
+    if catalogue.exists():
+        with catalogue.open(encoding="utf-8", newline="") as file:
+            done = {row["id"].rsplit("-", 1)[0] for row in csv.DictReader(file)}
     found.mkdir(exist_ok=True)
     share, of = int(os.environ.get("SHARE", 0)), int(os.environ.get("SHARES", 1))  # one machine's part of the work
     for topic, searches in list(topics.items())[share::of]:
-        if topic not in wanted if wanted else (found / f"{topic}.csv").exists():
+        if topic not in wanted if wanted else topic in done or (found / f"{topic}.csv").exists():
             continue
         rows = find(topic, searches)
         print(f"{topic}: {len(rows)}", flush=True)
