@@ -1,0 +1,1222 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 1629.601,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 47.243,
+   "sha256": "c0af835ae8f4e6fb9ac40bbedc0c05694535e009cb39f6fd39c656444263b8a0",
+   "take": "d19831709c4e9f72bd19dda2ee84804d3dd4c14146679ba264970f5f2018dc92",
+   "paragraphs": [
+    {
+     "text": "The gas inside your engine burns at more than two thousand degrees. The piston sitting right underneath it is made of aluminium, which melts at six hundred and sixty.",
+     "spoken": "The gas inside your engine burns at more than two thousand degrees. The piston sitting right underneath it is made of aluminium, which melts at six hundred and sixty.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.842
+    },
+    {
+     "text": "And it doesn't happen once. Take a straight six at full revs. It fires three hundred and forty times, every second, for as long as you hold your foot down.",
+     "spoken": "And it doesn't happen once. Take a straight six at full revs. It fires three hundred and forty times, every second, for as long as you hold your foot down.",
+     "seed": 7,
+     "start": 10.292,
+     "duration": 9.039
+    },
+    {
+     "text": "So why isn't it a puddle? How does a lump of metal survive thousands of explosions a minute, for years, with little more than an oil change?",
+     "spoken": "So why isn't it a puddle? How does a lump of metal survive thousands of explosions a minute, for years, with little more than an oil change?",
+     "seed": 7,
+     "start": 19.781,
+     "duration": 8.286
+    },
+    {
+     "text": "Four things are trying to destroy it. Heat. Pressure. Speed. And friction. Every part in an engine is there to beat at least one of them, or to feed the fire that causes them.",
+     "spoken": "Four things are trying to destroy it. Heat. Pressure. Speed. And friction. Every part in an engine is there to beat at least one of them, or to feed the fire that causes them.",
+     "seed": 7,
+     "start": 28.517,
+     "duration": 10.318
+    },
+    {
+     "text": "To see how, we're going to build one. We'll start with an empty lump of iron, and add each part only when we need it. By the end, it'll run.",
+     "spoken": "To see how, we're going to build one. We'll start with an empty lump of iron, and add each part only when we need it. By the end, it'll run.",
+     "seed": 7,
+     "start": 39.285,
+     "duration": 7.958
+    }
+   ]
+  },
+  {
+   "scene": "02-the-heart",
+   "file": "02-the-heart.flac",
+   "start": 48.043,
+   "duration": 40.002,
+   "sha256": "f2d9452d96cdbf30cfa38d4d009874413052796dd4c785597bc29fbf59ad5f56",
+   "take": "fbc5eff56beaef20faf81f8a24c5fe65751174405d93cf4080c195ece29a0566",
+   "paragraphs": [
+    {
+     "text": "The engine is the heart of a car. Everything else, the clutch, the gearbox, the axles, only passes on what the engine makes.",
+     "spoken": "The engine is the heart of a car. Everything else, the clutch, the gearbox, the axles, only passes on what the engine makes.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.051
+    },
+    {
+     "text": "It has one job. Take the energy locked inside fuel, and turn it into something that spins.",
+     "spoken": "It has one job. Take the energy locked inside fuel, and turn it into something that spins.",
+     "seed": 7,
+     "start": 7.502,
+     "duration": 5.268
+    },
+    {
+     "text": "That's harder than it sounds. Burn fuel in the open, and all you get is warmth. But burn it inside a sealed box, and the hot gas has nowhere to go, so it pushes. If one wall of the box can move, the gas will move it.",
+     "spoken": "That's harder than it sounds. Burn fuel in the open, and all you get is warmth. But burn it inside a sealed box, and the hot gas has nowhere to go, so it pushes. If one wall of the box can move, the gas will move it.",
+     "seed": 7,
+     "start": 13.22,
+     "duration": 12.323
+    },
+    {
+     "text": "An engine is that box, with a wall that moves. The one we're building is a Toyota 2JZ. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part two, you'll know if it deserves it.",
+     "spoken": "An engine is that box, with a wall that moves. The one we're building is a Toyota two jay zed. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part two, you'll know if it deserves it.",
+     "seed": 7,
+     "start": 25.993,
+     "duration": 14.009
+    }
+   ]
+  },
+  {
+   "scene": "03-one-cylinder",
+   "file": "03-one-cylinder.flac",
+   "start": 88.845,
+   "duration": 72.133,
+   "sha256": "e4e099369be6ec154061a5b80c8719e4ffc02f3479707f64adb51eeea0bddac5",
+   "take": "688533ce5104b1e8336522fd84e678d15a5962a702d92a885da1f111bfab6ad8",
+   "paragraphs": [
+    {
+     "text": "Let's forget the other five cylinders and look at one. The sealed box is a round hole, called the cylinder. The wall that moves is the piston.",
+     "spoken": "Let's forget the other five cylinders and look at one. The sealed box is a round hole, called the cylinder. The wall that moves is the piston.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.355
+    },
+    {
+     "text": "The gas pushes, and the piston slides down. That's useful once. But a car needs something that keeps turning, and this only goes down.",
+     "spoken": "The gas pushes, and the piston slides down. That's useful once. But a car needs something that keeps turning, and this only goes down.",
+     "seed": 7,
+     "start": 8.805,
+     "duration": 7.97
+    },
+    {
+     "text": "You already know the fix. When you ride a bike, your knee only goes up and down. But your shin is joined to a pedal, and the pedal sits off to the side of the middle. So your leg pushes down, and the pedal goes round.",
+     "spoken": "You already know the fix. When you ride a bike, your knee only goes up and down. But your shin is joined to a pedal, and the pedal sits off to the side of the middle. So your leg pushes down, and the pedal goes round.",
+     "seed": 7,
+     "start": 17.226,
+     "duration": 12.58
+    },
+    {
+     "text": "In here, the piston is your knee. The connecting rod is your shin. And the crankshaft is the pedal. Push the piston down, and the crankshaft has to turn.",
+     "spoken": "In here, the piston is your knee. The connecting rod is your shin. And the crankshaft is the pedal. Push the piston down, and the crankshaft has to turn.",
+     "seed": 7,
+     "start": 30.256,
+     "duration": 8.76
+    },
+    {
+     "text": "Look closely at where the rod joins on. That's the crankpin, and it doesn't sit on the centre line of the shaft. It's set off to one side, so as it's pushed, it has to swing round in a circle. That offset is what turns up and down into round and round.",
+     "spoken": "Look closely at where the rod joins on. That's the crankpin, and it doesn't sit on the centre line of the shaft. It's set off to one side, so as it's pushed, it has to swing round in a circle. That offset is what turns up and down into round and round.",
+     "seed": 7,
+     "start": 39.466,
+     "duration": 14.544
+    },
+    {
+     "text": "It's also a lever. A push on something off to one side makes a twist, and that twisting force has a name you'll hear a lot in this series. It's called torque.",
+     "spoken": "It's also a lever. A push on something off to one side makes a twist, and that twisting force has a name you'll hear a lot in this series. It's called torque.",
+     "seed": 7,
+     "start": 54.46,
+     "duration": 9.132
+    },
+    {
+     "text": "And because the crankshaft is heavy and already spinning, it carries on round and brings the piston back up. Ready to be pushed again.",
+     "spoken": "And because the crankshaft is heavy and already spinning, it carries on round and brings the piston back up. Ready to be pushed again.",
+     "seed": 7,
+     "start": 64.042,
+     "duration": 8.091
+    }
+   ]
+  },
+  {
+   "scene": "04-four-strokes",
+   "file": "04-four-strokes.flac",
+   "start": 161.778,
+   "duration": 93.536,
+   "sha256": "74ce59f81a2937e3529bf01cad5ef81a045dc28e31b27a64d923bbcd99043c64",
+   "take": "fb8ed0ac7ee2fda5cfb769d7ce4822e2376864abe02fcc477fcf6f39e3113fcf",
+   "paragraphs": [
+    {
+     "text": "But we can't burn anything yet. There's no fuel in there. So before every push, the engine has to do some housework. It takes four moves, and each one is called a stroke.",
+     "spoken": "But we can't burn anything yet. There's no fuel in there. So before every push, the engine has to do some housework. It takes four moves, and each one is called a stroke.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.928
+    },
+    {
+     "text": "First, the piston goes down with one door open, and draws in air and fuel.",
+     "spoken": "First, the piston goes down with one door open, and draws in air and fuel.",
+     "seed": 7,
+     "start": 10.378,
+     "duration": 4.325
+    },
+    {
+     "text": "Second, the door shuts, and the piston comes back up. It squeezes everything into a space about a ninth of the size.",
+     "spoken": "Second, the door shuts, and the piston comes back up. It squeezes everything into a space about a ninth of the size.",
+     "seed": 7,
+     "start": 15.153,
+     "duration": 6.69
+    },
+    {
+     "text": "Third, a spark lights it. The gas gets fiercely hot, and shoves the piston down. This is the one that drives the car.",
+     "spoken": "Third, a spark lights it. The gas gets fiercely hot, and shoves the piston down. This is the one that drives the car.",
+     "seed": 7,
+     "start": 22.293,
+     "duration": 6.847
+    },
+    {
+     "text": "Fourth, the other door opens, and the piston pushes the burnt gas out. Then it starts again.",
+     "spoken": "Fourth, the other door opens, and the piston pushes the burnt gas out. Then it starts again.",
+     "seed": 7,
+     "start": 29.59,
+     "duration": 5.477
+    },
+    {
+     "text": "In, squeeze, push, out. That's two full turns of the crankshaft, and only one of those four strokes makes any power. The other three are living off it.",
+     "spoken": "In, squeeze, push, out. That's two full turns of the crankshaft, and only one of those four strokes makes any power. The other three are living off it.",
+     "seed": 7,
+     "start": 35.517,
+     "duration": 8.751
+    },
+    {
+     "text": "So why bother with the squeeze? Because it changes how much of the heat you can use. Squeezing the mixture raises its pressure and its temperature before it's even lit. Then it burns, and the pressure shoots up from there.",
+     "spoken": "So why bother with the squeeze? Because it changes how much of the heat you can use. Squeezing the mixture raises its pressure and its temperature before it's even lit. Then it burns, and the pressure shoots up from there.",
+     "seed": 7,
+     "start": 44.719,
+     "duration": 13.13
+    },
+    {
+     "text": "Now that high pressure pushes the piston all the way down. As the gas expands, it cools, and that's the important bit. The heat it loses is being turned into movement. The tighter you squeeze at the start, the more of that you get before the gas is let out.",
+     "spoken": "Now that high pressure pushes the piston all the way down. As the gas expands, it cools, and that's the important bit. The heat it loses is being turned into movement. The tighter you squeeze at the start, the more of that you get before the gas is let out.",
+     "seed": 7,
+     "start": 58.299,
+     "duration": 14.944
+    },
+    {
+     "text": "Early engines skipped that step. One from eighteen sixty was eighteen litres, six times the size of ours, and made about two horsepower.",
+     "spoken": "Early engines skipped that step. One from eighteen sixty was eighteen litres, six times the size of ours, and made about two horsepower.",
+     "seed": 7,
+     "start": 73.693,
+     "duration": 8.152
+    },
+    {
+     "text": "And that's it. That is how a petrol engine works. If you stopped here, you'd understand the idea completely.",
+     "spoken": "And that's it. That is how a petrol engine works. If you stopped here, you'd understand the idea completely.",
+     "seed": 7,
+     "start": 82.295,
+     "duration": 6.076
+    },
+    {
+     "text": "But this engine would last about a minute. So now we need to build one that survives.",
+     "spoken": "But this engine would last about a minute. So now we need to build one that survives.",
+     "seed": 7,
+     "start": 88.821,
+     "duration": 4.715
+    }
+   ]
+  },
+  {
+   "scene": "05-the-block",
+   "file": "05-the-block.flac",
+   "start": 256.114,
+   "duration": 53.99,
+   "sha256": "a62c71b259155c6d05c7baa1116a5f9f849eb32ccdc7ade25fd4b7801d7d625b",
+   "take": "303a5b20e8eae1ddb6d425f213cd09f7c63419d3123bb4788f8b331b921bbc96",
+   "paragraphs": [
+    {
+     "text": "So what holds it all together? This does. It's the engine block, and its job is to be the one thing that doesn't move.",
+     "spoken": "So what holds it all together? This does. It's the engine block, and its job is to be the one thing that doesn't move.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.727
+    },
+    {
+     "text": "It's got six cylinders in a row. Underneath, a line of round seats for the crankshaft. And if you look closely, there are holes everywhere. Some carry water. Some carry oil. Some are there for bolts.",
+     "spoken": "It's got six cylinders in a row. Underneath, a line of round seats for the crankshaft. And if you look closely, there are holes everywhere. Some carry water. Some carry oil. Some are there for bolts.",
+     "seed": 7,
+     "start": 7.177,
+     "duration": 11.639
+    },
+    {
+     "text": "Think about what happens when a cylinder fires. The gas pushes the piston down, but it pushes just as hard on the roof. So the top of the engine is trying to fly off, and the crankshaft is trying to fall out of the bottom.",
+     "spoken": "Think about what happens when a cylinder fires. The gas pushes the piston down, but it pushes just as hard on the roof. So the top of the engine is trying to fly off, and the crankshaft is trying to fall out of the bottom.",
+     "seed": 7,
+     "start": 19.266,
+     "duration": 13.051
+    },
+    {
+     "text": "On one piston, at full power, that's a force of roughly five tonnes. Picture three family cars balanced on something the size of your palm.",
+     "spoken": "On one piston, at full power, that's a force of roughly five tonnes. Picture three family cars balanced on something the size of your palm.",
+     "seed": 7,
+     "start": 32.768,
+     "duration": 8.326
+    },
+    {
+     "text": "If the block bends, even slightly, the round holes stop being round, gas leaks past the piston, and the crankshaft gets pinched. That's why our block is thick, and why it's iron. It's the first answer to pressure.",
+     "spoken": "If the block bends, even slightly, the round holes stop being round, gas leaks past the piston, and the crankshaft gets pinched. That's why our block is thick, and why it's iron. It's the first answer to pressure.",
+     "seed": 7,
+     "start": 41.544,
+     "duration": 12.446
+    }
+   ]
+  },
+  {
+   "scene": "06-casting",
+   "file": "06-casting.flac",
+   "start": 310.904,
+   "duration": 96.063,
+   "sha256": "6a0f590e74a9986fb8f005cec3cc02ff07f4de026304673ee885120a5fbd1ca2",
+   "take": "57b3b693116c2fbc35d4f537d5882315fcbe6d54c2ed6aea7990812622334681",
+   "paragraphs": [
+    {
+     "text": "But look inside the walls. There are curved tunnels wrapped around every cylinder, with no way in for a drill. So how do you make a solid lump of metal that's full of tunnels?",
+     "spoken": "But look inside the walls. There are curved tunnels wrapped around every cylinder, with no way in for a drill. So how do you make a solid lump of metal that's full of tunnels?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.232
+    },
+    {
+     "text": "You make the tunnels first, out of sand. The sand is mixed with a binder, so it sets hard, in the exact shape of the empty space you want. Those pieces are called cores, and they go inside a bigger mould that's also made of sand.",
+     "spoken": "You make the tunnels first, out of sand. The sand is mixed with a binder, so it sets hard, in the exact shape of the empty space you want. Those pieces are called cores, and they go inside a bigger mould that's also made of sand.",
+     "seed": 7,
+     "start": 10.682,
+     "duration": 13.345
+    },
+    {
+     "text": "Then you pour in liquid iron. It fills every gap around the sand, and freezes.",
+     "spoken": "Then you pour in liquid iron. It fills every gap around the sand, and freezes.",
+     "seed": 7,
+     "start": 24.477,
+     "duration": 4.528
+    },
+    {
+     "text": "And then you break the sand up and shake it out. What's left behind is a block with tunnels running through it.",
+     "spoken": "And then you break the sand up and shake it out. What's left behind is a block with tunnels running through it.",
+     "seed": 7,
+     "start": 29.455,
+     "duration": 6.415
+    },
+    {
+     "text": "There's a clue left over, on the outside of nearly every engine. These round plugs. They fill the holes where the sand came out.",
+     "spoken": "There's a clue left over, on the outside of nearly every engine. These round plugs. They fill the holes where the sand came out.",
+     "seed": 7,
+     "start": 36.32,
+     "duration": 7.466
+    },
+    {
+     "text": "What you've got now is the right shape, but it's rough. So a machine cuts each cylinder out to nearly the right size, and then it goes through one last step, called honing.",
+     "spoken": "What you've got now is the right shape, but it's rough. So a machine cuts each cylinder out to nearly the right size, and then it goes through one last step, called honing.",
+     "seed": 7,
+     "start": 44.237,
+     "duration": 10.017
+    },
+    {
+     "text": "A tool with rough stones spins inside the cylinder while it moves up and down. It leaves the wall covered in fine scratches, in a criss-cross pattern.",
+     "spoken": "A tool with rough stones spins inside the cylinder while it moves up and down. It leaves the wall covered in fine scratches, in a criss-cross pattern.",
+     "seed": 7,
+     "start": 54.703,
+     "duration": 8.895
+    },
+    {
+     "text": "Those scratches are deliberate. A perfectly smooth wall can't hold oil. So the peaks are smoothed flat for the piston to seal against, and the valleys are left behind to hold oil. Every scratch in there is a tiny reservoir.",
+     "spoken": "Those scratches are deliberate. A perfectly smooth wall can't hold oil. So the peaks are smoothed flat for the piston to seal against, and the valleys are left behind to hold oil. Every scratch in there is a tiny reservoir.",
+     "seed": 7,
+     "start": 64.048,
+     "duration": 13.309
+    },
+    {
+     "text": "For high performance engines, there's a lovely trick. Bolting the top on squashes the block, and pulls the cylinders slightly out of round. So builders bolt on a thick steel plate that fakes the squash, and hone the cylinders while they're bent. They're only perfectly round once the engine's together.",
+     "spoken": "For high performance engines, there's a lovely trick. Bolting the top on squashes the block, and pulls the cylinders slightly out of round. So builders bolt on a thick steel plate that fakes the squash, and hone the cylinders while they're bent. They're only perfectly round once the engine's together.",
+     "seed": 7,
+     "start": 77.807,
+     "duration": 18.256
+    }
+   ]
+  },
+  {
+   "scene": "07-the-crank",
+   "file": "07-the-crank.flac",
+   "start": 407.767,
+   "duration": 107.128,
+   "sha256": "75029e7b16b0046c4e09c6e35bd51a88ae0c299ca5752c66068cb6423a1f5625",
+   "take": "bac9de8615bf53f0c931addf88459c4cd8ed49ef37933b9db0bb7a802190c760",
+   "paragraphs": [
+    {
+     "text": "Now the block needs something to turn. In goes the crankshaft, and it takes every hit from every cylinder.",
+     "spoken": "Now the block needs something to turn. In goes the crankshaft, and it takes every hit from every cylinder.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.274
+    },
+    {
+     "text": "Look at its shape. It zigzags all the way along. That's a terrible shape for something that gets hit hundreds of times a second, because every corner is a place for a crack to start.",
+     "spoken": "Look at its shape. It zigzags all the way along. That's a terrible shape for something that gets hit hundreds of times a second, because every corner is a place for a crack to start.",
+     "seed": 7,
+     "start": 6.724,
+     "duration": 10.688
+    },
+    {
+     "text": "So on an engine like ours, it isn't poured into a mould. It's forged. A bar of steel is heated until it glows, and then a giant press squeezes it into shape.",
+     "spoken": "So on an engine like ours, it isn't poured into a mould. It's forged. A bar of steel is heated until it glows, and then a giant press squeezes it into shape.",
+     "seed": 7,
+     "start": 17.862,
+     "duration": 9.113
+    },
+    {
+     "text": "Metal has a grain, a bit like wood. When you squeeze it into shape, the grain bends round the corners instead of being cut through. That makes it much harder to crack.",
+     "spoken": "Metal has a grain, a bit like wood. When you squeeze it into shape, the grain bends round the corners instead of being cut through. That makes it much harder to crack.",
+     "seed": 7,
+     "start": 27.425,
+     "duration": 9.673
+    },
+    {
+     "text": "See these heavy lumps on the opposite side? They're counterweights. Each piston and rod is thrown around as the crank turns, and without something pulling back the other way, the engine would try to shake itself out of the car.",
+     "spoken": "See these heavy lumps on the opposite side? They're counterweights. Each piston and rod is thrown around as the crank turns, and without something pulling back the other way, the engine would try to shake itself out of the car.",
+     "seed": 7,
+     "start": 37.548,
+     "duration": 13.256
+    },
+    {
+     "text": "Now look at where it sits. Our crankshaft is held in seven places along its length. There's one at each end, and one between each pair of neighbouring cylinders, which share it. Spread out like that, they stop the long shaft from bending when it's hit.",
+     "spoken": "Now look at where it sits. Our crankshaft is held in seven places along its length. There's one at each end, and one between each pair of neighbouring cylinders, which share it. Spread out like that, they stop the long shaft from bending when it's hit.",
+     "seed": 7,
+     "start": 51.254,
+     "duration": 14.815
+    },
+    {
+     "text": "In each of those places is a bearing. You might expect rollers or balls. But it's only a thin, smooth shell, in two halves. So what stops the crankshaft grinding itself to pieces?",
+     "spoken": "In each of those places is a bearing. You might expect rollers or balls. But it's only a thin, smooth shell, in two halves. So what stops the crankshaft grinding itself to pieces?",
+     "seed": 7,
+     "start": 66.519,
+     "duration": 10.418
+    },
+    {
+     "text": "Nothing touches. There's a gap, about the thickness of a hair, and it's kept full of oil. As the shaft spins, it drags oil in underneath itself, and the oil gets squeezed into a wedge. The pressure in that wedge lifts the crankshaft clean off the metal.",
+     "spoken": "Nothing touches. There's a gap, about the thickness of a hair, and it's kept full of oil. As the shaft spins, it drags oil in underneath itself, and the oil gets squeezed into a wedge. The pressure in that wedge lifts the crankshaft clean off the metal.",
+     "seed": 7,
+     "start": 77.387,
+     "duration": 14.795
+    },
+    {
+     "text": "It's the same thing that happens when a car slides up on top of water. Under a really heavy load, that film can be about forty times thinner than a hair. And it still holds.",
+     "spoken": "It's the same thing that happens when a car slides up on top of water. Under a really heavy load, that film can be about forty times thinner than a hair. And it still holds.",
+     "seed": 7,
+     "start": 92.632,
+     "duration": 10.024
+    },
+    {
+     "text": "So the hardest working part in the engine spends its life floating.",
+     "spoken": "So the hardest working part in the engine spends its life floating.",
+     "seed": 7,
+     "start": 103.106,
+     "duration": 4.022
+    }
+   ]
+  },
+  {
+   "scene": "08-rods-and-pistons",
+   "file": "08-rods-and-pistons.flac",
+   "start": 515.695,
+   "duration": 147.86,
+   "sha256": "b9f9a2cbdf126e32e829448360201fcfea93ae997ef0c2cf951b4125f6f0711f",
+   "take": "c36f46144eb0d9bd8fc18410af8f00bf99d61cd13ca196b7b42d41c0b1d1c0c8",
+   "paragraphs": [
+    {
+     "text": "Next, the pistons and connecting rods. And here's where the danger isn't what you'd expect.",
+     "spoken": "Next, the pistons and connecting rods. And here's where the danger isn't what you'd expect.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.375
+    },
+    {
+     "text": "One stroke is a single trip, up or down, and here it's only eighty six millimetres long. At six thousand eight hundred revs a minute, the piston starts that trip from a dead stop, peaks at about a hundred and fifteen kilometres an hour, and stops dead at the other end.",
+     "spoken": "One stroke is a single trip, up or down, and here it's only eighty six millimetres long. At six thousand eight hundred revs a minute, the piston starts that trip from a dead stop, peaks at about a hundred and fifteen kilometres an hour, and stops dead at the other end.",
+     "seed": 7,
+     "start": 5.825,
+     "duration": 15.896
+    },
+    {
+     "text": "Then it turns round and does it again. That's two strokes for every turn of the crank, so at those revs, it's more than two hundred strokes every second. And every one of them ends with a complete change of direction.",
+     "spoken": "Then it turns round and does it again. That's two strokes for every turn of the crank, so at those revs, it's more than two hundred strokes every second. And every one of them ends with a complete change of direction.",
+     "seed": 7,
+     "start": 22.17,
+     "duration": 12.693
+    },
+    {
+     "text": "Watch the very top. The piston is flying upwards, and it wants to keep going, straight through the roof. The only thing stopping it is the rod, hauling it back down. For an instant, a piston that weighs about as much as a can of drink pulls on that rod with more than a tonne.",
+     "spoken": "Watch the very top. The piston is flying upwards, and it wants to keep going, straight through the roof. The only thing stopping it is the rod, hauling it back down. For an instant, a piston that weighs about as much as a can of drink pulls on that rod with more than a tonne.",
+     "seed": 7,
+     "start": 35.313,
+     "duration": 16.179
+    },
+    {
+     "text": "So the connecting rod doesn't only get crushed by the fire. It gets pulled apart by the speed. When a rod breaks at high revs, that's often the reason. It was stretched until it snapped.",
+     "spoken": "So the connecting rod doesn't only get crushed by the fire. It gets pulled apart by the speed. When a rod breaks at high revs, that's often the reason. It was stretched until it snapped.",
+     "seed": 7,
+     "start": 51.943,
+     "duration": 10.901
+    },
+    {
+     "text": "And look at what holds the bottom of it together. Two bolts. The rod has to come apart to fit round the crankshaft, so for every one of those pulls, everything hangs on them.",
+     "spoken": "And look at what holds the bottom of it together. Two bolts. The rod has to come apart to fit round the crankshaft, so for every one of those pulls, everything hangs on them.",
+     "seed": 7,
+     "start": 63.294,
+     "duration": 10.07
+    },
+    {
+     "text": "It gets worse quickly, too. Double the revs, and that pull doesn't double. It's four times bigger. This is why every engine has a red line.",
+     "spoken": "It gets worse quickly, too. Double the revs, and that pull doesn't double. It's four times bigger. This is why every engine has a red line.",
+     "seed": 7,
+     "start": 73.814,
+     "duration": 8.169
+    },
+    {
+     "text": "So you want the piston to be light. That's why it's aluminium, even though aluminium hates heat. It's hollow underneath, and joined to the rod by a steel tube, the wrist pin, that lets it rock.",
+     "spoken": "So you want the piston to be light. That's why it's aluminium, even though aluminium hates heat. It's hollow underneath, and joined to the rod by a steel tube, the wrist pin, that lets it rock.",
+     "seed": 7,
+     "start": 82.432,
+     "duration": 11.129
+    },
+    {
+     "text": "There's one problem left. A hot piston swells, so it has to be slightly smaller than its cylinder, or it would jam. That leaves a gap all the way round, and hot gas goes straight for it.",
+     "spoken": "There's one problem left. A hot piston swells, so it has to be slightly smaller than its cylinder, or it would jam. That leaves a gap all the way round, and hot gas goes straight for it.",
+     "seed": 7,
+     "start": 94.011,
+     "duration": 10.77
+    },
+    {
+     "text": "So we add rings. They're springy metal hoops, split at one point, and they press outwards against the wall. Most pistons have three.",
+     "spoken": "So we add rings. They're springy metal hoops, split at one point, and they press outwards against the wall. Most pistons have three.",
+     "seed": 7,
+     "start": 105.231,
+     "duration": 7.684
+    },
+    {
+     "text": "The top one is the main seal. The second backs it up, and scrapes oil. The bottom one controls the oil, leaving a thin film and wiping the rest back down.",
+     "spoken": "The top one is the main seal. The second backs it up, and scrapes oil. The bottom one controls the oil, leaving a thin film and wiping the rest back down.",
+     "seed": 7,
+     "start": 113.365,
+     "duration": 9.047
+    },
+    {
+     "text": "And the rings have a second job that most people never hear about. They carry heat. In many engines, around seventy percent of the heat that goes into a piston escapes through its rings, into the cylinder wall. Without them, the piston wouldn't only leak. It would cook.",
+     "spoken": "And the rings have a second job that most people never hear about. They carry heat. In many engines, around seventy percent of the heat that goes into a piston escapes through its rings, into the cylinder wall. Without them, the piston wouldn't only leak. It would cook.",
+     "seed": 7,
+     "start": 122.862,
+     "duration": 16.184
+    },
+    {
+     "text": "A little gas always sneaks past. So there's a small valve and a hose that send it back round to be burned, instead of letting it build up inside.",
+     "spoken": "A little gas always sneaks past. So there's a small valve and a hose that send it back round to be burned, instead of letting it build up inside.",
+     "seed": 7,
+     "start": 139.496,
+     "duration": 8.364
+    }
+   ]
+  },
+  {
+   "scene": "09-oil",
+   "file": "09-oil.flac",
+   "start": 664.355,
+   "duration": 70.767,
+   "sha256": "ea0091334531c790f0eba94b9e8a61de03745368661ea510d2dc9f42be0c8f15",
+   "take": "c8600c6f89f8307d75a53ffbf9a61b70dbf00b408b7a345217fd3ec99bdc4fbf",
+   "paragraphs": [
+    {
+     "text": "We've got a crankshaft that floats and pistons that slide. Both need oil, and it's all sitting at the bottom. So how does it get to the top?",
+     "spoken": "We've got a crankshaft that floats and pistons that slide. Both need oil, and it's all sitting at the bottom. So how does it get to the top?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.138
+    },
+    {
+     "text": "The oil pump does it. It's driven by the crankshaft. It sucks oil up from the pan, through a mesh that catches the big bits, and pushes it through a filter that catches the small ones.",
+     "spoken": "The oil pump does it. It's driven by the crankshaft. It sucks oil up from the pan, through a mesh that catches the big bits, and pushes it through a filter that catches the small ones.",
+     "seed": 7,
+     "start": 8.588,
+     "duration": 10.693
+    },
+    {
+     "text": "Then it goes into those tunnels in the block. It feeds the seven main bearings. From there it goes through holes drilled inside the crankshaft, all the way out to each rod. And it goes up to the top of the engine too.",
+     "spoken": "Then it goes into those tunnels in the block. It feeds the seven main bearings. From there it goes through holes drilled inside the crankshaft, all the way out to each rod. And it goes up to the top of the engine too.",
+     "seed": 7,
+     "start": 19.731,
+     "duration": 12.659
+    },
+    {
+     "text": "On ours, there's another job. Watch underneath the pistons. Little jets spray oil at the back of each one, the whole time you're working it hard. On one side of that metal is a fire. On the other is a shower.",
+     "spoken": "On ours, there's another job. Watch underneath the pistons. Little jets spray oil at the back of each one, the whole time you're working it hard. On one side of that metal is a fire. On the other is a shower.",
+     "seed": 7,
+     "start": 32.841,
+     "duration": 11.914
+    },
+    {
+     "text": "And if the oil stops, the engine doesn't slow down politely. The film collapses. Metal touches metal, it gets hot enough to weld itself together, and the engine can be ruined in a very short time. That's what the little red oil can on your dashboard means. It means stop now.",
+     "spoken": "And if the oil stops, the engine doesn't slow down politely. The film collapses. Metal touches metal, it gets hot enough to weld itself together, and the engine can be ruined in a very short time. That's what the little red oil can on your dashboard means. It means stop now.",
+     "seed": 7,
+     "start": 45.205,
+     "duration": 16.272
+    },
+    {
+     "text": "It's also why the first few seconds of a cold start are hard on an engine. The shaft has been resting on the metal, and it stays there until the oil arrives.",
+     "spoken": "It's also why the first few seconds of a cold start are hard on an engine. The shaft has been resting on the metal, and it stays there until the oil arrives.",
+     "seed": 7,
+     "start": 61.926,
+     "duration": 8.841
+    }
+   ]
+  },
+  {
+   "scene": "10-the-head",
+   "file": "10-the-head.flac",
+   "start": 735.922,
+   "duration": 70.11,
+   "sha256": "71c97345f551e88713450277799866e429c861ada94bb92923f2f4f2f1a47c02",
+   "take": "04f7c520dd53b2f8c6e478e5cad0e467b218a1380d850d29de4a32dfe14ae020",
+   "paragraphs": [
+    {
+     "text": "The bottom half is finished. But our cylinders are open at the top. What closes them?",
+     "spoken": "The bottom half is finished. But our cylinders are open at the top. What closes them?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 4.97
+    },
+    {
+     "text": "The cylinder head. Its job is to be the roof of the fire, with doors in it. It's a separate piece because you'd never be able to make all the parts inside it, or fix them, if it was all one lump.",
+     "spoken": "The cylinder head. Its job is to be the roof of the fire, with doors in it. It's a separate piece because you'd never be able to make all the parts inside it, or fix them, if it was all one lump.",
+     "seed": 7,
+     "start": 5.42,
+     "duration": 11.103
+    },
+    {
+     "text": "Each cylinder gets a small dome, where the burning actually happens. This is one of the hottest places in the engine, so the head on our engine is aluminium. It carries heat away about three times better than iron.",
+     "spoken": "Each cylinder gets a small dome, where the burning actually happens. This is one of the hottest places in the engine, so the head on our engine is aluminium. It carries heat away about three times better than iron.",
+     "seed": 7,
+     "start": 16.973,
+     "duration": 12.478
+    },
+    {
+     "text": "Now we've got a joint. Two big flat pieces of metal, with a fire trying to get out between them, and water and oil passing through right next to it. However flat you make them, it'll leak.",
+     "spoken": "Now we've got a joint. Two big flat pieces of metal, with a fire trying to get out between them, and water and oil passing through right next to it. However flat you make them, it'll leak.",
+     "seed": 7,
+     "start": 29.9,
+     "duration": 10.88
+    },
+    {
+     "text": "So we put a thin sheet in between, called the head gasket. Its job is to fill every tiny gap, and keep three things apart. The fire, the water and the oil.",
+     "spoken": "So we put a thin sheet in between, called the head gasket. Its job is to fill every tiny gap, and keep three things apart. The fire, the water and the oil.",
+     "seed": 7,
+     "start": 41.23,
+     "duration": 8.844
+    },
+    {
+     "text": "And we clamp it with long bolts, tightened in a set order so nothing warps. They're stretched like very stiff springs. They have to squeeze harder than the fire can push, or the head lifts, and the seal is gone.",
+     "spoken": "And we clamp it with long bolts, tightened in a set order so nothing warps. They're stretched like very stiff springs. They have to squeeze harder than the fire can push, or the head lifts, and the seal is gone.",
+     "seed": 7,
+     "start": 50.525,
+     "duration": 12.343
+    },
+    {
+     "text": "You've probably heard of a blown head gasket. This is it. The thinnest part in the engine has the most to keep apart.",
+     "spoken": "You've probably heard of a blown head gasket. This is it. The thinnest part in the engine has the most to keep apart.",
+     "seed": 7,
+     "start": 63.317,
+     "duration": 6.793
+    }
+   ]
+  },
+  {
+   "scene": "11-valves-and-cams",
+   "file": "11-valves-and-cams.flac",
+   "start": 806.832,
+   "duration": 120.533,
+   "sha256": "ffdd6e8d2393b42e881850905027fb8c6a2590cf14269ef237e73f0066417931",
+   "take": "db197568ca08d16096cb53b42158b4911293b8b5025d2baae5d597c30b62cfe3",
+   "paragraphs": [
+    {
+     "text": "Now for those doors. The engine has to open one to breathe in, shut both for the squeeze and the push, and open the other to breathe out. And it has to do that perfectly, dozens of times a second.",
+     "spoken": "Now for those doors. The engine has to open one to breathe in, shut both for the squeeze and the push, and open the other to breathe out. And it has to do that perfectly, dozens of times a second.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.355
+    },
+    {
+     "text": "The doors are called valves, and they're shaped like mushrooms. The clever part is which way they open. They open inwards. So when the cylinder fires, the pressure pushes them shut. The harder it fires, the tighter they seal.",
+     "spoken": "The doors are called valves, and they're shaped like mushrooms. The clever part is which way they open. They open inwards. So when the cylinder fires, the pressure pushes them shut. The harder it fires, the tighter they seal.",
+     "seed": 7,
+     "start": 11.805,
+     "duration": 13.256
+    },
+    {
+     "text": "Ours has four for each cylinder. Two to let air in, two to let burnt gas out. Four small doors give you more open space than two big ones.",
+     "spoken": "Ours has four for each cylinder. Two to let air in, two to let burnt gas out. Four small doors give you more open space than two big ones.",
+     "seed": 7,
+     "start": 25.511,
+     "duration": 8.057
+    },
+    {
+     "text": "Spare a thought for this one. The exhaust valve sits right in the path of burning gas, at around a thousand degrees. It gets rid of most of its heat in the brief moments when it's shut, through the ring of metal it rests on. If it can't close properly, it can't cool, and it burns.",
+     "spoken": "Spare a thought for this one. The exhaust valve sits right in the path of burning gas, at around a thousand degrees. It gets rid of most of its heat in the brief moments when it's shut, through the ring of metal it rests on. If it can't close properly, it can't cool, and it burns.",
+     "seed": 7,
+     "start": 34.018,
+     "duration": 16.309
+    },
+    {
+     "text": "So what opens them? A shaft with egg shaped lumps on it, called a camshaft. As it turns, the pointed side of the egg comes round and pushes the valve down. The shape of that egg decides how far the valve opens, and for how long.",
+     "spoken": "So what opens them? A shaft with egg shaped lumps on it, called a camshaft. As it turns, the pointed side of the egg comes round and pushes the valve down. The shape of that egg decides how far the valve opens, and for how long.",
+     "seed": 7,
+     "start": 50.778,
+     "duration": 13.341
+    },
+    {
+     "text": "And what closes them? A spring. At six thousand eight hundred revs a minute, the camshaft is turning at half that, three thousand four hundred. So each valve opens nearly sixty times a second, and the spring has to snap it shut every time. If the spring is too weak, the valve can't keep up. It's still hanging open when it should be shut, and that's called valve float.",
+     "spoken": "And what closes them? A spring. At six thousand eight hundred revs a minute, the camshaft is turning at half that, three thousand four hundred. So each valve opens nearly sixty times a second, and the spring has to snap it shut every time. If the spring is too weak, the valve can't keep up. It's still hanging open when it should be shut, and that's called valve float.",
+     "seed": 7,
+     "start": 64.569,
+     "duration": 21.781
+    },
+    {
+     "text": "Now, all of this has to match the pistons exactly. So a toothed belt, or on many engines a chain, joins the camshafts to the crankshaft. And here's why the camshaft goes at half speed. The four strokes take two turns of the crank, but each valve only needs to open once in that time. So it's one turn of the cam, for every two of the crank.",
+     "spoken": "Now, all of this has to match the pistons exactly. So a toothed belt, or on many engines a chain, joins the camshafts to the crankshaft. And here's why the camshaft goes at half speed. The four strokes take two turns of the crank, but each valve only needs to open once in that time. So it's one turn of the cam, for every two of the crank.",
+     "seed": 7,
+     "start": 86.8,
+     "duration": 19.906
+    },
+    {
+     "text": "This is why your mechanic nags you about the timing belt. In many engines, the open valves and the pistons use the same space, at different times. If the belt breaks, the crankshaft keeps going, the valves stop, and they meet.",
+     "spoken": "This is why your mechanic nags you about the timing belt. In many engines, the open valves and the pistons use the same space, at different times. If the belt breaks, the crankshaft keeps going, the valves stop, and they meet.",
+     "seed": 7,
+     "start": 107.156,
+     "duration": 13.377
+    }
+   ]
+  },
+  {
+   "scene": "12-intake",
+   "file": "12-intake.flac",
+   "start": 928.165,
+   "duration": 62.775,
+   "sha256": "ee0b8ed6d6efbed9d50378771e42fc85ef16273d9e23aaef8d1264a315541714",
+   "take": "ac9ad1353ec0c4ecf0c47a753637069f3475368b22780ee1f4e26189bf364d88",
+   "paragraphs": [
+    {
+     "text": "We can open the doors now, but there's nothing coming in. An engine is really an air pump that happens to burn things. So the next job is feeding it air.",
+     "spoken": "We can open the doors now, but there's nothing coming in. An engine is really an air pump that happens to burn things. So the next job is feeding it air.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.822
+    },
+    {
+     "text": "And it needs a lot. To burn one litre of petrol properly, you need about nine thousand litres of air. That's something like fifty bathtubs, for every litre in your tank.",
+     "spoken": "And it needs a lot. To burn one litre of petrol properly, you need about nine thousand litres of air. That's something like fifty bathtubs, for every litre in your tank.",
+     "seed": 7,
+     "start": 9.272,
+     "duration": 9.814
+    },
+    {
+     "text": "It comes in through the air filter, because grit would sand those cylinder walls away. Then through a tube, past a flap called the throttle. Then into a box called the plenum, where the air can wait. And then down six separate pipes, called runners, one for each cylinder.",
+     "spoken": "It comes in through the air filter, because grit would sand those cylinder walls away. Then through a tube, past a flap called the throttle. Then into a box called the plenum, where the air can wait. And then down six separate pipes, called runners, one for each cylinder.",
+     "seed": 7,
+     "start": 19.536,
+     "duration": 16.156
+    },
+    {
+     "text": "Let's go back to that flap. When you press the pedal in a petrol car, you might think you're adding fuel. You're opening that flap. You're letting it breathe, and the engine works out how much fuel to add to match.",
+     "spoken": "Let's go back to that flap. When you press the pedal in a petrol car, you might think you're adding fuel. You're opening that flap. You're letting it breathe, and the engine works out how much fuel to add to match.",
+     "seed": 7,
+     "start": 36.142,
+     "duration": 12.006
+    },
+    {
+     "text": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part two you'll meet an engine that doesn't have one.",
+     "spoken": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part two you'll meet an engine that doesn't have one.",
+     "seed": 7,
+     "start": 48.598,
+     "duration": 14.177
+    }
+   ]
+  },
+  {
+   "scene": "13-fuel",
+   "file": "13-fuel.flac",
+   "start": 991.74,
+   "duration": 77.864,
+   "sha256": "24f5cdb8314111477ee7d1200a1ebc84a00e540d26cc24a254a2f3350f5536cc",
+   "take": "339e9e99f4de4fd631ad4e4ccf36c85ed4c292f1b92a62c4fac1e6a99cd184f1",
+   "paragraphs": [
+    {
+     "text": "Now the fuel. Here's something odd. Liquid petrol doesn't really burn. It's the vapour coming off it that burns. So the fuel system's real job is to turn a liquid into a fine mist, and to get the amount exactly right.",
+     "spoken": "Now the fuel. Here's something odd. Liquid petrol doesn't really burn. It's the vapour coming off it that burns. So the fuel system's real job is to turn a liquid into a fine mist, and to get the amount exactly right.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.673
+    },
+    {
+     "text": "A pump in or near the tank pushes petrol to the front of the car. It arrives at a pipe that runs along the engine, called the fuel rail, and waits there under pressure.",
+     "spoken": "A pump in or near the tank pushes petrol to the front of the car. It arrives at a pipe that runs along the engine, called the fuel rail, and waits there under pressure.",
+     "seed": 7,
+     "start": 13.123,
+     "duration": 9.739
+    },
+    {
+     "text": "From there it goes to the injectors. An injector is a tiny valve worked by an electromagnet. Power goes on, it opens, and a cone of mist sprays out. Power goes off, it shuts. The computer controls the fuel by changing how many thousandths of a second it stays open.",
+     "spoken": "From there it goes to the injectors. An injector is a tiny valve worked by an electromagnet. Power goes on, it opens, and a cone of mist sprays out. Power goes off, it shuts. The computer controls the fuel by changing how many thousandths of a second it stays open.",
+     "seed": 7,
+     "start": 23.312,
+     "duration": 15.734
+    },
+    {
+     "text": "On our engine, it sprays into the air pipe, right behind the valve. Many newer engines spray straight into the cylinder instead, at much higher pressure. As that fuel turns to vapour, it soaks up heat, and cools the mixture right where you want it cool.",
+     "spoken": "On our engine, it sprays into the air pipe, right behind the valve. Many newer engines spray straight into the cylinder instead, at much higher pressure. As that fuel turns to vapour, it soaks up heat, and cools the mixture right where you want it cool.",
+     "seed": 7,
+     "start": 39.496,
+     "duration": 15.052
+    },
+    {
+     "text": "There's a catch, though. In the older kind, the fuel washes the back of the valves. In the newer kind, nothing does, so gunk can build up on them. Some carmakers now fit both.",
+     "spoken": "There's a catch, though. In the older kind, the fuel washes the back of the valves. In the newer kind, nothing does, so gunk can build up on them. Some carmakers now fit both.",
+     "seed": 7,
+     "start": 54.998,
+     "duration": 10.082
+    },
+    {
+     "text": "The balance they're all aiming for is about fifteen parts of air to one part of fuel, by weight. With too much fuel, some of it leaves unburnt. With too little, there isn't enough to make the power you asked for.",
+     "spoken": "The balance they're all aiming for is about fifteen parts of air to one part of fuel, by weight. With too much fuel, some of it leaves unburnt. With too little, there isn't enough to make the power you asked for.",
+     "seed": 7,
+     "start": 65.529,
+     "duration": 12.335
+    }
+   ]
+  },
+  {
+   "scene": "14-spark",
+   "file": "14-spark.flac",
+   "start": 1070.404,
+   "duration": 63.696,
+   "sha256": "a53ac39b566a46483224ffa298d367133de38d6b8fbf616803312ed8d1a14611",
+   "take": "ac0d828ba85801cad201d1afd7b447c368f653d90334a6d14a8cbb7de787fd90",
+   "paragraphs": [
+    {
+     "text": "The cylinder is full and squeezed. All it needs is a light.",
+     "spoken": "The cylinder is full and squeezed. All it needs is a light.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.338
+    },
+    {
+     "text": "That's the spark plug. It's two bits of metal with a small gap between them, and its job is to make a tiny bolt of lightning, right in the middle of the mixture.",
+     "spoken": "That's the spark plug. It's two bits of metal with a small gap between them, and its job is to make a tiny bolt of lightning, right in the middle of the mixture.",
+     "seed": 7,
+     "start": 3.788,
+     "duration": 9.206
+    },
+    {
+     "text": "Your car's battery is about twelve volts, and that can't jump the gap. So above the plugs there's a coil. It takes those twelve volts, and turns them into twenty thousand or more.",
+     "spoken": "Your car's battery is about twelve volts, and that can't jump the gap. So above the plugs there's a coil. It takes those twelve volts, and turns them into twenty thousand or more.",
+     "seed": 7,
+     "start": 13.444,
+     "duration": 10.257
+    },
+    {
+     "text": "Now watch when it happens. The spark goes off before the piston reaches the top. It's still on its way up. Doesn't that push it the wrong way?",
+     "spoken": "Now watch when it happens. The spark goes off before the piston reaches the top. It's still on its way up. Doesn't that push it the wrong way?",
+     "seed": 7,
+     "start": 24.151,
+     "duration": 8.256
+    },
+    {
+     "text": "It would, if the mixture went off all at once. But it doesn't explode. It burns. A flame starts at the plug and spreads outwards, and that takes a couple of thousandths of a second. So you light it early, and the biggest push arrives just after the piston has gone over the top.",
+     "spoken": "It would, if the mixture went off all at once. But it doesn't explode. It burns. A flame starts at the plug and spreads outwards, and that takes a couple of thousandths of a second. So you light it early, and the biggest push arrives just after the piston has gone over the top.",
+     "seed": 7,
+     "start": 32.857,
+     "duration": 16.2
+    },
+    {
+     "text": "The faster the engine spins, the less time there is, so the earlier the spark has to come. Get it a little late, and you waste fuel. Get it too early, and something much worse can happen. We'll come to that in part two, because it kills engines.",
+     "spoken": "The faster the engine spins, the less time there is, so the earlier the spark has to come. Get it a little late, and you waste fuel. Get it too early, and something much worse can happen. We'll come to that in part two, because it kills engines.",
+     "seed": 7,
+     "start": 49.507,
+     "duration": 14.189
+    }
+   ]
+  },
+  {
+   "scene": "15-brain",
+   "file": "15-brain.flac",
+   "start": 1134.9,
+   "duration": 57.654,
+   "sha256": "ead1892a3c5e53aceba0848b8094fef960edced5f7350b0e6a089569116b2505",
+   "take": "f9b6dc0ba9e13793f58cd9d443988e36d9f352b3dda71de26078a202efb34022",
+   "paragraphs": [
+    {
+     "text": "That's a lot of decisions. How much fuel. Exactly when to spark. And they change every time you move your foot. So who's deciding?",
+     "spoken": "That's a lot of decisions. How much fuel. Exactly when to spark. And they change every time you move your foot. So who's deciding?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.587
+    },
+    {
+     "text": "There's a computer, and it only knows what its sensors tell it. One watches teeth on the crankshaft, so it knows how fast the engine is turning, and where every piston is. Another watches the camshaft, so it knows which stroke each cylinder is on.",
+     "spoken": "There's a computer, and it only knows what its sensors tell it. One watches teeth on the crankshaft, so it knows how fast the engine is turning, and where every piston is. Another watches the camshaft, so it knows which stroke each cylinder is on.",
+     "seed": 7,
+     "start": 8.037,
+     "duration": 14.675
+    },
+    {
+     "text": "Others measure how much air is coming in, how warm the engine is, and how far you've pressed the pedal. From that, it works out the fuel and the spark for the next cylinder, and the next one.",
+     "spoken": "Others measure how much air is coming in, how warm the engine is, and how far you've pressed the pedal. From that, it works out the fuel and the spark for the next cylinder, and the next one.",
+     "seed": 7,
+     "start": 23.162,
+     "duration": 10.846
+    },
+    {
+     "text": "Then it checks its own work. A sensor in the exhaust sniffs for leftover oxygen. If there's too much, it adds a touch of fuel. If there's too little, it takes some away. It does that over and over, the whole time you're driving.",
+     "spoken": "Then it checks its own work. A sensor in the exhaust sniffs for leftover oxygen. If there's too much, it adds a touch of fuel. If there's too little, it takes some away. It does that over and over, the whole time you're driving.",
+     "seed": 7,
+     "start": 34.458,
+     "duration": 13.196
+    },
+    {
+     "text": "And there's one more, bolted to the side of the block. It's basically a microphone. It's listening for a sound the engine should never make. Hold on to that one, too.",
+     "spoken": "And there's one more, bolted to the side of the block. It's basically a microphone. It's listening for a sound the engine should never make. Hold on to that one, too.",
+     "seed": 7,
+     "start": 48.104,
+     "duration": 9.55
+    }
+   ]
+  },
+  {
+   "scene": "16-cooling",
+   "file": "16-cooling.flac",
+   "start": 1193.354,
+   "duration": 142.915,
+   "sha256": "e518d18ade5da16ca213b3cd2ad01fae6c595c9403fa20d383e1fd0f90186780",
+   "take": "f80c813f77803d99e13b3398f391728f07ff39966025d413225bfe21a47f63a3",
+   "paragraphs": [
+    {
+     "text": "Now we can go back to the first question. The gas is over two thousand degrees. The metal melts at six hundred and sixty. Why doesn't it?",
+     "spoken": "Now we can go back to the first question. The gas is over two thousand degrees. The metal melts at six hundred and sixty. Why doesn't it?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.967
+    },
+    {
+     "text": "There isn't one answer. There are three, and they work together. The first is right at the surface. The gas touching the metal is slowed down by it, and cooled by it. So between the fire and the wall there's a very thin layer where the temperature drops steeply. It's called the boundary layer. It doesn't block the heat, but it does slow down how fast it gets through.",
+     "spoken": "There isn't one answer. There are three, and they work together. The first is right at the surface. The gas touching the metal is slowed down by it, and cooled by it. So between the fire and the wall there's a very thin layer where the temperature drops steeply. It's called the boundary layer. It doesn't block the heat, but it does slow down how fast it gets through.",
+     "seed": 7,
+     "start": 8.417,
+     "duration": 21.774
+    },
+    {
+     "text": "The second answer is time. The fire only lasts for a fraction of each cycle. Then the cylinder fills with cool, fresh air, and gets a rest.",
+     "spoken": "The second answer is time. The fire only lasts for a fraction of each cycle. Then the cylinder fills with cool, fresh air, and gets a rest.",
+     "seed": 7,
+     "start": 30.641,
+     "duration": 8.194
+    },
+    {
+     "text": "The third answer is the metal itself. Aluminium passes heat along quickly, so instead of building up at the surface, it's carried away to somewhere cooler. As long as there's somewhere cooler to go.",
+     "spoken": "The third answer is the metal itself. Aluminium passes heat along quickly, so instead of building up at the surface, it's carried away to somewhere cooler. As long as there's somewhere cooler to go.",
+     "seed": 7,
+     "start": 39.285,
+     "duration": 11.587
+    },
+    {
+     "text": "Put those together, and something surprising happens. In one lab test, engineers measured a two point two litre petrol engine, at full throttle but fairly modest revs. The roof of the chamber never got past about two hundred and sixty degrees. The pistons were only a little hotter. That's a hot kitchen oven. An engine that's worked harder than that will run hotter, but it's the same idea.",
+     "spoken": "Put those together, and something surprising happens. In one lab test, engineers measured a two point two litre petrol engine, at full throttle but fairly modest revs. The roof of the chamber never got past about two hundred and sixty degrees. The pistons were only a little hotter. That's a hot kitchen oven. An engine that's worked harder than that will run hotter, but it's the same idea.",
+     "seed": 7,
+     "start": 51.322,
+     "duration": 23.396
+    },
+    {
+     "text": "But the metal only stays that cool if the heat keeps leaving. About a third of the energy in the fuel ends up in the cooling system. Block the way out, and the temperature climbs until something gives.",
+     "spoken": "But the metal only stays that cool if the heat keeps leaving. About a third of the energy in the fuel ends up in the cooling system. Block the way out, and the temperature climbs until something gives.",
+     "seed": 7,
+     "start": 75.168,
+     "duration": 11.86
+    },
+    {
+     "text": "So the block and head are hollow, and water flows round every cylinder and over the top of every fire. A pump keeps it moving. It isn't plain water, either. It's mixed with a coolant that stops it freezing, and stops it eating the metal.",
+     "spoken": "So the block and head are hollow, and water flows round every cylinder and over the top of every fire. A pump keeps it moving. It isn't plain water, either. It's mixed with a coolant that stops it freezing, and stops it eating the metal.",
+     "seed": 7,
+     "start": 87.478,
+     "duration": 13.93
+    },
+    {
+     "text": "The hot water goes to the radiator at the front of the car. It's split into lots of thin tubes covered in fins, so there's a huge area for the air to blow over. The water comes out cooler, and goes round again.",
+     "spoken": "The hot water goes to the radiator at the front of the car. It's split into lots of thin tubes covered in fins, so there's a huge area for the air to blow over. The water comes out cooler, and goes round again.",
+     "seed": 7,
+     "start": 101.859,
+     "duration": 12.188
+    },
+    {
+     "text": "There's also a valve called the thermostat. When the engine is cold, it blocks the way to the radiator. That sounds backwards, but a cold engine is a bad engine. The oil is thick, the fuel won't turn to vapour, and everything fits loosely. So it warms up first, and then the valve opens.",
+     "spoken": "There's also a valve called the thermostat. When the engine is cold, it blocks the way to the radiator. That sounds backwards, but a cold engine is a bad engine. The oil is thick, the fuel won't turn to vapour, and everything fits loosely. So it warms up first, and then the valve opens.",
+     "seed": 7,
+     "start": 114.497,
+     "duration": 16.788
+    },
+    {
+     "text": "And the whole system is sealed under pressure, because water under pressure boils at a higher temperature. Bubbles would be a disaster. Steam is a terrible way to carry heat away from metal.",
+     "spoken": "And the whole system is sealed under pressure, because water under pressure boils at a higher temperature. Bubbles would be a disaster. Steam is a terrible way to carry heat away from metal.",
+     "seed": 7,
+     "start": 131.735,
+     "duration": 11.18
+    }
+   ]
+  },
+  {
+   "scene": "17-exhaust",
+   "file": "17-exhaust.flac",
+   "start": 1337.069,
+   "duration": 59.079,
+   "sha256": "bd7ad944a90c19d6c5ef72a9956f0d986ddc1e6761510292e6577f96f7537ae6",
+   "take": "b1da71ff21d8da7904659b4395da9c38da190e5f7e9a5d400e15067c47de9c30",
+   "paragraphs": [
+    {
+     "text": "We've fed it, lit it and cooled it. Now it has to breathe out. The gas leaving the cylinder is still around a thousand degrees, and there's still pressure in it.",
+     "spoken": "We've fed it, lit it and cooled it. Now it has to breathe out. The gas leaving the cylinder is still around a thousand degrees, and there's still pressure in it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.437
+    },
+    {
+     "text": "Six pipes catch it and bring it together. That's the exhaust manifold. Its job is to get each breath out of the way before the next one arrives.",
+     "spoken": "Six pipes catch it and bring it together. That's the exhaust manifold. Its job is to get each breath out of the way before the next one arrives.",
+     "seed": 7,
+     "start": 9.887,
+     "duration": 8.445
+    },
+    {
+     "text": "Then it goes through a honeycomb, called the catalytic converter. The walls are coated with platinum, palladium and rhodium. They're precious metals, which is why thieves steal these.",
+     "spoken": "Then it goes through a honeycomb, called the catalytic converter. The walls are coated with platinum, palladium and rhodium. They're precious metals, which is why thieves steal these.",
+     "seed": 7,
+     "start": 18.782,
+     "duration": 11.115
+    },
+    {
+     "text": "As the gas brushes past, those metals set off reactions that turn around ninety percent of the most poisonous gases into water, nitrogen and carbon dioxide. But it only works if the fuel and air were balanced. That's the real reason for the oxygen sensor.",
+     "spoken": "As the gas brushes past, those metals set off reactions that turn around ninety percent of the most poisonous gases into water, nitrogen and carbon dioxide. But it only works if the fuel and air were balanced. That's the real reason for the oxygen sensor.",
+     "seed": 7,
+     "start": 30.347,
+     "duration": 15.308
+    },
+    {
+     "text": "And last, the silencer. Every time an exhaust valve opens, a pulse of pressure bursts out. Hundreds of those a second is what an engine sounds like. The silencer bounces them around inside until they mostly cancel out.",
+     "spoken": "And last, the silencer. Every time an exhaust valve opens, a pulse of pressure bursts out. Hundreds of those a second is what an engine sounds like. The silencer bounces them around inside until they mostly cancel out.",
+     "seed": 7,
+     "start": 46.106,
+     "duration": 12.973
+    }
+   ]
+  },
+  {
+   "scene": "18-the-outside",
+   "file": "18-the-outside.flac",
+   "start": 1396.948,
+   "duration": 71.243,
+   "sha256": "461fb97fece0c8503cb700236be8584a30f680580b4585018ea577cce1e09fbd",
+   "take": "e71c4ab6d4cfa55679bcfaf35f441aee2ecf622f2c5ce9ee6078a65875e8c7c6",
+   "paragraphs": [
+    {
+     "text": "We're nearly there. If you've ever opened a bonnet, you've seen a belt at the front, winding round a set of wheels. What are they all for?",
+     "spoken": "We're nearly there. If you've ever opened a bonnet, you've seen a belt at the front, winding round a set of wheels. What are they all for?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.775
+    },
+    {
+     "text": "They're things the engine has to run for itself. The alternator turns some of the spin into electricity, to recharge the battery and feed those coils and injectors. Another wheel drives the water pump on many cars. Another runs the air conditioning.",
+     "spoken": "They're things the engine has to run for itself. The alternator turns some of the spin into electricity, to recharge the battery and feed those coils and injectors. Another wheel drives the water pump on many cars. Another runs the air conditioning.",
+     "seed": 7,
+     "start": 8.225,
+     "duration": 14.943
+    },
+    {
+     "text": "And this one, on the end of the crankshaft, looks like a plain pulley. But there's a ring of rubber hidden inside. Every time a cylinder fires, it twists the crankshaft a tiny amount, and it springs back. A long crankshaft can start to ring like a bell. This soaks it up, so it doesn't shake itself until it cracks.",
+     "spoken": "And this one, on the end of the crankshaft, looks like a plain pulley. But there's a ring of rubber hidden inside. Every time a cylinder fires, it twists the crankshaft a tiny amount, and it springs back. A long crankshaft can start to ring like a bell. This soaks it up, so it doesn't shake itself until it cracks.",
+     "seed": 7,
+     "start": 23.618,
+     "duration": 18.546
+    },
+    {
+     "text": "At the back is the flywheel, a heavy disc that keeps everything turning between pushes. Hold that thought, because the clutch episode starts there.",
+     "spoken": "At the back is the flywheel, a heavy disc that keeps everything turning between pushes. Hold that thought, because the clutch episode starts there.",
+     "seed": 7,
+     "start": 42.613,
+     "duration": 8.815
+    },
+    {
+     "text": "Next to it is the starter motor. An engine can't start itself. It needs to be turning before it can suck, squeeze or spark. So this little electric motor pokes a gear into the teeth of the flywheel, and gives it the first few turns.",
+     "spoken": "Next to it is the starter motor. An engine can't start itself. It needs to be turning before it can suck, squeeze or spark. So this little electric motor pokes a gear into the teeth of the flywheel, and gives it the first few turns.",
+     "seed": 7,
+     "start": 51.878,
+     "duration": 13.634
+    },
+    {
+     "text": "And the whole thing sits on rubber mounts, so that what shakes the engine doesn't shake you.",
+     "spoken": "And the whole thing sits on rubber mounts, so that what shakes the engine doesn't shake you.",
+     "seed": 7,
+     "start": 65.962,
+     "duration": 5.281
+    }
+   ]
+  },
+  {
+   "scene": "19-six-together",
+   "file": "19-six-together.flac",
+   "start": 1468.991,
+   "duration": 94.519,
+   "sha256": "33f7a8a751642d9cf6c98abe725d9a6f556716e08ed9012600aa6be9ff8abb47",
+   "take": "83f7eb67ae26758b06b8d02eb043b96ec80eecd2ff29f3de03ddda98db96c788",
+   "paragraphs": [
+    {
+     "text": "So now it's all there. But we've been looking at one cylinder for most of this. Why have six?",
+     "spoken": "So now it's all there. But we've been looking at one cylinder for most of this. Why have six?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.219
+    },
+    {
+     "text": "One cylinder only pushes for a quarter of the time. It would jerk you down the road. Six of them take turns, and with a four stroke engine, that's one push every third of a turn. Before one has finished pushing, the next has started.",
+     "spoken": "One cylinder only pushes for a quarter of the time. It would jerk you down the road. Six of them take turns, and with a four stroke engine, that's one push every third of a turn. Before one has finished pushing, the next has started.",
+     "seed": 7,
+     "start": 5.669,
+     "duration": 13.651
+    },
+    {
+     "text": "They don't fire in a row from front to back, either. The order is one, five, three, six, two, four. That spreads the hits along the crankshaft, so they don't all pile up at one end.",
+     "spoken": "They don't fire in a row from front to back, either. The order is one, five, three, six, two, four. That spreads the hits along the crankshaft, so they don't all pile up at one end.",
+     "seed": 7,
+     "start": 19.77,
+     "duration": 10.255
+    },
+    {
+     "text": "And there's something special about six in a line. The pistons move in pairs, and at every moment, the ones being thrown up are balanced by the ones being thrown down. The shaking cancels itself out, almost completely. It's one of the smoothest layouts there is, and it does it for free.",
+     "spoken": "And there's something special about six in a line. The pistons move in pairs, and at every moment, the ones being thrown up are balanced by the ones being thrown down. The shaking cancels itself out, almost completely. It's one of the smoothest layouts there is, and it does it for free.",
+     "seed": 7,
+     "start": 30.475,
+     "duration": 16.779
+    },
+    {
+     "text": "Let's stop there, and look at everything we've built.",
+     "spoken": "Let's stop there, and look at everything we've built.",
+     "seed": 7,
+     "start": 47.704,
+     "duration": 2.938
+    },
+    {
+     "text": "At the bottom, the oil pan, with the pump and filter. Above it, the crankshaft, floating in seven bearings, with the flywheel at one end and the damper at the other. The connecting rods. The pistons, and their rings.",
+     "spoken": "At the bottom, the oil pan, with the pump and filter. Above it, the crankshaft, floating in seven bearings, with the flywheel at one end and the damper at the other. The connecting rods. The pistons, and their rings.",
+     "seed": 7,
+     "start": 51.092,
+     "duration": 12.605
+    },
+    {
+     "text": "Around them, the block, with water in its walls. On top, the gasket, and the head bolted down over it. The valves and their springs. The camshafts pushing them, and the belt that keeps it all in time.",
+     "spoken": "Around them, the block, with water in its walls. On top, the gasket, and the head bolted down over it. The valves and their springs. The camshafts pushing them, and the belt that keeps it all in time.",
+     "seed": 7,
+     "start": 64.147,
+     "duration": 11.447
+    },
+    {
+     "text": "On one side, the throttle, the plenum, the runners and the injectors. In the middle, the coils and the spark plugs. On the other side, the exhaust.",
+     "spoken": "On one side, the throttle, the plenum, the runners and the injectors. In the middle, the coils and the spark plugs. On the other side, the exhaust.",
+     "seed": 7,
+     "start": 76.043,
+     "duration": 8.575
+    },
+    {
+     "text": "Heat, pressure, speed and friction. Every one of those parts is an answer to one of them, or it feeds the fire. There isn't a single piece in there for decoration.",
+     "spoken": "Heat, pressure, speed and friction. Every one of those parts is an answer to one of them, or it feeds the fire. There isn't a single piece in there for decoration.",
+     "seed": 7,
+     "start": 85.069,
+     "duration": 9.45
+    }
+   ]
+  },
+  {
+   "scene": "20-first-start",
+   "file": "20-first-start.flac",
+   "start": 1564.31,
+   "duration": 65.291,
+   "sha256": "9ccddb95dda78c4cfbcad517411200c63b1882d5571924a209a1865484eb0046",
+   "take": "7486d267814eff64dfc16cf538424d2e0c3366a643a574bc4deb4e220b7ae130",
+   "paragraphs": [
+    {
+     "text": "So, does it live?",
+     "spoken": "So, does it live?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 1.465
+    },
+    {
+     "text": "The starter turns the crankshaft, slowly. The pistons begin to rise and fall. The oil pump pushes oil up through the block, and the shaft lifts off its bearings.",
+     "spoken": "The starter turns the crankshaft, slowly. The pistons begin to rise and fall. The oil pump pushes oil up through the block, and the shaft lifts off its bearings.",
+     "seed": 7,
+     "start": 1.915,
+     "duration": 9.435
+    },
+    {
+     "text": "The computer counts the teeth, and works out where it is. The injectors open. The first plug fires. Then the next one, and the next.",
+     "spoken": "The computer counts the teeth, and works out where it is. The injectors open. The first plug fires. Then the next one, and the next.",
+     "seed": 7,
+     "start": 11.799,
+     "duration": 7.7
+    },
+    {
+     "text": "And it doesn't need the starter any more.",
+     "spoken": "And it doesn't need the starter any more.",
+     "seed": 7,
+     "start": 19.95,
+     "duration": 1.96
+    },
+    {
+     "text": "So how does a lump of metal survive this? It never stands still and takes it. The heat gets carried away before the metal can melt. The force gets passed from part to part until it reaches something thick enough. And everything that rubs is kept apart by a film of oil you can't even see.",
+     "spoken": "So how does a lump of metal survive this? It never stands still and takes it. The heat gets carried away before the metal can melt. The force gets passed from part to part until it reaches something thick enough. And everything that rubs is kept apart by a film of oil you can't even see.",
+     "seed": 7,
+     "start": 22.36,
+     "duration": 16.402
+    },
+    {
+     "text": "One hour on the motorway is about four hundred and fifty thousand of those little fires. And you'll get out at the other end, and forget the engine was there.",
+     "spoken": "One hour on the motorway is about four hundred and fifty thousand of those little fires. And you'll get out at the other end, and forget the engine was there.",
+     "seed": 7,
+     "start": 39.212,
+     "duration": 9.158
+    },
+    {
+     "text": "But right now, this engine has a limit, and it isn't the metal. It can only burn as much fuel as it has air for, and it can only suck in so much air.",
+     "spoken": "But right now, this engine has a limit, and it isn't the metal. It can only burn as much fuel as it has air for, and it can only suck in so much air.",
+     "seed": 7,
+     "start": 48.819,
+     "duration": 8.326
+    },
+    {
+     "text": "So what happens if you force more in? You get a lot more power. And you start finding out which part breaks first. That's part two.",
+     "spoken": "So what happens if you force more in? You get a lot more power. And you start finding out which part breaks first. That's part two.",
+     "seed": 7,
+     "start": 57.595,
+     "duration": 7.696
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1117 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 1563.987,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 40.91,
+   "sha256": "9f5b7114a600cb203732f4e3b1653d09137fe7a6d4c3cc0300640e9857201daf",
+   "take": "0d53fffdd48588a3f0404af00ede483da59f8df50d3cf930633fb27f2e964261",
+   "paragraphs": [
+    {
+     "text": "This engine left the factory making about three hundred and twenty horsepower. People have pulled seven hundred out of it, without opening it up to change a single part inside.",
+     "spoken": "This engine left the factory making about three hundred and twenty horsepower. People have pulled seven hundred out of it, without opening it up to change a single part inside.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.592
+    },
+    {
+     "text": "Try that with most engines, and you'll be sweeping up the pieces.",
+     "spoken": "Try that with most engines, and you'll be sweeping up the pieces.",
+     "seed": 7,
+     "start": 11.042,
+     "duration": 3.794
+    },
+    {
+     "text": "So what's the difference? To find out, we're going to push an engine until something breaks. And along the way we'll meet the engines that tried a completely different idea.",
+     "spoken": "So what's the difference? To find out, we're going to push an engine until something breaks. And along the way we'll meet the engines that tried a completely different idea.",
+     "seed": 7,
+     "start": 15.286,
+     "duration": 9.45
+    },
+    {
+     "text": "In part one, we asked how a lump of metal survives thousands of explosions a minute. If you missed it, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.",
+     "spoken": "In part one, we asked how a lump of metal survives thousands of explosions a minute. If you missed it, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.",
+     "seed": 7,
+     "start": 25.186,
+     "duration": 15.724
+    }
+   ]
+  },
+  {
+   "scene": "02-more-air",
+   "file": "02-more-air.flac",
+   "start": 41.71,
+   "duration": 48.47,
+   "sha256": "4992724472ee10130a108a64374b1db7081b6ecba8f0052417c5b0ee96426cc8",
+   "take": "844280919747a54d1558c971f7bdc20652a6af2f9aa3c653805171c03d43db41",
+   "paragraphs": [
+    {
+     "text": "So how do you get more power? The obvious answer is more fuel. But if you pour in extra fuel by itself, most of it goes straight out of the exhaust.",
+     "spoken": "So how do you get more power? The obvious answer is more fuel. But if you pour in extra fuel by itself, most of it goes straight out of the exhaust.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.615
+    },
+    {
+     "text": "Fire needs oxygen. You know this if you've ever blown on a campfire. You didn't add any wood. You added air, and it roared.",
+     "spoken": "Fire needs oxygen. You know this if you've ever blown on a campfire. You didn't add any wood. You added air, and it roared.",
+     "seed": 7,
+     "start": 9.065,
+     "duration": 7.189
+    },
+    {
+     "text": "Fuel is easy to add, because it's a liquid. Air is mostly empty space, so it's hard to get much of it into a cylinder. The air is always the limit. Every trick for making power is really a trick for getting more air in.",
+     "spoken": "Fuel is easy to add, because it's a liquid. Air is mostly empty space, so it's hard to get much of it into a cylinder. The air is always the limit. Every trick for making power is really a trick for getting more air in.",
+     "seed": 7,
+     "start": 16.704,
+     "duration": 12.644
+    },
+    {
+     "text": "And there are only three ways to do it. Build a bigger engine, so each breath is bigger. Spin it faster, so it takes more breaths. Or force extra air into every breath.",
+     "spoken": "And there are only three ways to do it. Build a bigger engine, so each breath is bigger. Spin it faster, so it takes more breaths. Or force extra air into every breath.",
+     "seed": 7,
+     "start": 29.798,
+     "duration": 9.817
+    },
+    {
+     "text": "Bigger works, but it's heavy, and you carry that weight and burn that fuel even when you're crawling through traffic. So let's try the other two.",
+     "spoken": "Bigger works, but it's heavy, and you carry that weight and burn that fuel even when you're crawling through traffic. So let's try the other two.",
+     "seed": 7,
+     "start": 40.065,
+     "duration": 8.405
+    }
+   ]
+  },
+  {
+   "scene": "03-without-a-turbo",
+   "file": "03-without-a-turbo.flac",
+   "start": 90.98,
+   "duration": 106.136,
+   "sha256": "65356acc10cf741869203646abb4ef8aaf1353a456ba92560891411615763087",
+   "take": "6c69f0fe431b51b04d85797431decd0e799bdc00865abe1e84a69cdd0b89b1cb",
+   "paragraphs": [
+    {
+     "text": "Start with something for free. At high speed, a cylinder has only a few thousandths of a second to fill. The air is heavy enough to be slow off the mark, so the door shuts before the job's done.",
+     "spoken": "Start with something for free. At high speed, a cylinder has only a few thousandths of a second to fill. The air is heavy enough to be slow off the mark, so the door shuts before the job's done.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.221
+    },
+    {
+     "text": "Here's a neat fix. When a valve slams shut, it sends a pulse of pressure back up the pipe. It hits the open end, and comes back like an echo. If it gets back just as the valve opens again, it shoves extra air in.",
+     "spoken": "Here's a neat fix. When a valve slams shut, it sends a pulse of pressure back up the pipe. It hits the open end, and comes back like an echo. If it gets back just as the valve opens again, it shoves extra air in.",
+     "seed": 7,
+     "start": 11.671,
+     "duration": 12.233
+    },
+    {
+     "text": "So the length of that pipe matters. A long one times the echo for low revs. A short one times it for high revs. That's why some engines have pipes that change length while you drive.",
+     "spoken": "So the length of that pipe matters. A long one times the echo for low revs. A short one times it for high revs. That's why some engines have pipes that change length while you drive.",
+     "seed": 7,
+     "start": 24.354,
+     "duration": 10.596
+    },
+    {
+     "text": "The valves have the same problem. At low revs, you want them open for a short time, so nothing leaks back out. At high revs, you want them open for longer, because the air needs more time. But the shape of a camshaft is ground into steel.",
+     "spoken": "The valves have the same problem. At low revs, you want them open for a short time, so nothing leaks back out. At high revs, you want them open for longer, because the air needs more time. But the shape of a camshaft is ground into steel.",
+     "seed": 7,
+     "start": 35.4,
+     "duration": 13.902
+    },
+    {
+     "text": "Engineers found two different ways round that. The first is to shift the timing. A device on the end of the camshaft twists it slightly, forwards or back. The lumps are the same shape, so the valves open just as far and for just as long. They only do it earlier, or later. That's called cam phasing.",
+     "spoken": "Engineers found two different ways round that. The first is to shift the timing. A device on the end of the camshaft twists it slightly, forwards or back. The lumps are the same shape, so the valves open just as far and for just as long. They only do it earlier, or later. That's called cam phasing.",
+     "seed": 7,
+     "start": 49.751,
+     "duration": 17.525
+    },
+    {
+     "text": "The second way is to change the shape itself. That's what Honda's VTEC does. There are two sets of lumps on the same shaft, a gentle set and a wild one. Past a certain point, a pin locks across, and the valves start following the wild one. Now they open further, and for longer.",
+     "spoken": "The second way is to change the shape itself. That's what Honda's VTEC does. There are two sets of lumps on the same shaft, a gentle set and a wild one. Past a certain point, a pin locks across, and the valves start following the wild one. Now they open further, and for longer.",
+     "seed": 7,
+     "start": 67.726,
+     "duration": 16.253
+    },
+    {
+     "text": "That's how the engine in the Honda S two thousand made around a hundred and twenty horsepower from every litre, with no turbo at all. It ran to nine thousand revs a minute.",
+     "spoken": "That's how the engine in the Honda S two thousand made around a hundred and twenty horsepower from every litre, with no turbo at all. It ran to nine thousand revs a minute.",
+     "seed": 7,
+     "start": 84.43,
+     "duration": 10.197
+    },
+    {
+     "text": "But remember the rod, being stretched every time the piston stops. Double the revs, and that pull is four times bigger. So speed gets expensive, very quickly. That leaves the third way.",
+     "spoken": "But remember the rod, being stretched every time the piston stops. Double the revs, and that pull is four times bigger. So speed gets expensive, very quickly. That leaves the third way.",
+     "seed": 7,
+     "start": 95.077,
+     "duration": 11.059
+    }
+   ]
+  },
+  {
+   "scene": "04-turbo",
+   "file": "04-turbo.flac",
+   "start": 197.916,
+   "duration": 105.237,
+   "sha256": "39a8fe9330518023722e8c22f6edf5c68a46e42066f14c162f4a92b2da887a7f",
+   "take": "63af673aa9d81298ccc0d46782736278ad966eb75b9101a606b9340ecf139f87",
+   "paragraphs": [
+    {
+     "text": "Let's look at what we're throwing away. Roughly a third of the energy in your fuel leaves through the exhaust, as hot gas that's still under pressure. You can't get all of that back. But you can catch some of it, and make it do some work.",
+     "spoken": "Let's look at what we're throwing away. Roughly a third of the energy in your fuel leaves through the exhaust, as hot gas that's still under pressure. You can't get all of that back. But you can catch some of it, and make it do some work.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.574
+    },
+    {
+     "text": "Hold a pinwheel in the wind, and it spins. So put one in the exhaust. The gas rushing out hits the blades, and spins it.",
+     "spoken": "Hold a pinwheel in the wind, and it spins. So put one in the exhaust. The gas rushing out hits the blades, and spins it.",
+     "seed": 7,
+     "start": 14.024,
+     "duration": 6.801
+    },
+    {
+     "text": "Now put a shaft through the middle, and a second wheel on the other end, sitting in the fresh air. The first one is called the turbine, and it's driven by the exhaust. The second is the compressor. Its job is to pack more air into the engine.",
+     "spoken": "Now put a shaft through the middle, and a second wheel on the other end, sitting in the fresh air. The first one is called the turbine, and it's driven by the exhaust. The second is the compressor. Its job is to pack more air into the engine.",
+     "seed": 7,
+     "start": 21.275,
+     "duration": 14.151
+    },
+    {
+     "text": "And that's a turbocharger. The two gases never mix. All that crosses from one side to the other is spin.",
+     "spoken": "And that's a turbocharger. The two gases never mix. All that crosses from one side to the other is spin.",
+     "seed": 7,
+     "start": 35.876,
+     "duration": 6.012
+    },
+    {
+     "text": "Watch how the compressor does it. Air goes in at the middle, and the blades fling it outwards, very fast. Then it runs into a passage that gets wider and wider. The air slows down, bunches up, and the pressure rises. That extra pressure is called boost.",
+     "spoken": "Watch how the compressor does it. Air goes in at the middle, and the blades fling it outwards, very fast. Then it runs into a passage that gets wider and wider. The air slows down, bunches up, and the pressure rises. That extra pressure is called boost.",
+     "seed": 7,
+     "start": 42.338,
+     "duration": 14.947
+    },
+    {
+     "text": "Now every breath has more oxygen in it. So the computer can add more fuel, and every push is harder. A small engine can do the work of a much bigger one.",
+     "spoken": "Now every breath has more oxygen in it. So the computer can add more fuel, and every push is harder. A small engine can do the work of a much bigger one.",
+     "seed": 7,
+     "start": 57.734,
+     "duration": 8.845
+    },
+    {
+     "text": "And it all happens at a ridiculous speed. A turbo like this can spin at a hundred and fifty thousand revs a minute. Some small ones go past three hundred thousand.",
+     "spoken": "And it all happens at a ridiculous speed. A turbo like this can spin at a hundred and fifty thousand revs a minute. Some small ones go past three hundred thousand.",
+     "seed": 7,
+     "start": 67.029,
+     "duration": 9.73
+    },
+    {
+     "text": "Think about what that asks of the metal. One end of that short shaft sits in gas that can reach a thousand degrees. The other end is in fresh air. And in the middle, it's floating on oil, just like the crankshaft. So all four of our enemies live in a thing the size of a melon.",
+     "spoken": "Think about what that asks of the metal. One end of that short shaft sits in gas that can reach a thousand degrees. The other end is in fresh air. And in the middle, it's floating on oil, just like the crankshaft. So all four of our enemies live in a thing the size of a melon.",
+     "seed": 7,
+     "start": 77.21,
+     "duration": 16.007
+    },
+    {
+     "text": "That's why many turbos have water running through them as well. Switch off a hot engine, and the oil stops moving. If the centre is hot enough, the oil sitting in there cooks into a hard black crust.",
+     "spoken": "That's why many turbos have water running through them as well. Switch off a hot engine, and the oil stops moving. If the centre is hot enough, the oil sitting in there cooks into a hard black crust.",
+     "seed": 7,
+     "start": 93.667,
+     "duration": 11.57
+    }
+   ]
+  },
+  {
+   "scene": "05-controlling-it",
+   "file": "05-controlling-it.flac",
+   "start": 303.953,
+   "duration": 72.076,
+   "sha256": "a1448f407de3a3691f15d01b431bc48eed6f3b46c19669a915b075544b8d0b9e",
+   "take": "a131ecddd7a7b77c7f7507d927223b316e7a477135bd275e664d75fb44448c71",
+   "paragraphs": [
+    {
+     "text": "But there's a problem hiding in this. More boost makes more exhaust. More exhaust spins the turbo faster. And that makes more boost. So what stops it running away?",
+     "spoken": "But there's a problem hiding in this. More boost makes more exhaust. More exhaust spins the turbo faster. And that makes more boost. So what stops it running away?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.532
+    },
+    {
+     "text": "This does. It's called the wastegate, and its job is to be a way out. It's a little door in the exhaust, just before the turbine. When the boost reaches the limit, the door opens, some of the gas goes round instead of through, and the turbo stops speeding up.",
+     "spoken": "This does. It's called the wastegate, and its job is to be a way out. It's a little door in the exhaust, just before the turbine. When the boost reaches the limit, the door opens, some of the gas goes round instead of through, and the turbo stops speeding up.",
+     "seed": 7,
+     "start": 9.982,
+     "duration": 15.044
+    },
+    {
+     "text": "Without it, the boost keeps climbing until something in the engine decides for you.",
+     "spoken": "Without it, the boost keeps climbing until something in the engine decides for you.",
+     "seed": 7,
+     "start": 25.476,
+     "duration": 4.685
+    },
+    {
+     "text": "Next problem. If you've ever pumped up a tyre, you've felt the end of the pump get hot. Squeeze air, and it heats up. And hot air spreads out, which undoes some of the work you did.",
+     "spoken": "Next problem. If you've ever pumped up a tyre, you've felt the end of the pump get hot. Squeeze air, and it heats up. And hot air spreads out, which undoes some of the work you did.",
+     "seed": 7,
+     "start": 30.611,
+     "duration": 10.292
+    },
+    {
+     "text": "So you cool it down on the way in. That's the intercooler. It's a radiator for air. Cooler air packs in tighter, and it also helps with a danger we're about to get to.",
+     "spoken": "So you cool it down on the way in. That's the intercooler. It's a radiator for air. Cooler air packs in tighter, and it also helps with a danger we're about to get to.",
+     "seed": 7,
+     "start": 41.353,
+     "duration": 9.334
+    },
+    {
+     "text": "One more. You're at full boost, and you lift your foot. The throttle snaps shut, but the turbo's still spinning, still pushing air at a closed door. It has nowhere to go, so it bounces back and hits the compressor blades.",
+     "spoken": "One more. You're at full boost, and you lift your foot. The throttle snaps shut, but the turbo's still spinning, still pushing air at a closed door. It has nowhere to go, so it bounces back and hits the compressor blades.",
+     "seed": 7,
+     "start": 51.137,
+     "duration": 12.846
+    },
+    {
+     "text": "The blow-off valve is a pressure relief for exactly that moment. It opens and lets the trapped air out. And yes, that's the noise.",
+     "spoken": "The blow-off valve is a pressure relief for exactly that moment. It opens and lets the trapped air out. And yes, that's the noise.",
+     "seed": 7,
+     "start": 64.432,
+     "duration": 7.644
+    }
+   ]
+  },
+  {
+   "scene": "06-lag",
+   "file": "06-lag.flac",
+   "start": 376.829,
+   "duration": 50.955,
+   "sha256": "8d9c7000ef576486efd5161fc0f77169b374581a6f432991f626d430d1b6ba7d",
+   "take": "e46f05113576c92b93ae753e5340e7ebe59901f4ce9198495a23d702bb4f960e",
+   "paragraphs": [
+    {
+     "text": "Turbos have one bad habit. You put your foot down, and nothing much happens. Then it all arrives at once. That wait is called lag.",
+     "spoken": "Turbos have one bad habit. You put your foot down, and nothing much happens. Then it all arrives at once. That wait is called lag.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.545
+    },
+    {
+     "text": "It's a chicken and egg problem. The turbo needs lots of exhaust to spin up. But the engine only makes lots of exhaust once it has boost.",
+     "spoken": "It's a chicken and egg problem. The turbo needs lots of exhaust to spin up. But the engine only makes lots of exhaust once it has boost.",
+     "seed": 7,
+     "start": 7.995,
+     "duration": 7.947
+    },
+    {
+     "text": "A small turbo is light, so it wakes up fast, but it runs out of puff at the top. A big one can move a huge amount of air, but it takes ages to get going. So which do you choose?",
+     "spoken": "A small turbo is light, so it wakes up fast, but it runs out of puff at the top. A big one can move a huge amount of air, but it takes ages to get going. So which do you choose?",
+     "seed": 7,
+     "start": 16.391,
+     "duration": 9.906
+    },
+    {
+     "text": "Toyota's answer on our engine was to use two. At low revs, all the exhaust goes to the first one, so it wakes up quickly. Then, at around four thousand revs, valves open, and the second one joins in.",
+     "spoken": "Toyota's answer on our engine was to use two. At low revs, all the exhaust goes to the first one, so it wakes up quickly. Then, at around four thousand revs, valves open, and the second one joins in.",
+     "seed": 7,
+     "start": 26.747,
+     "duration": 11.611
+    },
+    {
+     "text": "It works. It also needs a maze of pipes and valves, and it's one of the things on this engine that does go wrong. A lot of people who want big power throw the whole lot away, and fit one enormous turbo instead.",
+     "spoken": "It works. It also needs a maze of pipes and valves, and it's one of the things on this engine that does go wrong. A lot of people who want big power throw the whole lot away, and fit one enormous turbo instead.",
+     "seed": 7,
+     "start": 38.808,
+     "duration": 12.147
+    }
+   ]
+  },
+  {
+   "scene": "07-superchargers",
+   "file": "07-superchargers.flac",
+   "start": 428.584,
+   "duration": 68.427,
+   "sha256": "a7633cb2cf5f9d418b70b68d4f42571ee8e0cd8947d918bd75aab0fc68bed6ad",
+   "take": "40fd7f146941469cbc6f8731f3dfe88a91af72ca5f5eb3055f72de0450720cae",
+   "paragraphs": [
+    {
+     "text": "So here's a thought. Why wait for the exhaust? Why not drive the compressor straight from the engine, with a belt?",
+     "spoken": "So here's a thought. Why wait for the exhaust? Why not drive the compressor straight from the engine, with a belt?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.699
+    },
+    {
+     "text": "People do. It's called a supercharger. There's no waiting, because the moment the engine turns, it turns.",
+     "spoken": "People do. It's called a supercharger. There's no waiting, because the moment the engine turns, it turns.",
+     "seed": 7,
+     "start": 7.149,
+     "duration": 6.172
+    },
+    {
+     "text": "There are three main kinds. The Roots type is two fat rotors that turn against each other, and carry air round the outside in scoops. The twin screw looks similar, but the rotors twist together and squeeze the air as it travels along. And the centrifugal type is really the front half of a turbo, on a belt.",
+     "spoken": "There are three main kinds. The Roots type is two fat rotors that turn against each other, and carry air round the outside in scoops. The twin screw looks similar, but the rotors twist together and squeeze the air as it travels along. And the centrifugal type is really the front half of a turbo, on a belt.",
+     "seed": 7,
+     "start": 13.771,
+     "duration": 18.174
+    },
+    {
+     "text": "But nothing's free. That belt is pulling on the crankshaft, so the engine has to spend some of its power to make more power. The one on Dodge's seven hundred horsepower Hellcat takes about eighty horsepower to turn. That's as much as some small cars make.",
+     "spoken": "But nothing's free. That belt is pulling on the crankshaft, so the engine has to spend some of its power to make more power. The one on Dodge's seven hundred horsepower Hellcat takes about eighty horsepower to turn. That's as much as some small cars make.",
+     "seed": 7,
+     "start": 32.395,
+     "duration": 15.225
+    },
+    {
+     "text": "So that's the choice. A supercharger answers instantly, and you pay for it. A turbo runs mostly on energy that was on its way out of the exhaust. It isn't completely free, because it makes the engine push a bit harder to breathe out. And you have to wait for it. But getting something back from the exhaust is a big part of why turbos are so common now.",
+     "spoken": "So that's the choice. A supercharger answers instantly, and you pay for it. A turbo runs mostly on energy that was on its way out of the exhaust. It isn't completely free, because it makes the engine push a bit harder to breathe out. And you have to wait for it. But getting something back from the exhaust is a big part of why turbos are so common now.",
+     "seed": 7,
+     "start": 48.069,
+     "duration": 20.358
+    }
+   ]
+  },
+  {
+   "scene": "08-knock",
+   "file": "08-knock.flac",
+   "start": 497.811,
+   "duration": 115.86,
+   "sha256": "beecaa9232dcd235dbea0a9b9bb1cb549de972cace4e1fe4dd3e429b61fe52e8",
+   "take": "58d3a32d48d6b037062db37a91e4a84402a7d27a8e2e12209704835cb98f6457",
+   "paragraphs": [
+    {
+     "text": "So now we can add as much air as we like. Turn up the boost, add more fuel, and power keeps going up. Why not keep going forever?",
+     "spoken": "So now we can add as much air as we like. Turn up the boost, add more fuel, and power keeps going up. Why not keep going forever?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.377
+    },
+    {
+     "text": "Because of a word we've been a bit loose with. Everybody talks about the explosions in an engine. In a healthy one, there aren't any.",
+     "spoken": "Because of a word we've been a bit loose with. Everybody talks about the explosions in an engine. In a healthy one, there aren't any.",
+     "seed": 7,
+     "start": 7.827,
+     "duration": 7.696
+    },
+    {
+     "text": "Watch the flame. It starts at the spark plug, and spreads outwards, very fast, but smoothly. The pressure builds up like a shove from a big hand. Metal can live with that.",
+     "spoken": "Watch the flame. It starts at the spark plug, and spreads outwards, very fast, but smoothly. The pressure builds up like a shove from a big hand. Metal can live with that.",
+     "seed": 7,
+     "start": 15.973,
+     "duration": 10.025
+    },
+    {
+     "text": "But look at the far corner. As the flame spreads, it squeezes the gas that hasn't burned yet. Squeeze gas, and it heats up. If it gets hot enough, it doesn't wait for the flame.",
+     "spoken": "But look at the far corner. As the flame spreads, it squeezes the gas that hasn't burned yet. Squeeze gas, and it heats up. If it gets hot enough, it doesn't wait for the flame.",
+     "seed": 7,
+     "start": 26.447,
+     "duration": 10.157
+    },
+    {
+     "text": "It goes off by itself, nearly all at once. That really is an explosion. The pressure slams from one side of the cylinder to the other, and it rings the metal like a hammer. This is called knock.",
+     "spoken": "It goes off by itself, nearly all at once. That really is an explosion. The pressure slams from one side of the cylinder to the other, and it rings the metal like a hammer. This is called knock.",
+     "seed": 7,
+     "start": 37.055,
+     "duration": 11.113
+    },
+    {
+     "text": "In part one, we saw a thin layer of cooler gas at the surface, slowing the heat down. When an engine knocks hard, far more heat gets through to the metal. So now it's being hammered, and cooked, at the same time.",
+     "spoken": "In part one, we saw a thin layer of cooler gas at the surface, slowing the heat down. When an engine knocks hard, far more heat gets through to the metal. So now it's being hammered, and cooked, at the same time.",
+     "seed": 7,
+     "start": 48.617,
+     "duration": 12.209
+    },
+    {
+     "text": "Light knock now and then does little harm. Heavy knock can crack a piston in between its rings, eat away its edge, or jam the rings so they can't seal. It's one of the main things that limits how hard you can push a petrol engine.",
+     "spoken": "Light knock now and then does little harm. Heavy knock can crack a piston in between its rings, eat away its edge, or jam the rings so they can't seal. It's one of the main things that limits how hard you can push a petrol engine.",
+     "seed": 7,
+     "start": 61.277,
+     "duration": 13.391
+    },
+    {
+     "text": "So how do you hold it off? Use fuel that's better at not lighting itself. That's what the octane number on the pump means. It isn't more powerful. It's more patient. Cool the air going in. Spark a little later. Or squeeze a little less to begin with.",
+     "spoken": "So how do you hold it off? Use fuel that's better at not lighting itself. That's what the octane number on the pump means. It isn't more powerful. It's more patient. Cool the air going in. Spark a little later. Or squeeze a little less to begin with.",
+     "seed": 7,
+     "start": 75.118,
+     "duration": 14.606
+    },
+    {
+     "text": "Our engine shows you that last one. The version without turbos squeezes its mixture ten to one. The turbo version only squeezes it eight and a half to one, because the turbos have already done some of the squeezing.",
+     "spoken": "Our engine shows you that last one. The version without turbos squeezes its mixture ten to one. The turbo version only squeezes it eight and a half to one, because the turbos have already done some of the squeezing.",
+     "seed": 7,
+     "start": 90.174,
+     "duration": 12.571
+    },
+    {
+     "text": "And remember the microphone on the side of the block? This is what it's listening for. The moment it hears a knock, the computer sparks later, and backs off. Your car might be doing it on a hot day, and you'd never know.",
+     "spoken": "And remember the microphone on the side of the block? This is what it's listening for. The moment it hears a knock, the computer sparks later, and backs off. Your car might be doing it on a hot day, and you'd never know.",
+     "seed": 7,
+     "start": 103.195,
+     "duration": 12.665
+    }
+   ]
+  },
+  {
+   "scene": "09-shapes",
+   "file": "09-shapes.flac",
+   "start": 614.471,
+   "duration": 114.027,
+   "sha256": "f3b18c4317776bc85d35433a0630f927650c4dc4b5d5e1adff0394ea0c6685d2",
+   "take": "a1cc98b393fc5eeb8f5172ab6800d8042b0e1deff11a62a94eb5812841deb8ab",
+   "paragraphs": [
+    {
+     "text": "Our engine has six cylinders in a line. But open a few bonnets, and you'll find them in all sorts of shapes. If the straight six is so smooth, why does anyone build anything else?",
+     "spoken": "Our engine has six cylinders in a line. But open a few bonnets, and you'll find them in all sorts of shapes. If the straight six is so smooth, why does anyone build anything else?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.471
+    },
+    {
+     "text": "Because it's long. Turn it sideways in a small car, and there's no room left. Even pointing forwards, it takes up a lot of nose.",
+     "spoken": "Because it's long. Turn it sideways in a small car, and there's no room left. Even pointing forwards, it takes up a lot of nose.",
+     "seed": 7,
+     "start": 10.921,
+     "duration": 7.295
+    },
+    {
+     "text": "So fold it in half. Three cylinders on one side, three on the other, all pushing on the same crankshaft. That's a V6, and it's much shorter. But now you need two heads, and it doesn't cancel its own shaking the way a straight six does. Engineers have to work to hide that.",
+     "spoken": "So fold it in half. Three cylinders on one side, three on the other, all pushing on the same crankshaft. That's a V6, and it's much shorter. But now you need two heads, and it doesn't cancel its own shaking the way a straight six does. Engineers have to work to hide that.",
+     "seed": 7,
+     "start": 18.666,
+     "duration": 16.042
+    },
+    {
+     "text": "Add two more, and you've got a V8. Most road car V8s have a crankshaft that looks like a cross from the end. The engine as a whole fires evenly, once every quarter turn. But look at one side on its own, and the gaps are uneven. Sometimes two cylinders on the same side fire back to back. Each side usually has its own exhaust, so you hear that uneven rhythm. That's the burble.",
+     "spoken": "Add two more, and you've got a V8. Most road car V8s have a crankshaft that looks like a cross from the end. The engine as a whole fires evenly, once every quarter turn. But look at one side on its own, and the gaps are uneven. Sometimes two cylinders on the same side fire back to back. Each side usually has its own exhaust, so you hear that uneven rhythm. That's the burble.",
+     "seed": 7,
+     "start": 35.157,
+     "duration": 22.045
+    },
+    {
+     "text": "Some sports and race cars use a flat crankshaft instead. Now the firing swaps from side to side, every time. It breathes out more cleanly, and it screams instead of burbling. But it shakes more.",
+     "spoken": "Some sports and race cars use a flat crankshaft instead. Now the firing swaps from side to side, every time. It breathes out more cleanly, and it screams instead of burbling. But it shakes more.",
+     "seed": 7,
+     "start": 57.652,
+     "duration": 11.57
+    },
+    {
+     "text": "Keep opening the V until it's flat, and you get the kind Porsche and Subaru are known for. The pistons move out and in together, like two boxers knocking their gloves. So their forces cancel out. And because it's flat, the weight sits low, which helps the car in corners. It's wide, though, and it needs two of nearly everything.",
+     "spoken": "Keep opening the V until it's flat, and you get the kind Porsche and Subaru are known for. The pistons move out and in together, like two boxers knocking their gloves. So their forces cancel out. And because it's flat, the weight sits low, which helps the car in corners. It's wide, though, and it needs two of nearly everything.",
+     "seed": 7,
+     "start": 69.673,
+     "duration": 19.502
+    },
+    {
+     "text": "And the most common engine of all is four in a line. It's short, cheap, and simple. It does buzz a little, because the pistons don't quite cancel out. So some of them have extra weighted shafts inside that spin just to shake the other way.",
+     "spoken": "And the most common engine of all is four in a line. It's short, cheap, and simple. It does buzz a little, because the pistons don't quite cancel out. So some of them have extra weighted shafts inside that spin just to shake the other way.",
+     "seed": 7,
+     "start": 89.625,
+     "duration": 13.756
+    },
+    {
+     "text": "So there's no best shape. Every one of them is a deal between smooth, short, low and cheap. But they all have one thing in common. They need a spark. So what if you took it away?",
+     "spoken": "So there's no best shape. Every one of them is a deal between smooth, short, low and cheap. But they all have one thing in common. They need a spark. So what if you took it away?",
+     "seed": 7,
+     "start": 103.831,
+     "duration": 10.196
+    }
+   ]
+  },
+  {
+   "scene": "10-diesel",
+   "file": "10-diesel.flac",
+   "start": 729.298,
+   "duration": 80.889,
+   "sha256": "c1eb735cc11b16e0a65c8f9f5d2a6d63a931fe9448b2bc98b1a566dc81db7f9d",
+   "take": "7b3aa7826a7db622a8517a6bd6ccb133ffa4008d128e06ae01b166cd85c8ea83",
+   "paragraphs": [
+    {
+     "text": "In the eighteen nineties, Rudolf Diesel had a simple idea. We've seen that if you squeeze gas hard enough, it gets hot enough to light fuel. In a petrol engine, that's a disaster. He built an engine that does it on purpose.",
+     "spoken": "In the eighteen nineties, Rudolf Diesel had a simple idea. We've seen that if you squeeze gas hard enough, it gets hot enough to light fuel. In a petrol engine, that's a disaster. He built an engine that does it on purpose.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.994
+    },
+    {
+     "text": "A diesel breathes in air, and nothing else. Then it squeezes it, far harder than a petrol engine does. How hard is called the compression ratio. For petrol, it's often around ten to one. For a diesel, it's roughly sixteen to one, up to twenty to one. The air gets so hot that when the fuel is sprayed in, it catches fire by itself.",
+     "spoken": "A diesel breathes in air, and nothing else. Then it squeezes it, far harder than a petrol engine does. How hard is called the compression ratio. For petrol, it's often around ten to one. For a diesel, it's roughly sixteen to one, up to twenty to one. The air gets so hot that when the fuel is sprayed in, it catches fire by itself.",
+     "seed": 7,
+     "start": 13.444,
+     "duration": 19.212
+    },
+    {
+     "text": "So there's no spark plug. And in most of them there's no throttle, either. You always get a full breath of air. To go faster, you just spray in more fuel.",
+     "spoken": "So there's no spark plug. And in most of them there's no throttle, either. You always get a full breath of air. To go faster, you just spray in more fuel.",
+     "seed": 7,
+     "start": 33.106,
+     "duration": 8.779
+    },
+    {
+     "text": "Remember the pistons sucking against a nearly closed flap? A diesel doesn't have to. That, and the bigger squeeze, is why diesels go further on the same fuel.",
+     "spoken": "Remember the pistons sucking against a nearly closed flap? A diesel doesn't have to. That, and the bigger squeeze, is why diesels go further on the same fuel.",
+     "seed": 7,
+     "start": 42.335,
+     "duration": 9.228
+    },
+    {
+     "text": "But there's a price. All that pressure has to be held by something, so the block, the rods and the crankshaft are usually thicker and heavier. That's also why they shrug off big turbo boost. The fuel isn't in there while the air's being squeezed, so it can't go off early in the same way.",
+     "spoken": "But there's a price. All that pressure has to be held by something, so the block, the rods and the crankshaft are usually thicker and heavier. That's also why they shrug off big turbo boost. The fuel isn't in there while the air's being squeezed, so it can't go off early in the same way.",
+     "seed": 7,
+     "start": 52.013,
+     "duration": 16.441
+    },
+    {
+     "text": "There's one weak spot. On a freezing morning, all that cold metal soaks up the heat, and the air might not get hot enough. So diesels have glow plugs, small heaters that warm things up before you start.",
+     "spoken": "There's one weak spot. On a freezing morning, all that cold metal soaks up the heat, and the air might not get hot enough. So diesels have glow plugs, small heaters that warm things up before you start.",
+     "seed": 7,
+     "start": 68.904,
+     "duration": 11.985
+    }
+   ]
+  },
+  {
+   "scene": "11-rotary",
+   "file": "11-rotary.flac",
+   "start": 810.987,
+   "duration": 112.218,
+   "sha256": "e260d5e1ea4d6aea8e03ccde7e385f06698f7de0ff10da93e81c0dc976b8a111",
+   "take": "677256e801ad2001b1169edc0d7989e675ced1a8768633774deb87d1ad18793f",
+   "paragraphs": [
+    {
+     "text": "Now for the strangest one. The worst thing about a piston is that it has to stop, twice, every time the engine turns. So what if you got rid of pistons completely?",
+     "spoken": "Now for the strangest one. The worst thing about a piston is that it has to stop, twice, every time the engine turns. So what if you got rid of pistons completely?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.451
+    },
+    {
+     "text": "This is a Wankel rotary, the engine Mazda made famous. A triangle with bulging sides rolls around inside a chamber shaped like a slightly pinched oval. All three tips touch the wall the whole time.",
+     "spoken": "This is a Vankel rotary, the engine Mazda made famous. A triangle with bulging sides rolls around inside a chamber shaped like a slightly pinched oval. All three tips touch the wall the whole time.",
+     "seed": 7,
+     "start": 9.901,
+     "duration": 11.518
+    },
+    {
+     "text": "Follow one side. As it goes round, the space next to it gets bigger, and draws in air and fuel. Then smaller, and squeezes it. The spark plugs fire, and it pushes. Then it sweeps the burnt gas out. It's the same four steps, but they happen in different places instead of at different times.",
+     "spoken": "Follow one side. As it goes round, the space next to it gets bigger, and draws in air and fuel. Then smaller, and squeezes it. The spark plugs fire, and it pushes. Then it sweeps the burnt gas out. It's the same four steps, but they happen in different places instead of at different times.",
+     "seed": 7,
+     "start": 21.869,
+     "duration": 16.828
+    },
+    {
+     "text": "And there are three sides, all doing it at once. So one full turn of the triangle gives you three pushes.",
+     "spoken": "And there are three sides, all doing it at once. So one full turn of the triangle gives you three pushes.",
+     "seed": 7,
+     "start": 39.147,
+     "duration": 6.21
+    },
+    {
+     "text": "But the triangle isn't what drives the car. It rolls around an off centre shaft in the middle, and it's geared so that the shaft turns three times for every one turn of the triangle. So at the shaft, where it counts, that's one push per turn. A single piston in our engine only manages one push every two turns.",
+     "spoken": "But the triangle isn't what drives the car. It rolls around an off centre shaft in the middle, and it's geared so that the shaft turns three times for every one turn of the triangle. So at the shaft, where it counts, that's one push per turn. A single piston in our engine only manages one push every two turns.",
+     "seed": 7,
+     "start": 45.806,
+     "duration": 18.309
+    },
+    {
+     "text": "There are no valves, no camshaft, no connecting rods. With one rotor, there are only two main moving parts. It's tiny, it's light, it's smooth, and that shaft will spin to nine thousand and beyond without complaint.",
+     "spoken": "There are no valves, no camshaft, no connecting rods. With one rotor, there are only two main moving parts. It's tiny, it's light, it's smooth, and that shaft will spin to nine thousand and beyond without complaint.",
+     "seed": 7,
+     "start": 64.566,
+     "duration": 12.68
+    },
+    {
+     "text": "So why isn't everyone driving one? Look at the shape of the fire. It's long, thin and flat, so a lot of heat leaks into the metal before it can push. It drinks fuel.",
+     "spoken": "So why isn't everyone driving one? Look at the shape of the fire. It's long, thin and flat, so a lot of heat leaks into the metal before it can push. It drinks fuel.",
+     "seed": 7,
+     "start": 77.696,
+     "duration": 9.371
+    },
+    {
+     "text": "And then there are the tips. Each one has a thin strip, called an apex seal, scraping along that wall forever. It's doing the job of a piston ring, but in a much worse place. To keep it alive, the engine feeds it oil on purpose, and burns it. When those seals wear, the squeeze leaks away, and so does the engine.",
+     "spoken": "And then there are the tips. Each one has a thin strip, called an apex seal, scraping along that wall forever. It's doing the job of a piston ring, but in a much worse place. To keep it alive, the engine feeds it oil on purpose, and burns it. When those seals wear, the squeeze leaks away, and so does the engine.",
+     "seed": 7,
+     "start": 87.517,
+     "duration": 18.145
+    },
+    {
+     "text": "It solved the problem of stopping, and got caught by friction instead. The four enemies always collect.",
+     "spoken": "It solved the problem of stopping, and got caught by friction instead. The four enemies always collect.",
+     "seed": 7,
+     "start": 106.112,
+     "duration": 6.106
+    }
+   ]
+  },
+  {
+   "scene": "12-hybrids",
+   "file": "12-hybrids.flac",
+   "start": 924.005,
+   "duration": 72.766,
+   "sha256": "a3ef54192611a7172ac184ee7dafec9e358ed5bcd644f51f983218feab139f93",
+   "take": "86e6b138ea3413e54a9938d13bb128f9394a8fd7284b7a95f06d2b7ded1d053c",
+   "paragraphs": [
+    {
+     "text": "Every engine so far has the same weakness. There's a narrow band where it runs well, and everyday driving is hardly ever in it. Pulling away, crawling, stopping. It's what engines are worst at.",
+     "spoken": "Every engine so far has the same weakness. There's a narrow band where it runs well, and everyday driving is hardly ever in it. Pulling away, crawling, stopping. It's what engines are worst at.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.234
+    },
+    {
+     "text": "An electric motor is the opposite. It pulls hard from a standstill. So a hybrid puts them together, and lets each one cover for the other.",
+     "spoken": "An electric motor is the opposite. It pulls hard from a standstill. So a hybrid puts them together, and lets each one cover for the other.",
+     "seed": 7,
+     "start": 11.684,
+     "duration": 8.139
+    },
+    {
+     "text": "And that lets engineers do something they could never get away with before. They hold the intake door open a little too long, so some of the air gets pushed back out. It's a smaller squeeze, but still a full length push. So the hot gas does more work before it's thrown away.",
+     "spoken": "And that lets engineers do something they could never get away with before. They hold the intake door open a little too long, so some of the air gets pushed back out. It's a smaller squeeze, but still a full length push. So the hot gas does more work before it's thrown away.",
+     "seed": 7,
+     "start": 20.273,
+     "duration": 16.231
+    },
+    {
+     "text": "On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota quotes about forty one percent for its best ones. That's the share of the fuel's energy that becomes work, and it's a peak. It's the engine at its happiest speed and load.",
+     "spoken": "On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota quotes about forty one percent for its best ones. That's the share of the fuel's energy that becomes work, and it's a peak. It's the engine at its happiest speed and load.",
+     "seed": 7,
+     "start": 36.954,
+     "duration": 15.893
+    },
+    {
+     "text": "The rest of the time it's lower, and the hybrid's job is to keep it near that sweet spot as often as it can.",
+     "spoken": "The rest of the time it's lower, and the hybrid's job is to keep it near that sweet spot as often as it can.",
+     "seed": 7,
+     "start": 53.296,
+     "duration": 6.045
+    },
+    {
+     "text": "And when you slow down, the motor runs backwards as a generator. Energy that would have been heat in your brakes goes back in the battery. So is a peak of forty one percent good? To answer that, you need to see where we started.",
+     "spoken": "And when you slow down, the motor runs backwards as a generator. Energy that would have been heat in your brakes goes back in the battery. So is a peak of forty one percent good? To answer that, you need to see where we started.",
+     "seed": 7,
+     "start": 59.791,
+     "duration": 12.975
+    }
+   ]
+  },
+  {
+   "scene": "13-history",
+   "file": "13-history.flac",
+   "start": 997.571,
+   "duration": 66.192,
+   "sha256": "9f2a58909c20e351d624f5fdbeeda221d7b868db23dc2034d1ee77c5f9cbe0b0",
+   "take": "9b9a730ebb447da2f58e0a93b6962b66fd21c783f44473eccd3f437487f00145",
+   "paragraphs": [
+    {
+     "text": "Eighteen sixty. Etienne Lenoir builds the first engine of this kind that people actually buy. It turns about four percent of its fuel into work. The rest is lost, nearly all of it as heat.",
+     "spoken": "Eighteen sixty. Ay-tee-en Len-wah builds the first engine of this kind that people actually buy. It turns about four percent of its fuel into work. The rest is lost, nearly all of it as heat.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.272
+    },
+    {
+     "text": "Eighteen seventy six. Nikolaus Otto gets the four strokes working, with the squeeze. Over the next twenty years or so, that takes engines to around fifteen percent. In, squeeze, push, out. We still do it his way.",
+     "spoken": "Eighteen seventy six. Nikolaus Otto gets the four strokes working, with the squeeze. Over the next twenty years or so, that takes engines to around fifteen percent. In, squeeze, push, out. We still do it his way.",
+     "seed": 7,
+     "start": 11.722,
+     "duration": 12.509
+    },
+    {
+     "text": "Then come a hundred years of small wins. Better fuel, so you can squeeze harder. Better metal. Fuel injection instead of dribbling petrol into the air. Computers. An average petrol engine today peaks at about thirty five percent.",
+     "spoken": "Then come a hundred years of small wins. Better fuel, so you can squeeze harder. Better metal. Fuel injection instead of dribbling petrol into the air. Computers. An average petrol engine today peaks at about thirty five percent.",
+     "seed": 7,
+     "start": 24.68,
+     "duration": 13.718
+    },
+    {
+     "text": "And then there's Formula One. In twenty thirteen, its engines were at about twenty nine percent. Then the rules changed, and limited how fast you could burn fuel. The only way to win was to waste less of it. In twenty seventeen, with help from its hybrid system, Mercedes ran one past fifty percent in the lab.",
+     "spoken": "And then there's Formula One. In twenty thirteen, its engines were at about twenty nine percent. Then the rules changed, and limited how fast you could burn fuel. The only way to win was to waste less of it. In twenty seventeen, with help from its hybrid system, Mercedes ran one past fifty percent in the lab.",
+     "seed": 7,
+     "start": 38.849,
+     "duration": 18.382
+    },
+    {
+     "text": "Think about that. It took more than a century and a half to build an engine that uses half of its fuel. And the other half is still trying to melt it.",
+     "spoken": "Think about that. It took more than a century and a half to build an engine that uses half of its fuel. And the other half is still trying to melt it.",
+     "seed": 7,
+     "start": 57.681,
+     "duration": 8.511
+    }
+   ]
+  },
+  {
+   "scene": "14-how-engines-die",
+   "file": "14-how-engines-die.flac",
+   "start": 1064.563,
+   "duration": 90.491,
+   "sha256": "9d44d271df5344f424c282e4e05fb80c9ba6c8621a859afb9144e81cb64060c2",
+   "take": "d61fa86e15f82f16e181ea76b8a0d3206612f179732bcdbf80ef10e39340becf",
+   "paragraphs": [
+    {
+     "text": "So, back to our engine. We know how to feed it. Now, what gives up first? It depends on which enemy gets through.",
+     "spoken": "So, back to our engine. We know how to feed it. Now, what gives up first? It depends on which enemy gets through.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.444
+    },
+    {
+     "text": "Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for thick white smoke that doesn't go away, or oil that's turned milky. That's coolant, somewhere it shouldn't be.",
+     "spoken": "Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for thick white smoke that doesn't go away, or oil that's turned milky. That's coolant, somewhere it shouldn't be.",
+     "seed": 7,
+     "start": 6.894,
+     "duration": 16.601
+    },
+    {
+     "text": "Friction is the quick one. The oil gets low, or old, and a bearing runs dry. You'd hear a deep, heavy knocking that speeds up with the engine. That's a rod with room to rattle. By then, it's nearly over.",
+     "spoken": "Friction is the quick one. The oil gets low, or old, and a bearing runs dry. You'd hear a deep, heavy knocking that speeds up with the engine. That's a rod with room to rattle. By then, it's nearly over.",
+     "seed": 7,
+     "start": 23.945,
+     "duration": 11.652
+    },
+    {
+     "text": "Then there's timing. The belt snaps, and in a lot of engines the pistons hit the valves. There's often no warning at all, which is why you change it by the book.",
+     "spoken": "Then there's timing. The belt snaps, and in a lot of engines the pistons hit the valves. There's often no warning at all, which is why you change it by the book.",
+     "seed": 7,
+     "start": 36.048,
+     "duration": 9.199
+    },
+    {
+     "text": "A valve that can't close properly can't cool, so its edge burns away. You'd feel it as a stumble, one cylinder that's stopped pulling its weight.",
+     "spoken": "A valve that can't close properly can't cool, so its edge burns away. You'd feel it as a stumble, one cylinder that's stopped pulling its weight.",
+     "seed": 7,
+     "start": 45.697,
+     "duration": 8.565
+    },
+    {
+     "text": "Pressure is what gets tuned engines. Too much boost, or bad fuel, and it knocks. The narrow strip between the piston rings breaks. Now it blows blue smoke, because it's burning its own oil.",
+     "spoken": "Pressure is what gets tuned engines. Too much boost, or bad fuel, and it knocks. The narrow strip between the piston rings breaks. Now it blows blue smoke, because it's burning its own oil.",
+     "seed": 7,
+     "start": 54.712,
+     "duration": 11.031
+    },
+    {
+     "text": "And speed is the spectacular one. Someone grabs second gear instead of fourth. The wheels force the engine way past its red line. A rod stretches, snaps, and goes out through the side of the block. That's what people mean by throwing a rod.",
+     "spoken": "And speed is the spectacular one. Someone grabs second gear instead of fourth. The wheels force the engine way past its red line. A rod stretches, snaps, and goes out through the side of the block. That's what people mean by throwing a rod.",
+     "seed": 7,
+     "start": 66.193,
+     "duration": 14.197
+    },
+    {
+     "text": "Notice something, though. Most of these start with something cheap. Oil. Coolant. A belt. A lot of engines don't die from being pushed. They die from being forgotten.",
+     "spoken": "Notice something, though. Most of these start with something cheap. Oil. Coolant. A belt. A lot of engines don't die from being pushed. They die from being forgotten.",
+     "seed": 7,
+     "start": 80.84,
+     "duration": 9.651
+    }
+   ]
+  },
+  {
+   "scene": "15-materials",
+   "file": "15-materials.flac",
+   "start": 1155.854,
+   "duration": 63.979,
+   "sha256": "2d72b6f5ec424987b4404e49bf88320fb12a0b5ed02dde8225e908bbc05d92da",
+   "take": "bea1a6f815d8fd491b1b136e2c010b0f9f39e9055fa382a650de7f4b3813181d",
+   "paragraphs": [
+    {
+     "text": "But say you do want to push one. What should it be made of? There are really two choices for the block. Iron, or aluminium.",
+     "spoken": "But say you do want to push one. What should it be made of? There are really two choices for the block. Iron, or aluminium.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.094
+    },
+    {
+     "text": "Aluminium is about a third of the weight, for the same size. The finished block has to be thicker, so you don't save all of that, but it still comes out around forty percent lighter. And most of that comes off the nose of the car, so it turns better.",
+     "spoken": "Aluminium is about a third of the weight, for the same size. The finished block has to be thicker, so you don't save all of that, but it still comes out around forty percent lighter. And most of that comes off the nose of the car, so it turns better.",
+     "seed": 7,
+     "start": 7.544,
+     "duration": 14.336
+    },
+    {
+     "text": "It also carries heat away about three times faster. So it's lighter, and it runs cooler. It sounds like it's already won.",
+     "spoken": "It also carries heat away about three times faster. So it's lighter, and it runs cooler. It sounds like it's already won.",
+     "seed": 7,
+     "start": 22.329,
+     "duration": 6.818
+    },
+    {
+     "text": "But push on both of them, and aluminium bends more. And it gets softer as it heats up. Iron is stubborn. Under huge pressure, it keeps its shape.",
+     "spoken": "But push on both of them, and aluminium bends more. And it gets softer as it heats up. Iron is stubborn. Under huge pressure, it keeps its shape.",
+     "seed": 7,
+     "start": 29.597,
+     "duration": 8.498
+    },
+    {
+     "text": "There's another catch. A piston ring would chew up most bare aluminium. So nearly every aluminium block has something harder on the inside of its cylinders. Often it's a thin iron sleeve. On some newer ones, it's a layer of metal, melted and sprayed onto the wall.",
+     "spoken": "There's another catch. A piston ring would chew up most bare aluminium. So nearly every aluminium block has something harder on the inside of its cylinders. Often it's a thin iron sleeve. On some newer ones, it's a layer of metal, melted and sprayed onto the wall.",
+     "seed": 7,
+     "start": 38.545,
+     "duration": 15.604
+    },
+    {
+     "text": "So for a car you drive to work, aluminium makes sense. But if you want to triple the power and hope it stays in one piece, a heavy lump of iron is a very good friend.",
+     "spoken": "So for a car you drive to work, aluminium makes sense. But if you want to triple the power and hope it stays in one piece, a heavy lump of iron is a very good friend.",
+     "seed": 7,
+     "start": 54.599,
+     "duration": 9.38
+    }
+   ]
+  },
+  {
+   "scene": "16-the-deck",
+   "file": "16-the-deck.flac",
+   "start": 1220.633,
+   "duration": 64.254,
+   "sha256": "c1e1f18ef9c9d4bd79a1a388578a64e999cf071166762307ccc297d1752567cc",
+   "take": "1309894888dcd51d3efbd8ac636c48d2d697731587d30c20a4c5cc0240e9e7e8",
+   "paragraphs": [
+    {
+     "text": "Now look straight down, at the top of the block, with the head off. This flat surface is called the deck. And this one detail tells you a lot about what an engine can take.",
+     "spoken": "Now look straight down, at the top of the block, with the head off. This flat surface is called the deck. And this one detail tells you a lot about what an engine can take.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.875
+    },
+    {
+     "text": "This one is an open deck. The cylinders stand up by themselves, with water all the way round them, like posts in a moat. It's easy to make, and it cools really well, right where it's hottest.",
+     "spoken": "This one is an open deck. The cylinders stand up by themselves, with water all the way round them, like posts in a moat. It's easy to make, and it cools really well, right where it's hottest.",
+     "seed": 7,
+     "start": 10.325,
+     "duration": 10.947
+    },
+    {
+     "text": "But nothing is holding the top of the posts. Fire the cylinder hard enough, and the tube moves. Only by a tiny amount, but the head gasket is sitting right on top of it. It gets rubbed, and worked, until it leaks.",
+     "spoken": "But nothing is holding the top of the posts. Fire the cylinder hard enough, and the tube moves. Only by a tiny amount, but the head gasket is sitting right on top of it. It gets rubbed, and worked, until it leaks.",
+     "seed": 7,
+     "start": 21.722,
+     "duration": 12.382
+    },
+    {
+     "text": "This is a closed deck. The top is one solid plate, with small holes for water. Every cylinder is held by its neighbours, and by the outside of the block. It fires, and nothing moves.",
+     "spoken": "This is a closed deck. The top is one solid plate, with small holes for water. Every cylinder is held by its neighbours, and by the outside of the block. It fires, and nothing moves.",
+     "seed": 7,
+     "start": 34.554,
+     "duration": 10.586
+    },
+    {
+     "text": "It's harder to cast, because the sand shapes for the water are trapped inside. And it's harder to cool near the top. So there's a middle option as well, called semi closed, with a few bridges between the cylinders.",
+     "spoken": "It's harder to cast, because the sand shapes for the water are trapped inside. And it's harder to cool near the top. So there's a middle option as well, called semi closed, with a few bridges between the cylinders.",
+     "seed": 7,
+     "start": 45.591,
+     "duration": 12.475
+    },
+    {
+     "text": "And our engine? Closed. Iron, and closed. You're starting to see where its reputation comes from.",
+     "spoken": "And our engine? Closed. Iron, and closed. You're starting to see where its reputation comes from.",
+     "seed": 7,
+     "start": 58.515,
+     "duration": 5.739
+    }
+   ]
+  },
+  {
+   "scene": "17-forged-or-cast",
+   "file": "17-forged-or-cast.flac",
+   "start": 1285.687,
+   "duration": 81.036,
+   "sha256": "200d1ec14c897c9573b9ae3f00e70dca6ac04d5248ea65ff3fdcc5513646d037",
+   "take": "d385b537e3458ccbe2e2765edb46cbf71e53089f7f940884144d3fbb847bfa75",
+   "paragraphs": [
+    {
+     "text": "But an engine is a chain. It's only as strong as the weakest thing in it. A block that can take a thousand horsepower doesn't help if the pistons can't.",
+     "spoken": "But an engine is a chain. It's only as strong as the weakest thing in it. A block that can take a thousand horsepower doesn't help if the pistons can't.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.751
+    },
+    {
+     "text": "There are two ways to make a piston. You can cast it, by pouring liquid aluminium into a mould. Or you can forge it, by squeezing a hot solid lump into shape. We saw the same thing with the crankshaft.",
+     "spoken": "There are two ways to make a piston. You can cast it, by pouring liquid aluminium into a mould. Or you can forge it, by squeezing a hot solid lump into shape. We saw the same thing with the crankshaft.",
+     "seed": 7,
+     "start": 9.201,
+     "duration": 11.747
+    },
+    {
+     "text": "Squeezing packs the metal together and lines up its grain. So a forged piston is tougher. When an engine knocks, a cast piston tends to crack. A forged one can take more before it gives up. It isn't immortal, though. Knock hard enough for long enough, and it'll break too.",
+     "spoken": "Squeezing packs the metal together and lines up its grain. So a forged piston is tougher. When an engine knocks, a cast piston tends to crack. A forged one can take more before it gives up. It isn't immortal, though. Knock hard enough for long enough, and it'll break too.",
+     "seed": 7,
+     "start": 21.398,
+     "duration": 16.044
+    },
+    {
+     "text": "So why not forge everything? It costs more. And the aluminium used for many forged pistons swells more as it heats up, so it has to start out looser. On a cold morning, you can hear them rattle until they warm up. For most cars, a cast piston is quieter, cheaper, and completely fine.",
+     "spoken": "So why not forge everything? It costs more. And the aluminium used for many forged pistons swells more as it heats up, so it has to start out looser. On a cold morning, you can hear them rattle until they warm up. For most cars, a cast piston is quieter, cheaper, and completely fine.",
+     "seed": 7,
+     "start": 37.892,
+     "duration": 16.734
+    },
+    {
+     "text": "Now, here's a myth. Go looking for the 2JZ, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast. They're good ones, with a lot of silicon in them to make them hard. But they're cast.",
+     "spoken": "Now, here's a myth. Go looking for the two jay zed, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast. They're good ones, with a lot of silicon in them to make them hard. But they're cast.",
+     "seed": 7,
+     "start": 55.076,
+     "duration": 17.113
+    },
+    {
+     "text": "And that fits what people find when they push it. The block and the crankshaft shrug. It's the pistons, and the bolts in the rods, that go first.",
+     "spoken": "And that fits what people find when they push it. The block and the crankshaft shrug. It's the pistons, and the bolts in the rods, that go first.",
+     "seed": 7,
+     "start": 72.639,
+     "duration": 8.397
+    }
+   ]
+  },
+  {
+   "scene": "18-the-legend",
+   "file": "18-the-legend.flac",
+   "start": 1367.523,
+   "duration": 92.664,
+   "sha256": "4a7c399aa915014b9cf3490ae9a74e6b358d206b82591fc19d2715b2cdad5a25",
+   "take": "efdbcae7df3d18005eee729777964b1c875f7e06061793d608871f2a6b518574",
+   "paragraphs": [
+    {
+     "text": "So let's put it all together. What makes this engine a legend?",
+     "spoken": "So let's put it all together. What makes this engine a legend?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.606
+    },
+    {
+     "text": "A thick iron block, that doesn't bend. A closed deck, that holds every cylinder still. Seven bearings holding a forged crankshaft. Six cylinders in a line, so it hardly shakes. Oil jets cooling every piston. And a low squeeze that leaves room for boost.",
+     "spoken": "A thick iron block, that doesn't bend. A closed deck, that holds every cylinder still. Seven bearings holding a forged crankshaft. Six cylinders in a line, so it hardly shakes. Oil jets cooling every piston. And a low squeeze that leaves room for boost.",
+     "seed": 7,
+     "start": 4.056,
+     "duration": 15.115
+    },
+    {
+     "text": "Look at that list. It's pressure, speed, friction and heat. There's no single magic part. Nobody left a weak link somewhere obvious.",
+     "spoken": "Look at that list. It's pressure, speed, friction and heat. There's no single magic part. Nobody left a weak link somewhere obvious.",
+     "seed": 7,
+     "start": 19.621,
+     "duration": 7.654
+    },
+    {
+     "text": "And then there's a funny bit of history. Back then, Japanese carmakers had an unofficial agreement not to advertise more than two hundred and eighty horsepower. So that's what the brochure said in Japan. The version sold in America was rated at three hundred and twenty.",
+     "spoken": "And then there's a funny bit of history. Back then, Japanese carmakers had an unofficial agreement not to advertise more than two hundred and eighty horsepower. So that's what the brochure said in Japan. The version sold in America was rated at three hundred and twenty.",
+     "seed": 7,
+     "start": 27.725,
+     "duration": 16.341
+    },
+    {
+     "text": "How much can it really take on standard parts? You'll hear all sorts. Careful builders say five or six hundred horsepower if you want it to last. Plenty of people have gone to seven hundred, and got away with it for a while. If you want a thousand, and you want it to last, the pistons and rods have to change.",
+     "spoken": "How much can it really take on standard parts? You'll hear all sorts. Careful builders say five or six hundred horsepower if you want it to last. Plenty of people have gone to seven hundred, and got away with it for a while. If you want a thousand, and you want it to last, the pistons and rods have to change.",
+     "seed": 7,
+     "start": 44.516,
+     "duration": 18.191
+    },
+    {
+     "text": "And you'll hear that Toyota secretly designed it to handle double. There's no official Toyota figure that says so. What we can say is that they built it with a lot of room to spare.",
+     "spoken": "And you'll hear that Toyota secretly designed it to handle double. There's no official Toyota figure that says so. What we can say is that they built it with a lot of room to spare.",
+     "seed": 7,
+     "start": 63.157,
+     "duration": 10.604
+    },
+    {
+     "text": "So why doesn't anyone build one like this now? Because all that iron is heavy, and all that length is hard to fit in a car. Room to spare is weight you carry every day, and fuel you burn every day. A modern engine is designed to be strong enough. This one was built as if somebody forgot to ask how strong that was.",
+     "spoken": "So why doesn't anyone build one like this now? Because all that iron is heavy, and all that length is hard to fit in a car. Room to spare is weight you carry every day, and fuel you burn every day. A modern engine is designed to be strong enough. This one was built as if somebody forgot to ask how strong that was.",
+     "seed": 7,
+     "start": 74.211,
+     "duration": 18.453
+    }
+   ]
+  },
+  {
+   "scene": "19-other-legends",
+   "file": "19-other-legends.flac",
+   "start": 1460.987,
+   "duration": 54.449,
+   "sha256": "113f3c74337330f7ce9f900f296b7a627d5c676706bffa8bc0361ac87ddf7e58",
+   "take": "3be07cc26cce7d9d95bebb23fb6f61d9ec27abc5ca22d4042b3d5e0985ff6db7",
+   "paragraphs": [
+    {
+     "text": "It isn't the only legend, though. And the others got there in completely different ways.",
+     "spoken": "It isn't the only legend, though. And the others got there in completely different ways.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.019
+    },
+    {
+     "text": "Take that Honda again. It's a two litre with no turbo, and it became famous for speed. At nine thousand revs, its pistons average about ninety kilometres an hour. And that's the average, including every single stop.",
+     "spoken": "Take that Honda again. It's a two litre with no turbo, and it became famous for speed. At nine thousand revs, its pistons average about ninety kilometres an hour. And that's the average, including every single stop.",
+     "seed": 7,
+     "start": 5.468,
+     "duration": 12.778
+    },
+    {
+     "text": "Or take General Motors' LS V8. On paper, it's old fashioned. It has one camshaft, buried in the middle of the block, pushing the valves with long rods. But that means there's no tall stack of camshafts on top. So you get a big engine in a small package.",
+     "spoken": "Or take General Motors' ell ess vee eight. On paper, it's old fashioned. It has one camshaft, buried in the middle of the block, pushing the valves with long rods. But that means there's no tall stack of camshafts on top. So you get a big engine in a small package.",
+     "seed": 7,
+     "start": 18.697,
+     "duration": 15.37
+    },
+    {
+     "text": "Most of the ones in sports cars have an aluminium block, so they're light as well. They're simple, there are loads of them, and people have put them in just about everything with wheels.",
+     "spoken": "Most of the ones in sports cars have an aluminium block, so they're light as well. They're simple, there are loads of them, and people have put them in just about everything with wheels.",
+     "seed": 7,
+     "start": 34.517,
+     "duration": 11.031
+    },
+    {
+     "text": "One is loved for strength. One for speed. One for being simple. None of them is the best engine. Each one is just very clear about what it was for.",
+     "spoken": "One is loved for strength. One for speed. One for being simple. None of them is the best engine. Each one is just very clear about what it was for.",
+     "seed": 7,
+     "start": 45.998,
+     "duration": 8.451
+    }
+   ]
+  },
+  {
+   "scene": "20-end",
+   "file": "20-end.flac",
+   "start": 1516.236,
+   "duration": 47.751,
+   "sha256": "7369ec5daafc82529b222c2775ae4b0251f0e87e39aedcc1990841f235361eed",
+   "take": "c6cda4bfbff23809df64e4652871b6af2c1928f6c7f2948ba015dcc9c405b40a",
+   "paragraphs": [
+    {
+     "text": "So, back to where we started. How does a lump of metal survive thousands of explosions a minute?",
+     "spoken": "So, back to where we started. How does a lump of metal survive thousands of explosions a minute?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.625
+    },
+    {
+     "text": "First, they aren't explosions, as long as it's healthy. The heat is carried off before the metal can melt. The force is passed along until it reaches something that won't bend. And everything that moves is kept apart by oil.",
+     "spoken": "First, they aren't explosions, as long as it's healthy. The heat is carried off before the metal can melt. The force is passed along until it reaches something that won't bend. And everything that moves is kept apart by oil.",
+     "seed": 7,
+     "start": 6.075,
+     "duration": 13.145
+    },
+    {
+     "text": "And the great ones have something extra. Room to spare. So when somebody asks for more than they should, there's a bit left.",
+     "spoken": "And the great ones have something extra. Room to spare. So when somebody asks for more than they should, there's a bit left.",
+     "seed": 7,
+     "start": 19.67,
+     "duration": 7.315
+    },
+    {
+     "text": "But look at what we've made. An engine has to keep spinning. If it stops, it dies, and it can't start again by itself.",
+     "spoken": "But look at what we've made. An engine has to keep spinning. If it stops, it dies, and it can't start again by itself.",
+     "seed": 7,
+     "start": 27.435,
+     "duration": 6.596
+    },
+    {
+     "text": "And the car it's sitting in has to stop at every red light. So you've got one thing that can't stop, joined to another thing that must. Something has to sit in between them, and take the argument. That's the clutch, and it's next.",
+     "spoken": "And the car it's sitting in has to stop at every red light. So you've got one thing that can't stop, joined to another thing that must. Something has to sit in between them, and take the argument. That's the clutch, and it's next.",
+     "seed": 7,
+     "start": 34.481,
+     "duration": 13.27
+    }
+   ]
+  }
+ ]
+}
