@@ -1,46 +1,46 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 18.189,
+ "duration": 18.177,
  "scenes": [
   {
    "scene": "01-hook",
    "file": "01-hook.flac",
    "start": 0.0,
-   "duration": 9.801,
-   "sha256": "f17b6100a2d1914c31a231517212b28c4b235389ac4040313b1d765c298570c0",
-   "take": "a7fbfd1e70e36ea3dcb8e00b201c342aea5d7a65d77fe3e301df112a2903f10a",
+   "duration": 9.909,
+   "sha256": "4a7557073d9ffa07cb5526e421e547bb42bb40221dc881ad88964aeb82b1619c",
+   "take": "d9789935583585324caa53ca9604950388f7b2b312c4df3fc31ad215ec7a55f0",
    "paragraphs": [
     {
      "text": "A clutch has one job. It connects a spinning engine to a stationary gearbox, without breaking either of them.",
      "spoken": "A clutch has one job. It connects a spinning engine to a stationary gearbox, without breaking either of them.",
      "seed": 7,
      "start": 0.0,
-     "duration": 5.793
+     "duration": 5.819
     },
     {
      "text": "At three thousand revolutions per minute, that sounds impossible.",
      "spoken": "At three thousand revolutions per minute, that sounds impossible.",
      "seed": 7,
-     "start": 6.243,
-     "duration": 3.558
+     "start": 6.269,
+     "duration": 3.64
     }
    ]
   },
   {
    "scene": "02-friction",
    "file": "02-friction.flac",
-   "start": 10.601,
-   "duration": 7.588,
-   "sha256": "fd870d7c67cc47d7a2036ac21750ac3a7eae56f4f9f5b4f790baaedc12d743f3",
-   "take": "7eddd2dd9660445cf3edcacaf397f04877dabbf269c2d2f8a8b10f16919bf70e",
+   "start": 10.709,
+   "duration": 7.468,
+   "sha256": "243f60ff3007cf3e5890f4dc63d7e3dcfc9b3118731616cb3d4301aaf9098364",
+   "take": "12e087a9db843a39fbcafdf70aecf6aa2b5a71e5770f826ba50d484f9a4a27dd",
    "paragraphs": [
     {
      "text": "So it doesn't connect them all at once. A spring presses a friction disc against the flywheel, and for a moment, the disc is allowed to slip.",
      "spoken": "So it doesn't connect them all at once. A spring presses a friction disc against the flywheel, and for a moment, the disc is allowed to slip.",
      "seed": 7,
      "start": 0.0,
-     "duration": 7.588
+     "duration": 7.468
     }
    ]
   }
