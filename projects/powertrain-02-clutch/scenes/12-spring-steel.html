@@ -1,0 +1,53 @@
+<style>
+#scene{background:var(--night);--c:#f4f7f9}#peen,#crack{position:absolute;inset:0;opacity:0;background:var(--night)}
+#crack p{position:absolute;top:300px;font:650 44px Archivo;color:#f4f7f9;opacity:0}
+</style>
+<script type="application/json" id="sound">
+{"curves": {}, "sounds": [{"sound": "pedal", "at": "every time you"}, {"sound": "pedal", "at": "touch the pedal"}, {"sound": "shot", "from": "It gets blasted", "to": "leaves a tiny dent", "gain": 5}]}
+</script>
+<div id="stage" class="full"></div><div class="ask" id="q">The spring's problem</div><div class="points" id="why"><p>Bent all the time</p><p>Always under load</p><p>Right beside the heat</p></div>
+<div class="photo" id="works"><img src="assets/media/steelworks.jpg" alt="" style="object-position:50% 35%"><div class="ask" id="st">Spring steel<small>With a little chromium and vanadium</small></div><div class="points" id="how" style="top:420px"><p>Hardened</p><p>Reheated, so it's tough</p></div></div>
+<div id="peen"><canvas class="full" id="balls" width="1920" height="1080"></canvas><div class="ask" id="b">Blasted with metal balls<small>At up to 288 km/h</small></div></div>
+<div id="crack"><svg class="full" viewBox="0 0 1920 1080" id="bars"></svg><div class="ask" id="k" style="max-width:1100px">Why the dents help</div><p id="p1" style="left:190px">Untreated: pulled open</p><p id="p2" style="left:1130px">Blasted: squeezed shut</p></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const $ = id => document.querySelector(id), show = {duration: .45, ease: 'power3.out'};
+const clutch = Clutch($('#stage'), {duration: SCENE.duration, engineRpm: () => 200}), {S, view} = clutch;
+Object.assign(S, {night: 1, clear: 1, cut: 0, free: .2, ...view(4.6, 1.5, 5.4, .55, 0), ox: -300});
+const works = at("So it's made") - .1, peen = at('Then something odd') - .1, dents = at('Each hit'), crack = at('Cracks need') - .1;
+text('#q', .2, works); text('#why p:nth-child(1)', at("It's bent"), works); text('#why p:nth-child(2)', at("it's under load"), works); text('#why p:nth-child(3)', at('it lives'), works);
+for (let i = 0; i < 5; i++) tl.to(S, {free: i % 2 ? .2 : .85, duration: .55, ease: 'sine.inOut'}, at("It's bent") + i * .6);
+tl.to(S, {...view(3.6, 1.7, 5.8, .55, 0), ox: -300, duration: works, ease: 'sine.inOut'}, 0);
+photo('#works', works, peen, {scale: 1.3, transformOrigin: '0% 42%'}, {scale: 1.42}); text('#st', at('special spring steel')); text('#how p:nth-child(1)', at('then hardened')); text('#how p:nth-child(2)', at('carefully reheated'));
+tl.to('#peen', {opacity: 1, duration: .4}, peen).to('#peen', {opacity: 0, duration: .4}, crack); text('#b', at('It gets blasted'));
+tl.to('#crack', {opacity: 1, duration: .4}, crack); text('#k', crack + .2); text('#p1', at('pulled open')); text('#p2', at('if the surface'));
+const F = {pull: 0, squash: 0}; tl.to(F, {pull: 1, duration: 1.6, ease: 'power2.inOut'}, at('pulled open')).to(F, {squash: 1, duration: .8, ease: 'power2.out'}, at('already being pushed'));
+const random = n => { const x = Math.sin(n * 63.1 + 19.7) * 43758.5453; return x - Math.floor(x); };
+// Balls fly in, dent the surface and bounce away. The squeezed layer grows as the dents add up.
+const shots = [...Array(90)].map((_, i) => ({at: at('It gets blasted') + random(i) * (crack - at('It gets blasted') - 1), x: 760 + random(i + 200) * 1100, r: 17 + 9 * random(i + 400)}));
+const Y = 700;
+function balls(t) {
+  const g = $('#balls').getContext('2d'); g.fillStyle = '#0e1216'; g.fillRect(0, 0, 1920, 1080);
+  const hits = shots.filter(s => t >= s.at), depth = x => { let d = 0; for (const h of hits) { const q = (x - h.x) / (h.r * 1.5); if (Math.abs(q) < 1) d = Math.max(d, h.r * .62 * Math.sqrt(1 - q * q) * Math.min(1, (t - h.at) / .05)); } return d; };
+  g.beginPath(); g.moveTo(0, 1080); for (let x = 0; x <= 1920; x += 4) g.lineTo(x, Y + depth(x)); g.lineTo(1920, 1080); g.closePath(); const s = g.createLinearGradient(0, Y, 0, 1080); s.addColorStop(0, '#b9c2c9'); s.addColorStop(1, '#5b646d'); g.fillStyle = s; g.fill();
+  const k = Math.min(1, Math.max(0, (t - dents) / 1.4)); if (k) { g.save(); g.clip(); g.globalAlpha = k * .8; const b = g.createLinearGradient(0, Y, 0, Y + 130); b.addColorStop(0, '#1b4dff'); b.addColorStop(1, 'rgba(27,77,255,0)'); g.fillStyle = b; g.fillRect(0, Y, 1920, 140); g.restore(); }
+  for (const h of shots) {
+    const d = t - h.at; let x = h.x, y; if (d < -.28 || d > .5) continue;
+    if (d < 0) { x = h.x + d * 900; y = Y - h.r * .6 + d * 2600; } else { x = h.x + d * 420; y = Y - h.r * .6 - d * 900 + d * d * 900; }
+    if (d < 0) { const m = g.createLinearGradient(x - 90, y - 260, x, y); m.addColorStop(0, 'rgba(255,255,255,0)'); m.addColorStop(1, 'rgba(255,255,255,.35)'); g.strokeStyle = m; g.lineWidth = h.r * 1.5; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - 75, y - 215); g.lineTo(x, y); g.stroke(); }
+    const m = g.createRadialGradient(x - h.r * .35, y - h.r * .4, 1, x, y, h.r); m.addColorStop(0, '#fff'); m.addColorStop(.5, '#aab4bd'); m.addColorStop(1, '#3d4248'); g.fillStyle = m; g.beginPath(); g.arc(x, y, h.r, 0, 7); g.fill();
+  }
+}
+// Two bars pulled the same way. One has a squeezed skin, so its crack cannot open.
+function bars(t) {
+  const arrow = (x, y, dir, color, size) => `<path transform="translate(${x} ${y}) scale(${dir * size} ${size})" fill="${color}" d="M0,-13 h52 v-20 l42,33 l-42,33 v-20 h-52 z"/>`, wob = Math.sin(t * 3) * .06 * F.pull; let s = '';
+  [[190, false], [1130, true]].forEach(([x, treated]) => {
+    const w = 600, y = 470, h = 330, open = treated ? 3 : 4 + 44 * (F.pull + wob), deep = treated ? 46 : 46 + 170 * F.pull, mid = x + w / 2;
+    s += `<path fill="#8b96a0" d="M${x},${y} H${mid - open} L${mid},${y + deep} L${mid + open},${y} H${x + w} V${y + h} H${x} Z"/>`;
+    if (treated) s += `<path fill="#1b4dff" opacity="${.9 * F.squash}" d="M${x},${y} H${mid - 3} L${mid},${y + 46} L${mid + 3},${y} H${x + w} V${y + 74} H${x} Z"/>` + (F.squash ? `<g opacity="${F.squash}">${arrow(mid - 190, y + 37, 1, '#fff', .8)}${arrow(mid + 190, y + 37, -1, '#fff', .8)}</g>` : '');
+    if (F.pull) s += `<g opacity="${F.pull}">${arrow(x - 22 - 8 * wob, y + 200, -1, '#ff7a00', 1)}${arrow(x + w + 22 + 8 * wob, y + 200, 1, '#ff7a00', 1)}</g>`;
+  }); $('#bars').innerHTML = s;
+}
+function draw(t) { if (t < works + .5) clutch.draw(t); if (t > peen - .1 && t < crack + .5) balls(t); if (t > crack - .1) bars(t); }
+tl.eventCallback('onUpdate', () => draw(tl.time())); draw(0);
+</script>

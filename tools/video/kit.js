@@ -45,3 +45,9 @@ function finishScene() {
   window.__timelines = window.__timelines || {};
   window.__timelines.main = tl;
 }
+// Helpers most scenes need: text(id, from, to) shows words for a while; photo(id, from, to) does the
+// same for a full-screen photo and moves it slowly, so that the picture is never still.
+const text = (id, from, to) => { tl.fromTo(id, {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: .45, ease: 'power3.out'}, from); if (to !== undefined) tl.to(id, {opacity: 0, duration: .2}, to - .2); };
+const photo = (id, from, to, move = {scale: 1.0}, end = {scale: 1.09}) => {
+  tl.to(id, {opacity: 1, duration: .4}, from).fromTo(id + ' img', move, {...end, duration: to - from + .4, ease: 'none'}, from).to(id, {opacity: 0, duration: .4}, to);
+};

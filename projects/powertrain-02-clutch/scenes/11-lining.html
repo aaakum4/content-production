@@ -1,0 +1,67 @@
+<style>
+#scene{background:var(--night);--c:#f4f7f9}
+#ban{position:absolute;inset:0;background:var(--night);opacity:0;color:#f4f7f9}#ban b{position:absolute;left:112px;top:380px;font:760 230px/1 Archivo;font-stretch:118%;letter-spacing:-.04em}#ban span{position:absolute;left:124px;top:640px;font:560 52px Archivo;color:#c5ced6}
+#cloth{opacity:0}#pad{opacity:0}
+.shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,10,13,.86) 0%,rgba(8,10,13,.55) 36%,rgba(8,10,13,0) 64%);opacity:0}
+#chart{position:absolute;inset:0;background:var(--night);opacity:0}#chart text{font:600 36px Archivo;fill:#c5ced6}
+</style>
+<script type="application/json" id="sound">{"curves": {}, "sounds": [{"sound": "slip", "from": "and slip", "to": "and survive"}, {"sound": "slip", "from": "Go hotter", "to": "becomes unreliable", "gain": 2}]}</script>
+<div id="stage" class="full"></div><div class="ask" id="q">The hardest job of all</div>
+<div class="points" id="jobs"><p>Grip</p><p>Slip</p><p>Survive the heat</p><p>Wear away slowly</p></div>
+<div class="photo" id="ad"><img src="assets/media/lining-ad.jpg" alt=""><div class="ask" id="as">The old answer: asbestos</div></div>
+<div class="photo" id="booklet"><img src="assets/media/lining-booklet.jpg" alt="" style="object-position:50% 100%"></div>
+<div id="ban"><b id="dust" style="font-size:150px;top:400px;color:#ff7a00">Its dust<br>causes cancer</b><b id="year">2003</b><span id="yes">Banned in Australia, 31 December</span></div>
+<div class="photo" id="shop"><img src="assets/media/workshop.jpg" alt=""><div class="ask" id="never">Never blow the dust out of an old clutch</div></div>
+<canvas id="cloth" class="full" width="1920" height="1080"></canvas><div class="shade" id="shade"></div>
+<div class="points" id="mixed" style="top:300px"><p>Glass or aramid fibre</p><p>Hard resin</p><p>Copper or brass</p></div><div class="ask" id="now">Today's lining</div>
+<div class="photo" id="test"><img src="assets/media/lining-test.jpg" alt=""><div class="ask" id="third">Grips with about a third of the squeeze</div></div>
+<div id="chart"><div class="ask" id="lim">Good up to about 250 °C</div><svg class="full" viewBox="0 0 1920 1080" fill="none"><path d="M240,300 V880 H1740" stroke="#66717b" stroke-width="4"/><rect id="bad" x="1180" y="300" width="560" height="578" fill="#ff5a00" opacity="0"/><path id="grip" stroke="#7f9dff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path id="rough" stroke="#ff7a00" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><text x="264" y="345">Grip</text><text x="1740" y="940" text-anchor="end">Hotter</text><text x="1180" y="940" text-anchor="middle">250 °C</text></svg></div>
+<canvas id="pad" class="full" width="1920" height="1080"></canvas><div class="shade" id="shade2"></div><div class="ask" id="metal">For constant heat: metal powder<small>Mostly copper, fused into a solid pad</small></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const $ = id => document.querySelector(id), show = {duration: .45, ease: 'power3.out'};
+const clutch = Clutch($('#stage'), {duration: SCENE.duration, gearboxRpm: () => 380}), {S, view} = clutch;
+Object.assign(S, {night: 1, solo: 1, cut: 0, disc: 1, ...view(4.6, 1.4, 5.0, .08, 0), ox: -300});
+const old = at('For much of') - .1, book = at("It's strong") - .1, dust = at('It also breaks') - .1, shop = at('Older cars') - .1, today = at('Today') - .1, squeeze = at('Squeeze it') - .1, chart = at('That holds up') - .1, pad = at('So where the heat') - .1;
+text('#q', .2, old); ['to grip', 'and slip', 'and survive', 'and wear away'].forEach((phrase, i) => text(`#jobs p:nth-child(${i + 1})`, at(phrase), old));
+tl.to(S, {disc: 0, duration: .8}, 1.6).to(S, {...view(5.2, 1.0, 4.0, .08, 0), ox: -300, duration: old, ease: 'sine.inOut'}, 0);
+tl.to(S, {heat: 1, duration: .5}, at('the heat and')).to(S, {heat: 0, duration: .8}, at('and wear away'));
+photo('#ad', old, book, {scale: 1.55, transformOrigin: '58% 12%'}, {scale: 1.38}); text('#as', at('the answer was'));
+photo('#booklet', book, dust, {scale: 1.0, transformOrigin: '50% 90%'}, {scale: 1.08});
+tl.to('#ban', {opacity: 1, duration: .3}, dust).to('#ban', {opacity: 0, duration: .4}, shop); text('#dust', at('dust that causes'), at('Australia banned')); text('#year', at('Australia banned')); text('#yes', at('completely'));
+photo('#shop', shop, today, {scale: 1.0, transformOrigin: '55% 60%'}, {scale: 1.1}); text('#never', at('never blow'));
+tl.to('#cloth, #shade', {opacity: 1, duration: .4}, today).to('#cloth, #shade', {opacity: 0, duration: .4}, squeeze); text('#now', today + .2, squeeze);
+text('#mixed p:nth-child(1)', at('glass fibre'), squeeze); text('#mixed p:nth-child(2)', at('hard resin'), squeeze); text('#mixed p:nth-child(3)', at('copper or brass'), squeeze);
+photo('#test', squeeze, chart, {scale: 1.06, transformOrigin: '50% 45%'}, {scale: 1.16}); text('#third', at('it grips'));
+const G = {line: 0, wild: 0, resin: 0, copper: 0};
+tl.to('#chart', {opacity: 1, duration: .4}, chart); text('#lim', chart + .2, pad); tl.to(G, {line: 1, duration: 1.8, ease: 'power1.inOut'}, chart + .3).to(G, {wild: 1, duration: 1.8, ease: 'none'}, at('Go hotter')).to('#bad', {opacity: .14, ...show}, at('Go hotter'));
+tl.to('#pad, #shade2', {opacity: 1, duration: .4}, pad); text('#metal', at('metal powder'));
+tl.to(G, {resin: 1, duration: .8}, at('hard resin')).to(G, {copper: 1, duration: .8}, at('threaded with'));
+// Woven cloth, drawn thread by thread. Resin darkens it, and every fifth thread turns to copper.
+const random = n => { const x = Math.sin(n * 91.7 + 47.3) * 43758.5453; return x - Math.floor(x); };
+const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+function cloth(t) {
+  const g = $('#cloth').getContext('2d'), P = 64, zoom = 1.25 + (t - today) * .012; g.setTransform(zoom, 0, 0, zoom, 960 - 1100 * zoom, 540 - 620 * zoom); g.fillStyle = '#17130d'; g.fillRect(0, 0, 2400, 1500);
+  const thread = (across, n, i, j) => {
+    const copper = n % 5 === 2, pale = random(n + (across ? 0 : 500)) > .5 ? [226, 219, 196] : [214, 172, 72];
+    let c = copper ? lerp(pale, [214, 118, 58], G.copper) : pale; c = lerp(c, lerp(c, [88, 56, 26], .55), G.resin * (copper ? .25 : 1));
+    const x = i * P, y = j * P, len = P * 1.30, wide = P * .80, grad = across ? g.createLinearGradient(0, y + P / 2 - wide / 2, 0, y + P / 2 + wide / 2) : g.createLinearGradient(x + P / 2 - wide / 2, 0, x + P / 2 + wide / 2, 0);
+    const tone = k => `rgb(${c.map(v => Math.round(Math.min(255, v * k))).join()})`; grad.addColorStop(0, tone(.38)); grad.addColorStop(.35, tone(1.08)); grad.addColorStop(.62, tone(.92)); grad.addColorStop(1, tone(.34)); g.fillStyle = grad;
+    g.beginPath(); across ? g.roundRect(x + P / 2 - len / 2, y + P / 2 - wide / 2, len, wide, 20) : g.roundRect(x + P / 2 - wide / 2, y + P / 2 - len / 2, wide, len, 20); g.fill();
+    g.strokeStyle = 'rgba(0,0,0,.20)'; g.lineWidth = 1.5; for (let s = 1; s < 5; s++) { const o = -wide / 2 + wide * s / 5; g.beginPath(); across ? (g.moveTo(x + P / 2 - len / 2 + 8, y + P / 2 + o), g.lineTo(x + P / 2 + len / 2 - 8, y + P / 2 + o)) : (g.moveTo(x + P / 2 + o, y + P / 2 - len / 2 + 8), g.lineTo(x + P / 2 + o, y + P / 2 + len / 2 - 8)); g.stroke(); }
+  };
+  for (const top of [0, 1]) for (let j = 0; j < 21; j++) for (let i = 0; i < 34; i++) if ((i + j) % 2 === top) { thread(false, i, i, j); } else if (top) thread(true, j, i, j);
+  for (let j = 0; j < 21; j++) for (let i = 0; i < 34; i++) (i + j) % 2 ? thread(true, j, i, j) : thread(false, i, i, j);
+}
+// A sintered pad: grains of metal pressed and fused together.
+const grains = [...Array(2600)].map((_, i) => ({x: random(i) * 2100 - 90, y: random(i + 3000) * 1260 - 90, r: 14 + 30 * random(i + 6000) ** 2, k: random(i + 9000), a: random(i + 12000) * 6}));
+function powder(t) {
+  const g = $('#pad').getContext('2d'), z = 1 + (t - pad) * .010; g.setTransform(z, 0, 0, z, 960 - 1100 * z, 540 - 540 * z); g.fillStyle = '#3a1f12'; g.fillRect(-200, -200, 2400, 1600);
+  for (const q of grains) { const c = q.k > .9 ? [70, 66, 62] : q.k > .8 ? [196, 176, 140] : [176 + 56 * q.k, 92 + 40 * q.k, 48 + 22 * q.k], s = g.createRadialGradient(q.x - q.r * .3, q.y - q.r * .35, 1, q.x, q.y, q.r); s.addColorStop(0, `rgb(${c.map(v => Math.round(Math.min(255, v * 1.35))).join()})`); s.addColorStop(.75, `rgb(${c.map(Math.round).join()})`); s.addColorStop(1, `rgb(${c.map(v => Math.round(v * .45)).join()})`); g.fillStyle = s; g.beginPath(); for (let i = 0; i < 7; i++) { const a = q.a + i / 7 * 6.283, r = q.r * (.82 + .3 * random(q.a * 100 + i)); g.lineTo(q.x + Math.cos(a) * r, q.y + Math.sin(a) * r); } g.closePath(); g.fill(); }
+}
+function lines() {
+  $('#grip').setAttribute('d', `M240,470 H${240 + 940 * G.line}`); let d = ''; for (let i = 0; i <= 80 * G.wild; i++) { const k = i / 80; d += `${i ? 'L' : 'M'}${1180 + 540 * k},${470 + 210 * k + 95 * Math.min(1, k * 4) * Math.sin(i * .62) * (.6 + .5 * Math.sin(i * .23))}`; } $('#rough').setAttribute('d', G.wild ? d : '');
+}
+function draw(t) { if (t < old + .5) clutch.draw(t); if (t > today - .1 && t < squeeze + .5) cloth(t); if (t > chart - .1 && t < pad + .5) lines(); if (t > pad - .1) powder(t); }
+tl.eventCallback('onUpdate', () => draw(tl.time())); draw(0);
+</script>
