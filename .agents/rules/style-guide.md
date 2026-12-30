@@ -27,7 +27,7 @@ Use the first one that shows the point properly:
 2. 2D diagram, chart or sketch
 3. Simple 3D
 4. Detailed 3D, only for how something works: one or two key moments in a video, about 60 to
-   90 seconds in total
+   90 seconds for every 10 minutes of video
 
 For mechanisms, follow the 3D, labelled side view, then 3D pattern in the `make-video` skill.
 

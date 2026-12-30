@@ -46,6 +46,9 @@ It's trapped inside a cover and forced flatter than it wants to be, so its outer
 > The release bearing slides in. The fingers move in, the edge moves out
 Press the pedal, and a bearing slides along the shaft and pushes on the tips of those fingers. The spring is held on a ring partway out, so it tips like a seesaw. The middle goes in, the edge comes away, and the squeeze is gone.
 
+> The thin steel straps between cover and plate turn blue
+These thin steel straps then pull the pressure plate back, so the disc is free. They also make the plate spin with the cover.
+
 So it isn't really a clutch pedal. It's a let-go pedal.
 
 ## 05-side-view

@@ -2,6 +2,7 @@ scene,claim,source_url,checked
 02,Engines need to keep turning and stall if slowed too far,,General knowledge; add a source
 04,Pressing the pedal moves the release bearing against the spring fingers and releases the plate,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4629048 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5074395,yes
 04,"Clamp force around 5,000 N in a typical car",https://clutch101.blogspot.com/2012/05/calculating-clutch-torque-capacity.html (950 lb) ; https://www.mamotorworks.com/Production/Website/Corvette/KnowledgeLibrary/Clamp.pdf (650 kg),"yes, sources give about 4,200 to 6,400 N"
+04,Leaf straps pull the pressure plate back when released,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4678071 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6789656,yes
 07,Clutch heat about equals the energy given to the car when engine speed is steady,"Calculated: with steady engine speed and torque, half the engine's work is lost to slip",Calculation; ignores drag and hills
 07,12 kJ at 15 km/h boils about two tablespoons of water,"Calculated: 1,400 kg car, 12.2 kJ, 36 g water from 20 C",Calculation
 07,One start heated a grey iron pressure plate by about 200 degrees in a test,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,"yes, constant 80 W/cm2 test"
@@ -11,10 +12,10 @@ scene,claim,source_url,checked
 09,Dual mass flywheel splits into two masses joined by springs,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7082855 ; https://www.pistonheads.com/news/general/what-is-a-dual-mass-flywheel-ph-explains/39036,yes
 10,Pressure plates are customarily grey cast iron,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4422538 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,yes
 10,Grey iron and steel conduct heat about equally here,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,yes
-10,Graphite flakes help grey iron absorb vibration,https://vectree.io/pdf/c/clutch-friction-materials,Weak source; find a better one before voicing
+10,Graphite flakes help grey iron absorb vibration,https://www.azom.com/article.aspx?ArticleID=783 ; https://www.machinedesign.com/metals/cast-iron,"yes, also covers easy casting"
 11,Asbestos was used in clutch linings and its dust causes cancer,https://asbestos.sa.gov.au/home/about ; https://www.abf.gov.au/prohibited-goods-subsite/files/fs-asbestos-risk-importing-vehicle.pdf,yes
 11,Australia banned asbestos from 31 December 2003,https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/importing-vehicle/asbestos,yes
-11,Do not blow dust out of an old clutch,https://www.asbestos.sa.gov.au/in-your-workplace/motor-vehicle-workshop,Page confirms the dust; check its cleaning advice before voicing
+11,Do not blow dust out of an old clutch,https://asbestos.sa.gov.au/in-your-workplace/asbestos-in-your-workplace/motor-vehicle-workshops ; https://www.hse.gov.uk/mvr/mechanical-repair/asbestos.htm,yes
 11,"Linings use glass or aramid fibre, phenolic resin, copper or brass",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4777193,yes
 11,"Friction coefficient 0.3 to 0.4 below 250 C, less stable above",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
 11,Copper-based sintered metal is used where heat resistance is essential,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
