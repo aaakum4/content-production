@@ -1,0 +1,146 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,10.1,cylinder,t=372 size=300 y=-190 night,"2,200 °C above. Melts at 660 °C below"
+01-hook,2,10.4,cylinder,t=520 size=360 y=-160 night,340 fires a second
+01-hook,3,9.4,photo,engine-14,Thousands of explosions a minute
+01-hook,4,11.7,card,markers,Heat. Pressure. Speed. Friction.
+01-hook,5,10.4,engine,block v=home,We build one
+02-the-heart,1,8.1,car,"engine glows, then clutch, gearbox, wheels",The heart
+02-the-heart,2,6.1,car,closer on the engine,Its job: turn fuel into spin
+02-the-heart,3,16.0,drawing,open flame beside a closed box with a rising lid,"Nowhere to go, so it pushes"
+02-the-heart,4,16.4,engine,block v=home cut=1 size=6,Toyota 2JZ. 3.0 litres
+03-one-cylinder,1,9.4,engine,bottomend v=home cut=1 look=pistons label=pistons,One cylinder
+03-one-cylinder,2,8.4,cylinder,bare t=400 force=1 look=piston,A push down
+03-one-cylinder,3,15.7,photo,crankshaft-making-04,Your leg already does this
+03-one-cylinder,4,10.1,cylinder,bare t=430 look=rod,"Knee, shin, pedal"
+03-one-cylinder,5,17.7,engine,crank v=crank look=crank size=3.4 tx=-.5,The crankpin sits off centre
+03-one-cylinder,6,11.1,cylinder,bare t=450 force=1 look=pin size=300 y=-60,Torque
+03-one-cylinder,7,8.4,cylinder,bare t=640,It carries on round
+04-four-strokes,1,11.4,cylinder,t=0 day,Four strokes
+04-four-strokes,2,5.4,cylinder,t=95 day look=intake,1. In
+04-four-strokes,3,7.7,cylinder,t=285 day look=piston,2. Squeeze
+04-four-strokes,4,8.1,cylinder,t=395 day force=1,3. Push
+04-four-strokes,5,6.1,cylinder,t=610 day look=exhaust,4. Out
+04-four-strokes,6,9.7,drawing,"four strokes in a ring, two crank turns beside it",One push in four
+04-four-strokes,7,13.7,cylinder,t=338 day size=260 y=-210,Why squeeze?
+04-four-strokes,8,17.0,chart,pressure falling as the piston does its work,Heat becomes movement
+04-four-strokes,9,8.1,photo,early-engines-04,"1860: 18 litres, about 2 hp"
+04-four-strokes,10,6.7,engine,full v=home,That is how a petrol engine works
+04-four-strokes,11,6.1,cylinder,t=400 water=0 oil=0 heatflow=1 night,It would last a minute
+05-the-block,1,8.4,engine,block v=home look=block label=block,What holds it all together?
+05-the-block,2,12.4,engine,block v=below,"Bores, crank seats, tunnels"
+05-the-block,3,15.4,cylinder,t=380 day force=1 look=walls,It pushes both ways
+05-the-block,4,8.7,drawing,three cars stacked on one piston,About 5 tonnes
+05-the-block,5,13.0,cylinder,t=380 day bend=1 size=300 y=-190,If the block bends
+06-casting,1,11.7,engine,block v=home cut=1 water=1 size=4.4 ty=1.5,"Tunnels, with no way in"
+06-casting,2,15.7,photo,foundry-02,Make the tunnels from sand
+06-casting,3,5.4,photo,foundry-01,Pour in liquid iron
+06-casting,4,7.7,drawing,"block shakes, sand streams out",Shake the sand out
+06-casting,5,8.4,engine,block v=home size=4 tx=0 ty=1.3 look=none,Core plugs
+06-casting,6,11.4,photo,engine-block-01,"The right shape, but rough"
+06-casting,7,9.4,drawing,honing tool spins and slides in a bore,Honing
+06-casting,8,13.7,drawing,close-up of scratches holding oil,The scratches hold oil
+06-casting,9,17.0,drawing,"thick steel plate squashes the bore, then it is honed round",Honed while squashed
+07-the-crank,1,6.7,engine,bottom v=home cut=1 look=crank label=crank,The crankshaft
+07-the-crank,2,12.1,engine,crank v=crank,Why doesn't it snap?
+07-the-crank,3,11.1,photo,forging-press-02,"Forged, not poured"
+07-the-crank,4,11.1,drawing,"grain lines cut straight, then flowing round a bend",The grain follows the shape
+07-the-crank,5,13.7,engine,crank v=crank look=crank,Counterweights
+07-the-crank,6,15.7,engine,bottom v=crank cut=1 look=bearings label=bearings size=5,Seven main bearings
+07-the-crank,7,11.4,drawing,two half shells close round the shaft,What stops the grinding?
+07-the-crank,8,16.0,drawing,shaft spins and rides up on a wedge of oil,It floats
+07-the-crank,9,12.1,drawing,oil film beside a human hair,40 times thinner than a hair
+07-the-crank,10,4.4,engine,bottom v=crank cut=1,"The hardest worker, floating"
+08-rods-and-pistons,1,5.4,engine,bottomend v=home cut=1 look=pistons+rods,Rods and pistons
+08-rods-and-pistons,2,17.4,cylinder,bare t=90 night size=420,One stroke: 86 mm
+08-rods-and-pistons,3,14.0,chart,"counter: 2 strokes a turn, 227 strokes a second",227 strokes a second
+08-rods-and-pistons,4,18.7,cylinder,t=718 night pull=1 gas=0 dots=0,"Over 1 tonne, pulling"
+08-rods-and-pistons,5,12.1,cylinder,bare t=718 night pull=1 look=rod,Pulled apart by speed
+08-rods-and-pistons,6,11.7,engine,rodsonly v=crank look=rods label=rods ty=.4,Two bolts
+08-rods-and-pistons,7,9.1,chart,"bars: double the revs, four times the pull","2x the revs, 4x the pull"
+08-rods-and-pistons,8,12.4,engine,pistonsonly v=home ty=1.8 size=3.6,"Light, so aluminium"
+08-rods-and-pistons,9,12.7,cylinder,t=375 day size=170 y=-205,The gap
+08-rods-and-pistons,10,8.1,cylinder,t=375 day size=170 y=-205 look=rings,Piston rings
+08-rods-and-pistons,11,10.7,cylinder,t=375 day size=130 y=-200 look=ring1 oil=1,Seal. Scrape. Control.
+08-rods-and-pistons,12,16.4,cylinder,t=385 day size=170 y=-200 heatflow=1 look=ring1,Rings carry the heat away
+08-rods-and-pistons,13,10.1,cylinder,t=440 day size=420,A little always sneaks past
+09-oil,1,9.7,engine,shortblock v=home cut=1 look=pan label=pan,How does oil get to the top?
+09-oil,2,12.4,engine,shortblock v=front cut=1 look=pump+filter label=pump,"Pump, mesh, filter"
+09-oil,3,14.7,engine,shortblock v=crank cut=1 look=bearings size=6 ty=.6,Through the crank to every rod
+09-oil,4,14.0,cylinder,t=400 night jet=1 heatflow=1 size=300 y=-170,"A fire above, a shower below"
+09-oil,5,17.4,drawing,the oil film thins and the metal touches,No oil: it welds itself
+09-oil,6,11.1,photo,dashboard-14,The red oil light means stop now
+10-the-head,1,5.8,engine,block v=top,What closes the top?
+10-the-head,2,14.4,engine,midway v=home look=head label=head,The cylinder head
+10-the-head,3,13.4,engine,midway v=home cut=1 look=head size=5 ty=2,The roof of the fire
+10-the-head,4,12.7,drawing,two flat faces pressed together still leak,"However flat, it leaks"
+10-the-head,5,11.1,engine,gasketed v=home look=gasket label=gasket size=5.4 ty=1.8,The head gasket
+10-the-head,6,13.7,engine,boltsonly v=home cut=1 look=bolts size=5.6 ty=1.6,Bolts squeeze harder than the fire
+10-the-head,7,8.1,cylinder,t=375 night size=200 y=-215 look=gasket,A blown head gasket
+11-valves-and-cams,1,13.7,cylinder,t=95 night size=300 y=-240,Who opens the doors?
+11-valves-and-cams,2,13.4,engine,valvesonly v=home look=valves label=valves size=4 ty=2.8,Valves open inwards
+11-valves-and-cams,3,10.1,engine,valvesonly v=below look=valves size=4 ty=2.4,Four per cylinder
+11-valves-and-cams,4,19.0,cylinder,t=560 night glow=1 size=220 y=-255 look=none,It cools only while shut
+11-valves-and-cams,5,15.7,engine,camsonly v=home look=cams label=cams size=4.4 ty=3,The camshaft
+11-valves-and-cams,6,23.3,cylinder,t=170 night size=230 y=-265 look=springs float=1,57 openings a second
+11-valves-and-cams,7,23.0,engine,longblock v=front look=belt label=belt,"Two turns of crank, one of cam"
+11-valves-and-cams,8,14.0,cylinder,t=700 night size=230 y=-215 look=intake,"If the belt breaks, they meet"
+12-intake,1,10.7,engine,longblock v=intake,It needs air
+12-intake,2,10.7,chart,50 bathtubs fill the screen beside one litre of petrol,"1 litre of fuel, 9,000 litres of air"
+12-intake,3,16.7,engine,breathing v=intake look=intake+throttle label=throttle,"Filter, throttle, plenum, runners"
+12-intake,4,14.0,drawing,"a foot presses, the flap opens, the revs climb",You control the air
+12-intake,5,15.0,cylinder,t=90 day hold=0 size=320 y=-200,Breathing through a straw
+13-fuel,1,14.0,drawing,"petrol puddle: the vapour burns, not the liquid",Only the vapour burns
+13-fuel,2,11.7,car,fuel line from tank to engine,"Pump, filter, rail"
+13-fuel,3,17.0,engine,full v=intake look=injectors+rail label=injectors size=4.6 ty=2.6,Injectors
+13-fuel,4,15.7,cylinder,t=95 day injector=1 size=320 y=-220,"Behind the valve, or straight in"
+13-fuel,5,11.7,drawing,"two valves: one washed clean, one gathering deposits",Nothing washes this one
+13-fuel,6,14.0,chart,"scales: 14.7 parts air, 1 part fuel",About 15 to 1
+14-spark,1,4.4,cylinder,t=336 night size=240 y=-215,Who lights it?
+14-spark,2,11.4,photo,engine-10,The spark plug
+14-spark,3,11.4,chart,"12 volts climbs to 20,000","12 volts in, 20,000 out"
+14-spark,4,9.7,cylinder,t=346 night size=170 y=-215,It sparks early
+14-spark,5,18.4,cylinder,t=366 night size=200 y=-210 force=1,It burns. It does not explode.
+14-spark,6,16.4,chart,"two dials: revs climb, spark point moves earlier",Faster means earlier
+15-brain,1,8.4,engine,full v=front,Who decides?
+15-brain,2,15.4,engine,full v=back look=flywheel size=7,It counts the teeth
+15-brain,3,13.0,engine,breathing v=intake look=throttle,"Air, heat, your foot"
+15-brain,4,15.0,drawing,"loop: exhaust sensor, computer, injector",It checks its own work
+15-brain,5,10.7,engine,block v=home look=block,"A microphone, listening"
+16-cooling,1,9.4,cylinder,t=372 night size=200 y=-205,Why doesn't it melt?
+16-cooling,2,23.3,cylinder,t=372 night layer=1 size=70 y=-222,The boundary layer
+16-cooling,3,9.4,cylinder,t=140 night size=360,"A short fire, then a long breath"
+16-cooling,4,11.7,cylinder,t=400 night heatflow=1 size=170 y=-190,Aluminium carries it away
+16-cooling,5,23.0,chart,"test engine: wall up to 258 °C, piston 10 to 25 hotter","Measured at full throttle, 2.2 litres"
+16-cooling,6,13.0,cylinder,t=420 night water=0 heatflow=1 size=300 y=-180,Only if heat can leave
+16-cooling,7,15.4,engine,longblock v=home cut=1 water=1,Water round every fire
+16-cooling,8,14.7,drawing,"radiator: tubes, fins, moving air",The radiator
+16-cooling,9,18.4,drawing,"thermostat: shut when cold, open when warm",The thermostat
+16-cooling,10,11.4,drawing,pressure cap: bubbles vanish as pressure rises,"Under pressure, it boils later"
+17-exhaust,1,10.7,engine,full v=home look=exhaust,How does it breathe out?
+17-exhaust,2,9.7,engine,full v=home look=exhaust label=exhaust size=5 ty=2 warm=1,Exhaust manifold
+17-exhaust,3,9.7,photo,fuel-exhaust-01,Catalytic converter
+17-exhaust,4,15.4,chart,"three bad gases in, three harmless ones out",About 90 percent cleaned
+17-exhaust,5,13.0,drawing,sound waves bounce between chambers and cancel,The silencer
+18-the-outside,1,9.4,engine,full v=front look=drive,What are these for?
+18-the-outside,2,14.4,engine,full v=front look=drive label=drive size=5 ty=1,"Alternator, water pump, air con"
+18-the-outside,3,20.3,drawing,"damper cut open: metal, rubber, metal",It soaks up the twist
+18-the-outside,4,8.4,engine,full v=back look=flywheel label=flywheel,Flywheel
+18-the-outside,5,15.4,engine,full v=back look=starter label=starter size=5 ty=.3,Starter motor
+18-the-outside,6,6.1,drawing,rubber mounts squash as the engine rocks,Mounts
+19-six-together,1,6.7,chart,"one cylinder: a jump, then a long sag",One push
+19-six-together,2,15.4,chart,six pushes overlap into a wave,Six pushes
+19-six-together,3,12.4,engine,longblock v=home cut=1 fire=1,"1, 5, 3, 6, 2, 4"
+19-six-together,4,17.7,engine,rotating v=home ty=.9 size=5.6,Three matched pairs
+19-six-together,5,3.4,engine,longblock v=side cut=1 water=1 day,Everything we built
+19-six-together,6,13.4,engine,longblock v=side cut=1 day label=pan+crank+bearings+flywheel+damper+rods+pistons,Bottom end
+19-six-together,7,13.0,engine,longblock v=side cut=1 day water=1 label=block+water+gasket+head+valves+springs+cams+belt,Top end
+19-six-together,8,9.4,engine,full v=home day size=8,"Intake side, exhaust side"
+19-six-together,9,10.7,card,"markers, all four lit",Every part is an answer
+20-first-start,1,1.8,engine,full v=home night,Does it live?
+20-first-start,2,10.1,engine,longblock v=home cut=1 look=starter turn=60,It turns
+20-first-start,3,8.7,engine,longblock v=home cut=1 fire=1 turn=150,It fires
+20-first-start,4,3.1,engine,full v=home warm=.4,700 revs a minute
+20-first-start,5,19.0,engine,longblock v=home cut=1 fire=1 water=1 turn=300 size=6,So how does it survive?
+20-first-start,6,10.4,photo,traffic-01,"450,000 fires an hour"
+20-first-start,7,11.7,engine,full v=intake look=throttle size=5 ty=2.4,It needs more air
+20-first-start,8,9.1,engine,full v=home look=turbos size=4.6 ty=1.6 warm=.6,Part two

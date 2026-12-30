@@ -1,0 +1,131 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,10.4,engine,full v=home warm=1,320 hp from the factory. 700 without opening it
+01-hook,2,4.4,cylinder,t=372 night knock=1 size=200 y=-210,Try that with most engines
+01-hook,3,10.4,card,"markers, flickering towards red",What makes the difference?
+01-hook,4,17.7,engine,longblock v=side cut=1 water=1 day fire=1,Part one in ten seconds
+02-more-air,1,10.7,cylinder,t=95 day injector=1 size=300 y=-220,More fuel?
+02-more-air,2,8.4,photo,campfire-05,Fire needs oxygen
+02-more-air,3,15.4,chart,"scales: fuel is easy to add, air is not",Air is the limit
+02-more-air,4,11.4,card,"three doors: bigger, faster, forced",Three ways in
+02-more-air,5,9.1,photo,engine-02,"Bigger works, but it is heavy"
+03-without-a-turbo,1,13.4,cylinder,t=170 day size=320,No time to fill
+03-without-a-turbo,2,15.4,drawing,a pulse runs up the intake pipe and back,An echo of pressure
+03-without-a-turbo,3,12.4,drawing,"long pipe at low revs, short pipe at high revs","Long for low, short for high"
+03-without-a-turbo,4,16.0,chart,valve opening over time: gentle and wild,"One cam, two jobs"
+03-without-a-turbo,5,19.3,engine,camsonly v=front look=cams ty=3 size=4,Cam phasing: earlier or later
+03-without-a-turbo,6,18.4,drawing,"two lobes, one pin: small lobe, then tall lobe",VTEC: a different shape
+03-without-a-turbo,7,11.4,photo,honda-s2000-30,"9,000 revs, no turbo"
+03-without-a-turbo,8,11.1,cylinder,bare t=718 night pull=1 look=rod,Speed gets expensive
+04-turbo,1,16.0,engine,full v=home look=exhaust warm=1 size=5 ty=2,A third leaves through here
+04-turbo,2,8.7,drawing,a child's pinwheel becomes a metal wheel,Put a wheel in the way
+04-turbo,3,16.4,turbo,"turbine, shaft, compressor",Turbine. Shaft. Compressor.
+04-turbo,4,7.1,photo,turbo-13,Only spin crosses over
+04-turbo,5,16.0,turbo,air flung outwards from the blue wheel,Boost
+04-turbo,6,11.1,cylinder,t=170 day boost=1.4 size=320,"Twice the air, twice the fuel"
+04-turbo,7,10.7,chart,"150,000 beside 6,800","150,000 revs a minute"
+04-turbo,8,19.3,turbo,"shaft floating in oil, one end glowing",All four enemies at once
+04-turbo,9,13.0,turbo,oil stops and turns to crust,"Switch off hot, and oil cooks"
+05-controlling-it,1,10.1,drawing,"loop: exhaust, boost, fuel, exhaust",What stops it running away?
+05-controlling-it,2,17.0,photo,turbo-15,The wastegate
+05-controlling-it,3,5.1,cylinder,t=372 night boost=1.4 knock=1 size=220 y=-210,Without it
+05-controlling-it,4,12.7,drawing,"a bicycle pump, a hot hand",Squeezed air gets hot
+05-controlling-it,5,11.7,drawing,"intercooler: orange air in, blue air out",A radiator for air
+05-controlling-it,6,14.0,drawing,the throttle shuts and air bounces back,Nowhere to go
+05-controlling-it,7,8.4,drawing,a valve pops open on the pipe,The blow-off valve
+06-lag,1,8.7,chart,"revs climb, boost waits, then leaps",Lag
+06-lag,2,9.4,turbo,wheel barely turning in a trickle of gas,Chicken and egg
+06-lag,3,14.0,turbo,small and big turbo racing each other,Small wakes first. Big goes further.
+06-lag,4,13.4,engine,full v=home look=turbos label=turbos size=4.6 ty=1.6,"One turbo, then two"
+06-lag,5,14.7,photo,toyota-supra-15,Many people swap them for one
+07-superchargers,1,7.4,photo,supercharger-03,Why not use a belt?
+07-superchargers,2,6.1,chart,foot down: boost rises with the revs,No waiting
+07-superchargers,3,19.7,supercharger,"Roots, twin screw and centrifugal, cut open",Three kinds
+07-superchargers,4,15.7,chart,"power gained, power eaten",About 80 hp just to turn it
+07-superchargers,5,23.3,drawing,split screen: supercharger and turbo,"Pay for it, or wait for it"
+08-knock,1,9.7,chart,boost and power climb together,Why not keep going?
+08-knock,2,8.7,card,"""explosion"" crossed out, ""burn"" replaces it",It should burn
+08-knock,3,11.1,cylinder,t=362 night size=170 y=-215,A smooth flame
+08-knock,4,12.1,cylinder,t=372 night size=130 y=-215,The last corner gets squeezed
+08-knock,5,13.0,cylinder,t=372 night knock=1 size=150 y=-215,Knock
+08-knock,6,14.4,cylinder,t=374 night knock=1 heatflow=1 size=110 y=-218,Hammered and cooked
+08-knock,7,15.7,drawing,the strip between two rings cracks,A broken ring land
+08-knock,8,16.4,card,"four fixes: fuel, cooler air, later spark, less squeeze",Four ways to hold it off
+08-knock,9,13.4,cylinder,t=350 day size=200 y=-205,"10 to 1, or 8.5 to 1"
+08-knock,10,14.7,engine,block v=home look=block,The microphone hears it
+09-shapes,1,12.1,layout,"six in a row split, tilt and lie flat",Why so many shapes?
+09-shapes,2,8.7,car,a straight six does not fit sideways,It is long
+09-shapes,3,18.0,layout,V6,"V6: short, but shakier"
+09-shapes,4,25.0,layout,"V8, cross-plane, firing by side",V8: the burble
+09-shapes,5,12.1,layout,"V8, flat-plane, swapping sides",Flat-plane: the scream
+09-shapes,6,20.3,layout,"flat, two pistons punching apart",Flat: low and balanced
+09-shapes,7,15.7,layout,four in a line,"Four: short, cheap, simple"
+09-shapes,8,12.7,layout,all running side by side,No best shape
+10-diesel,1,14.4,photo,diesel-22,What if there were no spark?
+10-diesel,2,21.7,cylinder,t=340 day diesel=1 size=260 y=-205,"About 16 to 1, up to 20 to 1"
+10-diesel,3,10.7,cylinder,t=360 day diesel=1 injector=1 size=300 y=-220,"More fuel, not more air"
+10-diesel,4,9.7,drawing,"two pipes: one nearly shut, one open",No straw
+10-diesel,5,18.7,drawing,diesel and petrol pistons side by side,Everything is thicker
+10-diesel,6,13.0,cylinder,t=340 night diesel=1 size=220 y=-210 look=plug,Glow plug
+11-rotary,1,11.1,cylinder,bare t=718 night,What if nothing had to stop?
+11-rotary,2,12.1,rotary,triangle rolls in its chamber,The Wankel rotary
+11-rotary,3,18.7,rotary,follow one side through four steps,Same four steps
+11-rotary,4,7.4,rotary,"three sides, three steps at once",Three pushes a turn
+11-rotary,5,20.3,rotary,"counters: rotor 1, shaft 3",The shaft turns three times
+11-rotary,6,12.7,photo,rotary-29,Two main moving parts
+11-rotary,7,11.7,rotary,heat leaks from the long flat fire,Thirsty
+11-rotary,8,21.0,rotary,tip seal against the wall,The weak spot: the tips
+11-rotary,9,6.1,rotary,"spins, then fades",Caught by friction instead
+12-hybrids,1,11.7,chart,gauge swings in stop and start traffic,Engines hate this
+12-hybrids,2,9.1,car,a motor joins the engine,Each covers the other
+12-hybrids,3,18.0,cylinder,t=215 day late=1 size=320,"A small squeeze, a full push"
+12-hybrids,4,17.7,chart,"power down, efficiency up, motor fills the gap","About 41 percent, at its best"
+12-hybrids,5,8.4,chart,needle held in the sweet spot,Kept near its sweet spot
+12-hybrids,6,15.4,car,brakes: energy runs back to the battery,Energy comes back
+13-history,1,12.1,photo,early-engines-04,1860: 4 percent
+13-history,2,12.7,photo,early-engines-01,1876: heading for 15 percent
+13-history,3,13.0,photo,car-factory-10,Today: about 35 percent at best
+13-history,4,19.3,photo,f1-cars-04,"Formula One: 29, 44, 50"
+13-history,5,11.1,card,"50 percent, split in half",The other half is still heat
+14-how-engines-die,1,8.1,engine,longblock v=home cut=1 fire=1 warm=0,What fails first?
+14-how-engines-die,2,17.4,drawing,"head bows, gasket opens","Heat: white smoke, milky oil"
+14-how-engines-die,3,13.7,drawing,bearing smears and turns,Friction: a deep knock
+14-how-engines-die,4,11.1,cylinder,t=700 night size=230 y=-215,Timing: they meet
+14-how-engines-die,5,9.1,cylinder,t=560 night glow=1 size=200 y=-250,A burnt valve
+14-how-engines-die,6,11.7,drawing,strip between two rings breaks,Pressure: blue smoke
+14-how-engines-die,7,15.0,engine,rotating v=home look=rods size=4.4 ty=1,Speed: a thrown rod
+14-how-engines-die,8,9.7,card,"six failures, two words: oil, coolant",Most start with something cheap
+15-materials,1,8.7,engine,block v=home day,Iron or aluminium?
+15-materials,2,17.0,chart,scales: aluminium block about 40 percent lighter,About 40 percent lighter
+15-materials,3,7.7,chart,heat spreads three times faster,Three times the heat flow
+15-materials,4,9.7,drawing,both squeezed: aluminium bends more,Iron keeps its shape
+15-materials,5,16.0,drawing,"ring tears the wall, then an iron sleeve slides in",It needs a harder lining
+15-materials,6,12.4,photo,engine-19,Two different jobs
+16-the-deck,1,12.1,engine,block v=top,The deck
+16-the-deck,2,12.7,drawing,top view: six tubes in a moat of water,Open deck
+16-the-deck,3,14.4,drawing,"tube sways, gasket smears",Nothing holds the top
+16-the-deck,4,12.1,engine,block v=top look=deck label=none,Closed deck
+16-the-deck,5,13.4,drawing,sand shapes trapped inside,"Harder to cast, harder to cool"
+16-the-deck,6,5.8,engine,block v=home look=deck size=5 ty=1.8,"The 2JZ: iron, and closed"
+17-forged-or-cast,1,10.4,drawing,"chain pulled tight, one odd link",The weakest link
+17-forged-or-cast,2,13.7,drawing,"pouring a piston, pressing a piston",Cast or forged
+17-forged-or-cast,3,17.0,drawing,"random grain, flowing grain",Forged: tougher
+17-forged-or-cast,4,18.4,cylinder,bare t=60 day size=260 y=-150,Forged pistons rattle when cold
+17-forged-or-cast,5,18.4,engine,rotating v=home look=pistons size=5.6 ty=.9,"The myth: ""all forged"""
+17-forged-or-cast,6,9.7,engine,rotating v=home look=pistons warm=0 size=4.6 ty=1.2,Pistons and rod bolts go first
+18-the-legend,1,4.4,engine,full v=home size=6.6,What makes a legend?
+18-the-legend,2,15.0,engine,longblock v=home cut=1 look=block+bearings+crank,Reason by reason
+18-the-legend,3,7.7,card,"markers, all calm",No weak link
+18-the-legend,4,15.7,photo,toyota-supra-20,280 on paper. 320 in America
+18-the-legend,5,20.7,chart,"gauge: 500 to 700, fading out",How much can it take?
+18-the-legend,6,12.1,card,headlines blur past: no official figure,Nobody at Toyota said double
+18-the-legend,7,21.7,chart,length and weight arrows beside a modern engine,Strength you carry every day
+19-other-legends,1,5.4,card,three shapes in shadow,Other legends
+19-other-legends,2,12.7,photo,honda-s2000-26,Speed: 90 km/h on average
+19-other-legends,3,16.7,photo,engine-01,Simplicity: one camshaft
+19-other-legends,4,11.7,drawing,the V8 drops into one car outline after another,It fits almost anything
+19-other-legends,5,10.4,card,"strength, speed, simplicity",Clear about what they were for
+20-end,1,6.4,cylinder,t=372 size=300 y=-190 night,How does it survive?
+20-end,2,13.7,card,"four lines, four markers",It burns. Heat leaves. Force passes on. Oil floats it.
+20-end,3,8.1,engine,longblock v=home cut=1 fire=1 warm=1 water=1,Room to spare
+20-end,4,8.4,car,"engine running, wheels still",It cannot stop
+20-end,5,15.0,clutch,"flywheel spins, shaft stands still",Next: the clutch
