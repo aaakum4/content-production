@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import time
@@ -34,7 +35,28 @@ URL = os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900").rstrip("/")
 NON_COMMERCIAL_ENGINES = {"omnivoice", "omnivoice-mlx", "omnivoice-gguf"}
 
 
+TIMEOUT = 300  # seconds; one paragraph normally takes under a minute
+ATTEMPTS = 3
+
+
 def call(path, body=None):
+    """Asks VoiceStudio, trying again if it is busy or stuck."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            return ask(path, body)
+        except Busy as problem:
+            if attempt == ATTEMPTS:
+                raise NarrationError(f"{problem} Quit and reopen VoiceStudio, then run this again. "
+                                     "It carries on from where it stopped.") from problem
+            print(f"    {problem} Trying again ({attempt + 1} of {ATTEMPTS})...", flush=True)
+            time.sleep(10)
+
+
+class Busy(Exception):
+    pass
+
+
+def ask(path, body):
     request = urllib.request.Request(URL + path, data=body)
     if body is not None:
         request.add_header("Content-Type", "application/json")
@@ -42,11 +64,15 @@ def call(path, body=None):
     if key:
         request.add_header("Authorization", f"Bearer {key}")
     try:
-        with urllib.request.urlopen(request, timeout=1800) as response:
+        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
             return response.read()
     except urllib.error.HTTPError as error:
         detail = error.read().decode("utf-8", "replace")[:300]
+        if error.code in (429, 503):
+            raise Busy(f"VoiceStudio is busy: {detail}") from error
         raise NarrationError(f"VoiceStudio refused {path}: {detail}") from error
+    except socket.timeout as error:
+        raise Busy(f"VoiceStudio did not answer within {TIMEOUT // 60} minutes.") from error
     except OSError as error:
         raise NarrationError(f"Cannot reach VoiceStudio at {URL}. Is the app open?") from error
 
@@ -161,12 +187,16 @@ def narrate(project, voice, retakes):
     cache = output / "parts"
     cache.mkdir(parents=True, exist_ok=True)
     rows, total = [], 0.0
+    count, done = sum(len(paragraphs) for _, paragraphs in scenes), 0
+    print(f"{count} paragraphs. The first one can take a minute while the voice loads.", flush=True)
     for name, paragraphs in scenes:
         files, voiced = [], 0
         for number, text in enumerate(paragraphs, 1):
             path, is_new = voice_paragraph(pronounce(text, entries), seeds[f"{name}.{number}"], voice, cache)
             files.append(path)
             voiced += is_new
+            done += 1
+            print(f"  [{done}/{count}] {name}.{number} {'voiced' if is_new else 'kept'}", flush=True)
         joined, path = cache / f"{name}.joined", output / f"{name}.flac"
         spans = join(files, voice["paragraph_gap"], joined)
         take = file_hash(joined)
