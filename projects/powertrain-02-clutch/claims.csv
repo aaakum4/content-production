@@ -1,5 +1,5 @@
 scene,claim,source_url,checked
-02,Engines need to keep turning and stall if slowed too far,,General knowledge; add a source
+02,Engines need to keep turning and stall if slowed too far,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8968153,"yes, a few hundred rpm needed to make power"
 04,Pressing the pedal moves the release bearing against the spring fingers and releases the plate,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4629048 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5074395,yes
 04,"Clamp force around 5,000 N in a typical car",https://clutch101.blogspot.com/2012/05/calculating-clutch-torque-capacity.html (950 lb) ; https://www.mamotorworks.com/Production/Website/Corvette/KnowledgeLibrary/Clamp.pdf (650 kg),"yes, sources give about 4,200 to 6,400 N"
 04,Leaf straps pull the pressure plate back when released,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4678071 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6789656,yes
@@ -17,8 +17,8 @@ scene,claim,source_url,checked
 11,Australia banned asbestos from 31 December 2003,https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/importing-vehicle/asbestos,yes
 11,Do not blow dust out of an old clutch,https://asbestos.sa.gov.au/in-your-workplace/asbestos-in-your-workplace/motor-vehicle-workshops ; https://www.hse.gov.uk/mvr/mechanical-repair/asbestos.htm,yes
 11,"Linings use glass or aramid fibre, phenolic resin, copper or brass",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4777193,yes
-11,"Friction coefficient 0.3 to 0.4 below 250 C, less stable above",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
-11,Copper-based sintered metal is used where heat resistance is essential,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
+11,"Friction coefficient 0.3 to 0.4 below 250 C, less stable above",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231 ; https://patents.google.com/patent/US4951793,"yes, two sources; the second gives about 500 F (260 C)"
+11,Copper-based sintered metal is used where heat resistance is essential,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231 ; https://patents.google.com/patent/US4951793,"yes, second source confirms sintered metal for high temperatures"
 12,Diaphragm springs use 50CrV4 spring steel,https://saemobilus.sae.org/papers/a-study-fatigue-durability-characteristics-clutch-diaphragm-spring-according-tempering-condition-2000-05-0133,yes
 12,Shot peening uses 0.5 to 1.5 mm balls at 50 to 80 m/s,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5868022,"yes, 80 m/s is 288 km/h"
 12,Peening leaves compressive stress that offsets tension,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3977504,yes
