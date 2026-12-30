@@ -5,6 +5,7 @@ Reusable across the whole series. Each file starts with how to use it.
 | Model | Shows |
 | --- | --- |
 | `clutch.js` | A cutaway clutch with a working diaphragm spring, live rpm, heat, labels and a labelled side view |
+| `car.js` | A see-through rear-wheel-drive car, showing where each powertrain part sits |
 
 `projects/narration-test/scenes/` has working examples of the 3D view and the swing to the side view.
 

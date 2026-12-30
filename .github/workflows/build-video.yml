@@ -73,7 +73,7 @@ jobs:
           : > scenes.txt
           while read -r project; do
             python3 tools/video/build.py plan "$project" --quality "$QUALITY" \
-              | jq -c --arg project "$project" '.[] | {project: $project, scene: .}' >> scenes.txt
+              | jq -c --arg project "$project" '.[] | . + {project: $project}' >> scenes.txt
           done < projects.txt
           {
             echo "commit=$(git rev-parse HEAD)"
@@ -84,7 +84,7 @@ jobs:
   scene:
     needs: plan
     if: needs.plan.outputs.scenes != '[]'
-    name: ${{ matrix.item.scene }}
+    name: ${{ matrix.item.scene }} part ${{ matrix.item.part }}
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
@@ -94,6 +94,7 @@ jobs:
     env:
       PROJECT: ${{ matrix.item.project }}
       SCENE: ${{ matrix.item.scene }}
+      PART: ${{ matrix.item.part }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -118,8 +119,8 @@ jobs:
         id: cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.mp4
-          key: scene-${{ steps.prepare.outputs.key }}
+          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.${{ matrix.item.part }}.mp4
+          key: scene-${{ steps.prepare.outputs.key }}-${{ matrix.item.part }}
 
       - name: Render
         if: steps.cache.outputs.cache-hit != 'true'
@@ -127,12 +128,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install --yes --no-install-recommends ffmpeg
           npx --no-install hyperframes browser ensure
-          python3 tools/video/build.py render "$PROJECT" "$SCENE" --quality "$QUALITY"
+          python3 tools/video/build.py render "$PROJECT" "$SCENE" --part "$PART" --quality "$QUALITY"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: scene-${{ matrix.item.project }}-${{ matrix.item.scene }}
-          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.mp4
+          name: scene-${{ matrix.item.project }}-${{ matrix.item.scene }}-${{ matrix.item.part }}
+          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.${{ matrix.item.part }}.mp4
           if-no-files-found: error
           retention-days: 1
 

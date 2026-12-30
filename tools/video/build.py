@@ -34,6 +34,8 @@ TAIL = 1.2   # picture held after the last word of the video
 WORDS_PER_SECOND = 163 / 60  # only for estimating before the narration exists
 QUALITY = {"draft": {"fps": 15, "render": "draft"}, "final": {"fps": 30, "render": "delivery"}}
 LOUDNESS = -14  # LUFS, the level YouTube plays at
+PART = 10       # seconds; longer scenes are rendered in parts, each on its own machine
+ROOM = -62      # dB; quiet room sound that hides the voice engine's gaps of total silence
 
 
 class BuildError(Exception):
@@ -86,6 +88,12 @@ def read_timeline(name, fps):
         scenes = timings["scenes"]
     else:
         scenes = estimate(script)
+    # An optional silent opening: scenes/00-title.html, with its length in a data-seconds attribute.
+    title = project / "scenes/00-title.html"
+    if title.exists():
+        seconds = float(re.search(r'data-seconds="([\d.]+)"', title.read_text(encoding="utf-8"))[1])
+        scenes = [{**scene, "start": scene["start"] + seconds} for scene in scenes]
+        scenes.insert(0, {"scene": "00-title", "start": 0.0, "duration": seconds, "words": []})
     # Whole-number frame positions, so rounding never builds up over a long video.
     starts = [round(scene["start"] * fps) for scene in scenes]
     end = scenes[-1]["start"] + scenes[-1]["duration"] + LEAD + TAIL
@@ -181,18 +189,31 @@ def fingerprint(folder, quality):
     return digest.hexdigest()[:32]
 
 
+def parts(scene, quality):
+    """Splits a scene into (first frame, frame count) parts of about PART seconds."""
+    count = max(1, round(scene["frames"] / QUALITY[quality]["fps"] / PART))
+    edges = [round(scene["frames"] * i / count) for i in range(count + 1)]
+    return [(a, b - a) for a, b in zip(edges, edges[1:])]
+
+
+def part_file(name, scene, part):
+    return ROOT / "build" / name / f"{scene['scene']}.{part}.mp4"
+
+
 def count_frames(video):
     return int(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets",
                     "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", video]).strip().strip(","))
 
 
-def render(folder, scene, quality, output):
+def render(folder, scene, quality, part, output):
     settings = QUALITY[quality]
+    first, length = parts(scene, quality)[part]
     run([ROOT / "node_modules/.bin/hyperframes", "render", folder, "--output", output, "--fps",
-         settings["fps"], "--quality", settings["render"], "--no-best-effort", "--sdr", "--quiet"])
+         settings["fps"], "--quality", settings["render"], "--start", f"{first / settings['fps']:.6f}", "--end",
+         f"{(first + length) / settings['fps']:.6f}", "--no-best-effort", "--sdr", "--quiet"])
     frames = count_frames(output)
-    if frames != scene["frames"]:
-        raise BuildError(f"{scene['scene']} has {frames} frames, but needs {scene['frames']}.")
+    if frames != length:
+        raise BuildError(f"{output.name} has {frames} frames, but needs {length}.")
 
 
 # ---------------------------------------------------------------- joining
@@ -232,16 +253,19 @@ def sound_track(name, scenes, fps, total, output):
 
     Effects drop a little whenever the narrator speaks."""
     inputs, chains, labels = [], [], []
-    for index, scene in enumerate(scenes):
+    voiced = [scene for scene in scenes if "file" in scene]
+    for index, scene in enumerate(voiced):
         inputs += ["-i", ROOT / "projects" / name / "voice" / scene["file"]]
         delay = round((scene["start"] + LEAD) * 1000)
         chains.append(f"[{index}]aresample=48000,adelay={delay}:all=1[a{index}]")
         labels.append(f"[a{index}]")
-    mix = ";".join(chains) + f";{''.join(labels)}amix=inputs={len(scenes)}:normalize=0"
+    mix = ";".join(chains) + f";{''.join(labels)}amix=inputs={len(voiced)}:normalize=0"
+    mix += f"[speech];anoisesrc=r=48000:c=pink:a=1:d={total / fps:.3f}:s=5,highpass=f=80,lowpass=f=5000,volume={ROOM + 14}dB[room];" \
+           "[speech][room]amix=inputs=2:normalize=0:duration=longest"
     effects = output.with_suffix(".effects.wav")
     if effects_track(name, scenes, fps, total, effects):
         inputs += ["-i", effects]
-        mix += (f",apad=whole_dur={total / fps:.3f},asplit[voice][key];[{len(scenes)}][key]sidechaincompress="
+        mix += (f",apad=whole_dur={total / fps:.3f},asplit[voice][key];[{len(voiced)}][key]sidechaincompress="
                 "threshold=0.02:ratio=2.5:attack=40:release=450[under];"
                 "[voice][under]amix=inputs=2:normalize=0:duration=longest[mix]")
     else:
@@ -334,7 +358,7 @@ def missing_credits(project):
 def finish(name, quality):
     fps, project, work = QUALITY[quality]["fps"], ROOT / "projects" / name, ROOT / "build" / name
     scenes, voiced = read_timeline(name, fps)
-    clips = [work / f"{scene['scene']}.mp4" for scene in scenes]
+    clips = [part_file(name, scene, part) for scene in scenes for part in range(len(parts(scene, quality)))]
     absent = [clip.name for clip in clips if not clip.exists()]
     if absent:
         raise BuildError("Not rendered: " + ", ".join(absent))
@@ -391,6 +415,7 @@ def main():
     parser.add_argument("step", choices=["plan", "prepare", "render", "scene", "finish"])
     parser.add_argument("project")
     parser.add_argument("scene", nargs="?")
+    parser.add_argument("--part", type=int, help="render only this part, counting from 0")
     parser.add_argument("--quality", choices=QUALITY, default="draft")
     options = parser.parse_args()
     name = options.project.removeprefix("projects/").strip("/")
@@ -400,7 +425,8 @@ def main():
         return finish(name, options.quality)
     scenes, _ = read_timeline(name, QUALITY[options.quality]["fps"])
     if options.step == "plan":
-        return print(json.dumps([scene["scene"] for scene in scenes]))
+        return print(json.dumps([{"scene": scene["scene"], "part": part}
+                                 for scene in scenes for part in range(len(parts(scene, options.quality)))]))
     match = [scene for scene in scenes if scene["scene"] == options.scene]
     if not match:
         raise BuildError(f"No scene '{options.scene}' in {name}.")
@@ -409,7 +435,9 @@ def main():
         prepare(name, match[0], options.quality)
         print(fingerprint(folder, options.quality))
     if options.step != "prepare":
-        render(folder, match[0], options.quality, folder.with_suffix(".mp4"))
+        chosen = range(len(parts(match[0], options.quality))) if options.part is None else [options.part]
+        for part in chosen:
+            render(folder, match[0], options.quality, part, part_file(name, match[0], part))
     return None
 
 
