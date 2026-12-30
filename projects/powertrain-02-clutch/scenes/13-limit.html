@@ -1,0 +1,37 @@
+<style>
+#scene{background:var(--paper)}
+.four{position:absolute;left:112px;right:112px;top:300px;display:grid;grid-template-columns:repeat(4,1fr);gap:44px}
+.four>div{opacity:0;border-top:8px solid var(--ink);padding-top:26px}
+.four h3{font:720 46px/1.1 Archivo;letter-spacing:-.02em;height:104px}.four svg{display:block;width:100%;height:270px;overflow:visible}
+.four b{display:block;margin-top:26px;font:750 64px/1 Archivo;font-stretch:112%;letter-spacing:-.03em;opacity:0}
+#sum{position:absolute;left:112px;bottom:92px;font:750 120px/1 Archivo;font-stretch:118%;letter-spacing:-.03em;color:var(--focus);opacity:0}
+#sum small{font:560 44px Archivo;letter-spacing:-.01em;color:var(--ink);margin-left:28px}
+</style>
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["Push more", 1200], ["and it slips", 3200], ["That's why", 900], ["end", 900]]},
+ "sounds": [{"sound": "engine", "curve": "engine", "from": "Push more", "to": "That's why"}, {"sound": "slip", "from": "and it slips", "to": "That's why"}]}
+</script>
+<div class="ask" id="q">How much can a clutch hold?</div><div class="ask" id="q2">Four ways to make it stronger</div>
+<div class="four">
+  <div id="f1"><h3>How hard you squeeze</h3><svg viewBox="0 0 380 270"><rect x="150" y="30" width="34" height="210" rx="5" fill="#8b96a0"/><rect x="196" y="30" width="34" height="210" rx="5" fill="#8b96a0"/><g class="grow" fill="#ff7a00"><path d="M20,122 h66 v-26 l52,40 l-52,40 v-26 h-66 z"/><path d="M360,122 h-66 v-26 l-52,40 l52,40 v-26 h66 z"/></g></svg><b>5,000 N</b></div>
+  <div id="f2"><h3>How well the lining grips</h3><svg viewBox="0 0 380 270"><rect x="30" y="150" width="320" height="70" rx="6" fill="#8b96a0"/><path class="grow" d="M30,150 v-60 h320 v60 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 l-20,-16 l-20,16 z" fill="#7a6652"/></svg><b>× 0.35</b></div>
+  <div id="f3"><h3>How big the disc is</h3><svg viewBox="0 0 380 270"><g class="grow"><circle cx="190" cy="135" r="92" fill="none" stroke="#7a6652" stroke-width="42"/><circle cx="190" cy="135" r="26" fill="#3d4248"/><path d="M190,135 L255,70" stroke="#1b4dff" stroke-width="8"/></g></svg><b>× 0.095 m</b></div>
+  <div id="f4"><h3>How many faces rub</h3><svg viewBox="0 0 380 270"><rect x="70" y="30" width="56" height="210" rx="5" fill="#8b96a0"/><rect x="134" y="30" width="30" height="210" rx="4" fill="#7a6652"/><rect x="172" y="30" width="56" height="210" rx="5" fill="#8b96a0"/><g id="more" opacity="0"><rect x="236" y="30" width="30" height="210" rx="4" fill="#7a6652"/><rect x="274" y="30" width="56" height="210" rx="5" fill="#8b96a0"/></g></svg><b>× 2</b></div>
+</div>
+<div id="sum">= 330 Nm<small id="more-than">Any more turning force, and it slips</small></div>
+<script>
+const show = {duration: .45, ease: 'power3.out'}, hide = {duration: .25}, rise = [{opacity: 0, y: 40}, {opacity: 1, y: 0, ...show}];
+const card = (id, when) => tl.fromTo(id, rise[0], {...rise[1]}, at(when));
+tl.fromTo('#q', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, .2);
+card('#f1', 'How hard'); card('#f2', 'How well'); card('#f3', 'How big'); card('#f4', 'how many faces');
+[['#f1', 'five thousand'], ['#f2', 'a normal lining'], ['#f3', 'a normal size'], ['#f4', 'two faces']].forEach(([id, when]) => tl.fromTo(id + ' b', {opacity: 0, y: 20}, {opacity: 1, y: 0, ...show}, at(when)));
+tl.fromTo('#sum', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('three hundred')).fromTo('#more-than', {opacity: 0}, {opacity: 1, ...show}, at('and it slips'));
+for (let i = 0; i < 18; i++) tl.to('#sum', {x: i === 17 ? 0 : (i % 2 ? 7 : -7), duration: .05}, at('and it slips') + i * .05);
+// The four ways to raise the limit.
+const four = at("That's why");
+tl.to('#q', {opacity: 0, ...hide}, four).to('#q2', {opacity: 1, ...show}, four + .25).to(['.four b', '#sum'], {opacity: 0, ...hide}, four);
+[['#f1', 'A stiffer spring', 1.16], ['#f2', 'a grippier lining', 1.08], ['#f3', 'a bigger disc', 1.24], ['#f4', 'more discs', 1]].forEach(([id, when, size]) => {
+  tl.to(id, {borderColor: '#1b4dff', color: '#1b4dff', ...show}, at(when)); if (size > 1) tl.to(id + ' .grow', {scale: size, transformOrigin: '50% 50%', duration: .6, ease: 'back.out(2)'}, at(when));
+});
+tl.to('#f1 .grow', {attr: {fill: '#ff5a00'}, duration: .3}, at('A stiffer')).to('#more', {opacity: 1, ...show}, at('more discs'));
+</script>

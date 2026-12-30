@@ -1,0 +1,41 @@
+<style>
+#car{position:absolute;inset:0;opacity:0}
+.sum{position:absolute;left:112px;top:92px;color:#f4f7f9}.sum p{font:720 68px/1 Archivo;letter-spacing:-.025em;margin-bottom:30px;opacity:0}
+</style>
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 1000], ["The spring squeezes", 1500], ["Your foot lets go", 1500], ["the slip in between", 2000], ["makes it smooth", 1450], ["You let them argue", 2000], ["for a second", 1700], ["survive the argument", 1450], ["end", 1000]],
+  "gearbox": [[0, 1000], ["The spring squeezes", 1500], ["Your foot lets go", 1500], ["the slip in between", 0], ["makes it smooth", 1450], ["How do you join", 0], ["You let them argue", 0], ["for a second", 700], ["survive the argument", 1450], ["end", 1000]],
+  "open": [[0, 0], ["Your foot lets go", 0], ["after:foot lets go", 1], ["the slip in between", 0.4], ["makes it smooth", 0], ["How do you join", 1], ["You let them argue", 0.7], ["survive the argument", 0], ["end", 0]]},
+ "sounds": [{"sound": "engine", "curve": "engine", "gain": -2}, {"sound": "bite", "at": "The spring squeezes"}, {"sound": "pedal", "at": "Your foot lets go"},
+  {"sound": "slip", "from": "the slip in between", "to": "makes it smooth"}, {"sound": "slip", "from": "You let them argue", "to": "survive the argument"}, {"sound": "bite", "at": "survive the argument"}]}
+</script>
+<div id="stage" class="full"></div>
+<div class="sum"><p>The spring squeezes.</p><p>Your foot lets go.</p><p>The slip makes it smooth.</p></div>
+<div class="readouts" id="read" style="opacity:0;--c:#f4f7f9"><div><b id="engine-rpm"></b><span>Engine rpm</span></div><div><b id="gearbox-rpm"></b><span>Gearbox rpm</span></div></div>
+<div id="car"><div class="tag" id="t-clutch">Clutch</div><div class="tag" id="t-gearbox">Next: the gearbox</div></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script><script src="assets/models/car.js"></script>
+<script>
+const $ = id => document.querySelector(id), engine = curve('engine'), gearbox = curve('gearbox'), open = curve('open'), show = {duration: .45, ease: 'power3.out'}, hide = {duration: .25};
+const clutch = Clutch($('#stage'), {duration: SCENE.duration, engineRpm: engine, gearboxRpm: gearbox}), {S, view} = clutch;
+const low = (...place) => ({...view(...place), ox: -330});
+Object.assign(S, {night: 1, ...low(4.2, 2.7, 7.6, .4, .3)});
+['The spring squeezes', 'Your foot lets go', 'And the slip'].forEach((phrase, i) => tl.fromTo(`.sum p:nth-child(${i + 1})`, {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at(phrase)));
+tl.to(S, {push: 1, spring: 1, ...show}, at('The spring squeezes')).to(S, {push: 0, spring: 0, bearing: 1, ...show}, at('Your foot lets go')).to(S, {bearing: 0, heat: 1, duration: .6}, at('And the slip')).to(S, {heat: 0, duration: .8}, at('makes it smooth'));
+const join = at('How do you join'), ride = at('But all a clutch') - .2;
+tl.to('.sum p', {opacity: 0, ...hide}, join - .2).to('#read', {opacity: 1, ...show}, join).to(S, {...low(3.0, 2.4, 5.6, .4, .6), duration: ride - join, ease: 'sine.inOut'}, join);
+tl.to(S, {heat: 1, duration: .6}, at('You let them argue')).to(S, {heat: 0, duration: .8}, at('survive the argument'));
+// Back out to the car, and on to the next part.
+const car = Car($('#car'), {duration: SCENE.duration, engineRpm: () => 1000, speedKmh: () => 12}), C = car.S, tag = {clutch: 0, gearbox: 0};
+Object.assign(C, {tx: -.79, ty: .53, size: 1.0, az: .42, el: .22, clutch: 1});
+tl.to('#car', {opacity: 1, duration: .6}, ride).to('#read', {opacity: 0, ...hide}, ride);
+tl.to(C, {tx: -.1, ty: .62, size: 3.2, az: -.3, el: .14, duration: 3.2, ease: 'power2.inOut'}, ride + .3).to(tag, {clutch: 1, ...show}, ride + .4).to(tag, {clutch: 0, ...hide}, at("That's not enough"));
+const last = at('To fix that');
+tl.to(C, {clutch: 0, ...show}, last).to(C, {tx: -.42, ty: .54, size: 1.15, az: -.35, el: .2, duration: 2.6, ease: 'power2.inOut'}, last).to(C, {gearbox: 1, duration: .6}, at('And that is what')).to(tag, {gearbox: 1, ...show}, at('the gearbox is for'));
+const number = x => (Math.round(x / 10) * 10).toLocaleString('en');
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time();
+  if (t < ride + .7) { S.open = open(t); clutch.draw(t); $('#engine-rpm').textContent = number(engine(t)); $('#gearbox-rpm').textContent = number(gearbox(t)); }
+  if (t > ride - .1) { car.draw(t); car.place('#t-clutch', [-.79, .7, 0], [90, -170], tag.clutch); car.place('#t-gearbox', [-.45, .66, .02], [-90, -250], tag.gearbox); }
+});
+clutch.draw(0);
+</script>

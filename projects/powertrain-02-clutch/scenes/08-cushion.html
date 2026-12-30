@@ -1,0 +1,58 @@
+<style>
+#scene{background:var(--night);--c:#f4f7f9}#macro{opacity:0}
+#cars{position:absolute;left:112px;right:112px;bottom:70px;display:flex;gap:60px;opacity:0;font:600 40px Archivo;color:#f4f7f9}
+#cars div{flex:1}#cars svg{display:block;width:100%;height:190px;margin-top:10px}
+</style>
+<script type="application/json" id="sound">
+{"curves": {"squeeze": [[0, 0], ["As the clutch closes", 0], ["the grip builds", 0.55], ["all at once", 1], ["Without them", 1]], "engine": [[0, 900], ["end", 900]]},
+ "sounds": [{"sound": "engine", "curve": "engine", "gain": -7}, {"sound": "bite", "at": "the grip builds"},
+  {"sound": "clunk", "at": "the disc grabs", "gain": -2}, {"sound": "slip", "from": "breaks loose", "to": "after:grabs again"}, {"sound": "clunk", "at": "grabs again", "gain": -2},
+  {"sound": "grind", "at": "car shudder", "gain": -8}]}
+</script>
+<div id="stage" class="full"></div><canvas id="macro"></canvas>
+<div class="ask" id="q">The edge of the disc<small>Its job: make the grip arrive gently</small></div>
+<div class="tag" id="t1" style="transform:translate(112px,392px)">Friction lining</div><div class="tag" id="t2" style="transform:translate(112px,508px)">Wavy steel</div><div class="tag" id="t3" style="transform:translate(112px,584px)">Friction lining</div>
+<div id="cars"><div>With the waves<svg viewBox="0 0 800 190"><path id="g1" fill="none" stroke="#1b4dff" stroke-width="9" stroke-linecap="round"/></svg></div><div>Without them<svg viewBox="0 0 800 190"><path id="g2" fill="none" stroke="#ff7a00" stroke-width="9" stroke-linecap="round"/></svg></div></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const T = THREE, $ = id => document.querySelector(id), squeeze = curve('squeeze'), show = {duration: .45, ease: 'power3.out'}, hide = {duration: .25};
+const clutch = Clutch($('#stage'), {duration: SCENE.duration, gearboxRpm: () => 420}), {S, view} = clutch;
+Object.assign(S, {night: 1, solo: 1, cut: 0, ...view(5.2, 2.1, 5.6, .08, 0), ox: -240});
+const macro = at("It isn't one solid"), without = at('Without them');
+tl.to(S, {...view(3.0, 1.0, 5.6, .08, .1), ox: -240, duration: at('starting with'), ease: 'sine.inOut'}, 0);
+tl.to(S, {...view(1.0, 2.2, 3.0, .08, 1.2), ox: -240, duration: macro - at('the edge of this'), ease: 'power2.inOut'}, at('the edge of this')).to(S, {disc: 1, ...show}, at('the edge of this')).to(S, {disc: 0, ...show}, at('Its job'));
+tl.fromTo('#q', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('the edge of this')).to('#q', {opacity: 0, ...hide}, macro - .2);
+tl.to('#macro', {opacity: 1, duration: .5}, macro - .2);
+// Close-up of the edge: lining, wavy steel, lining, between the two iron faces.
+const paint = new T.WebGLRenderer({canvas: $('#macro'), antialias: true, preserveDrawingBuffer: true}); paint.setSize(1920, 1080, false); paint.toneMapping = T.ACESFilmicToneMapping; paint.shadowMap.enabled = true;
+const world = new T.Scene(); world.background = new T.Color('#0e1216'); world.environment = new T.PMREMGenerator(paint).fromScene(new T.RoomEnvironment(), .03).texture; world.environmentIntensity = .7;
+const sun = new T.DirectionalLight(0xfff4e6, 3); sun.position.set(-3, 6, 7); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, {left: -8, right: 8, top: 5, bottom: -5}); world.add(sun);
+const camera = new T.PerspectiveCamera(26, 16 / 9, .1, 60); camera.setViewOffset(1920, 1080, -450, 0, 1920, 1080);
+const mat = (color, rough, metal) => { const m = new T.MeshStandardMaterial({color, roughness: rough, metalness: metal}); m.userData.base = m.color.clone(); return m; };
+const slab = (h, color, rough, metal) => { const m = new T.Mesh(new T.BoxGeometry(9, h, 3), mat(color, rough, metal)); m.castShadow = m.receiveShadow = true; world.add(m); return m; };
+const topIron = slab(1.1, '#8b9095', .5, .9), topPad = slab(.5, '#7a6652', .9, .03), lowPad = slab(.5, '#7a6652', .9, .03), lowIron = slab(1.1, '#8b9095', .5, .9);
+const waveShape = new T.BoxGeometry(9, .075, 3, 220, 1, 1), flat = waveShape.attributes.position.clone(), steel = new T.Mesh(waveShape, mat('#c9d0d6', .28, 1)); steel.castShadow = true; world.add(steel);
+const BLUE = new T.Color('#1f55ff'), M = {pad: 0, wave: 0, stiff: 0, angle: .5};
+const lift = 1.15;
+tl.to(M, {angle: .16, duration: SCENE.duration - macro, ease: 'sine.inOut'}, macro);
+tl.to(M, {pad: 1, ...show}, at('two rings')).to(['#t1', '#t3'], {opacity: 1, ...show}, at('two rings')).to(M, {pad: 0, ...show}, at('and between them'));
+tl.to(M, {wave: 1, ...show}, at('thin steel')).to('#t2', {opacity: 1, ...show}, at('thin steel')).to(M, {wave: 0, ...show}, at('As the clutch')).to(['#t1', '#t2', '#t3'], {opacity: 0, ...hide}, without);
+tl.to('#cars', {opacity: 1, ...show}, without);
+function close(t) {
+  const k = squeeze(t), amp = .17 * (1 - k), gap = amp + .04, open = (1 - Math.min(1, k * 5)) * .34, chatter = t > at('the disc grabs') ? Math.sin(t * 31) * .02 : 0;
+  topPad.position.y = gap + .25 + chatter; lowPad.position.y = -gap - .25 + chatter; topIron.position.y = gap + .5 + .55 + open; lowIron.position.y = -gap - .5 - .55 - open;
+  const p = waveShape.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, flat.getY(i) + Math.sin(flat.getX(i) * 3.5) * amp + chatter); p.needsUpdate = true; waveShape.computeVertexNormals();
+  for (const m of [topPad, lowPad]) { m.material.color.copy(m.material.userData.base).lerp(BLUE, M.pad * .8); m.material.emissive.copy(BLUE).multiplyScalar(M.pad * .15); }
+  steel.material.color.copy(steel.material.userData.base).lerp(BLUE, M.wave * .85); steel.material.emissive.copy(BLUE).multiplyScalar(M.wave * .25);
+  camera.position.set(Math.sin(M.angle) * 11, 1.9, Math.cos(M.angle) * 11); camera.lookAt(0, t > without ? -1.7 * Math.min(1, (t - without) * 2) : 0, 0); camera.updateMatrixWorld(); paint.render(world, camera);
+}
+// Grip over time: a smooth climb, against one that grabs, lets go and grabs again.
+const len = Math.max(.5, at('Mechanics call') - at('the disc grabs'));
+function graphs(t) {
+  const k = Math.min(1, Math.max(0, (t - without - .3) / (len + .6))); let a = '', b = '';
+  for (let i = 0; i <= 120 * k; i++) { const u = i / 120, x = 8 + u * 780, s = u * u * (3 - 2 * u); a += `${i ? 'L' : 'M'}${x},${176 - 156 * s}`; const saw = (u * 6) % 1; b += `${i ? 'L' : 'M'}${x},${176 - 156 * Math.min(1, u * .55 + .45 * (saw < .55 ? saw / .55 : (1 - saw) / .45))}`; }
+  $('#g1').setAttribute('d', a); $('#g2').setAttribute('d', b);
+}
+tl.eventCallback('onUpdate', () => { const t = tl.time(); if (t < macro + .4) clutch.draw(t); if (t > macro - .3) close(t); if (t > without) graphs(t); });
+clutch.draw(0); close(0);
+</script>

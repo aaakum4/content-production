@@ -1,0 +1,58 @@
+<style>
+#scene{background:var(--night);--c:#f4f7f9}
+#wave{position:absolute;left:0;top:0;opacity:0}#dual{opacity:0}
+.cap{position:absolute;font:600 40px Archivo;color:#f4f7f9;opacity:0}
+</style>
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["A four cylinder", 900], ["three thousand revs", 3000], ["So the outside", 1000], ["end", 900]]},
+ "sounds": [{"sound": "engine", "curve": "engine", "gain": -3}, {"sound": "grind", "from": "the gears would", "to": "after:against each other", "gain": -4}]}
+</script>
+<div id="stage" class="full"></div>
+<svg id="dual" class="full" viewBox="0 0 1920 1080"></svg>
+<svg id="wave" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path id="in" stroke="#ff7a00"/><path id="out" stroke="#1b4dff"/></svg>
+<div class="ask" id="q">What are these springs for?</div><div class="ask" id="a" style="max-width:520px">Protecting the gearbox<small>Their job: soak up the engine's kicks</small></div>
+<div class="readouts" id="read" style="opacity:0"><div><b>100</b><span>Kicks every second</span></div></div>
+<div class="cap" id="c1" style="left:112px;top:766px">From the engine</div><div class="cap" id="c2" style="left:112px;top:934px">To the gearbox</div>
+<div class="ask" id="d">Dual mass flywheel<small>The same idea, built into the flywheel</small></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const $ = id => document.querySelector(id), show = {duration: .45, ease: 'power3.out'}, hide = {duration: .25}, TAU = Math.PI * 2;
+const clutch = Clutch($('#stage'), {duration: SCENE.duration, gearboxRpm: () => 260}), {S, view} = clutch;
+Object.assign(S, {night: 1, solo: 1, cut: 0, ...view(4.2, 1.4, 4.9, .08, 0), ox: -300});
+const many = at('Many modern') - .2, kicks = at('A four cylinder'), outside = at('So the outside');
+tl.fromTo('#q', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, .2).to('#q', {opacity: 0, ...hide}, at('Their job') - .2);
+tl.fromTo('#a', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('Their job')).to('#a', {opacity: 0, ...hide}, at('At three thousand') - .2);
+tl.to(S, {damper: 1, ...show}, at('springs in the middle')).to(S, {damper: 0, ...show}, kicks);
+tl.to(S, {...view(5.6, .9, 2.9, .08, 0), ox: -300, duration: kicks, ease: 'sine.inOut'}, 0);
+tl.to(S, {size: 6.9, oy: 200, duration: 1.2, ease: 'power2.inOut'}, kicks);
+tl.fromTo('#read', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('a hundred separate')).to('#read', {opacity: 0, ...hide}, outside);
+tl.to('#wave', {opacity: 1, ...show}, at('fires twice')).to('#c1', {opacity: 1, ...show}, at('fires twice')).to('#c2', {opacity: 1, ...show}, at('hit the gearbox'));
+// The outside of the disc turns against the middle, squashing the springs.
+const K = {twist: 0, smooth: 0, rough: 0, dual: 0};
+tl.to(S, {disc: 1, ...show}, outside).to(S, {disc: 0, hub: 1, ...show}, at("isn't fixed")).to(S, {hub: 0, damper: 1, ...show}, at('pushes through')).to(S, {damper: 0, ...show}, at('smoothing it out')).set(S, {mark: 1}, outside);
+tl.to(K, {twist: 1, duration: .5}, at("isn't fixed")).to(K, {rough: 1, duration: .3}, at('hit the gearbox')).to(K, {smooth: 1, duration: .8}, at('squash a little'));
+tl.to(['#wave', '#c1', '#c2'], {opacity: 0, ...hide}, many).to('#stage', {opacity: 0, duration: .4}, many).to('#dual', {opacity: 1, duration: .5}, many);
+tl.fromTo('#d', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('dual mass')).to(K, {dual: 1, duration: .5}, at('can twist'));
+const push = t => { const u = (t * 1.6) % 1; return u < .22 ? Math.sin(u / .22 * Math.PI / 2) : Math.pow(1 - (u - .22) / .78, 1.7); }; // one kick, slowed down so it can be seen
+function lines(t) {
+  let a = '', b = '';
+  for (let x = 520; x <= 1920; x += 6) { const p = push(t + 40 - (1920 - x) / 420), y = 800 - p * 90, still = K.smooth; a += `${a ? 'L' : 'M'}${x},${y}`; b += `${b ? 'L' : 'M'}${x},${968 - (p * (1 - still) + (.42 + (p - .42) * .1) * still) * 90}`; }
+  $('#in').setAttribute('d', a); $('#out').setAttribute('d', K.rough ? b : ''); $('#out').style.opacity = K.rough;
+}
+// The flywheel in two halves, joined by two long curved springs.
+function dual(t) {
+  const cx = 1240, cy = 560, turn = t * .5, tw = K.dual * (.08 + .20 * push(t)), polar = (r, a) => `${cx + r * Math.cos(a)},${cy + r * Math.sin(a)}`;
+  const ring = (r, w, color) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${color}" stroke-width="${w}"/>`;
+  let s = ring(400, 74, '#3d6bff') + ring(300, 118, '#161c22') + ring(170, 120, '#c3cbd2');
+  for (let i = 0; i < 90; i++) { const a = i / 90 * TAU + turn + tw; s += `<path d="M${polar(436, a)}L${polar(454, a)}" stroke="#3d6bff" stroke-width="14"/>`; }
+  for (const half of [0, Math.PI]) {
+    const from = turn + tw + half + .2, to = turn + half + Math.PI - .2; let d = ''; // one end on each half
+    for (let i = 0; i <= 300; i++) { const k = i / 300, w = k * TAU * 17, a = from + (to - from) * k + Math.cos(w) * .035; d += `${i ? 'L' : 'M'}${polar(300 + 40 * Math.sin(w), a)}`; }
+    s += `<path d="${d}" fill="none" stroke="#e0b25a" stroke-width="11" stroke-linejoin="round"/><path d="M${polar(252, from - .07)}L${polar(366, from - .07)}" stroke="#3d6bff" stroke-width="34"/><path d="M${polar(226, to + .07)}L${polar(350, to + .07)}" stroke="#c3cbd2" stroke-width="34"/>`;
+  }
+  for (let i = 0; i < 6; i++) s += `<circle cx="${cx + 170 * Math.cos(turn + i * TAU / 6)}" cy="${cy + 170 * Math.sin(turn + i * TAU / 6)}" r="15" fill="#5b646d"/>`;
+  $('#dual').innerHTML = s + `<g font-family="Archivo" font-weight="600" font-size="40" fill="#f4f7f9"><text x="112" y="560" fill="#7f9dff">Engine half</text><text x="112" y="630">Clutch half</text><text x="112" y="700" fill="#e0b25a">Springs between them</text></g>`;
+}
+tl.eventCallback('onUpdate', () => { const t = tl.time(); if (t < many + .5) { S.twist = K.twist * (.05 + .2 * push(t)); clutch.draw(t); lines(t); } if (t > many - .2) dual(t); });
+clutch.draw(0);
+</script>

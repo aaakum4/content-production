@@ -68,9 +68,12 @@ const segs=(x)=>around(16,0,(a,i)=>{const w=PI/16-.022,s=new T.Shape();s.absarc(
 const lin=lining();segs(0);segs(.095);
 add('disc',lathe([[.30,.066],[1.58,.066],[1.58,.094],[.30,.094]]),steel(),{cut:C1});
 around(16,1.2,(a,i,y,z)=>{const b=cyl(.03,.166,0,14);b.translate(.08,y,z);add('disc',b,brass(),{cut:'#8f6a30'})},PI/16);around(16,1.47,(a,i,y,z)=>{const b=cyl(.03,.166,0,14);b.translate(.08,y,z);add('disc',b,brass(),{cut:'#8f6a30'})},PI/16);
-add('disc',lathe([[.24,-.04],[.40,-.04],[.40,.02],[.86,.02],[.86,.045],[.86,.115],[.86,.14],[.40,.14],[.40,.34],[.24,.34]]),dark());
-// damper springs set in the hub
-around(6,.64,(a,i)=>{class H extends T.Curve{getPoint(t,o=new T.Vector3()){const L=(t-.5)*.36,b=t*PI*2*6;return o.set(.08+.075*Math.cos(b),.64+.075*Math.sin(b),L)}}const g=new T.TubeGeometry(new H(),110,.02,6);g.rotateX(a);add('disc',g,zinc())});
+add('hub',lathe([[.24,-.04],[.40,-.04],[.40,.02],[.86,.02],[.86,.045],[.86,.115],[.86,.14],[.40,.14],[.40,.34],[.24,.34]]),dark());
+// damper springs, between the hub and the outside of the disc
+const dampers=[];around(6,.64,(a,i)=>{class H extends T.Curve{getPoint(t,o=new T.Vector3()){const L=(t-.5)*.36,b=t*PI*2*6;return o.set(.08+.075*Math.cos(b),.64+.075*Math.sin(b),L)}}const h=new T.Group();h.rotation.x=a;const m=add('damper',new T.TubeGeometry(new H(),110,.02,6),zinc(),{parent:h});dampers.push(m);all.damper.add(h)});
+// white lines that show the outside of the disc turning against the middle
+const white=()=>{const m=new T.MeshBasicMaterial({color:'#ffffff'});m.userData.base=m.color.clone();return m};
+add('rimMark',new T.BoxGeometry(.012,.52,.05).translate(.168,1.33,0),white());add('hubMark',new T.BoxGeometry(.012,.36,.05).translate(.146,.66,0),white());
 add('shaft',cyl(.20,6.2,3.1,48),steel());around(20,.205,(a,i,y,z)=>{const g=new T.BoxGeometry(1.5,.035,.03);g.rotateX(a);g.translate(.72,y,z);add('shaft',g,steel())});
 // release bearing: slides along the shaft and pushes the finger tips
 add('bear',lathe([[.27,.0],[.44,.0],[.50,.03],[.50,.10],[.44,.12],[.62,.14],[.62,.42],[.36,.46],[.36,.95],[.27,.95]]),dark());add('bear',lathe([[.40,-.02],[.52,-.02],[.54,.0],[.54,.05],[.40,.05]]),steel());
@@ -80,6 +83,8 @@ const S={az:0,el:0,size:5,tx:0,ty:0,fov:29,ox:-170,oy:8, // camera: angles, visi
  engine:0,shaft:0,cover:0,fly:0,plate:0,spring:0,disc:0,bearing:0, // blue "look here", 0 to 1
  heat:0,strap:0,ring:0,crank:0,  // crank: the engine shaft without the flywheel
  spread:0,rest:1,clear:0,free:0, // discs pulled apart; cover, spring and bearing in place; all but the spring moved away; spring uncompressed
+ solo:0,twist:0,mark:0,damper:0,hub:0, // friction disc alone; its outside turned against the hub, in radians; white marks
+ wear:0,                        // lining worn away, 0 new to 1 finished
  lift:0,                        // spring and bearing taken away, so nothing squeezes
  push:0,turn:0};                // force arrows; extra turn of the engine side, in radians
 const FPS=60,N=Math.ceil(duration*FPS)+1,TURN=.7/60,aE=[0],aG=[0]; // spins in slow motion, so the eye can follow it
@@ -107,21 +112,24 @@ function placeLabel(k){const {l,c,e}=parts[k],o=label[k],side=S.side>.5,L=LABELS
  v.set(...(side?[...L[3],.02]:L[1]())).project(cam);const X=(v.x+1)*960,Y=(1-v.y)*540,[dx,dy]=side?L[4]:L[2],x=X+dx*o,y=Y+dy*o;
  for(const [n,z] of [['x1',X],['y1',Y],['x2',x],['y2',y]])l.setAttribute(n,z);c.setAttribute('cx',X);c.setAttribute('cy',Y);
  e.style.transform=`translate(${x}px,${y+(dy<0?-10:10)}px) translate(-50%,${dy<0?'-100%':'0'})`}
-const REST=-.10,SWING=.42;
+const SWING=.42;
 function draw(t){const i=Math.min(N,Math.max(0,Math.round(t*FPS))),ex=S.apart*1.5;
  // One chain: bearing pushes the fingers, the spring rocks on its ring, its edge frees the plate, the plate frees the disc.
- const th=REST+SWING*S.open-.42*S.free,plateX=Math.max(.16,.67+.235*Math.sin(th)-.4866)+.12*Math.min(1,S.lift*4),discX=(plateX-.16)/2;
+ const thick=.16-.09*S.wear,th=Math.asin((thick-.1834)/.235)+SWING*S.open-.42*S.free,plateX=Math.max(thick,.67+.235*Math.sin(th)-.4866)+.12*Math.min(1,S.lift*4),discX=(plateX-thick)/2;
  const off=(1-S.rest)*8,out=S.lift*6,gone=S.clear*7,plateAt=plateX+2.5*S.spread-gone,discAt=discX+ex+1.25*S.spread-gone;
  Object.assign(at3,{th,plate:plateAt,disc:discAt,bear:.75-.78*Math.sin(th)+off+gone+out,turn:aE[i]+S.turn});
- all.pads.position.x=all.disc.position.x=all.shaft.position.x=discAt;all.plate.position.x=plateAt;all.spring.position.x=.70+off+out;all.cover.position.x=off+gone;all.ring.position.x=off+gone+out;all.fly.position.x=all.eng.position.x=-gone;
+ all.pads.scale.x=all.disc.scale.x=thick/.16;for(const n of ['hub','damper','rimMark','hubMark'])all[n].position.x=discAt;all.pads.position.x=all.disc.position.x=all.shaft.position.x=discAt;all.plate.position.x=plateAt;all.spring.position.x=.70+off+out;all.cover.position.x=off+gone;all.ring.position.x=off+gone+out;all.fly.position.x=all.eng.position.x=-gone;
  for(const m of straps){if(m.userData.post){m.position.x=plateX;continue}const {j,rest}=m.userData,q=m.geometry.attributes.position;for(let n=0;n<q.count;n++){const z=rest.getZ(n),k=Math.min(1,Math.max(0,(z+.36)/.72));q.setXYZ(n,rest.getX(n)+.60+j*.017+(plateX+.44-.60)*k*k*(3-2*k),rest.getY(n)+1.57,z)}q.needsUpdate=true}
- all.push.visible=S.push>.01;arrowMat.opacity=S.push;all.push.position.x=.78+.16*(1-S.push);for(const k of leaves)k.rotation.z=-th;all.bear.position.x=at3.bear;
+ all.push.visible=S.push>.01;all.rimMark.visible=all.hubMark.visible=S.mark>.5;arrowMat.opacity=S.push;all.push.position.x=.78+.16*(1-S.push);for(const k of leaves)k.rotation.z=-th;all.bear.position.x=at3.bear;
  for(const n of ['cover','plate','spring','bear'])all[n].visible=S.apart<.02;all.ring.visible=S.apart<.02&&S.clear<.02;for(const n of ['cover','spring','bear','ring'])all[n].visible&&=S.rest>.01;
- for(const n of ['fly','eng','pads','disc','shaft'])all[n].visible=S.clear<.99;all.plate.visible&&=S.clear<.99;
+ for(const n of ['fly','eng','pads','disc','shaft','hub','damper'])all[n].visible=S.clear<.99;all.plate.visible&&=S.clear<.99;
  all.strap.visible=S.apart<.02&&S.rest>.99&&S.spread<.01&&S.clear<.01&&S.lift<.01;for(const n of ['spring','bear','ring'])all[n].visible&&=S.lift<.99;
- for(const n of ['fly','eng','cover','plate','spring','strap'])all[n].rotation.x=aE[i]+S.turn;for(const n of ['pads','disc','shaft'])all[n].rotation.x=aG[i];
+ for(const n of ['fly','eng','cover','plate','spring','strap'])all[n].rotation.x=aE[i]+S.turn;for(const n of ['shaft','hub','damper','hubMark'])all[n].rotation.x=aG[i];for(const n of ['pads','disc','rimMark'])all[n].rotation.x=aG[i]+S.twist;
+ {const k=Math.min(.6,Math.abs(S.twist)*.64/.36);for(const m of dampers){m.scale.z=1-k;m.position.z=Math.sign(S.twist)*.18*k}}
  cut[0].constant=cut[1].constant=(1-S.cut)*4;
- tint('fly',Math.max(S.engine,S.fly));tint('ring',S.ring);tint('eng',Math.max(S.engine,S.crank));tint('cover',S.cover);tint('plate',S.plate);tint('spring',S.spring);tint('strap',Math.max(S.strap,S.cover));tint('bear',S.bearing);tint('shaft',S.shaft);tint('disc',S.shaft);tint('pads',Math.max(S.shaft,S.disc));
+ if(S.solo>.5)for(const n in all)if(all[n].isGroup&&!['pads','disc','hub','damper','rimMark','hubMark'].includes(n))all[n].visible=false;
+ if(S.solo>.5&&S.solo<.9)all.shaft.visible=true; // .7 keeps the shaft
+ tint('hub',Math.max(S.shaft,S.hub));tint('damper',Math.max(S.shaft,S.damper));tint('fly',Math.max(S.engine,S.fly));tint('ring',S.ring);tint('eng',Math.max(S.engine,S.crank));tint('cover',S.cover);tint('plate',S.plate);tint('spring',S.spring);tint('strap',Math.max(S.strap,S.cover));tint('bear',S.bearing);tint('shaft',S.shaft);tint('disc',S.shaft);tint('pads',Math.max(S.shaft,S.disc));
  if(S.heat>0)for(const m of all.pads.userData.m){m.color.lerp(HOT,S.heat*.9);if(m.emissive)m.emissive.copy(HOT).multiplyScalar(S.heat*1.5)}
  glow.position.set(.08,1.25,.7);glow.intensity=S.heat*9;
  sc.background.copy(LIGHT).lerp(DARK,S.night);sc.environmentIntensity=.95-.5*S.night;key.intensity=3.2-S.night;rim.intensity=2+4*S.night;
