@@ -1,0 +1,549 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 578.365,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 25.656,
+   "sha256": "68cc26104060be180714b76b1150448358eeff0ec12e06fd0b03d4022d115c5b",
+   "take": "7f6c44e36798c7fc3d50be8451fd433eb5ae973075f08afef8176af7cfc64a36",
+   "paragraphs": [
+    {
+     "text": "Your engine never stops spinning. Your wheels stop at every red light. And in a car with a gear stick, those two things are joined together.",
+     "spoken": "Your engine never stops spinning. Your wheels stop at every red light. And in a car with a gear stick, those two things are joined together.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.378
+    },
+    {
+     "text": "Between them sits a part a little smaller than a dinner plate. Its whole job is to slip, thousands of times, without destroying itself.",
+     "spoken": "Between them sits a part a little smaller than a dinner plate. Its whole job is to slip, thousands of times, without destroying itself.",
+     "seed": 7,
+     "start": 8.828,
+     "duration": 8.037
+    },
+    {
+     "text": "This is the clutch. By the end of this video you'll know what every piece of it does, what it's made of, and why getting it wrong smells so bad.",
+     "spoken": "This is the clutch. By the end of this video you'll know what every piece of it does, what it's made of, and why getting it wrong smells so bad.",
+     "seed": 7,
+     "start": 17.315,
+     "duration": 8.341
+    }
+   ]
+  },
+  {
+   "scene": "02-problem",
+   "file": "02-problem.flac",
+   "start": 26.456,
+   "duration": 39.989,
+   "sha256": "494310e7e56e05bed2d367499782e07e85a0e61eaae5afc5f62f0dbddc0666ce",
+   "take": "d1275f764ea4fc089424afe8e1ba9114db1070c56c4fd3febd9e6fdf959032fc",
+   "paragraphs": [
+    {
+     "text": "An engine can't start from nothing. It has to be turning already before it can make any useful power. Let it slow down too much, and it stalls.",
+     "spoken": "An engine can't start from nothing. It has to be turning already before it can make any useful power. Let it slow down too much, and it stalls.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.286
+    },
+    {
+     "text": "But you're sitting at a red light. The wheels aren't turning, and in first gear, neither is the gearbox. So one shaft is spinning about a thousand times a minute, the other isn't moving at all, and you have to join them.",
+     "spoken": "But you're sitting at a red light. The wheels aren't turning, and in first gear, neither is the gearbox. So one shaft is spinning about a thousand times a minute, the other isn't moving at all, and you have to join them.",
+     "seed": 7,
+     "start": 8.736,
+     "duration": 12.687
+    },
+    {
+     "text": "Join them instantly, and something has to give. Either the car leaps forward to match the engine, or the engine gets dragged down to match the car. If you've ever learned to drive a manual, you've felt the second one.",
+     "spoken": "Join them instantly, and something has to give. Either the car leaps forward to match the engine, or the engine gets dragged down to match the car. If you've ever learned to drive a manual, you've felt the second one.",
+     "seed": 7,
+     "start": 21.873,
+     "duration": 12.501
+    },
+    {
+     "text": "What you need is a connection that starts loose, and tightens smoothly until it's solid.",
+     "spoken": "What you need is a connection that starts loose, and tightens smoothly until it's solid.",
+     "seed": 7,
+     "start": 34.824,
+     "duration": 5.165
+    }
+   ]
+  },
+  {
+   "scene": "03-squeeze",
+   "file": "03-squeeze.flac",
+   "start": 67.245,
+   "duration": 38.064,
+   "sha256": "c125781323d121729a399ee9012a0b9ce2bd8b587a079b10e042ebbb7fdef0ea",
+   "take": "6295fd1cad5e75b543b4472b44c310ea37523d89bd4171b44755e5cc293ba684",
+   "paragraphs": [
+    {
+     "text": "You can feel the answer with your own hands. Rub your palms together lightly, and they slide. Press harder, and they grip. Nothing changed except the squeeze.",
+     "spoken": "You can feel the answer with your own hands. Rub your palms together lightly, and they slide. Press harder, and they grip. Nothing changed except the squeeze.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.242
+    },
+    {
+     "text": "A clutch does that with three discs. The first is the flywheel, a heavy iron disc bolted to the engine. The last is the pressure plate, which also spins with the engine. And between them is the friction disc, the only one connected to the gearbox.",
+     "spoken": "A clutch does that with three discs. The first is the flywheel, a heavy iron disc bolted to the engine. The last is the pressure plate, which also spins with the engine. And between them is the friction disc, the only one connected to the gearbox.",
+     "seed": 7,
+     "start": 9.692,
+     "duration": 14.634
+    },
+    {
+     "text": "Leave a gap, and the friction disc sits still while everything spins around it. Squeeze, and it gets dragged around from both sides at once.",
+     "spoken": "Leave a gap, and the friction disc sits still while everything spins around it. Squeeze, and it gets dragged around from both sides at once.",
+     "seed": 7,
+     "start": 24.776,
+     "duration": 8.088
+    },
+    {
+     "text": "That's the whole idea. Everything else in here is about controlling that squeeze.",
+     "spoken": "That's the whole idea. Everything else in here is about controlling that squeeze.",
+     "seed": 7,
+     "start": 33.314,
+     "duration": 4.75
+    }
+   ]
+  },
+  {
+   "scene": "04-spring",
+   "file": "04-spring.flac",
+   "start": 106.109,
+   "duration": 59.33,
+   "sha256": "df506c0554305b2f068c350a108a9abf046d14a0d347d9a85c7e684820582f17",
+   "take": "4a18976defd06fae920eff1157a6567d56cd86ef8448588d569e1593cc33ade0",
+   "paragraphs": [
+    {
+     "text": "You might think pressing the pedal does the squeezing. It's the other way round. When your foot is off the pedal, the clutch is squeezing as hard as it can.",
+     "spoken": "You might think pressing the pedal does the squeezing. It's the other way round. When your foot is off the pedal, the clutch is squeezing as hard as it can.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.232
+    },
+    {
+     "text": "That force comes from one spring. It isn't a coil. It's a shallow cone of steel, with slots cut towards the middle to make a ring of fingers. It's called a diaphragm spring.",
+     "spoken": "That force comes from one spring. It isn't a coil. It's a shallow cone of steel, with slots cut towards the middle to make a ring of fingers. It's called a diaphragm spring.",
+     "seed": 7,
+     "start": 9.682,
+     "duration": 10.141
+    },
+    {
+     "text": "It's trapped inside a cover and forced flatter than it wants to be, so its outer edge pushes back against the pressure plate. In a typical car, that push is around five thousand newtons. Picture half a tonne resting on it, all the time.",
+     "spoken": "It's trapped inside a cover and forced flatter than it wants to be, so its outer edge pushes back against the pressure plate. In a typical car, that push is around five thousand newtons. Picture half a tonne resting on it, all the time.",
+     "seed": 7,
+     "start": 20.273,
+     "duration": 14.024
+    },
+    {
+     "text": "Press the pedal, and a bearing slides along the shaft and pushes on the tips of those fingers. The spring is held on a ring partway out, so it tips like a seesaw. The middle goes in, the edge comes away, and the squeeze is gone.",
+     "spoken": "Press the pedal, and a bearing slides along the shaft and pushes on the tips of those fingers. The spring is held on a ring partway out, so it tips like a seesaw. The middle goes in, the edge comes away, and the squeeze is gone.",
+     "seed": 7,
+     "start": 34.747,
+     "duration": 13.343
+    },
+    {
+     "text": "These thin steel straps then pull the pressure plate back, so the disc is free. They also make the plate spin with the cover.",
+     "spoken": "These thin steel straps then pull the pressure plate back, so the disc is free. They also make the plate spin with the cover.",
+     "seed": 7,
+     "start": 48.54,
+     "duration": 7.295
+    },
+    {
+     "text": "So it isn't really a clutch pedal. It's a let-go pedal.",
+     "spoken": "So it isn't really a clutch pedal. It's a let-go pedal.",
+     "seed": 7,
+     "start": 56.285,
+     "duration": 3.045
+    }
+   ]
+  },
+  {
+   "scene": "05-side-view",
+   "file": "05-side-view.flac",
+   "start": 166.239,
+   "duration": 29.734,
+   "sha256": "78e6fcc29e0b13a8849af6c256e3fe08ab424c05a339f0cb912bb0873fa512a8",
+   "take": "bd7754df5aa04f07fb3b04a240c7288d5c4ae48d8d6bbc8c73ad87e737f6c713",
+   "paragraphs": [
+    {
+     "text": "Let's stop there and look at it from the side.",
+     "spoken": "Let's stop there and look at it from the side.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 2.491
+    },
+    {
+     "text": "On the left, the engine. Bolted to it, the flywheel. Then the friction disc, the pressure plate, and the diaphragm spring. Here's the release bearing that pushes the spring. And running out to the right, the shaft that goes to the gearbox.",
+     "spoken": "On the left, the engine. Bolted to it, the flywheel. Then the friction disc, the pressure plate, and the diaphragm spring. Here's the release bearing that pushes the spring. And running out to the right, the shaft that goes to the gearbox.",
+     "seed": 7,
+     "start": 2.941,
+     "duration": 14.124
+    },
+    {
+     "text": "Look at what's bolted to what. The flywheel, the cover, the spring and the pressure plate all spin together with the engine. The friction disc is the only part in there that's allowed to go at a different speed.",
+     "spoken": "Look at what's bolted to what. The flywheel, the cover, the spring and the pressure plate all spin together with the engine. The friction disc is the only part in there that's allowed to go at a different speed.",
+     "seed": 7,
+     "start": 17.515,
+     "duration": 12.219
+    }
+   ]
+  },
+  {
+   "scene": "06-slip",
+   "file": "06-slip.flac",
+   "start": 196.773,
+   "duration": 32.739,
+   "sha256": "ac58e402159aa6f3b2e7646837db6c460685db20727cd70f47ae19028eb9d063",
+   "take": "37026424e4f55bb1739ba60b0b4c549c8be9149dc5ef626026548fbf8d541b30",
+   "paragraphs": [
+    {
+     "text": "Now bring the pedal up slowly. The engine is doing two thousand revs a minute. The gearbox is doing zero.",
+     "spoken": "Now bring the pedal up slowly. The engine is doing two thousand revs a minute. The gearbox is doing zero.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.111
+    },
+    {
+     "text": "The squeeze begins, and the friction disc starts to turn, but slower than the engine. The engine dips. The gearbox climbs. For a second or so, they're rubbing against each other at completely different speeds.",
+     "spoken": "The squeeze begins, and the friction disc starts to turn, but slower than the engine. The engine dips. The gearbox climbs. For a second or so, they're rubbing against each other at completely different speeds.",
+     "seed": 7,
+     "start": 6.561,
+     "duration": 12.361
+    },
+    {
+     "text": "That's called slip, and it isn't a fault. It's the clutch doing its job.",
+     "spoken": "That's called slip, and it isn't a fault. It's the clutch doing its job.",
+     "seed": 7,
+     "start": 19.373,
+     "duration": 4.07
+    },
+    {
+     "text": "Then the two numbers meet. Now nothing is sliding. The disc is locked between the plates, and all the engine's turning force goes straight through.",
+     "spoken": "Then the two numbers meet. Now nothing is sliding. The disc is locked between the plates, and all the engine's turning force goes straight through.",
+     "seed": 7,
+     "start": 23.892,
+     "duration": 8.847
+    }
+   ]
+  },
+  {
+   "scene": "07-heat",
+   "file": "07-heat.flac",
+   "start": 230.312,
+   "duration": 43.186,
+   "sha256": "818158c08a227f3a08fda0fa494d6c0d7f587ba02a0d03bd74beb77d806e6b01",
+   "take": "09e8be4acb3b7e590d95a9b3ec31867c3550e5d780ae7ccdbcd8a13d75241848",
+   "paragraphs": [
+    {
+     "text": "So where does the energy go while it's slipping? It turns into heat. And there's a neat rule here. If you hold the engine at a steady speed, the clutch makes about as much heat as the energy it gives the car.",
+     "spoken": "So where does the energy go while it's slipping? It turns into heat. And there's a neat rule here. If you hold the engine at a steady speed, the clutch makes about as much heat as the energy it gives the car.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.185
+    },
+    {
+     "text": "Get an ordinary car up to fifteen kilometres an hour, and that's roughly twelve kilojoules. It's enough to bring about two tablespoons of water to the boil, every single time you pull away.",
+     "spoken": "Get an ordinary car up to fifteen kilometres an hour, and that's roughly twelve kilojoules. It's enough to bring about two tablespoons of water to the boil, every single time you pull away.",
+     "seed": 7,
+     "start": 12.635,
+     "duration": 11.162
+    },
+    {
+     "text": "One gentle start is nothing, because all that iron soaks it up. But hold the car on a hill with the clutch, and the heat keeps coming with no time to escape. In one lab test, a single start heated the pressure plate by around two hundred degrees.",
+     "spoken": "One gentle start is nothing, because all that iron soaks it up. But hold the car on a hill with the clutch, and the heat keeps coming with no time to escape. In one lab test, a single start heated the pressure plate by around two hundred degrees.",
+     "seed": 7,
+     "start": 24.247,
+     "duration": 14.322
+    },
+    {
+     "text": "And that's the smell. It's the lining of the friction disc, overheating.",
+     "spoken": "And that's the smell. It's the lining of the friction disc, overheating.",
+     "seed": 7,
+     "start": 39.019,
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "scene": "08-cushion",
+   "file": "08-cushion.flac",
+   "start": 274.298,
+   "duration": 27.967,
+   "sha256": "3e8b06b6d6889e584e45ae508d83a6936c8538c587de029f67cd123595f0f18a",
+   "take": "e10e014d74cade1384220ccf9fe94690292cc69fab52a9e35b88073bf62b260d",
+   "paragraphs": [
+    {
+     "text": "That's how a clutch works. Now for the parts most explanations skip, starting with the edge of this disc.",
+     "spoken": "That's how a clutch works. Now for the parts most explanations skip, starting with the edge of this disc.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.137
+    },
+    {
+     "text": "It isn't one solid piece. There are two rings of friction lining, and between them, thin steel segments with a wave in them. As the clutch closes, those waves flatten out, so the grip builds up gradually instead of arriving all at once.",
+     "spoken": "It isn't one solid piece. There are two rings of friction lining, and between them, thin steel segments with a wave in them. As the clutch closes, those waves flatten out, so the grip builds up gradually instead of arriving all at once.",
+     "seed": 7,
+     "start": 6.587,
+     "duration": 13.843
+    },
+    {
+     "text": "Without them, the disc grabs, breaks loose, and grabs again. You'd feel the whole car shudder. Mechanics call it judder.",
+     "spoken": "Without them, the disc grabs, breaks loose, and grabs again. You'd feel the whole car shudder. Mechanics call it judder.",
+     "seed": 7,
+     "start": 20.88,
+     "duration": 7.087
+    }
+   ]
+  },
+  {
+   "scene": "09-damper",
+   "file": "09-damper.flac",
+   "start": 303.065,
+   "duration": 45.695,
+   "sha256": "737eb9ea838ea358a86d1db7540994484de324813928fd56ca11e72fc78ea862",
+   "take": "8ac1eed28f9b99bd23afc6f95cbeb8bc0e058c146d5b764efab61198c33fe767",
+   "paragraphs": [
+    {
+     "text": "Then there are these springs in the middle. They have nothing to do with the squeeze. They lie sideways, around the hub, and they're there because engines don't push smoothly.",
+     "spoken": "Then there are these springs in the middle. They have nothing to do with the squeeze. They lie sideways, around the hub, and they're there because engines don't push smoothly.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.294
+    },
+    {
+     "text": "A four cylinder engine fires twice in every turn. At three thousand revs, that's a hundred separate kicks every second. If each one hit the gearbox directly, the gears would rattle against each other.",
+     "spoken": "A four cylinder engine fires twice in every turn. At three thousand revs, that's a hundred separate kicks every second. If each one hit the gearbox directly, the gears would rattle against each other.",
+     "seed": 7,
+     "start": 10.744,
+     "duration": 12.075
+    },
+    {
+     "text": "So the outside of the disc isn't fixed to the middle. It pushes through these springs, and they squash a little with every kick, smoothing it out.",
+     "spoken": "So the outside of the disc isn't fixed to the middle. It pushes through these springs, and they squash a little with every kick, smoothing it out.",
+     "seed": 7,
+     "start": 23.269,
+     "duration": 8.53
+    },
+    {
+     "text": "Many modern cars go further, and build the springs into the flywheel. It's split into two halves that can twist against each other. It's called a dual mass flywheel, and it stops the shaking before it even reaches the clutch.",
+     "spoken": "Many modern cars go further, and build the springs into the flywheel. It's split into two halves that can twist against each other. It's called a dual mass flywheel, and it stops the shaking before it even reaches the clutch.",
+     "seed": 7,
+     "start": 32.249,
+     "duration": 13.446
+    }
+   ]
+  },
+  {
+   "scene": "10-iron",
+   "file": "10-iron.flac",
+   "start": 349.56,
+   "duration": 39.829,
+   "sha256": "a3dd40d286e35f031ed864b12832250433172ae5e3bb13ba2cc889a859a1ccee",
+   "take": "433bb7599ba7691969a7f64afab20474fa0a21c4a9eb3be72723fe5ba30184d1",
+   "paragraphs": [
+    {
+     "text": "Now, what is all this made of? Nothing in here was chosen by accident.",
+     "spoken": "Now, what is all this made of? Nothing in here was chosen by accident.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 4.063
+    },
+    {
+     "text": "The flywheel and pressure plate are usually grey cast iron. That sounds like a strange choice. It's heavy, it's more brittle than steel, and it doesn't even carry heat away any better.",
+     "spoken": "The flywheel and pressure plate are usually grey cast iron. That sounds like a strange choice. It's heavy, it's more brittle than steel, and it doesn't even carry heat away any better.",
+     "seed": 7,
+     "start": 4.513,
+     "duration": 11.005
+    },
+    {
+     "text": "But look at it through a microscope. It's full of tiny flakes of graphite, the same stuff that's in a pencil. Those flakes help it soak up vibration, and iron like this is easy to cast into big, thick shapes.",
+     "spoken": "But look at it through a microscope. It's full of tiny flakes of graphite, the same stuff that's in a pencil. Those flakes help it soak up vibration, and iron like this is easy to cast into big, thick shapes.",
+     "seed": 7,
+     "start": 15.968,
+     "duration": 12.193
+    },
+    {
+     "text": "And here, being heavy is the point. The more metal there is, the more heat it can take before it gets too hot. The weight also keeps the engine turning smoothly between one kick and the next.",
+     "spoken": "And here, being heavy is the point. The more metal there is, the more heat it can take before it gets too hot. The weight also keeps the engine turning smoothly between one kick and the next.",
+     "seed": 7,
+     "start": 28.61,
+     "duration": 11.219
+    }
+   ]
+  },
+  {
+   "scene": "11-lining",
+   "file": "11-lining.flac",
+   "start": 390.189,
+   "duration": 53.351,
+   "sha256": "189783e3fdfbe1b0075b4646ba29702dd7b44ffe5372fa9925025257b3543009",
+   "take": "1dcf5c3a9ce0d7e9cd294babc64c290304ff16d575835a59f81a389fdc20f176",
+   "paragraphs": [
+    {
+     "text": "The lining has the hardest job of all. It has to grip, and slip, and survive the heat, and wear away slowly without chewing up the iron.",
+     "spoken": "The lining has the hardest job of all. It has to grip, and slip, and survive the heat, and wear away slowly without chewing up the iron.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.984
+    },
+    {
+     "text": "For much of the last century, the answer was asbestos. It's strong, it grips well, and it doesn't burn. It also breaks into dust that causes cancer. Australia banned it completely at the end of two thousand and three.",
+     "spoken": "For much of the last century, the answer was asbestos. It's strong, it grips well, and it doesn't burn. It also breaks into dust that causes cancer. Australia banned it completely at the end of two thousand and three.",
+     "seed": 7,
+     "start": 8.434,
+     "duration": 12.863
+    },
+    {
+     "text": "Older cars can still have it inside. So if you ever open up an old clutch, never blow the dust out.",
+     "spoken": "Older cars can still have it inside. So if you ever open up an old clutch, never blow the dust out.",
+     "seed": 7,
+     "start": 21.748,
+     "duration": 5.461
+    },
+    {
+     "text": "Today, it's usually glass fibre or aramid, the family that Kevlar belongs to, held together with a hard resin, and often threaded with copper or brass. Squeeze it, and it grips with about a third of that force.",
+     "spoken": "Today, it's usually glass fibre or aramid, the family that Kevlar belongs to, held together with a hard resin, and often threaded with copper or brass. Squeeze it, and it grips with about a third of that force.",
+     "seed": 7,
+     "start": 27.659,
+     "duration": 12.414
+    },
+    {
+     "text": "That holds up to around two hundred and fifty degrees. Go hotter, and the grip becomes unreliable. So where the heat never lets up, the resin is swapped for metal powder, mostly copper, fused together into a solid pad.",
+     "spoken": "That holds up to around two hundred and fifty degrees. Go hotter, and the grip becomes unreliable. So where the heat never lets up, the resin is swapped for metal powder, mostly copper, fused together into a solid pad.",
+     "seed": 7,
+     "start": 40.523,
+     "duration": 12.828
+    }
+   ]
+  },
+  {
+   "scene": "12-spring-steel",
+   "file": "12-spring-steel.flac",
+   "start": 444.34,
+   "duration": 38.535,
+   "sha256": "dc7e595bd8cd0ccd52cc7a8349e011e90280c8b362731f080329ea34e927e16a",
+   "take": "f89c386b18fa8ceece42a6cd8d751018a72b7f073f9ee76e6ce6dee71545533a",
+   "paragraphs": [
+    {
+     "text": "The spring has a different problem. It's bent every time you touch the pedal, it's under load even when the car is parked, and it lives right beside all that heat.",
+     "spoken": "The spring has a different problem. It's bent every time you touch the pedal, it's under load even when the car is parked, and it lives right beside all that heat.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.465
+    },
+    {
+     "text": "So it's made from a special spring steel, with a little chromium and vanadium in it, then hardened and carefully reheated so it's tough instead of brittle.",
+     "spoken": "So it's made from a special spring steel, with a little chromium and vanadium in it, then hardened and carefully reheated so it's tough instead of brittle.",
+     "seed": 7,
+     "start": 9.915,
+     "duration": 9.065
+    },
+    {
+     "text": "Then something odd happens. It gets blasted with tiny metal balls, at up to nearly three hundred kilometres an hour.",
+     "spoken": "Then something odd happens. It gets blasted with tiny metal balls, at up to nearly three hundred kilometres an hour.",
+     "seed": 7,
+     "start": 19.43,
+     "duration": 6.876
+    },
+    {
+     "text": "Each hit leaves a tiny dent, and leaves the surface squeezed tight. Cracks need to be pulled open before they can grow. So if the surface is already being pushed together, they struggle to even start.",
+     "spoken": "Each hit leaves a tiny dent, and leaves the surface squeezed tight. Cracks need to be pulled open before they can grow. So if the surface is already being pushed together, they struggle to even start.",
+     "seed": 7,
+     "start": 26.756,
+     "duration": 11.779
+    }
+   ]
+  },
+  {
+   "scene": "13-limit",
+   "file": "13-limit.flac",
+   "start": 483.675,
+   "duration": 32.555,
+   "sha256": "50ee08d3e198791b0039254ad2da5d73d57ff79d8732e5970f067d20cfaa15e3",
+   "take": "f0a2a5a0f4cabbbe2d4a9ac7dd2a6674bf979a86ee310a0432548652c04d928d",
+   "paragraphs": [
+    {
+     "text": "So how much can a clutch hold? It comes down to four things. How hard you squeeze. How well the lining grips. How big the disc is. And how many faces are rubbing.",
+     "spoken": "So how much can a clutch hold? It comes down to four things. How hard you squeeze. How well the lining grips. How big the disc is. And how many faces are rubbing.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.25
+    },
+    {
+     "text": "Take our five thousand newtons, a normal lining, a normal size, and two faces. Multiply them together, and you get about three hundred and thirty newton metres. Push more turning force than that through it, and it slips, whether you want it to or not.",
+     "spoken": "Take our five thousand newtons, a normal lining, a normal size, and two faces. Multiply them together, and you get about three hundred and thirty newton metres. Push more turning force than that through it, and it slips, whether you want it to or not.",
+     "seed": 7,
+     "start": 9.7,
+     "duration": 14.779
+    },
+    {
+     "text": "That's why there are only four ways to build a stronger clutch. A stiffer spring, a grippier lining, a bigger disc, or more discs.",
+     "spoken": "That's why there are only four ways to build a stronger clutch. A stiffer spring, a grippier lining, a bigger disc, or more discs.",
+     "seed": 7,
+     "start": 24.93,
+     "duration": 7.625
+    }
+   ]
+  },
+  {
+   "scene": "14-wear",
+   "file": "14-wear.flac",
+   "start": 517.03,
+   "duration": 34.082,
+   "sha256": "6c7a1e94a75c403d3d644cf9746c0a6e309929366e841d09f8232a3d5426e519",
+   "take": "eb36b3d32085066dff84421df3148a453a951e1dbacdcd39f2f69c4432955e9a",
+   "paragraphs": [
+    {
+     "text": "Every slip wears away a little lining. As it gets thinner, the pressure plate moves closer to the flywheel, and the spring settles at a new angle.",
+     "spoken": "Every slip wears away a little lining. As it gets thinner, the pressure plate moves closer to the flywheel, and the spring settles at a new angle.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.357
+    },
+    {
+     "text": "You'd expect the squeeze to get weaker. But this spring is a cone, and its force doesn't rise and fall in a straight line. At first, as the lining wears, it actually pushes harder. That's why the pedal in an older car can feel heavier than it did when it was new.",
+     "spoken": "You'd expect the squeeze to get weaker. But this spring is a cone, and its force doesn't rise and fall in a straight line. At first, as the lining wears, it actually pushes harder. That's why the pedal in an older car can feel heavier than it did when it was new.",
+     "seed": 7,
+     "start": 8.807,
+     "duration": 15.341
+    },
+    {
+     "text": "Only near the end does the force finally drop. Then one day you put your foot down, the engine revs climb, and the car doesn't go any faster. That's a worn out clutch.",
+     "spoken": "Only near the end does the force finally drop. Then one day you put your foot down, the engine revs climb, and the car doesn't go any faster. That's a worn out clutch.",
+     "seed": 7,
+     "start": 24.598,
+     "duration": 9.484
+    }
+   ]
+  },
+  {
+   "scene": "15-end",
+   "file": "15-end.flac",
+   "start": 551.912,
+   "duration": 26.453,
+   "sha256": "f5465b331f23d8b19cb3ff6ea4ea1832aa2535fb281a5daecd670ca046b79d86",
+   "take": "e24c36c811ab8f64eb22869ef8181d79ba90686c3bddb60948c119e04ed2d125",
+   "paragraphs": [
+    {
+     "text": "So how do you join something that never stops to something standing still? You don't, not straight away. You let them argue for a second, and you build every piece to survive the argument.",
+     "spoken": "So how do you join something that never stops to something standing still? You don't, not straight away. You let them argue for a second, and you build every piece to survive the argument.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.154
+    },
+    {
+     "text": "But all a clutch can do is pass on what the engine gives it. The same speed, and the same force. That's not enough to climb a hill, and it's far too fast for walking pace. To fix that, you have to trade one for the other. And that is what the gearbox is for.",
+     "spoken": "But all a clutch can do is pass on what the engine gives it. The same speed, and the same force. That's not enough to climb a hill, and it's far too fast for walking pace. To fix that, you have to trade one for the other. And that is what the gearbox is for.",
+     "seed": 7,
+     "start": 11.604,
+     "duration": 14.849
+    }
+   ]
+  }
+ ]
+}
