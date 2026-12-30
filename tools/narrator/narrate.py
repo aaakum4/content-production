@@ -7,15 +7,18 @@ Run on the computer where VoiceStudio is open. Needs only Python 3.9 or newer.
     python3 tools/narrator/narrate.py projects/clutch --retake 02-friction.1
 
 Reads   PROJECT/script.md, PROJECT/pronunciation.csv (optional)
-Writes  PROJECT/voice/<scene>.wav and PROJECT/voice/narration.json
+Writes  PROJECT/voice/<scene>.flac and PROJECT/voice/narration.json
 
 Finished paragraphs are cached, so editing one paragraph re-voices only that one.
-GitHub checks the words and works out their timings (see check_words.py).
+Commit and push the voice folder afterwards. GitHub then checks the words and works
+out their timings (see check_words.py).
 """
 import argparse
 import hashlib
 import json
 import os
+import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -113,13 +116,27 @@ def join(paths, gap, output):
     return spans
 
 
-def choose_seeds(scenes, entries, manifest, retakes, voice):
+def compress(source, output):
+    """Writes a lossless FLAC with the converter built into macOS, or FFmpeg elsewhere."""
+    if shutil.which("afconvert"):
+        command = ["afconvert", "-f", "flac", "-d", "flac", str(source), str(output)]
+    elif shutil.which("ffmpeg"):
+        command = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), str(output)]
+    else:
+        raise NarrationError("Install FFmpeg to save the narration.")
+    result = subprocess.run(command, capture_output=True, text=True)
+    if result.returncode or not output.exists():
+        raise NarrationError(f"Could not save {output.name}: {result.stderr.strip()[:300]}")
+
+
+def file_hash(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def choose_seeds(scenes, entries, earlier, retakes, voice):
     """Keeps the seed each paragraph was last voiced with. A retake moves to the next one."""
-    kept = {}
-    if manifest.exists():
-        for scene in json.loads(manifest.read_text(encoding="utf-8"))["scenes"]:
-            for paragraph in scene["paragraphs"]:
-                kept[paragraph["spoken"]] = paragraph["seed"]
+    kept = {paragraph["spoken"]: paragraph["seed"]
+            for scene in earlier for paragraph in scene["paragraphs"]}
     seeds, known = {}, set()
     for name, paragraphs in scenes:
         for number, text in enumerate(paragraphs, 1):
@@ -138,7 +155,9 @@ def narrate(project, voice, retakes):
     entries = read_pronunciations(project)
     output = project / "voice"
     manifest = output / "narration.json"
-    seeds = choose_seeds(scenes, entries, manifest, retakes, voice)
+    earlier = json.loads(manifest.read_text(encoding="utf-8"))["scenes"] if manifest.exists() else []
+    seeds = choose_seeds(scenes, entries, earlier, retakes, voice)
+    saved = {scene["take"]: scene["sha256"] for scene in earlier}
     cache = output / "parts"
     cache.mkdir(parents=True, exist_ok=True)
     rows, total = [], 0.0
@@ -148,12 +167,16 @@ def narrate(project, voice, retakes):
             path, is_new = voice_paragraph(pronounce(text, entries), seeds[f"{name}.{number}"], voice, cache)
             files.append(path)
             voiced += is_new
-        path = output / f"{name}.wav"
-        spans = join(files, voice["paragraph_gap"], path)
+        joined, path = cache / f"{name}.joined", output / f"{name}.flac"
+        spans = join(files, voice["paragraph_gap"], joined)
+        take = file_hash(joined)
+        if not path.exists() or saved.get(take) != file_hash(path):  # leave unchanged scenes alone
+            compress(joined, path)
+        joined.unlink()
         length = round(sum(spans[-1]), 3)
         rows.append({
             "scene": name, "file": path.name, "start": round(total, 3), "duration": length,
-            "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            "sha256": file_hash(path), "take": take,
             "paragraphs": [{"text": text, "spoken": pronounce(text, entries),
                             "seed": seeds[f"{name}.{number}"], "start": start, "duration": duration}
                            for number, (text, (start, duration)) in enumerate(zip(paragraphs, spans), 1)],
@@ -167,10 +190,10 @@ def narrate(project, voice, retakes):
     }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Narration: {int(total // 60)}:{int(total % 60):02d} in {output}")
     names = {row["file"] for row in rows}
-    stale = sorted(path.name for path in output.glob("*.wav") if path.name not in names)
+    stale = sorted(path.name for path in output.glob("*.flac") if path.name not in names)
     if stale:
         print("Not in the script any more, safe to delete: " + ", ".join(stale))
-    print("Next: listen to it, then tell Claude it is ready to upload.")
+    print("Next: listen to it, then commit and push the voice folder.")
 
 
 def main():

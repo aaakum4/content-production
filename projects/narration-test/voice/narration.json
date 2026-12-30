@@ -1,0 +1,48 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 18.189,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 9.801,
+   "sha256": "f17b6100a2d1914c31a231517212b28c4b235389ac4040313b1d765c298570c0",
+   "take": "a7fbfd1e70e36ea3dcb8e00b201c342aea5d7a65d77fe3e301df112a2903f10a",
+   "paragraphs": [
+    {
+     "text": "A clutch has one job. It connects a spinning engine to a stationary gearbox, without breaking either of them.",
+     "spoken": "A clutch has one job. It connects a spinning engine to a stationary gearbox, without breaking either of them.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.793
+    },
+    {
+     "text": "At three thousand revolutions per minute, that sounds impossible.",
+     "spoken": "At three thousand revolutions per minute, that sounds impossible.",
+     "seed": 7,
+     "start": 6.243,
+     "duration": 3.558
+    }
+   ]
+  },
+  {
+   "scene": "02-friction",
+   "file": "02-friction.flac",
+   "start": 10.601,
+   "duration": 7.588,
+   "sha256": "fd870d7c67cc47d7a2036ac21750ac3a7eae56f4f9f5b4f790baaedc12d743f3",
+   "take": "7eddd2dd9660445cf3edcacaf397f04877dabbf269c2d2f8a8b10f16919bf70e",
+   "paragraphs": [
+    {
+     "text": "So it doesn't connect them all at once. A spring presses a friction disc against the flywheel, and for a moment, the disc is allowed to slip.",
+     "spoken": "So it doesn't connect them all at once. A spring presses a friction disc against the flywheel, and for a moment, the disc is allowed to slip.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.588
+    }
+   ]
+  }
+ ]
+}

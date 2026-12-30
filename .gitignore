@@ -1,6 +1,6 @@
 # Policy: Git holds documentation, scripts, settings and small graphics.
 # Video, audio, fonts and finished exports are stored outside Git because of
-# their size and licensing.
+# their size and licensing. Narration is the one exception: it is small and ours.
 
 # --- System files ---
 .DS_Store
@@ -55,6 +55,7 @@ token*.json
 *.ogg
 *.opus
 *.wma
+!/projects/*/voice/*.flac
 
 # --- Fonts (any folder) ---
 *.ttf

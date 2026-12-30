@@ -1,11 +1,11 @@
-"""Checks uploaded narration against its script and times every word.
+"""Checks narration against its script and times every word.
 
 Runs on GitHub Actions (check-narration.yml) with the Whisper in tools/requirements.txt.
 
     python tools/narrator/check_words.py --pending
-    python tools/narrator/check_words.py projects/clutch AUDIO_FOLDER
+    python tools/narrator/check_words.py projects/clutch
 
-Reads   PROJECT/voice/narration.json and the scene WAV files in AUDIO_FOLDER
+Reads   PROJECT/voice/narration.json and the scene FLAC files beside it
 Writes  PROJECT/voice/timings.json
 """
 import argparse
@@ -96,7 +96,7 @@ def check_scene(scene, audio, transcribe, normalise):
     return words, flagged
 
 
-def check(project, folder):
+def check(project):
     import whisper
     from whisper.normalizers import EnglishTextNormalizer
 
@@ -112,10 +112,10 @@ def check(project, folder):
             flagged = [row for row in earlier["review"]
                        if row["paragraph"].rsplit(".", 1)[0] == scene["scene"]]
         else:
-            path = folder / scene["file"]
+            path = project / "voice" / scene["file"]
             if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != scene["sha256"]:
-                raise NarrationError(f"The uploaded {scene['file']} is missing or is not the latest "
-                                     "version. Upload the scene audio again, then rerun this job.")
+                raise NarrationError(f"{scene['file']} is missing or does not match narration.json. "
+                                     "Commit the whole voice folder together.")
             model = model or whisper.load_model(MODEL)
 
             def transcribe(clip):
@@ -145,7 +145,6 @@ def check(project, folder):
 def main():
     parser = argparse.ArgumentParser(description="Check narration and time its words.")
     parser.add_argument("project", nargs="?", type=Path)
-    parser.add_argument("folder", nargs="?", type=Path)
     parser.add_argument("--pending", action="store_true",
                         help="list the projects whose narration still needs checking")
     options = parser.parse_args()
@@ -153,10 +152,10 @@ def main():
         for path in sorted(Path("projects").glob("*/voice/narration.json")):
             if is_pending(path.parents[1]):
                 print(path.parents[1].name)
-    elif options.project and options.folder:
-        check(options.project, options.folder)
+    elif options.project:
+        check(options.project)
     else:
-        parser.error("give a project folder and the folder holding its audio")
+        parser.error("give a project folder, for example projects/clutch")
 
 
 if __name__ == "__main__":

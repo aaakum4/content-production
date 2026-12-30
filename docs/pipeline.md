@@ -7,9 +7,9 @@ Claude handles ideas, research, scripts and image sourcing.
 ## Stages
 1. **Environment check**: `tools/check.sh`, run by `check-environment.yml`.
 2. **Templates and media fetching**: Shorts (1080x1920) and long-form (1920x1080).
-3. **Narration**: `tools/narrator/narrate.py` voices `script.md` on the Mac. The audio
-   goes in the GitHub Release `media-<name>`, then `check-narration.yml` compares it
-   with the script and saves word timings.
+3. **Narration**: `tools/narrator/narrate.py` voices `script.md` on the Mac.
+   Pushing the result starts `check-narration.yml`, which compares the audio with the
+   script and saves word timings.
 4. **Prepare and preview**: Whisper captions, then a draft render to review.
 5. **Final render**: runs only after the preview is approved.
 
@@ -25,7 +25,8 @@ Built so far: stages 1 and 3.
 - Final renders are started by hand, by entering the preview's run number and
   typing `APPROVE`. They stop if the project or media changed since the preview.
 - Source media goes in GitHub Releases, which are public. No paid cloud services
-  or external storage for now.
+  or external storage for now. Narration is the exception: it is committed as FLAC,
+  about 18 MB for ten minutes, so one push hands it over.
 - Regular video rendering may fall outside GitHub's Actions terms. This risk is
   accepted as an experiment: start with lightweight tests and watch for limits.
   Keep the scripts able to run elsewhere in case rendering has to move.

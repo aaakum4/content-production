@@ -1,6 +1,6 @@
 name: Check narration
 
-# Listens to uploaded narration, compares it with the script and saves the time
+# Listens to new narration, compares it with the script and saves the time
 # of every word to projects/<name>/voice/timings.json.
 # Runs when a project's narration.json changes, or by hand from the Actions tab.
 on:
@@ -32,15 +32,6 @@ jobs:
           python3 tools/narrator/check_words.py --pending | tee pending.txt
           echo "count=$(wc -l < pending.txt)" >> "$GITHUB_OUTPUT"
 
-      - name: Download the audio
-        if: steps.find.outputs.count != '0'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          while read -r project; do
-            gh release download "media-$project" --pattern '*.wav' --dir "audio/$project"
-          done < pending.txt
-
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.find.outputs.count != '0'
         with:
@@ -60,7 +51,7 @@ jobs:
         if: steps.find.outputs.count != '0'
         run: |
           while read -r project; do
-            python tools/narrator/check_words.py "projects/$project" "audio/$project" \
+            python tools/narrator/check_words.py "projects/$project" \
               | tee -a "$GITHUB_STEP_SUMMARY"
           done < pending.txt
 
