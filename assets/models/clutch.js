@@ -80,6 +80,7 @@ const S={az:0,el:0,size:5,tx:0,ty:0,fov:29,ox:-170,oy:8, // camera: angles, visi
  engine:0,shaft:0,cover:0,fly:0,plate:0,spring:0,disc:0,bearing:0, // blue "look here", 0 to 1
  heat:0,strap:0,ring:0,crank:0,  // crank: the engine shaft without the flywheel
  spread:0,rest:1,clear:0,free:0, // discs pulled apart; cover, spring and bearing in place; all but the spring moved away; spring uncompressed
+ lift:0,                        // spring and bearing taken away, so nothing squeezes
  push:0,turn:0};                // force arrows; extra turn of the engine side, in radians
 const FPS=60,N=Math.ceil(duration*FPS)+1,TURN=.7/60,aE=[0],aG=[0]; // spins in slow motion, so the eye can follow it
 for(let i=1;i<=N;i++){aE.push(aE[i-1]+engineRpm(i/FPS)/60*PI*2/FPS*TURN);aG.push(aG[i-1]+gearboxRpm(i/FPS)/60*PI*2/FPS*TURN)}
@@ -109,15 +110,15 @@ function placeLabel(k){const {l,c,e}=parts[k],o=label[k],side=S.side>.5,L=LABELS
 const REST=-.10,SWING=.42;
 function draw(t){const i=Math.min(N,Math.max(0,Math.round(t*FPS))),ex=S.apart*1.5;
  // One chain: bearing pushes the fingers, the spring rocks on its ring, its edge frees the plate, the plate frees the disc.
- const th=REST+SWING*S.open-.42*S.free,plateX=Math.max(.16,.67+.235*Math.sin(th)-.4866),discX=(plateX-.16)/2;
- const off=(1-S.rest)*8,gone=S.clear*7,plateAt=plateX+2.5*S.spread-gone,discAt=discX+ex+1.25*S.spread-gone;
- Object.assign(at3,{th,plate:plateAt,disc:discAt,bear:.75-.78*Math.sin(th)+off+gone,turn:aE[i]+S.turn});
- all.pads.position.x=all.disc.position.x=all.shaft.position.x=discAt;all.plate.position.x=plateAt;all.spring.position.x=.70+off;all.cover.position.x=all.ring.position.x=off+gone;all.fly.position.x=all.eng.position.x=-gone;
+ const th=REST+SWING*S.open-.42*S.free,plateX=Math.max(.16,.67+.235*Math.sin(th)-.4866)+.12*Math.min(1,S.lift*4),discX=(plateX-.16)/2;
+ const off=(1-S.rest)*8,out=S.lift*6,gone=S.clear*7,plateAt=plateX+2.5*S.spread-gone,discAt=discX+ex+1.25*S.spread-gone;
+ Object.assign(at3,{th,plate:plateAt,disc:discAt,bear:.75-.78*Math.sin(th)+off+gone+out,turn:aE[i]+S.turn});
+ all.pads.position.x=all.disc.position.x=all.shaft.position.x=discAt;all.plate.position.x=plateAt;all.spring.position.x=.70+off+out;all.cover.position.x=off+gone;all.ring.position.x=off+gone+out;all.fly.position.x=all.eng.position.x=-gone;
  for(const m of straps){if(m.userData.post){m.position.x=plateX;continue}const {j,rest}=m.userData,q=m.geometry.attributes.position;for(let n=0;n<q.count;n++){const z=rest.getZ(n),k=Math.min(1,Math.max(0,(z+.36)/.72));q.setXYZ(n,rest.getX(n)+.60+j*.017+(plateX+.44-.60)*k*k*(3-2*k),rest.getY(n)+1.57,z)}q.needsUpdate=true}
  all.push.visible=S.push>.01;arrowMat.opacity=S.push;all.push.position.x=.78+.16*(1-S.push);for(const k of leaves)k.rotation.z=-th;all.bear.position.x=at3.bear;
  for(const n of ['cover','plate','spring','bear'])all[n].visible=S.apart<.02;all.ring.visible=S.apart<.02&&S.clear<.02;for(const n of ['cover','spring','bear','ring'])all[n].visible&&=S.rest>.01;
  for(const n of ['fly','eng','pads','disc','shaft'])all[n].visible=S.clear<.99;all.plate.visible&&=S.clear<.99;
- all.strap.visible=S.apart<.02&&S.rest>.99&&S.spread<.01&&S.clear<.01;
+ all.strap.visible=S.apart<.02&&S.rest>.99&&S.spread<.01&&S.clear<.01&&S.lift<.01;for(const n of ['spring','bear','ring'])all[n].visible&&=S.lift<.99;
  for(const n of ['fly','eng','cover','plate','spring','strap'])all[n].rotation.x=aE[i]+S.turn;for(const n of ['pads','disc','shaft'])all[n].rotation.x=aG[i];
  cut[0].constant=cut[1].constant=(1-S.cut)*4;
  tint('fly',Math.max(S.engine,S.fly));tint('ring',S.ring);tint('eng',Math.max(S.engine,S.crank));tint('cover',S.cover);tint('plate',S.plate);tint('spring',S.spring);tint('strap',Math.max(S.strap,S.cover));tint('bear',S.bearing);tint('shaft',S.shaft);tint('disc',S.shaft);tint('pads',Math.max(S.shaft,S.disc));
@@ -132,4 +133,4 @@ function draw(t){const i=Math.min(N,Math.max(0,Math.round(t*FPS))),ex=S.apart*1.
 const view=(x,y,z,tx,ty)=>{const a=x-tx,b=y-ty,d=Math.hypot(a,b,z);return{az:Math.atan2(a,z),el:Math.asin(b/d),size:2*d*Math.tan(29*PI/360),tx,ty,fov:29,ox:-170,oy:8}};
 // Square-on, with a long lens so nothing looks tilted.
 const SIDE={az:0,el:0,size:5.71,tx:.72,ty:0,fov:9.6,ox:0,oy:0};
-return{S,label,LABELS,draw,view,SIDE}}
+return{S,label,LABELS,angle:t=>aE[Math.min(N,Math.max(0,Math.round(t*FPS)))],draw,view,SIDE}}

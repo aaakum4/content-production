@@ -9,6 +9,8 @@ canvas,.lines,.full{position:absolute;inset:0;width:1920px;height:1080px}
 .title{position:absolute;left:112px;top:92px;font-weight:750;font-stretch:112%;font-size:76px;line-height:1.04;letter-spacing:-.025em;max-width:1250px;text-wrap:balance}
 .tag{position:absolute;left:0;top:0;font-weight:600;font-size:40px;letter-spacing:-.01em;white-space:nowrap;opacity:0;color:var(--c,var(--ink))}
 .lines line{stroke:var(--c,var(--ink));stroke-width:3}.lines circle{fill:var(--c,var(--ink))}
+.ask{position:absolute;left:112px;top:92px;max-width:640px;font-weight:720;font-stretch:108%;font-size:68px;line-height:1.08;letter-spacing:-.025em;text-wrap:balance;color:var(--c,var(--ink));opacity:0}
+.ask small{display:block;margin-top:18px;font-weight:520;font-stretch:100%;font-size:40px;line-height:1.25;letter-spacing:-.01em;opacity:.8}
 .readouts{position:absolute;left:112px;top:96px;display:flex;gap:88px;color:var(--c,var(--ink))}
 .readouts b{display:block;font-weight:750;font-stretch:118%;font-size:104px;line-height:.95;letter-spacing:-.03em;font-variant-numeric:tabular-nums;min-width:330px}
 .readouts span{font-weight:550;font-size:32px;opacity:.72}

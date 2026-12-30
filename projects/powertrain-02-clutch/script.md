@@ -31,35 +31,45 @@ A clutch does that with three discs. The first is the flywheel, a heavy iron dis
 > The discs separate, then close
 Leave a gap, and the friction disc sits still while everything spins around it. Squeeze, and it gets dragged around from both sides at once.
 
-That's the whole idea. Everything else in here is about controlling that squeeze.
+That's the whole idea. Squeezed, the engine turns the wheels. Not squeezed, it doesn't. Every other part in here is there to control that squeeze.
 
 ## 04-spring
-> Real footage: foot resting beside the pedal, then pressing it
-You might think pressing the pedal does the squeezing. It's the other way round. When your foot is off the pedal, the clutch is squeezing as hard as it can.
+> Question on screen: What does the squeezing? The clutch, cut open, on dark
+So what does the squeezing? It has to be strong, and it has to last for the whole drive. Your leg can't do that. So the clutch uses a spring.
 
-> 3D cutaway on dark: the diaphragm spring in blue
-That force comes from one spring. It isn't a coil. It's a shallow cone of steel, with slots cut towards the middle to make a ring of fingers. It's called a diaphragm spring.
+> The spring in blue, then arrows pushing the plate. On screen: Its job is to squeeze the discs
+Here it is. It's called a diaphragm spring, and it has one job. Push the pressure plate against the friction disc, and never stop.
 
-> The spring flattens and its edge presses the plate. Orange arrows
-It's trapped inside a cover and forced flatter than it wants to be, so its outer edge pushes back against the pressure plate. In a typical car, that push is around five thousand newtons. Picture half a tonne resting on it, all the time.
+> The spring slides out. A gap opens. Engine number climbs, gearbox number stays at zero
+Take it away, and the discs just slide past each other. The engine roars, and the car doesn't move.
 
-> The release bearing slides in. The fingers move in, the edge moves out
-Press the pedal, and a bearing slides along the shaft and pushes on the tips of those fingers. The spring is held on a ring partway out, so it tips like a seesaw. The middle goes in, the edge comes away, and the squeeze is gone.
+> The spring on its own. It is pressed flatter and pops back
+It doesn't look like a normal spring. It's a shallow cone of steel, with slots cut towards the middle to make a ring of fingers. Squash it flatter, and it tries to pop back. Inside the clutch it's always squashed, so it's always pushing.
+
+> Back in the clutch. Orange arrows. Live number: 5,000 N
+In a typical car, that push is around five thousand newtons. Picture half a tonne pressing on the disc, the whole time you're driving.
+
+> Question on screen: What is the pedal for? A small pedal in the corner
+So what's the pedal for? You might think it squeezes the discs together. It does the opposite. It makes the spring let go.
+
+> The bearing slides in, the fingers move in, the edge moves out
+Watch the middle of the spring. Press the pedal, and a bearing slides along the shaft and pushes on the tips of those fingers. The spring is held on a ring partway out, so it tips like a seesaw. The middle goes in, the outer edge comes away, and the squeeze is gone.
 
 > The thin steel straps between cover and plate turn blue
 These thin steel straps then pull the pressure plate back, so the disc is free. They also make the plate spin with the cover.
 
-So it isn't really a clutch pedal. It's a let-go pedal.
+> The pedal goes up, then down. Two short lines on screen
+So here's the bit to remember. Foot off, the spring squeezes, and the engine drives the car. Foot down, the spring lets go, and the engine spins on its own.
 
 ## 05-side-view
 > The camera swings to the labelled side view on a pale background. Everything slows
 Let's stop there and look at it from the side.
 
 > Name each part as it is spoken, left to right
-On the left, the engine. Bolted to it, the flywheel. Then the friction disc, the pressure plate, and the diaphragm spring. Here's the release bearing that pushes the spring. And running out to the right, the shaft that goes to the gearbox.
+On the left, the engine. Bolted to it, the flywheel. Next, the friction disc, which turns the gearbox. Then the pressure plate, which squeezes it. Then the diaphragm spring, which does the pushing. Here's the release bearing, which your foot moves. And running out to the right, the shaft that goes to the gearbox.
 
 > The engine side tints blue as one piece. The friction disc stays plain
-Look at what's bolted to what. The flywheel, the cover, the spring and the pressure plate all spin together with the engine. The friction disc is the only part in there that's allowed to go at a different speed.
+Look at what's bolted to what. The flywheel, the cover, the spring and the pressure plate all spin together with the engine. The friction disc is the only part in there that's allowed to go at a different speed. So that's where the slipping happens.
 
 ## 06-slip
 > Swing back to 3D. Both live numbers on screen
@@ -68,7 +78,7 @@ Now bring the pedal up slowly. The engine is doing two thousand revs a minute. T
 > The disc begins to turn and glow
 The squeeze begins, and the friction disc starts to turn, but slower than the engine. The engine dips. The gearbox climbs. For a second or so, they're rubbing against each other at completely different speeds.
 
-That's called slip, and it isn't a fault. It's the clutch doing its job.
+That's called slip, and it isn't a fault. It's what lets the car pull away gently, instead of jumping.
 
 > The two numbers meet. The glow fades
 Then the two numbers meet. Now nothing is sliding. The disc is locked between the plates, and all the engine's turning force goes straight through.
@@ -81,7 +91,7 @@ So where does the energy go while it's slipping? It turns into heat. And there's
 Get an ordinary car up to fifteen kilometres an hour, and that's roughly twelve kilojoules. It's enough to bring about two tablespoons of water to the boil, every single time you pull away.
 
 > Orange spreads into the iron, then keeps building
-One gentle start is nothing, because all that iron soaks it up. But hold the car on a hill with the clutch, and the heat keeps coming with no time to escape. In one lab test, a single start heated the pressure plate by around two hundred degrees.
+One gentle start is nothing, because all that iron soaks it up. But hold the car on a hill with the clutch, and the heat keeps coming with no time to escape. In one lab test, a single start heated the pressure plate by around two hundred degrees. That's why you hold a car on a hill with the brake, not the clutch.
 
 And that's the smell. It's the lining of the friction disc, overheating.
 
@@ -90,14 +100,14 @@ And that's the smell. It's the lining of the friction disc, overheating.
 That's how a clutch works. Now for the parts most explanations skip, starting with the edge of this disc.
 
 > Macro of the disc edge: two linings, wavy steel between them
-It isn't one solid piece. There are two rings of friction lining, and between them, thin steel segments with a wave in them. As the clutch closes, those waves flatten out, so the grip builds up gradually instead of arriving all at once.
+Its job is to make the grip arrive gently. It isn't one solid piece. There are two rings of friction lining, and between them, thin steel segments with a wave in them. As the clutch closes, those waves flatten out, so the grip builds up gradually instead of arriving all at once.
 
 > Side by side: smooth pull away, and a shaking one
 Without them, the disc grabs, breaks loose, and grabs again. You'd feel the whole car shudder. Mechanics call it judder.
 
 ## 09-damper
 > The coil springs in the hub turn blue
-Then there are these springs in the middle. They have nothing to do with the squeeze. They lie sideways, around the hub, and they're there because engines don't push smoothly.
+Then there are these springs in the middle. These aren't the spring that does the squeezing. Their job is to protect the gearbox, because engines don't push smoothly.
 
 > Chart: engine torque as sharp pulses
 A four cylinder engine fires twice in every turn. At three thousand revs, that's a hundred separate kicks every second. If each one hit the gearbox directly, the gears would rattle against each other.
@@ -110,7 +120,7 @@ Many modern cars go further, and build the springs into the flywheel. It's split
 
 ## 10-iron
 > Full screen: rough cast iron surface
-Now, what is all this made of? Nothing in here was chosen by accident.
+Now, what is all this made of? Every part has something it needs to survive, and the material is the answer to that.
 
 > The flywheel and pressure plate in blue
 The flywheel and pressure plate are usually grey cast iron. That sounds like a strange choice. It's heavy, it's more brittle than steel, and it doesn't even carry heat away any better.
@@ -171,8 +181,11 @@ You'd expect the squeeze to get weaker. But this spring is a cone, and its force
 Only near the end does the force finally drop. Then one day you put your foot down, the engine revs climb, and the car doesn't go any faster. That's a worn out clutch.
 
 ## 15-end
-> The whole clutch again, closing one last time. Both numbers meet
-So how do you join something that never stops to something standing still? You don't, not straight away. You let them argue for a second, and you build every piece to survive the argument.
+> The spring, the pedal and the slipping disc, one after another
+So that's the clutch. The spring squeezes. Your foot lets go. And the slip in between is what makes it smooth.
+
+> The whole clutch closes one last time. Both numbers meet
+How do you join something that never stops to something standing still? You don't, not straight away. You let them argue for a second, and you build every piece to survive the argument.
 
 > The camera follows the shaft right, into darkness, where gear teeth catch the light
 But all a clutch can do is pass on what the engine gives it. The same speed, and the same force. That's not enough to climb a hill, and it's far too fast for walking pace. To fix that, you have to trade one for the other. And that is what the gearbox is for.

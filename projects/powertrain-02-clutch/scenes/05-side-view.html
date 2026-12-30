@@ -21,5 +21,6 @@ parts.forEach(([part, tag, phrase], i) => {
 tl.to(S, {engine: 1, ...show}, at('The flywheel the cover')).to(S, {cover: 1, ...show}, at('the cover')).to(S, {spring: 1, ...show}, at('the spring and the pressure')).to(S, {plate: 1, ...show}, at('and the pressure plate all'));
 tl.to(label, {engine: 0, fly: 0, plate: 0, spring: 0, bearing: 0, gearbox: 0, duration: .4}, at('The friction disc is'));
 tl.to(S, {size: 4.1, tx: .45, ty: .55, duration: 2.4, ease: 'power2.inOut'}, at('The friction disc is'));
+tl.to(S, {heat: 1, duration: .6}, at("that's where"));
 tl.eventCallback('onUpdate', () => clutch.draw(tl.time())); clutch.draw(0);
 </script>

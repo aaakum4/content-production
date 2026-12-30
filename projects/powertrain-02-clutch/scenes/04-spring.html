@@ -5,15 +5,18 @@
 #force b{display:block;font:750 104px/.95 Archivo;font-stretch:118%;letter-spacing:-.03em}#force span{font:550 36px Archivo;opacity:.78}
 </style>
 <script type="application/json" id="sound">
-{"curves": {"engine": [[0, 900], ["end", 900]],
-  "pedal": [[0, 0], ["pressing the pedal", 0], ["does the squeezing", 1], ["the other way", 1], ["your foot is off", 0],
-    ["Press the pedal#1", 0], ["bearing slides", 0.15], ["tips of those", 0.55], ["like a seesaw", 1], ["after:like a seesaw", 1], ["The middle goes", 0],
-    ["comes away", 0.7], ["squeeze is gone", 1], ["So it isn't", 1], ["clutch pedal", 0], ["It's a let-go", 0], ["after:let-go pedal", 1], ["end", 1]]},
- "sounds": [{"sound": "engine", "curve": "engine", "gain": -5},
-  {"sound": "pedal", "at": "pressing the pedal"}, {"sound": "bite", "at": "your foot is off"},
-  {"sound": "whoosh", "at": "That force"}, {"sound": "clunk", "at": "forced flatter", "gain": -3},
-  {"sound": "pedal", "at": "Press the pedal"}, {"sound": "pedal", "at": "The middle goes"},
-  {"sound": "bite", "at": "clutch pedal"}, {"sound": "pedal", "at": "let-go pedal"}]}
+{"curves": {
+  "engine": [[0, 900], ["The engine roars", 900], ["after:engine roars", 3600], ["car doesn't move", 3600], ["It doesn't look", 900], ["end", 900]],
+  "gearbox": [[0, 900], ["Take it away", 900], ["slide past", 0], ["It doesn't look", 0], ["Inside the clutch", 900], ["Press the pedal", 900], ["squeeze is gone", 0],
+    ["the engine drives", 0], ["Foot off", 0], ["the spring squeezes", 900], ["Foot down", 900], ["spring lets go", 0], ["end", 0]],
+  "pedal": [[0, 0], ["It does the opposite", 0], ["the spring let go", 1], ["Watch the middle", 1], ["Press the pedal", 0], ["bearing slides", 0.15], ["tips of those", 0.55],
+    ["like a seesaw", 1], ["after:like a seesaw", 1], ["The middle goes", 0], ["comes away", 0.7], ["squeeze is gone", 1],
+    ["Foot off", 1], ["after:Foot off", 0], ["Foot down", 0], ["after:Foot down", 1], ["end", 1]]},
+ "sounds": [{"sound": "engine", "curve": "engine", "gain": -4},
+  {"sound": "whoosh", "at": "Take it away"}, {"sound": "slip", "from": "discs just slide", "to": "after:past each other"},
+  {"sound": "clunk", "at": "Squash it flatter", "gain": -4}, {"sound": "clunk", "at": "always squashed", "gain": -4},
+  {"sound": "pedal", "at": "It does the opposite"}, {"sound": "pedal", "at": "Press the pedal"}, {"sound": "pedal", "at": "The middle goes"},
+  {"sound": "bite", "at": "Foot off"}, {"sound": "pedal", "at": "Foot down"}]}
 </script>
 <div id="stage" class="full"></div>
 <svg id="pedal" viewBox="0 0 420 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -23,57 +26,75 @@
 </svg>
 <div id="foot-word">Foot off</div>
 <div id="force"><b>5,000 N</b><span>About half a tonne, all the time</span></div>
+<div class="ask" id="q1">What does the squeezing?</div>
+<div class="ask" id="a1">The spring<small>Its one job: squeeze the discs together</small></div>
+<div class="ask" id="q2">What is the pedal for?</div>
+<div class="ask" id="a2">It makes the spring let go</div>
+<div class="ask" id="off">Foot off<small>Spring squeezes. Engine drives the car.</small></div>
+<div class="ask" id="down">Foot down<small>Spring lets go. Engine spins on its own.</small></div>
+<div class="readouts" id="read" style="opacity:0"><div><b id="engine-rpm"></b><span>Engine rpm</span></div><div><b id="gearbox-rpm"></b><span>Gearbox rpm</span></div></div>
 <script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
 <script>
-const pedal = curve('pedal'), stage = document.querySelector('#stage');
-const clutch = Clutch(stage, {duration: SCENE.duration, engineRpm: () => 130, gearboxRpm: () => 130});
+const pedal = curve('pedal'), engine = curve('engine'), gearbox = curve('gearbox'), stage = document.querySelector('#stage');
+const clutch = Clutch(stage, {duration: SCENE.duration, engineRpm: t => engine(t) * .15, gearboxRpm: t => gearbox(t) * .15});
 const {S, label, LABELS} = clutch, show = {duration: .45, ease: 'power3.out'}, hide = {duration: .2};
-// Everything sits a little to the right, which leaves room for the pedal.
-const view = (...place) => ({...clutch.view(...place), ox: -270});
-LABELS.bearing[2] = [150, 330]; LABELS.pivot[2] = [330, -330];
+// Everything sits a little to the right, which leaves room for the words and the pedal.
+const view = (...place) => ({...clutch.view(...place), ox: -290});
+LABELS.bearing[2] = [130, 330]; LABELS.pivot[2] = [330, -330]; LABELS.spring[2] = [330, -330];
 const HOME = view(3.9, 2.7, 8.2, .4, .25), CLOSE = view(3.0, 2.3, 5.6, .55, .72);
+const text = (id, from, to) => tl.fromTo(id, {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, from).to(id, {opacity: 0, ...hide}, to - .2);
 Object.assign(S, HOME, {ox: -170});
-tl.to(S, {night: 1, duration: 1.2, ease: 'power2.inOut'}, 0);
-// Foot off: squeezing as hard as it can.
-tl.to(S, {push: 1, ...show}, at('squeezing as hard')).to(S, {...CLOSE, duration: 2.2, ease: 'power2.inOut'}, at("It's the other"));
+tl.to(S, {...HOME, night: 1, duration: 1.2, ease: 'power2.inOut'}, 0);
+// Question, then the answer and its one job.
+const here = at('Here it is'), away = at('Take it away');
+text('#q1', at('what does the squeezing'), here); text('#a1', at('it has one job'), away);
+tl.to(S, {...CLOSE, duration: here, ease: 'sine.inOut'}, at('It has to be strong'));
+tl.to(S, {spring: 1, ...show}, here).to(label, {spring: 1, ...show}, at('diaphragm spring')).to(label, {spring: 0, ...hide}, at('Push the pressure'));
+tl.to(S, {push: 1, ...show}, at('Push the pressure')).to(S, {spring: 0, plate: 1, ...show}, at('pressure plate')).to(S, {plate: 0, disc: 1, ...show}, at('friction disc')).to(S, {disc: 0, ...show}, at('and never stop'));
+// Without it: a gap, a roaring engine and a gearbox that stands still.
+tl.to(S, {push: 0, ...hide}, away).to(S, {lift: 1, duration: 1.2, ease: 'power2.in'}, away);
+tl.fromTo('#read', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, away).to('#read', {opacity: 0, ...hide}, at("It doesn't look"));
+tl.to(S, {heat: .8, duration: .5}, at('slide past')).to(S, {heat: 0, duration: .6}, at("It doesn't look"));
 // The spring alone.
-const alone = at('That force');
-tl.to(S, {push: 0, ...hide}, alone).to(S, {clear: 1, cut: 0, duration: 1.4, ease: 'power3.inOut'}, alone).to(S, {free: 1, duration: 1}, alone + .5);
-tl.to(S, {...view(4.4, 1.7, 5.6, .55, 0), duration: 1.6, ease: 'power2.inOut'}, alone);
-tl.to(S, {spring: 1, ...show}, at('one spring')).to(S, {spring: 0, duration: .8}, at("It isn't a coil"));
-tl.to(S, {...view(5.6, .5, 2.4, .6, 0), duration: 1.6, ease: 'power2.inOut'}, at("It isn't a coil"));
-tl.to(S, {...view(7.4, .9, .9, .6, 0), duration: at("It's called") - at('with slots') + .6, ease: 'power1.inOut'}, at('with slots'));
-tl.to(label, {spring: 1, ...show}, at('diaphragm spring')).to(label, {spring: 0, ...hide}, at("It's trapped"));
-// Trapped, squashed and pushing back.
-const back = at("It's trapped");
-tl.to(S, {clear: 0, duration: 1.3, ease: 'power3.inOut'}, back).to(S, {...CLOSE, duration: 1.7, ease: 'power2.inOut'}, back).to(S, {cut: 1, duration: .9}, back + .9);
-tl.to(S, {cover: 1, ...show}, at('inside a cover')).to(S, {cover: 0, ...show}, at('forced flatter')).to(S, {free: 0, duration: .8, ease: 'power2.inOut'}, at('forced flatter'));
-tl.to(S, {push: 1, ...show}, at('pushes back')).to(S, {plate: 1, ...show}, at('pressure plate')).to(S, {plate: 0, ...show}, at('In a typical car'));
-tl.fromTo('#force', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('five thousand')).to('#force', {opacity: 0, ...hide}, at('Press the pedal'));
-// The pedal: one chain from the bearing to the plate.
-tl.to(S, {push: 0, duration: at('like a seesaw') - at('tips of those')}, at('tips of those'));
-tl.to(S, {...view(3.5, 1.9, 5.6, .7, .62), duration: 1.6, ease: 'power2.inOut'}, at('Press the pedal'));
+const alone = at("It doesn't look");
+tl.to(S, {cut: 0, clear: 1, duration: .9, ease: 'power2.in'}, alone).set(S, {free: 1}, alone + .2).to(S, {lift: 0, duration: 1.1, ease: 'power3.out'}, alone + .4);
+tl.to(S, {...view(5.0, 1.5, 4.8, .55, 0), duration: 1.4, ease: 'power2.inOut'}, alone);
+tl.to(S, {...view(7.0, .9, 1.6, .6, 0), duration: 1.8, ease: 'power2.inOut'}, at('with slots'));
+tl.to(S, {...view(2.6, .8, 6.6, .6, 0), duration: 1.2, ease: 'power2.inOut'}, at('ring of fingers'));
+tl.to(S, {free: .12, duration: .5, ease: 'power2.out'}, at('Squash it flatter')).to(S, {free: 1, duration: .5, ease: 'back.out(2.2)'}, at('pop back'));
+// Back inside, always squashed.
+const inside = at('Inside the clutch');
+tl.to(S, {clear: 0, duration: 1.1, ease: 'power3.out'}, inside).to(S, {free: 0, duration: .5}, at('always squashed')).to(S, {...CLOSE, duration: 1.4, ease: 'power2.inOut'}, inside).to(S, {cut: 1, duration: .8}, inside + .7);
+const ask = at("So what's the pedal");
+tl.to(S, {push: 1, ...show}, at('always pushing')).to(S, {push: 0, duration: .5}, at('It makes the spring')).fromTo('#force', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('five thousand')).to('#force', {opacity: 0, ...hide}, ask);
+// The pedal: question, answer, then one chain from the bearing to the plate.
+tl.set('#pedal, #foot-word', {opacity: 0}, 0).to('#pedal, #foot-word', {opacity: 1, ...show}, ask);
+text('#q2', ask, at('It does the opposite')); text('#a2', at('It makes the spring'), at('Press the pedal'));
+tl.to(S, {...view(3.5, 1.9, 5.6, .7, .62), duration: 1.6, ease: 'power2.inOut'}, at('Watch the middle'));
+tl.to(S, {push: 1, ...show}, at('Press the pedal')).to(S, {push: 0, duration: at('like a seesaw') - at('tips of those')}, at('tips of those'));
 tl.to(S, {bearing: 1, ...show}, at('a bearing slides')).to(label, {bearing: 1, ...show}, at('a bearing slides'));
 tl.to(S, {bearing: 0, spring: 1, ...show}, at('tips of those')).to(label, {bearing: 0, ...hide}, at('The spring is held') - .1);
 tl.to(label, {pivot: 1, ...show}, at('held on a ring')).to(S, {spring: 0, ring: 1, ...show}, at('held on a ring')).to(S, {ring: 0, ...show}, at('The middle goes')).to(label, {pivot: 0, ...hide}, at('The middle goes') - .1);
 tl.to(S, {push: 1, duration: .3}, at('The middle goes') - .3).to(S, {push: 0, duration: .5}, at('comes away'));
 // The straps. The engine side is turned so that one faces the camera.
+const bit = at("So here's the bit");
 tl.to(S, {...view(3.7, 3.1, 5.4, .5, .85), duration: 1.4, ease: 'power2.inOut'}, at('These thin') - .4);
 tl.to(S, {strap: 1, ...show}, at('steel straps')).to(label, {strap: 1, ...show}, at('steel straps')).to(label, {strap: 0, ...hide}, at('so the disc') - .1);
 tl.to(S, {plate: 1, ...show}, at('pressure plate back')).to(S, {plate: 0, ...show}, at('so the disc')).to(S, {disc: 1, ...show}, at('so the disc')).to(S, {disc: 0, ...show}, at('They also'));
-tl.to(S, {plate: 1, cover: 1, ...show}, at('make the plate')).to(S, {plate: 0, cover: 0, strap: 0, ...show}, at("So it isn't"));
-tl.to(S, {...HOME, duration: 1.8, ease: 'power2.inOut'}, at("So it isn't"));
-tl.to(S, {push: 1, duration: .3}, at('clutch pedal')).to(S, {push: 0, duration: .3}, at("It's a let-go"));
-const angle = 130 / 60 * Math.PI * 2 * .7 / 60; // radians a second at this scene's speed
-S.turn = .8 - angle * at('steel straps') - .45 * 1;
-while (S.turn < -Math.PI) S.turn += Math.PI * 2 / 3;
-tl.to('#pedal, #foot-word', {opacity: 0, ...hide}, alone).to('#pedal, #foot-word', {opacity: 1, ...show}, at('Press the pedal'));
+tl.to(S, {plate: 1, cover: 1, ...show}, at('make the plate')).to(S, {plate: 0, cover: 0, strap: 0, ...show}, bit);
+S.turn = (.35 - clutch.angle(at('steel straps'))) % (Math.PI * 2 / 3);
+// The one thing to remember.
+tl.to(S, {...HOME, duration: 1.8, ease: 'power2.inOut'}, bit);
+text('#off', at('Foot off'), at('Foot down')); tl.fromTo('#down', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('Foot down'));
+tl.to(S, {push: 1, ...show}, at('the spring squeezes')).to(S, {engine: 1, shaft: 1, ...show}, at('the engine drives')).to(S, {push: 0, shaft: 0, ...show}, at('Foot down'));
+const number = x => (Math.round(x / 10) * 10).toLocaleString('en');
 tl.eventCallback('onUpdate', () => {
   const t = tl.time(), p = pedal(t); S.open = p; clutch.draw(t);
   document.querySelector('#scene').style.setProperty('--c', stage.style.getPropertyValue('--c'));
   document.querySelector('#arm').setAttribute('transform', `rotate(${14 - 34 * p} 300 34)`);
   document.querySelector('#foot').setAttribute('transform', `rotate(${14 - 34 * p} 300 34) translate(${-46 * (1 - Math.min(1, p * 7))} ${-30 * (1 - Math.min(1, p * 7))})`);
   document.querySelector('#foot-word').textContent = p > .5 ? 'Foot down' : 'Foot off';
+  document.querySelector('#engine-rpm').textContent = number(engine(t)); document.querySelector('#gearbox-rpm').textContent = number(gearbox(t));
 });
 clutch.draw(0);
 </script>

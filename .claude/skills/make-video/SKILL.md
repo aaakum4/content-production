@@ -36,6 +36,19 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 - **Last line** answers the first. Stop there.
 - Cut anything that does not help answer the question, even if it is interesting.
 
+## Make the point obvious
+
+A viewer should never wonder what they are looking at or why it matters. For every part, in this order:
+
+1. **Ask the question** it answers, out loud and on screen: "What does the squeezing?"
+2. **Say its one job** in a short, plain sentence before showing how it works.
+3. **Show what happens without it.** This is the quickest way to make a purpose clear.
+4. **Tell the viewer where to look** just before the thing moves: "Watch the middle of the spring."
+5. **Sum it up** in one line they could repeat to a friend.
+
+Do not let a clever twist replace the point. If a viewer remembers the surprise but not what the part
+is for, rewrite it. Use the plain word every time instead of hinting.
+
 ## Making scenes
 
 One file per scene: `projects/<name>/scenes/<scene>.html`, holding only styles, markup and a script.
