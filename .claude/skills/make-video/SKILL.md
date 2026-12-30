@@ -43,6 +43,9 @@ The builder adds the page, fonts, colours and timeline (`tools/video/kit.css`, `
 
 - Time everything from the words: `tl.to(x, {...}, at('friction disc'))`. A phrase that is not
   spoken stops the build. Never type a time in seconds.
+- Sound effects are made from code (`tools/video/sound.py`) and listed in the scene's `sound` block:
+  engine, slip, grind, clunk, bite, pedal, whoosh, shot. The engine follows the same rpm curve as the
+  number on screen. No music. Use a sound only when something visible causes it.
 - Use a model from `assets/models/` where one exists. Copy `projects/narration-test/scenes/` to start.
 - Pictures and clips go in `projects/<name>/media/` and are used as `assets/media/<file>`. Log each
   one in `credits.csv`.

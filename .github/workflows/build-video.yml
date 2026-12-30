@@ -162,8 +162,8 @@ jobs:
       - name: Join, add sound and check
         run: |
           sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends ffmpeg
-          python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
+          sudo apt-get install --yes --no-install-recommends ffmpeg python3-numpy
+          /usr/bin/python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
 
       - name: Show report
         if: always()

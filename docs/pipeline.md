@@ -15,7 +15,7 @@ Claude handles ideas, research, scripts and image sourcing.
    narration, captions and quality checks (`tools/video/build.py`).
 6. **Final render**: the same workflow, started by hand with quality set to `final`.
 
-Built so far: all except media fetching, Shorts, music and sound effects.
+Built so far: all except media fetching and Shorts.
 
 ## Decisions
 - The repository is public, which makes standard GitHub machines free.
@@ -26,6 +26,8 @@ Built so far: all except media fetching, Shorts, music and sound effects.
   `CLAUDE.md` and `AGENTS.md` that `hyperframes init` creates.
 - Final renders are started by hand, which is the approval. They stop if any scene still lacks
   graphics or narration, or if the script changed after it was voiced.
+- No music. Sound effects are generated from the numbers on screen, so nothing needs a licence
+  and no audio files are stored. They sit under the narration and dip while he speaks.
 - Scenes are rendered silent and the narration is added once at the end, so sound never drifts.
 - Drafts are full size at 15 frames a second, which halves the wait. Finals run at 30.
 - Three.js, GSAP, esbuild and the Archivo font are pinned in `package.json`. The scenes need them,

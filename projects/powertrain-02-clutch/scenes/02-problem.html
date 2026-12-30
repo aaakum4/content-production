@@ -1,0 +1,86 @@
+<script type="application/json" id="sound">
+{"curves": {
+  "engine": [[0, 1000], ["Let it slow down", 1000], ["after:it stalls", 0], ["But you're sitting", 0], ["red light", 1000],
+             ["after:Join them instantly", 1000], ["has to give", 600], ["Either the car", 1000], ["after:gets dragged", 1000], ["match the car", 0],
+             ["If you've ever", 0], ["the second one", 0], ["What you need", 1000], ["tightens smoothly", 1000], ["after:until it's solid", 850]],
+  "gearbox": [[0, 0], ["after:Join them instantly", 0], ["has to give", 600], ["Either the car", 0], ["after:leaps forward", 0], ["to match the engine", 1000],
+              ["or the engine", 0], ["starts loose", 0], ["after:until it's solid", 850]],
+  "gap": [[0, 1], ["Join them instantly", 1], ["after:Join them instantly", 0], ["after:has to give", 0], ["the car leaps", 1], ["leaps forward", 1], ["after:leaps forward", 0],
+          ["after:to match the engine", 0], ["engine gets dragged", 1], ["gets dragged", 1], ["after:gets dragged", 0], ["If you've ever", 0], ["after:the second one", 1], ["starts loose", 0.35], ["after:until it's solid", 0]]},
+ "sounds": [{"sound": "engine", "curve": "engine"},
+  {"sound": "clunk", "at": "after:Join them instantly"}, {"sound": "clunk", "at": "after:leaps forward"},
+  {"sound": "clunk", "at": "after:gets dragged"},
+  {"sound": "slip", "from": "starts loose", "to": "until it's solid"}, {"sound": "bite", "at": "until it's solid"}]}
+</script>
+<div id="stage" class="full"></div>
+<div class="tag" id="t-engine">Engine</div><div class="tag" id="t-gearbox">Gearbox</div>
+<div class="readouts" id="read"><div><b id="engine-rpm"></b><span>Engine rpm</span></div><div id="gearbox"><b id="gearbox-rpm"></b><span>Gearbox rpm</span></div></div>
+<script src="assets/three.js"></script>
+<script>
+const T = THREE, engine = curve('engine'), gearbox = curve('gearbox'), gap = curve('gap');
+const canvas = document.querySelector('#stage').appendChild(document.createElement('canvas'));
+const paint = new T.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true}); paint.setSize(1920, 1080, false);
+const world = new T.Scene(); world.background = new T.Color('#eef1f3');
+world.environment = new T.PMREMGenerator(paint).fromScene(new T.RoomEnvironment(), .03).texture; world.environmentIntensity = .9;
+paint.toneMapping = T.ACESFilmicToneMapping; paint.shadowMap.enabled = true; paint.shadowMap.type = T.PCFSoftShadowMap;
+const sun = new T.DirectionalLight(0xfff4e6, 3); sun.position.set(2, 9, 5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 9; sun.shadow.normalBias = .03;
+Object.assign(sun.shadow.camera, {left: -12, right: 12, top: 8, bottom: -8}); world.add(sun);
+const floor = new T.Mesh(new T.PlaneGeometry(90, 90), new T.ShadowMaterial({opacity: .2})); floor.rotation.x = -Math.PI / 2; floor.position.y = -2.1; floor.receiveShadow = true; world.add(floor);
+const camera = new T.PerspectiveCamera(26, 16 / 9, .1, 100);
+const solid = color => new T.MeshStandardMaterial({color, roughness: .34, metalness: .85});
+const BLUE = new T.Color('#1b4dff'), HEAT = new T.Color('#ff8a00');
+// One half of the join: a shaft, a disc and a stripe that makes its speed easy to see.
+function half(side, color) {
+  const group = new T.Group(), body = solid(color), stripe = new T.MeshBasicMaterial({color: '#ffffff'}), glow = solid('#6b5a49'); glow.metalness = .05; glow.roughness = .85;
+  const part = (radius, length, x, material) => {
+    const shape = new T.CylinderGeometry(radius, radius, length, 96); shape.rotateZ(Math.PI / 2);
+    const mesh = new T.Mesh(shape, material); mesh.position.x = side * x; mesh.castShadow = mesh.receiveShadow = true; group.add(mesh); return mesh;
+  };
+  part(.36, 14, 7.3, body); part(1.62, .3, .27, body); part(.62, .3, .55, body); part(1.6, .12, .06, glow);
+  for (let i = 0; i < 3; i++) {
+    const a = i * Math.PI * 2 / 3;
+    const face = new T.Mesh(new T.BoxGeometry(.012, 1.05, .2), stripe);
+    face.position.set(side * -.004, Math.cos(a) * .95, Math.sin(a) * .95); face.rotation.x = a; group.add(face);
+    const edge = new T.Mesh(new T.BoxGeometry(.3, .012, .24), stripe);
+    edge.position.set(side * .27, Math.cos(a) * 1.623, Math.sin(a) * 1.623); edge.rotation.x = a; group.add(edge);
+    const line = new T.Mesh(new T.BoxGeometry(13, .012, .1), stripe);
+    line.position.set(side * 7.3, Math.cos(a) * .362, Math.sin(a) * .362); line.rotation.x = a; group.add(line);
+  }
+  world.add(group); return {group, body, glow, base: new T.Color(color)};
+}
+const left = half(-1, '#3b444c'), right = half(1, '#98a3ac');
+// Turned at one twentieth of real speed, so the eye can follow it.
+const STEP = 1 / 60, turnsE = [0], turnsG = [0];
+for (let t = 0; t <= SCENE.duration + 1; t += STEP) {
+  turnsE.push(turnsE.at(-1) + engine(t) / 60 * Math.PI * 2 * STEP / 20);
+  turnsG.push(turnsG.at(-1) + gearbox(t) / 60 * Math.PI * 2 * STEP / 20);
+}
+const spot = new T.Vector3();
+function place(id, x, shown) {
+  const tag = document.querySelector(id); spot.set(x, .75, 0).project(camera);
+  tag.style.opacity = shown; tag.style.transform = `translate(${(spot.x + 1) * 960}px,${(1 - spot.y) * 540}px) translate(-50%,-100%)`;
+}
+const S = {nameE: 0, nameG: 0, in: 0, angle: .62, blueE: 0, blueG: 0, heat: 0, lurch: 0}, show = {duration: .45, ease: 'power3.out'};
+const number = x => (Math.round(x / 10) * 10).toLocaleString('en');
+function draw(t) {
+  const i = Math.round(t / STEP), shake = engine(t) > 20 && engine(t) < 650 ? Math.sin(t * 74) * .025 : 0; // shudders before it stalls
+  left.group.rotation.x = turnsE[i]; right.group.rotation.x = turnsG[i];
+  left.group.position.set(-gap(t) * .55, shake, 0);
+  right.group.position.set(gap(t) * .55 + (1 - S.in) * 9 + S.lurch, shake * (1 - gap(t)), 0);
+  left.body.color.copy(left.base).lerp(BLUE, S.blueE * .85); right.body.color.copy(right.base).lerp(BLUE, S.blueG * .85);
+  for (const half of [left, right]) half.glow.emissive.copy(HEAT).multiplyScalar(S.heat * 1.6);
+  const d = 12.4; camera.position.set(Math.sin(S.angle) * d, 2.9, Math.cos(S.angle) * d); camera.lookAt(0, .42, 0); camera.updateMatrixWorld();
+  paint.render(world, camera);
+  place('#t-engine', left.group.position.x - 2.3, S.nameE); place('#t-gearbox', right.group.position.x + 2.3, S.nameG);
+  document.querySelector('#engine-rpm').textContent = number(engine(t));
+  document.querySelector('#gearbox-rpm').textContent = number(gearbox(t));
+}
+tl.to(S, {angle: -.42, duration: SCENE.duration, ease: 'sine.inOut'}, 0);
+tl.fromTo('#read', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('turning already'));
+tl.to(S, {nameE: 1, ...show}, at('An engine')).to(S, {nameG: 1, ...show}, at('neither is the gearbox')).to(S, {nameE: 0, nameG: 0, ...show}, at('Join them instantly'));
+tl.set('#gearbox', {opacity: 0}, 0).to(S, {in: 1, duration: 1.1, ease: 'power3.out'}, at('The wheels')).to('#gearbox', {opacity: 1, ...show}, at('neither is the gearbox'));
+tl.to(S, {blueE: 1, ...show}, at('one shaft')).to(S, {blueE: 0, blueG: 1, ...show}, at('the other')).to(S, {blueG: 0, ...show}, at('and you have to join'));
+tl.to(S, {lurch: .5, duration: .25, ease: 'power3.out'}, until('leaps forward')).to(S, {lurch: 0, duration: .5}, at('or the engine'));
+tl.to(S, {heat: 1, duration: .8}, at('starts loose')).to(S, {heat: 0, duration: .7}, at("until it's solid"));
+tl.eventCallback('onUpdate', () => draw(tl.time())); draw(0);
+</script>

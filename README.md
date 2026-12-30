@@ -85,7 +85,7 @@ Scenes without graphics yet appear as storyboard cards. Only changed scenes are 
 ## Next
 
 1. Voice the clutch script and make its scenes.
-2. Add music and sound effects to the builder.
+2. Add footage and photo fetching to the builder.
 3. Continue the series in `projects/powertrain/series.md`.
 
 Decisions and their reasons are in [docs/pipeline.md](docs/pipeline.md). Instructions for Claude

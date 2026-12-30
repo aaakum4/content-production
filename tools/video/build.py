@@ -197,15 +197,55 @@ def render(folder, scene, quality, output):
 
 # ---------------------------------------------------------------- joining
 
-def narration_track(name, scenes, output):
-    """Places every scene's audio at its exact start and sets the loudness."""
+def effects_track(name, scenes, fps, total, output):
+    """Writes every scene's sound effects as one track. Returns False if there are none."""
+    import wave
+
+    import numpy as np
+
+    from sound import RATE, SoundError, scene_sound
+    track, used = np.zeros(int(total / fps * RATE) + RATE), False
+    for scene in scenes:
+        page = ROOT / "projects" / name / "scenes" / f"{scene['scene']}.html"
+        if not page.exists():
+            continue
+        words = [{**w, "start": w["start"] + LEAD, "end": w["end"] + LEAD} for w in scene["words"]]
+        try:
+            made = scene_sound(page.read_text(encoding="utf-8"), words, scene["frames"] / fps)
+        except (SoundError, KeyError, ValueError) as error:
+            raise BuildError(f"Sound in {page.name}: {error}") from error
+        if made is not None:
+            first = int(scene["first_frame"] / fps * RATE)
+            track[first:first + len(made)] += made
+            used = True
+    if used:
+        with wave.open(str(output), "wb") as file:
+            file.setnchannels(1)
+            file.setsampwidth(2)
+            file.setframerate(RATE)
+            file.writeframes((np.clip(track, -1, 1) * 32767).astype("<i2").tobytes())
+    return used
+
+
+def sound_track(name, scenes, fps, total, output):
+    """Places every scene's narration at its exact start, adds effects and sets the loudness.
+
+    Effects drop a little whenever the narrator speaks."""
     inputs, chains, labels = [], [], []
     for index, scene in enumerate(scenes):
         inputs += ["-i", ROOT / "projects" / name / "voice" / scene["file"]]
         delay = round((scene["start"] + LEAD) * 1000)
         chains.append(f"[{index}]aresample=48000,adelay={delay}:all=1[a{index}]")
         labels.append(f"[a{index}]")
-    mix = ";".join(chains) + f";{''.join(labels)}amix=inputs={len(scenes)}:normalize=0[mix]"
+    mix = ";".join(chains) + f";{''.join(labels)}amix=inputs={len(scenes)}:normalize=0"
+    effects = output.with_suffix(".effects.wav")
+    if effects_track(name, scenes, fps, total, effects):
+        inputs += ["-i", effects]
+        mix += (f",apad=whole_dur={total / fps:.3f},asplit[voice][key];[{len(scenes)}][key]sidechaincompress="
+                "threshold=0.02:ratio=2.5:attack=40:release=450[under];"
+                "[voice][under]amix=inputs=2:normalize=0:duration=longest[mix]")
+    else:
+        mix += "[mix]"
     raw = output.with_suffix(".raw.wav")
     run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", mix, "-map", "[mix]",
          "-c:a", "pcm_s24le", raw])
@@ -217,6 +257,7 @@ def narration_track(name, scenes, output):
          f"measured_LRA={found['input_lra']}:measured_thresh={found['input_thresh']}:"
          f"offset={found['target_offset']}:linear=true", "-ar", "48000", "-ac", "2", output])
     raw.unlink()
+    effects.unlink(missing_ok=True)
 
 
 def captions(scenes):
@@ -306,8 +347,8 @@ def finish(name, quality):
     total = sum(scene["frames"] for scene in scenes)
     command = ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing]
     if voiced:
-        sound = work / "narration.wav"
-        narration_track(name, scenes, sound)
+        sound = work / "sound.wav"
+        sound_track(name, scenes, fps, total, sound)
         command += ["-i", sound, "-af", f"apad=whole_dur={total / fps:.6f}", "-map", "0:v", "-map", "1:a",
                     "-c:a", "aac", "-b:a", "256k"]
     run([*command, "-c:v", "copy", "-t", f"{total / fps:.6f}", "-movflags", "+faststart", video])

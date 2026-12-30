@@ -1,0 +1,36 @@
+<script type="application/json" id="sound">
+{"curves": {
+  "engine": [[0, 2000], ["The engine dips", 2000], ["Then the two numbers", 1550], ["after:numbers meet", 1400], ["all the engine's", 1400], ["end", 1900]],
+  "gearbox": [[0, 0], ["starts to turn", 0], ["The gearbox climbs", 350], ["Then the two numbers", 1050], ["after:numbers meet", 1400], ["all the engine's", 1400], ["end", 1900]]},
+ "sounds": [{"sound": "engine", "curve": "engine"}, {"sound": "pedal", "at": "bring the pedal"},
+  {"sound": "slip", "from": "The squeeze begins", "to": "after:numbers meet"}, {"sound": "bite", "at": "after:numbers meet"}]}
+</script>
+<div id="stage" class="full"></div>
+<div class="readouts"><div><b id="engine-rpm"></b><span>Engine rpm</span></div><div><b id="gearbox-rpm"></b><span>Gearbox rpm</span></div></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const engine = curve('engine'), gearbox = curve('gearbox'), stage = document.querySelector('#stage');
+const clutch = Clutch(stage, {duration: SCENE.duration, engineRpm: engine, gearboxRpm: gearbox});
+const {S, label, view, SIDE} = clutch, show = {duration: .45, ease: 'power3.out'}, met = until('numbers meet');
+Object.assign(S, {...SIDE, open: 1, side: 1});
+const readouts = document.querySelector('.readouts');
+// Out of the side view and into the dark.
+tl.to(S, {...view(3.9, 2.9, 6.6, .35, .4), night: 1, duration: 1.6, ease: 'power2.inOut'}, 0).set(S, {side: 0}, .8);
+tl.to(S, {open: .42, duration: at('The squeeze begins') - at('bring the pedal'), ease: 'sine.inOut'}, at('bring the pedal'));
+tl.to(S, {engine: 1, ...show}, at('The engine is')).to(S, {engine: 0, shaft: 1, ...show}, at('The gearbox is')).to(S, {shaft: 0, ...show}, at('The squeeze begins'));
+tl.to(S, {open: 0, duration: met - at('The squeeze begins'), ease: 'sine.inOut'}, at('The squeeze begins'));
+tl.to(label, {disc: 1, ...show}, at('friction disc')).to(label, {disc: 0, duration: .2}, at('The engine dips'));
+tl.to(S, {heat: 1, duration: 2.5, ease: 'power1.inOut'}, at('starts to turn'));
+tl.to(S, {...view(2.7, 2.4, 5.2, .25, .75), duration: met - at('For a second'), ease: 'sine.inOut'}, at('For a second'));
+tl.to(label, {slip: 1, ...show}, at('called slip')).to(label, {slip: 0, duration: .2}, at('Then the two'));
+tl.to(S, {heat: 0, duration: 1.4}, met);
+tl.to(S, {...view(4.4, 2.5, 7.6, .4, .3), duration: SCENE.duration - at('The disc is locked'), ease: 'sine.inOut'}, at('The disc is locked'));
+tl.to(S, {engine: 1, duration: .5}, at("engine's turning force")).to(S, {disc: 1, shaft: 1, duration: .5}, at('goes straight through'));
+const number = x => (Math.round(x / 10) * 10).toLocaleString('en');
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time(); clutch.draw(t); readouts.style.setProperty('--c', stage.style.getPropertyValue('--c'));
+  document.querySelector('#engine-rpm').textContent = number(engine(t));
+  document.querySelector('#gearbox-rpm').textContent = number(gearbox(t));
+});
+clutch.draw(0);
+</script>

@@ -14,6 +14,29 @@ function spoken(phrase, nth = 1) {
 }
 const at = (phrase, nth) => spoken(phrase, nth)[0].start;
 const until = (phrase, nth) => spoken(phrase, nth)[1].end;
+// The "sound" block in a scene lists numbers that change, such as engine speed. The builder makes
+// the sound from the same numbers (sound.py), so the picture and the sound always agree.
+//   const engine = curve('engine');  engine(t)  the value at any time
+const plan = () => JSON.parse(document.querySelector('#sound').textContent);
+function moment(when) {
+  if (typeof when === 'number') return when;
+  if (when === 'end') return SCENE.duration;
+  const [phrase, nth] = when.replace(/^after:/, '').split('#');
+  return (when.startsWith('after:') ? until : at)(phrase, Number(nth || 1));
+}
+function curve(name) {
+  const points = plan().curves[name].map(([when, value]) => [moment(when), value]);
+  return t => {
+    let value = points[0][1];
+    for (let i = 1; i < points.length; i++) {
+      const [a, from] = points[i - 1], [b, to] = points[i];
+      if (t < a) break;
+      const k = Math.min(1, Math.max(0, (t - a) / Math.max(b - a, 1e-6)));
+      value = from + (to - from) * k * k * (3 - 2 * k);
+    }
+    return value;
+  };
+}
 let sceneFailed = false;
 addEventListener('error', () => { sceneFailed = true; });
 function finishScene() {
