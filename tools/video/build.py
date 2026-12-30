@@ -18,8 +18,10 @@ import csv
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 from pathlib import Path
@@ -33,7 +35,8 @@ VOICE = json.loads((ROOT / "tools/narrator/voice.json").read_text(encoding="utf-
 LEAD = 0.3   # each scene appears this long before its first word
 TAIL = 1.2   # picture held after the last word of the video
 WORDS_PER_SECOND = 163 / 60  # only for estimating before the narration exists
-QUALITY = {"draft": {"fps": 15, "render": "draft"}, "final": {"fps": 30, "render": "delivery"}}
+# "minutes" is how long one part may take before it counts as frozen and is started again.
+QUALITY = {"draft": {"fps": 15, "render": "draft", "minutes": 14}, "final": {"fps": 30, "render": "delivery", "minutes": 32}}
 LOUDNESS = -14  # LUFS, the level YouTube plays at
 PART = 10       # seconds; longer scenes are rendered in parts, each on its own machine
 ROOM = -62      # dB; quiet room sound that hides the voice engine's gaps of total silence
@@ -48,6 +51,23 @@ def run(command, **options):
     if result.returncode:
         raise BuildError(f"{Path(command[0]).name} failed:\n{(result.stdout + result.stderr)[-3000:]}")
     return result.stdout + result.stderr
+
+
+def run_or_retry(command, minutes, attempts=3):
+    """Runs a render. The browser it uses freezes now and then, so a stuck one is stopped and tried again."""
+    for attempt in range(1, attempts + 1):
+        process = subprocess.Popen([str(part) for part in command], stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                   text=True, start_new_session=True)
+        try:
+            log, _ = process.communicate(timeout=minutes * 60)
+            if process.returncode == 0:
+                return
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.communicate()
+            log = f"It froze for {minutes} minutes."
+        print(f"Render attempt {attempt} of {attempts} failed:\n{log[-1500:]}", flush=True)
+    raise BuildError("The scene could not be rendered.")
 
 
 def load(path):
@@ -218,9 +238,9 @@ def count_frames(video):
 def render(folder, scene, quality, part, output):
     settings = QUALITY[quality]
     first, length = parts(scene, quality)[part]
-    run([ROOT / "node_modules/.bin/hyperframes", "render", folder, "--output", output, "--fps",
+    run_or_retry([ROOT / "node_modules/.bin/hyperframes", "render", folder, "--output", output, "--fps",
          settings["fps"], "--quality", settings["render"], "--start", f"{first / settings['fps']:.6f}", "--end",
-         f"{(first + length) / settings['fps']:.6f}", "--no-best-effort", "--sdr", "--quiet"])
+         f"{(first + length) / settings['fps']:.6f}", "--no-best-effort", "--sdr", "--quiet"], settings["minutes"])
     frames = count_frames(output)
     if frames != length:
         raise BuildError(f"{output.name} has {frames} frames, but needs {length}.")
@@ -423,7 +443,7 @@ def export_intro():
     import wave
 
     from sound import RATE, scene_sound
-    QUALITY["intro"] = {"fps": 60, "render": "delivery"}
+    QUALITY["intro"] = {"fps": 60, "render": "delivery", "minutes": 10}
     seconds = seconds_of(INTRO)
     scene = {"scene": "00-intro", "frames": round(seconds * 60), "words": []}
     folder = prepare("channel-intro", scene, "intro")
