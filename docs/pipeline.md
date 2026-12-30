@@ -37,7 +37,9 @@ Built so far: stages 1 and 3.
 - Long-form YouTube videos come first. The old `reel-style.md` is not reused; it
   was made for Roblox shorts.
 - The narrator is the VoiceStudio voice "better... pls", set in
-  `tools/narrator/voice.json`. The owner has permission to use its reference clip.
+  `tools/narrator/voice.json`. It copies a friend's voice, with his permission. If he
+  withdraws it, stop using the voice for new videos.
+- Select **Yes** under "AI use" in YouTube Studio for every video with this narrator.
 - Narration uses VoiceStudio's default engine, OmniVoice. Its weights are licensed
   for non-commercial use, which is acceptable while the channel is not monetised.
   Before monetising, switch to an engine such as VoxCPM2.

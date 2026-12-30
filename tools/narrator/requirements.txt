@@ -1,6 +1,0 @@
-# Free narrator voice. Kept apart from tools/requirements.txt because it needs
-# its own versions of shared packages.
---extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.11.0
-torchaudio==2.11.0
-qwen-tts==0.1.1

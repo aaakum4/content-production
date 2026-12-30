@@ -64,6 +64,7 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
   only when nothing else can show the point.
 - Use only media whose licence allows reposting. Never commit passwords or keys.
 - The narrator's voice model is licensed for non-commercial use. Change it before monetising.
+- The narrator is an AI voice, so select **Yes** under "AI use" on every YouTube upload.
 - Narration is the only audio kept in Git. Other media goes in GitHub Releases.
 
 ## Next
