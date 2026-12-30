@@ -54,7 +54,9 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
 - **Narrator:** the VoiceStudio voice "better... pls". Its settings are in
   `tools/narrator/voice.json`, so every video uses the same voice.
 - **Narration:** `narrate.py` on the Mac, and `check-narration.yml` on GitHub.
-- **Claude skill:** `.claude/skills/narration/` tells Claude how to run this stage.
+- **Claude skills:** `.claude/skills/make-video/` covers planning, scripts and quality checks.
+  `.claude/skills/narration/` covers voicing.
+- **Evidence:** `references/longform/what-works.md` records what the reference videos do well.
 - **Style guide:** `.agents/rules/style-guide.md`, with a detailed 3D example in
   `templates/longform/detailed-3d/`.
 - **Test project:** `projects/narration-test/` has been through the GitHub word check.

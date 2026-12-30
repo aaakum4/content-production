@@ -29,6 +29,8 @@ Use the first one that shows the point properly:
 4. Detailed 3D, only for how something works: one or two key moments in a video, about 60 to
    90 seconds in total
 
+For mechanisms, follow the 3D, labelled side view, then 3D pattern in the `make-video` skill.
+
 Mechanisms must be correct. Parts push each other the way they do in reality; check this against
 a source before building. Say when movement is exaggerated or a number is illustrative.
 
