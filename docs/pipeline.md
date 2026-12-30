@@ -1,7 +1,8 @@
 # Production pipeline
 
 Production tools run on GitHub Actions, not on a personal computer. Narration is
-the exception: it is voiced in VoiceStudio on the Mac.
+the exception: it is voiced in VoiceStudio on the Mac, with settings kept light.
+Claude handles ideas, research, scripts and image sourcing.
 
 ## Stages
 1. **Environment check**: `tools/check.sh`, run by `check-environment.yml`.

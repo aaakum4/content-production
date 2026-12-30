@@ -6,8 +6,9 @@
   "language": "en",
   "speed": 1.0,
   "seed": 7,
-  "steps": 32,
-  "takes": 3,
+  "steps": 16,
+  "takes": 2,
+  "rest_seconds": 3,
   "max_word_error": 0.12,
   "paragraph_gap": 0.45,
   "scene_gap": 0.8

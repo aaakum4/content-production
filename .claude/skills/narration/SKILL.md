@@ -29,6 +29,8 @@ Keep paragraphs to one to four sentences. Write numbers and units the way they s
 
 - The engine's weights are licensed for non-commercial use, which suits an unmonetised channel.
   If the channel starts earning, set `monetised` to `true` in `voice.json` and change the engine.
+- Go easy on the Mac: never render video there, never run two narrations at once, and only
+  voice an approved script. `steps`, `takes` and `rest_seconds` in `voice.json` control the load.
 - Time visuals and captions from `timings.json`, not from guesses.
 - After a script edit, run step 3 again: only changed paragraphs are voiced, but later scene
   start times move, so re-time the scenes that follow.

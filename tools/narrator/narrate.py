@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import uuid
@@ -231,6 +232,7 @@ def voice_paragraph(text, spoken, voice, engine, cache, force):
     best = None
     trial = cache / f"{key}.trial.wav"
     for take in range(voice["takes"]):
+        time.sleep(voice["rest_seconds"])  # lets the computer cool between takes
         seed = voice["seed"] + take
         trial.write_bytes(speak(spoken, voice, engine, seed))
         heard = listen(trial)
