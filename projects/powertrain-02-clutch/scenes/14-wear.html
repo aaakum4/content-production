@@ -6,14 +6,14 @@
 <script type="application/json" id="sound">
 {"curves": {"engine": [[0, 900], ["Then one day", 1800], ["the engine revs", 2000], ["revs climb", 4600], ["end", 4600]],
   "wear": [[0, 0], ["Every slip", 0], ["As it gets", 0.35], ["a new angle", 1], ["end", 1]],
-  "life": [[0, 0.04], ["At first", 0.04], ["pushes harder", 0.55], ["Only near", 0.62], ["finally drop", 1], ["end", 1]]},
+  "life": [[0, 0.04], ["At first", 0.04], ["pushes harder", 0.24], ["when it was new", 0.6], ["Only near", 0.62], ["finally drop", 1], ["end", 1]]},
  "sounds": [{"sound": "slip", "from": "Every slip", "to": "a little lining"}, {"sound": "engine", "curve": "engine", "from": "Then one day", "gain": 2}, {"sound": "slip", "from": "the engine revs", "to": "That's a worn"}]}
 </script>
 <div id="stage" class="full"></div>
 <svg id="chart" class="full" viewBox="0 0 1920 1080"><g stroke="#15191d" stroke-width="4" fill="none"><path d="M260,240 V860 H1700"/></g>
   <path id="line" fill="none" stroke="#1b4dff" stroke-width="12" stroke-linecap="round"/><path id="limit" d="M260,640 H1700" stroke="#ff5a00" stroke-width="5" stroke-dasharray="18 16"/>
   <circle id="dot" r="22" fill="#15191d"/><text x="260" y="214">How hard the spring pushes</text><text x="260" y="925">New lining</text><text x="1700" y="925" text-anchor="end">Worn out</text><text id="too" x="290" y="690" style="fill:#d94a00">Below this, it slips</text></svg>
-<div class="ask" id="q">What happens as it wears?</div><div class="ask" id="q2" style="max-width:1200px;top:64px">At first, it pushes harder</div>
+<div class="ask" id="q">What happens as it wears?</div><div class="ask" id="q2" style="max-width:1200px;top:64px">At first, it pushes harder</div><div class="ask" id="q3" style="max-width:1400px;top:64px">So an older car's pedal can feel heavier</div>
 <div id="gauge"><div class="readouts"><div><b id="rpm"></b><span>Engine rpm</span></div><div><b>80</b><span>Road speed, km/h</span></div></div></div>
 <script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
 <script>
@@ -30,7 +30,7 @@ const x = k => 260 + 1400 * k, force = k => 560 - 270 * Math.sin(Math.min(1, k /
 let d = ''; for (let i = 0; i <= 160; i++) d += `${i ? 'L' : 'M'}${x(i / 160)},${force(i / 160)}`; $('#line').setAttribute('d', d);
 const long = $('#line').getTotalLength(), P = {drawn: 0}; $('#line').style.strokeDasharray = long;
 tl.to(P, {drawn: 1, duration: 1.6, ease: 'power1.inOut'}, at('But this spring')).fromTo('#dot', {opacity: 0}, {opacity: 1, ...show}, at('At first'));
-tl.fromTo('#q2', {opacity: 0, y: 0}, {opacity: 1, ...show}, at('At first')).to('#q2', {opacity: 0, ...hide}, at('Only near')).fromTo(['#limit', '#too'], {opacity: 0}, {opacity: 1, ...show}, at('Only near'));
+tl.fromTo('#q2', {opacity: 0, y: 0}, {opacity: 1, ...show}, at('At first')).to('#q2', {opacity: 0, ...hide}, at("That's why") - .15).fromTo('#q3', {opacity: 0}, {opacity: 1, ...show}, at("That's why")).to('#q3', {opacity: 0, ...hide}, at('Only near')).fromTo(['#limit', '#too'], {opacity: 0}, {opacity: 1, ...show}, at('Only near'));
 tl.to('#gauge', {opacity: 1, duration: .35}, gauge);
 tl.eventCallback('onUpdate', () => {
   const t = tl.time(); if (t < chart + .5) { S.wear = wear(t); clutch.draw(t); }
