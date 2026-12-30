@@ -77,12 +77,23 @@ def time_script_words(text, heard, duration):
     return [{"word": word, "start": start, "end": end} for word, (start, end) in zip(shown, times)]
 
 
+def whole_words(pieces):
+    """Rejoins words that Whisper splits, such as " 3" and ",000"."""
+    words = []
+    for piece in pieces:
+        if words and not piece["word"].startswith(" "):
+            words[-1] = {**words[-1], "word": words[-1]["word"] + piece["word"], "end": piece["end"]}
+        else:
+            words.append(piece)
+    return words
+
+
 def check_scene(scene, audio, transcribe, normalise):
     words, flagged = [], []
     for number, paragraph in enumerate(scene["paragraphs"], 1):
         begin, length = paragraph["start"], paragraph["duration"]
         clip = audio[int(begin * RATE):int((begin + length) * RATE)]
-        heard = transcribe(clip)
+        heard = whole_words(transcribe(clip))
         said = " ".join(word["word"].strip() for word in heard)
         # A respelled word is usually heard back in its normal spelling, so accept either.
         error = min(word_error(normalise(wanted).split(), normalise(said).split())

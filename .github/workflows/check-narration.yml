@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - projects/*/voice/narration.json
+      - tools/narrator/check_words.py
 
 defaults:
   run:
