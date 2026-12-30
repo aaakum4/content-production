@@ -22,6 +22,7 @@ Keep paragraphs to one to four sentences. Write numbers and units the way they s
 3. Ask the user to listen to the whole narration.
 4. Upload `voice/*.wav` (not `voice/parts/`) to the GitHub Release `media-<name>`, replacing
    older files with the same name. Create the release as a prerelease if it does not exist.
+   Cloud sessions are not allowed to create releases, so there the user uploads the files.
 5. Only after the upload, commit and push `voice/narration.json`. This starts the
    "Check narration" workflow, which commits `voice/timings.json`.
 6. Read `review` in `timings.json`. For each paragraph, decide whether it was misread:
