@@ -1,0 +1,67 @@
+name: Check narration
+
+# Listens to new narration, compares it with the script and saves the time
+# of every word to projects/<name>/voice/timings.json.
+# Runs when a project's narration.json changes, or by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - projects/*/voice/narration.json
+      - tools/narrator/check_words.py
+
+defaults:
+  run:
+    shell: bash # stops when any part of a piped command fails
+
+permissions:
+  contents: write # commits timings.json
+
+concurrency:
+  group: check-narration-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Find narration to check
+        id: find
+        run: |
+          python3 tools/narrator/check_words.py --pending | tee pending.txt
+          echo "count=$(wc -l < pending.txt)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.find.outputs.count != '0'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Install Whisper
+        if: steps.find.outputs.count != '0'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r tools/requirements.txt
+
+      - name: Check words
+        if: steps.find.outputs.count != '0'
+        run: |
+          while read -r project; do
+            python tools/narrator/check_words.py "projects/$project" \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+          done < pending.txt
+
+      - name: Save timings
+        if: steps.find.outputs.count != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/*/voice/timings.json
+          git commit --message "Time narration words"
+          git pull --rebase
+          git push

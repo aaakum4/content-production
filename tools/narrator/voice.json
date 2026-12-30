@@ -1,0 +1,13 @@
+{
+  "profile_name": "better... pls",
+  "profile_id": "2cdaef78",
+  "engine": "omnivoice",
+  "monetised": false,
+  "language": "en",
+  "speed": 1.0,
+  "seed": 7,
+  "steps": 16,
+  "rest_seconds": 3,
+  "paragraph_gap": 0.45,
+  "scene_gap": 0.8
+}
