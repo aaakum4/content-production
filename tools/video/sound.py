@@ -155,12 +155,32 @@ def shot(length, noise):
     return out
 
 
+def charge(length, noise):
+    """Energy building up: a rising hum with a tremble that speeds up."""
+    k = np.linspace(0, 1, length)
+    t = np.arange(length) / RATE
+    hum = sum(level * np.sin(2 * np.pi * np.cumsum(f * (1 + 1.6 * k ** 2)) / RATE) for f, level in ((70, .8), (140.6, .5), (281, .3), (563, .14)))
+    tremble = .72 + .28 * np.sin(2 * np.pi * np.cumsum(7 + 22 * k) / RATE)
+    return (hum * .6 + band(noise, 900, 6000) * .9 * k ** 2) * tremble * k ** 1.4
+
+
+def blast(length, noise):
+    """The release: a deep hit, then a rush of air that passes and fades."""
+    t = np.arange(length) / RATE
+    hit = np.sin(2 * np.pi * (38 * t + 2.6 * (1 - np.exp(-t * 16)))) * np.exp(-t / .34)
+    crack = band(noise, 500, 7000) * np.exp(-t / .05) * 1.3
+    rush = band(noise, 160, 2400) * np.exp(-((t - .28) / .24) ** 2) * 1.5
+    tail = band(noise, 90, 700) * np.exp(-t / .7) * .8 * np.clip(t / .1, 0, 1)
+    return hit + crack + rush + tail
+
+
 # sound: (maker, seconds long when no "to" is given, level in dB under the narration, fade in, fade out)
 SOUNDS = {
     "engine": (engine, None, -11, .08, .25), "slip": (slip, 1.5, -9, .25, .35),
     "grind": (grind, .9, -8, .03, .12), "clunk": (clunk, .7, -12, .001, .1),
     "bite": (bite, .9, -14, .004, .1), "pedal": (pedal, .3, -14, .001, .05),
     "whoosh": (whoosh, 1.3, -20, .05, .1), "shot": (shot, 1.5, -20, .01, .1),
+    "charge": (charge, 1.5, -13, .2, .03), "blast": (blast, 2.4, -7, .002, .6),
 }
 
 

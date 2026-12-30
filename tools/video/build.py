@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools/narrator"))
 from script_text import NarrationError, read_script  # noqa: E402
 
+INTRO = ROOT / "assets/intro/channel-intro.html"
 VOICE = json.loads((ROOT / "tools/narrator/voice.json").read_text(encoding="utf-8"))
 LEAD = 0.3   # each scene appears this long before its first word
 TAIL = 1.2   # picture held after the last word of the video
@@ -72,6 +73,14 @@ def estimate(script):
     return scenes
 
 
+def scene_file(name, scene):
+    return INTRO if scene == "00-intro" else ROOT / "projects" / name / "scenes" / f"{scene}.html"
+
+
+def seconds_of(page):
+    return float(re.search(r'data-seconds="([\d.]+)"', page.read_text(encoding="utf-8"))[1])
+
+
 def read_timeline(name, fps):
     """Returns (scenes with frame counts, whether narration exists)."""
     project = ROOT / "projects" / name
@@ -88,12 +97,13 @@ def read_timeline(name, fps):
         scenes = timings["scenes"]
     else:
         scenes = estimate(script)
-    # An optional silent opening: scenes/00-title.html, with its length in a data-seconds attribute.
-    title = project / "scenes/00-title.html"
-    if title.exists():
-        seconds = float(re.search(r'data-seconds="([\d.]+)"', title.read_text(encoding="utf-8"))[1])
-        scenes = [{**scene, "start": scene["start"] + seconds} for scene in scenes]
-        scenes.insert(0, {"scene": "00-title", "start": 0.0, "duration": seconds, "words": []})
+    # A project with scenes/00-title.html opens with the channel intro, then that title. Neither
+    # has narration, so each gives its own length in a data-seconds attribute.
+    if (project / "scenes/00-title.html").exists():
+        for opening in ("00-title", "00-intro"):
+            seconds = seconds_of(scene_file(name, opening))
+            scenes = [{**scene, "start": scene["start"] + seconds} for scene in scenes]
+            scenes.insert(0, {"scene": opening, "start": 0.0, "duration": seconds, "words": []})
     # Whole-number frame positions, so rounding never builds up over a long video.
     starts = [round(scene["start"] * fps) for scene in scenes]
     end = scenes[-1]["start"] + scenes[-1]["duration"] + LEAD + TAIL
@@ -152,7 +162,7 @@ def prepare(name, scene, quality):
                 assets / "fonts/archivo.woff2")
     for file in ("kit.js", "kit.css"):
         shutil.copy(ROOT / "tools/video" / file, assets)
-    source = project / "scenes" / f"{scene['scene']}.html"
+    source = scene_file(name, scene["scene"])
     body = source.read_text(encoding="utf-8") if source.exists() else storyboard(name, scene)
     if "assets/three.js" in body:
         run([modules / ".bin/esbuild", ROOT / "tools/video/three-entry.js", "--bundle", "--minify",
@@ -227,7 +237,7 @@ def effects_track(name, scenes, fps, total, output):
     from sound import RATE, SoundError, scene_sound
     track, used = np.zeros(int(total / fps * RATE) + RATE), False
     for scene in scenes:
-        page = ROOT / "projects" / name / "scenes" / f"{scene['scene']}.html"
+        page = scene_file(name, scene["scene"])
         if not page.exists():
             continue
         words = [{**w, "start": w["start"] + LEAD, "end": w["end"] + LEAD} for w in scene["words"]]
@@ -385,7 +395,7 @@ def finish(name, quality):
          f"fps=1/{every:.3f},scale=480:-1,tile=5x8:padding=6", "-frames:v", "1", "-q:v", "4",
          output / "overview.jpg"])
 
-    cards = [s["scene"] for s in scenes if not (project / "scenes" / f"{s['scene']}.html").exists()]
+    cards = [s["scene"] for s in scenes if not scene_file(name, s["scene"]).exists()]
     found, warnings = inspect(video, fps, scenes, cards, voiced)
     if cards:
         warnings.append("Still storyboard cards: " + ", ".join(cards))
@@ -408,16 +418,40 @@ def finish(name, quality):
         raise BuildError("A final video needs narration and graphics for every scene.")
 
 
+def export_intro():
+    """Makes the channel intro as a video of its own, at 60 frames a second."""
+    import wave
+
+    from sound import RATE, scene_sound
+    QUALITY["intro"] = {"fps": 60, "render": "delivery"}
+    seconds = seconds_of(INTRO)
+    scene = {"scene": "00-intro", "frames": round(seconds * 60), "words": []}
+    folder = prepare("channel-intro", scene, "intro")
+    render(folder, scene, "intro", 0, folder.with_suffix(".mp4"))
+    made = scene_sound(INTRO.read_text(encoding="utf-8"), [], seconds)
+    with wave.open(str(folder.with_suffix(".wav")), "wb") as file:
+        file.setnchannels(1)
+        file.setsampwidth(2)
+        file.setframerate(RATE)
+        file.writeframes((made.clip(-1, 1) * 32767).astype("<i2").tobytes())
+    output = folder.with_name("channel-intro.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", folder.with_suffix(".mp4"), "-i", folder.with_suffix(".wav"),
+         "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ac", "2", "-movflags", "+faststart", output])
+    print(output)
+
+
 # ---------------------------------------------------------------- command line
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("step", choices=["plan", "prepare", "render", "scene", "finish"])
-    parser.add_argument("project")
+    parser.add_argument("step", choices=["plan", "prepare", "render", "scene", "finish", "intro"])
+    parser.add_argument("project", nargs="?", default="channel-intro")
     parser.add_argument("scene", nargs="?")
     parser.add_argument("--part", type=int, help="render only this part, counting from 0")
     parser.add_argument("--quality", choices=QUALITY, default="draft")
     options = parser.parse_args()
+    if options.step == "intro":
+        return export_intro()
     name = options.project.removeprefix("projects/").strip("/")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", name):
         raise BuildError("Give the project folder's name, for example powertrain-02-clutch")

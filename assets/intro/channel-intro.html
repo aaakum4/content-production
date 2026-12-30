@@ -1,0 +1,131 @@
+<!-- The channel intro, shown at the start of every video. Light 2D drawing, no 3D.
+     build.py adds it by itself. To export it alone: python tools/video/build.py intro -->
+<style data-seconds="5.2">#scene{background:#fff}#name{position:absolute;left:0;top:0}</style>
+<script type="application/json" id="sound">
+{"curves": {}, "sounds": [{"sound": "charge", "from": 0.45, "to": 2.02}, {"sound": "blast", "at": 2.0}]}
+</script>
+<canvas id="show" width="1920" height="1080"></canvas>
+<script>
+const canvas = document.querySelector('#show'), g = canvas.getContext('2d'), TAU = Math.PI * 2;
+const INK = '#0d0f12', NAME = 'aaakuma', FIRE = 2.0;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
+const smooth = x => (x = clamp(x), x * x * x * (x * (x * 6 - 15) + 10)), out = x => 1 - (1 - clamp(x)) ** 4;
+const spring = x => x <= 0 ? 0 : 1 - Math.exp(-7 * x) * Math.cos(13 * x);
+// The same "random" numbers every time, so every render is identical.
+const random = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+
+// ---- the figure. Each pose is a set of points; elbows and knees are worked out from them.
+const P = (hip, chest, head, handA, handB, footA, footB) => ({hip, chest, head, handA, handB, footA, footB});
+const POSES = [
+  [0.00, P([232, 632], [232, 504], [234, 438], [206, 664], [260, 664], [206, 800], [260, 800])],     // standing
+  [0.38, P([232, 632], [232, 504], [234, 438], [206, 664], [260, 664], [206, 800], [260, 800])],
+  [0.80, P([222, 664], [228, 538], [238, 472], [330, 452], [330, 640], [160, 800], [296, 800])],     // hands open around the energy
+  [1.62, P([214, 682], [222, 558], [234, 492], [336, 440], [336, 664], [146, 800], [304, 800])],     // sinking as it grows
+  [1.92, P([190, 676], [184, 552], [192, 485], [262, 486], [258, 612], [138, 800], [304, 800])],     // drawing back
+  [2.03, P([286, 684], [330, 566], [356, 504], [486, 556], [214, 640], [138, 800], [388, 800])],     // the strike
+  [2.40, P([274, 680], [312, 560], [336, 498], [466, 552], [206, 640], [138, 800], [380, 800])],
+  [3.20, P([250, 656], [262, 530], [272, 464], [330, 640], [214, 640], [170, 800], [330, 800])]];
+for (const [, p] of POSES) for (const key in p) p[key][0] -= 62; // the whole figure stands clear of the name
+function pose(t) {
+  let i = 0; while (i < POSES.length - 2 && t >= POSES[i + 1][0]) i++;
+  const [a, from] = POSES[i], [b, to] = POSES[i + 1], k = i === 4 ? clamp((t - a) / (b - a)) ** 2 : smooth((t - a) / (b - a)), p = {};
+  for (const key in from) p[key] = [mix(from[key][0], to[key][0], k), mix(from[key][1], to[key][1], k)];
+  return p;
+}
+function joint(a, b, one, two, side) { // where an elbow or knee sits between two points
+  const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.min(Math.hypot(dx, dy), one + two - .5), along = (one * one - two * two + d * d) / (2 * d), off = Math.sqrt(Math.max(0, one * one - along * along)) * side, l = Math.hypot(dx, dy) || 1;
+  return [a[0] + dx / l * along - dy / l * off, a[1] + dy / l * along + dx / l * off];
+}
+function figure(t) {
+  const gone = smooth((t - 2.75) / .55); if (gone >= 1) return;
+  const p = pose(t), shake = t > .9 && t < FIRE ? smooth((t - .9) / 1) * 2.2 : 0, jx = Math.sin(t * 97) * shake, jy = Math.cos(t * 83) * shake;
+  g.save(); g.globalAlpha = 1 - gone; g.translate(jx - gone * 70, jy); g.strokeStyle = g.fillStyle = INK; g.lineWidth = 15; g.lineCap = g.lineJoin = 'round';
+  const limb = (...points) => { g.beginPath(); points.forEach((q, i) => i ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
+  const shoulder = [mix(p.chest[0], p.hip[0], .08), mix(p.chest[1], p.hip[1], .08)];
+  limb(p.hip, joint(p.hip, p.footA, 86, 86, -1), p.footA); limb(p.hip, joint(p.hip, p.footB, 86, 86, -1), p.footB);
+  limb(p.hip, p.chest); limb(shoulder, joint(shoulder, p.handA, 78, 78, 1), p.handA); limb(shoulder, joint(shoulder, p.handB, 78, 78, 1), p.handB);
+  g.beginPath(); g.arc(...p.head, 37, 0, TAU); g.fill(); g.restore();
+}
+
+// ---- the energy
+const HOME = [310, 552];
+function orb(x, y, r, t, stretch = 1, power = 1) {
+  if (r < 1) return;
+  g.save(); g.translate(x, y); g.scale(stretch, 1 / Math.sqrt(stretch));
+  let c = g.createRadialGradient(0, 0, r * .5, 0, 0, r * 3.1); // glow
+  c.addColorStop(0, `rgba(139,47,255,${.50 * power})`); c.addColorStop(.35, `rgba(160,84,255,${.20 * power})`); c.addColorStop(1, 'rgba(190,140,255,0)');
+  g.fillStyle = c; g.beginPath(); g.arc(0, 0, r * 3.1, 0, TAU); g.fill();
+  const edge = (size, wobble, seed) => { // a rim that never sits still
+    g.beginPath(); for (let i = 0; i <= 96; i++) { const a = i / 96 * TAU, w = 1 + wobble * (Math.sin(a * 3 + t * 9 + seed) + .6 * Math.sin(a * 7 - t * 14 + seed * 2) + .4 * Math.sin(a * 13 + t * 21)); g.lineTo(Math.cos(a) * r * size * w, Math.sin(a) * r * size * w); } g.closePath(); };
+  c = g.createRadialGradient(-r * .2, -r * .24, r * .05, 0, 0, r * 1.05);
+  c.addColorStop(0, '#ffffff'); c.addColorStop(.22, '#ecd6ff'); c.addColorStop(.5, '#a24bff'); c.addColorStop(.82, '#5a10c9'); c.addColorStop(1, '#2f0676');
+  g.fillStyle = c; edge(1, .022, 0); g.fill();
+  g.lineWidth = Math.max(1.5, r * .035); g.strokeStyle = 'rgba(196,140,255,.95)'; edge(1.10, .05, 2); g.stroke(); g.strokeStyle = 'rgba(122,36,232,.55)'; edge(1.26, .075, 4); g.stroke();
+  g.lineCap = 'round'; g.strokeStyle = 'rgba(244,228,255,.9)'; g.lineWidth = Math.max(1.5, r * .045); // currents inside
+  for (let i = 0; i < 5; i++) { const a = t * (3 + i * .7) + i * 1.9, q = r * (.36 + .11 * i); g.beginPath(); g.arc(0, 0, q, a, a + .7 + .3 * Math.sin(t * 6 + i)); g.stroke(); }
+  g.restore();
+}
+function gather(t) { // sparks spiral in while it builds
+  if (t < .5 || t > FIRE) return;
+  for (let i = 0; i < 90; i++) {
+    const born = .5 + random(i) * 1.15, k = (t - born) / .55; if (k < 0 || k > 1) continue;
+    const a = random(i + 200) * TAU + k * 2.6, d = mix(130 + random(i + 400) * 210, 12, k * k), tail = d + 26 * (1 - k) + 8;
+    g.strokeStyle = `rgba(${random(i + 7) > .5 ? '139,47,255' : '92,18,205'},${Math.sin(k * Math.PI)})`; g.lineWidth = 2 + random(i + 9) * 4; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(HOME[0] + Math.cos(a) * d, HOME[1] + Math.sin(a) * d); g.lineTo(HOME[0] + Math.cos(a - .12) * tail, HOME[1] + Math.sin(a - .12) * tail); g.stroke();
+  }
+}
+// Leaves fast, crosses the name at a readable speed, then is gone.
+const flight = t => { const k = (t - FIRE) / .82; return k < 0 ? null : 368 + 2110 * (.30 * out(k * 2.2) + .70 * k ** 1.35); };
+function trail(t) {
+  const front = flight(t); if (front === null) return;
+  const fade = 1 - smooth((t - FIRE - .55) / .55); if (fade <= 0) return;
+  const x1 = Math.min(front, 2300), x0 = Math.max(300, x1 - 1250), c = g.createLinearGradient(x0, 0, x1, 0);
+  c.addColorStop(0, 'rgba(150,70,255,0)'); c.addColorStop(.6, `rgba(150,70,255,${.30 * fade})`); c.addColorStop(1, `rgba(96,16,214,${.85 * fade})`); g.fillStyle = c;
+  g.beginPath(); g.moveTo(x0, HOME[1]); for (let i = 0; i <= 40; i++) { const k = i / 40; g.lineTo(mix(x0, x1, k), HOME[1] - 72 * k ** 1.6 * (1 + .10 * Math.sin(k * 22 - t * 46))); } for (let i = 40; i >= 0; i--) { const k = i / 40; g.lineTo(mix(x0, x1, k), HOME[1] + 72 * k ** 1.6 * (1 + .10 * Math.sin(k * 25 + t * 41))); } g.fill();
+}
+function sparks(t) { // thrown off along its path
+  for (let i = 0; i < 170; i++) {
+    const x = 420 + random(i + 50) * 1560, born = passes(x), age = t - born, life = .45 + random(i + 80) * .65; if (age < 0 || age > life) continue;
+    const k = age / life, up = random(i + 90) > .5 ? 1 : -1, y = HOME[1] + up * (18 + 78 * random(i + 60)) + up * out(k) * (50 + 170 * random(i + 70)) + 60 * k * k, r = (2.5 + 8 * random(i + 30) ** 2) * (1 - k);
+    g.fillStyle = `rgba(${random(i + 20) > .6 ? '176,104,255' : '104,24,224'},${1 - k * k})`; g.beginPath(); g.arc(x + 130 * out(k) * random(i + 40), y, r, 0, TAU); g.fill();
+  }
+}
+const passes = x => { let a = FIRE, b = FIRE + .9; for (let i = 0; i < 22; i++) { const m = (a + b) / 2; flight(m) < x ? a = m : b = m; } return a; };
+function shock(t) { // the ring left behind by the launch
+  const k = (t - FIRE) / .5; if (k < 0 || k > 1) return;
+  g.save(); g.translate(384, HOME[1]); g.scale(.42, 1); g.strokeStyle = `rgba(122,36,232,${(1 - k) ** 1.5})`; g.lineWidth = 26 * (1 - k) + 1; g.beginPath(); g.arc(0, 0, 50 + 300 * out(k), 0, TAU); g.stroke(); g.restore();
+}
+
+// ---- the name: each letter appears as the energy passes it, lit purple, then settles to black
+const SIZE = 212, FONT = `800 ${SIZE}px Archivo`;
+let letters = null;
+function measure() {
+  g.font = FONT; g.fontStretch = 'expanded'; g.letterSpacing = '-8px'; const total = g.measureText(NAME).width - 8, start = 960 - total / 2;
+  letters = [...NAME].map((letter, i) => { const before = g.measureText(NAME.slice(0, i)).width, w = g.measureText(letter).width; return {letter, x: start + before, w, at: passes(start + before + w * .55)}; });
+}
+function name(t) {
+  if (!letters) measure();
+  g.font = FONT; g.fontStretch = 'expanded'; g.letterSpacing = '-8px'; g.textBaseline = 'alphabetic';
+  for (const l of letters) {
+    const age = t - l.at; if (age < 0) continue;
+    const s = mix(1.28, 1, spring(age * 1.5)), heat = 1 - smooth((age - .12) / .6), mid = l.x + (l.w - 8) / 2, base = 616;
+    g.save(); g.translate(mid, base - 62); g.scale(s, s); g.translate(-mid, -(base - 62));
+    if (heat > 0) { g.shadowColor = `rgba(139,47,255,${.8 * heat})`; g.shadowBlur = 60 * heat; }
+    g.fillStyle = `rgb(${Math.round(mix(13, 118, heat))},${Math.round(mix(15, 28, heat))},${Math.round(mix(18, 236, heat))})`; g.globalAlpha = clamp(age / .05); g.fillText(l.letter, l.x, base); g.restore();
+  }
+}
+function draw(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.fillStyle = '#fff'; g.fillRect(0, 0, 1920, 1080);
+  const kick = t > FIRE && t < FIRE + .4 ? (1 - (t - FIRE) / .4) ** 2 * 13 : 0; g.translate(Math.sin(t * 120) * kick, Math.cos(t * 101) * kick * .7);
+  shock(t); trail(t); name(t); sparks(t); gather(t);
+  const front = flight(t);
+  if (t > .55 && front === null) {
+    const grow = smooth((t - .55) / 1.1), pull = smooth((t - 1.64) / .28); // builds, then is drawn in tight before it goes
+    orb(mix(HOME[0], 224, pull), HOME[1], (6 + 82 * grow) * (1 + .035 * Math.sin(t * 30) * grow) * (1 - .26 * pull), t, 1, grow);
+  }
+  figure(t);
+  if (front !== null && front < 2350) orb(front, HOME[1], 94, t, 1.28);
+}
+tl.eventCallback('onUpdate', () => draw(tl.time()));
+document.fonts.load(FONT).then(() => { letters = null; draw(tl.time()); });
+</script>
