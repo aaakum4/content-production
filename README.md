@@ -1,2 +1,77 @@
-# content-production
-AI-assisted video research and production workspace
+# Content Production
+
+The workspace for a general YouTube channel: engineering, cars, science, gaming, sport and
+anything else worth explaining. Long-form videos come first, with Shorts later.
+
+## How it works
+
+Three parts share this repository. Each one reads files and leaves files for the next.
+
+| Part | Does | Leaves behind |
+| --- | --- | --- |
+| **Claude** | Research, fact-checking, script, storyboard, finding footage and images | Script, sources and visual plan |
+| **VoiceStudio**, on the Mac | Voices the approved script | One audio file per scene |
+| **GitHub Actions** | Word timings, graphics, editing, captions, checks and rendering | Preview, then the final video |
+
+The Mac only voices scripts and plays back results. It never renders video.
+
+## Making a video
+
+| Step | Who | Status |
+| --- | --- | --- |
+| 1. Research and script | Claude, approved by you | Script format ready; research records not built |
+| 2. Storyboard | Claude, approved by you | Not built |
+| 3. Narration | You, in VoiceStudio | **Working** |
+| 4. Word check and timings | GitHub | **Working** |
+| 5. Footage, images and graphics | Claude and GitHub | Not built |
+| 6. Preview | GitHub, approved by you | Not built |
+| 7. Final render | GitHub | Not built |
+
+## Voicing a script
+
+1. Write `projects/<name>/script.md`. Each `## 01-hook` heading starts a scene, a blank line
+   starts a new paragraph, and lines beginning with `>` are visual notes that are not spoken.
+2. Open VoiceStudio, then run this from the repository folder:
+
+   ```bash
+   python3 tools/narrator/narrate.py projects/<name>
+   ```
+
+3. Listen to the files in `projects/<name>/voice/`.
+4. Commit and push the `voice` folder. GitHub compares the audio with the script and adds
+   `timings.json`, which holds the time of every word and lists any paragraph to listen to again.
+5. Pull before making more changes.
+
+To change the wording, edit the script and repeat. Only changed paragraphs are voiced again.
+
+- **A word sounds wrong:** add it to `projects/<name>/pronunciation.csv` as `word,say`.
+- **A paragraph came out badly:** add `--retake 02-friction.1` (scene, then paragraph number).
+
+## What has been set up
+
+- **Environment:** pinned versions of HyperFrames, FFmpeg, PyTorch and Whisper, installed and
+  tested on GitHub by `check-environment.yml`.
+- **Narrator:** the VoiceStudio voice "better... pls". Its settings are in
+  `tools/narrator/voice.json`, so every video uses the same voice.
+- **Narration:** `narrate.py` on the Mac, and `check-narration.yml` on GitHub.
+- **Claude skill:** `.claude/skills/narration/` tells Claude how to run this stage.
+- **Test project:** `projects/narration-test/` has been through the GitHub word check.
+
+## Main rules
+
+- This repository is public, so scripts and narration can be seen before a video is out.
+- Use open footage and images first, then 2D diagrams, then simple 3D. Render detailed 3D
+  only when nothing else can show the point.
+- Use only media whose licence allows reposting. Never commit passwords or keys.
+- The narrator's voice model is licensed for non-commercial use. Change it before monetising.
+- Narration is the only audio kept in Git. Other media goes in GitHub Releases.
+
+## Next
+
+1. Agree the style guide.
+2. Define the storyboard, source and asset files.
+3. Build the scene, preview and final render workflows.
+4. Make a 60 to 90 second pilot before the first full video.
+
+Decisions and their reasons are in [docs/pipeline.md](docs/pipeline.md). Instructions for Claude
+are in [CLAUDE.md](CLAUDE.md).
