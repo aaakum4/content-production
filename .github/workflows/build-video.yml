@@ -122,13 +122,29 @@ jobs:
           path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.${{ matrix.item.part }}.mp4
           key: scene-${{ steps.prepare.outputs.key }}-${{ matrix.item.part }}
 
+      # Ubuntu's download servers can be very slow, so FFmpeg's packages are kept between runs.
+      - name: Get FFmpeg packages
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/ffmpeg-packages
+          key: ffmpeg-numpy-ubuntu-24.04
+
+      - name: Install FFmpeg
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          if ! sudo dpkg --install ~/ffmpeg-packages/*.deb; then
+            mkdir -p ~/ffmpeg-packages/partial
+            sudo apt-get update
+            sudo apt-get install --yes --no-install-recommends --fix-broken \
+              -o Dir::Cache::archives="$HOME/ffmpeg-packages" ffmpeg python3-numpy
+            sudo rm -rf ~/ffmpeg-packages/lock ~/ffmpeg-packages/partial
+          fi
+          command -v ffmpeg
+
       - name: Render
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
-          for try in 1 2 3; do  # Ubuntu's download servers sometimes stall
-            sudo timeout 60 apt-get update && sudo timeout 150 apt-get install --yes --no-install-recommends ffmpeg && break
-          done
-          command -v ffmpeg
           npx --no-install hyperframes browser ensure
           python3 tools/video/build.py render "$PROJECT" "$SCENE" --part "$PART" --quality "$QUALITY"
 
@@ -162,12 +178,26 @@ jobs:
           path: build/${{ matrix.project }}
           merge-multiple: true
 
+      # Ubuntu's download servers can be very slow, so FFmpeg's packages are kept between runs.
+      - name: Get FFmpeg packages
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/ffmpeg-packages
+          key: ffmpeg-numpy-ubuntu-24.04
+
+      - name: Install FFmpeg
+        run: |
+          if ! sudo dpkg --install ~/ffmpeg-packages/*.deb; then
+            mkdir -p ~/ffmpeg-packages/partial
+            sudo apt-get update
+            sudo apt-get install --yes --no-install-recommends --fix-broken \
+              -o Dir::Cache::archives="$HOME/ffmpeg-packages" ffmpeg python3-numpy
+            sudo rm -rf ~/ffmpeg-packages/lock ~/ffmpeg-packages/partial
+          fi
+          command -v ffmpeg
+
       - name: Join, add sound and check
         run: |
-          for try in 1 2 3; do  # Ubuntu's download servers sometimes stall
-            sudo timeout 60 apt-get update && sudo timeout 150 apt-get install --yes --no-install-recommends ffmpeg python3-numpy && break
-          done
-          command -v ffmpeg
           /usr/bin/python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
 
       - name: Show report
