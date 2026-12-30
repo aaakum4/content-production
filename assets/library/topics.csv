@@ -168,3 +168,5 @@ fuel-exhaust,commons,exhaust manifold
 fuel-exhaust,commons,fuel injector
 fuel-exhaust,commons,catalytic converter
 fuel-exhaust,openverse,car exhaust
+dashboard,commons,car speedometer dashboard
+dashboard,openverse,car dashboard speedometer

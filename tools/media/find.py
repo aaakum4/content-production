@@ -14,12 +14,14 @@ import csv
 import html
 import io
 import json
+import os
 import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageDraw
@@ -31,16 +33,16 @@ PER_TOPIC = 30
 SMALLEST = 1400  # pixels wide; smaller photos look soft on a full screen
 
 
-def get(url, attempts=5):
+def get(url, attempts=5, patience=60):
     for attempt in range(attempts):
         try:
             request = urllib.request.Request(url, headers={"User-Agent": AGENT})
-            with urllib.request.urlopen(request, timeout=60) as reply:
+            with urllib.request.urlopen(request, timeout=patience) as reply:
                 return reply.read()
         except urllib.error.HTTPError as error:
             if error.code not in (429, 500, 502, 503) or attempt == attempts - 1:
                 raise
-            time.sleep(min(60, int(error.headers.get("Retry-After") or 0) or 6 * (attempt + 1)))
+            time.sleep(min(patience, int(error.headers.get("Retry-After") or 0) or 6 * (attempt + 1)))
         except (urllib.error.URLError, TimeoutError):
             if attempt == attempts - 1:
                 raise
@@ -82,6 +84,11 @@ def commons(words, films):
                "download_url": info["url"], "preview": info.get("thumburl")}
 
 
+def flickr_small(url):
+    match = re.match(r"(https://live\.staticflickr\.com/.+?_[0-9a-f]+)(_[a-z0-9]+)?\.jpg$", url)
+    return f"{match[1]}_n.jpg" if match and match[2] != "_o" else None
+
+
 def openverse(words):
     reply = ask("https://api.openverse.org/v1/images/", q=words, license="by,cc0,pdm", page_size=20, size="large")
     for item in reply["results"]:
@@ -90,7 +97,7 @@ def openverse(words):
         name = {"by": "CC BY", "cc0": "CC0", "pdm": "Public domain"}[item["license"]]
         yield {"kind": "photo", "title": plain(item["title"]), "creator": plain(item.get("creator")),
                "licence": f"{name} {item.get('license_version') or ''}".strip(), "width": item["width"], "height": item["height"],
-               "source_url": item["foreign_landing_url"], "download_url": item["url"], "preview": item["thumbnail"]}
+               "source_url": item["foreign_landing_url"], "download_url": item["url"], "preview": flickr_small(item["url"]) or item["thumbnail"]}
 
 
 def nasa(words):
@@ -139,16 +146,18 @@ def find(topic, searches):
                 continue
             seen.add(row["source_url"])
             rows.append({**row, "credit_needed": "yes" if credit else "no"})
-    kept = []
-    for row in rows:
+
+    def preview(row):
         try:
-            row["image"] = Image.open(io.BytesIO(get(row["preview"], 3))).convert("RGB")
+            return Image.open(io.BytesIO(get(row["preview"], 2, 12))).convert("RGB")
         except Exception as error:
-            print(f"  {topic}: no preview for {row['title']}: {error}")
-            continue
-        row["id"] = f"{topic}-{len(kept) + 1:02d}"
-        kept.append(row)
-        time.sleep(.25)
+            print(f"  {topic}: no preview for {row['source_url']}: {error}", flush=True)
+
+    with ThreadPoolExecutor(4) as pool:
+        images = list(pool.map(preview, rows))
+    kept = [{**row, "image": image} for row, image in zip(rows, images) if image]
+    for number, row in enumerate(kept, 1):
+        row["id"] = f"{topic}-{number:02d}"
     return kept
 
 
@@ -172,11 +181,12 @@ def main():
             topics.setdefault(row["topic"], []).append((row["source"], row["search"]))
     found = LIBRARY / "found"
     found.mkdir(exist_ok=True)
-    for topic, searches in topics.items():
+    share, of = int(os.environ.get("SHARE", 0)), int(os.environ.get("SHARES", 1))  # one machine's part of the work
+    for topic, searches in list(topics.items())[share::of]:
         if topic not in wanted if wanted else (found / f"{topic}.csv").exists():
             continue
         rows = find(topic, searches)
-        print(f"{topic}: {len(rows)}")
+        print(f"{topic}: {len(rows)}", flush=True)
         if not rows:
             continue
         sheet(rows, found / f"{topic}.jpg")
