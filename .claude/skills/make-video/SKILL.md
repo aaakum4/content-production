@@ -36,6 +36,22 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 - **Last line** answers the first. Stop there.
 - Cut anything that does not help answer the question, even if it is interesting.
 
+## How deep to go
+
+Videos run 8 to 20 minutes, set by what the subject needs. Take the viewer down in this order:
+
+1. **The simple version.** Someone who knows nothing understands the whole idea by about the
+   halfway point. Say plainly that they now understand how it works.
+2. **The parts most explanations skip.** Go through what is left, one part at a time, each with
+   the problem it solves.
+3. **Materials.** What each important part is made of, why that and not the obvious alternative,
+   and what goes wrong without it. Always after the process, never before.
+4. **Limits and failure.** How much it can take, how it wears and what that feels like.
+5. **Handover.** Answer the opening question, then lead to the next part.
+
+The deep half may stretch the viewer, but every paragraph starts from something already
+explained. Leave no visible part unexplained: if it is on screen, the viewer learns what it does.
+
 ## Showing how something works
 
 Use this pattern for engines, clutches, gearboxes and other mechanisms:

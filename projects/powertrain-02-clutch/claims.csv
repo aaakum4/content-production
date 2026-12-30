@@ -1,0 +1,26 @@
+scene,claim,source_url,checked
+02,Engines need to keep turning and stall if slowed too far,,General knowledge; add a source
+04,Pressing the pedal moves the release bearing against the spring fingers and releases the plate,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4629048 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5074395,yes
+04,"Clamp force around 5,000 N in a typical car",https://clutch101.blogspot.com/2012/05/calculating-clutch-torque-capacity.html (950 lb) ; https://www.mamotorworks.com/Production/Website/Corvette/KnowledgeLibrary/Clamp.pdf (650 kg),"yes, sources give about 4,200 to 6,400 N"
+07,Clutch heat about equals the energy given to the car when engine speed is steady,"Calculated: with steady engine speed and torque, half the engine's work is lost to slip",Calculation; ignores drag and hills
+07,12 kJ at 15 km/h boils about two tablespoons of water,"Calculated: 1,400 kg car, 12.2 kJ, 36 g water from 20 C",Calculation
+07,One start heated a grey iron pressure plate by about 200 degrees in a test,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,"yes, constant 80 W/cm2 test"
+08,Cushioned friction elements stop the clutch grabbing and breaking loose,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4869356,yes
+09,Damper springs isolate engine vibration and reduce gear rattle,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6035993 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4518071,yes
+09,"100 firing pulses a second at 3,000 rpm","Calculated: four-stroke four-cylinder, two firings a turn",Calculation
+09,Dual mass flywheel splits into two masses joined by springs,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7082855 ; https://www.pistonheads.com/news/general/what-is-a-dual-mass-flywheel-ph-explains/39036,yes
+10,Pressure plates are customarily grey cast iron,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4422538 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,yes
+10,Grey iron and steel conduct heat about equally here,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6905010,yes
+10,Graphite flakes help grey iron absorb vibration,https://vectree.io/pdf/c/clutch-friction-materials,Weak source; find a better one before voicing
+11,Asbestos was used in clutch linings and its dust causes cancer,https://asbestos.sa.gov.au/home/about ; https://www.abf.gov.au/prohibited-goods-subsite/files/fs-asbestos-risk-importing-vehicle.pdf,yes
+11,Australia banned asbestos from 31 December 2003,https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/importing-vehicle/asbestos,yes
+11,Do not blow dust out of an old clutch,https://www.asbestos.sa.gov.au/in-your-workplace/motor-vehicle-workshop,Page confirms the dust; check its cleaning advice before voicing
+11,"Linings use glass or aramid fibre, phenolic resin, copper or brass",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4777193,yes
+11,"Friction coefficient 0.3 to 0.4 below 250 C, less stable above",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
+11,Copper-based sintered metal is used where heat resistance is essential,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5670231,"yes, read from a search extract"
+12,Diaphragm springs use 50CrV4 spring steel,https://saemobilus.sae.org/papers/a-study-fatigue-durability-characteristics-clutch-diaphragm-spring-according-tempering-condition-2000-05-0133,yes
+12,Shot peening uses 0.5 to 1.5 mm balls at 50 to 80 m/s,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5868022,"yes, 80 m/s is 288 km/h"
+12,Peening leaves compressive stress that offsets tension,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3977504,yes
+13,Torque = clamp force x friction x mean radius x faces,https://x-engineer.org/?p=1796 ; https://www.redcrab-software.com/en/Calculator/Physics/Clutch,"yes, 5,000 x 0.35 x 0.095 x 2 = 332 Nm"
+14,Actuation force rises as a conventional clutch wears,https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/1_SAC_2.pdf,yes
+14,"Spring load rises with wear, then falls towards the wear limit",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5088584,yes
