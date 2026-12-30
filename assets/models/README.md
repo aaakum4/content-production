@@ -17,3 +17,10 @@ by geometry so that moving one moves the rest correctly.
 - `cylinder.js`: one cylinder as a flat drawing. One number, `S.turn`, moves the piston, valves, gas and flame.
 
 `storyboard.csv` in a project lists the picture, camera setup and on-screen words for every paragraph.
+
+## Film: a scene as a list of shots
+`film.js` plays one shot per script paragraph, timed from the spoken words. Load it with `drawings.js`, plus whichever models the shots use. The engine episodes (`projects/powertrain-01a-engine/scenes/`) are working examples.
+- `Film(OPENS, [shots])`: `OPENS` holds the first words of each paragraph, so each shot starts when its paragraph is spoken.
+- A shot has one picture: `engine`, `cylinder`, `car`, `photo`, or `draw: d => svg`. It can also have `title`, `say` (changing titles), `mark` (heat, pressure, speed, friction), `count` (a running number) and `go` (changes that start on a spoken phrase).
+- `drawings.js` has flat shapes (`D.*`). `machines.js` has turbo, superchargers, rotary and cylinder layouts (`M2.*`).
+- Build one long project per push. GitHub allows 256 render jobs in a run, and each engine part uses about 160.

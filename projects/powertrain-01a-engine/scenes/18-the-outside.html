@@ -1,0 +1,14 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["this little electric", 0], ["pokes a gear", 250], ["first few turns", 250], ["And the whole thing", 800], ["end", 800]]}, "sounds": [{"sound": "clunk", "at": "At the back is"}, {"sound": "clunk", "at": "pokes a gear"}, {"sound": "engine", "curve": "engine", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["We're nearly there If you've", 1], ["They're things the engine has", 1], ["And this one on the", 1], ["At the back is the", 1], ["Next to it is the", 1], ["And the whole thing sits", 1]], [
+{engine: 'full', view: 'front', spin: 160, size: 7, title: 'What are they all for?', go: {'a belt at the front': {'look.drive': 1}}},
+{engine: 'full', view: 'front', spin: 160, size: 5.4, ty: .9, look: 'drive', say: [{t: 'Alternator', s: 'Makes electricity', at: 'The alternator turns'}, {t: 'Water pump', at: 'Another wheel drives'}, {t: 'Air conditioning', at: 'Another runs'}], go: {'The alternator turns': {'label.drive': 1}, 'Another wheel drives': {'label.drive': 0}}},
+{draw: d => { const tw = 9 * Math.sin(d.t * 9) * d.k('it twists the crankshaft', .4) * (1 - .75 * d.k('This soaks it up', .8)), r = d.k('a ring of rubber', .6), x = 1230, y = 540; return D.circ(x, y, 370, '#59636c') + D.circ(x, y, 290, blend('#59636c', '#15191d', r)) + D.circ(x, y, 290, 'none', {line: blend('#59636c', FOCUS, r), lw: 8}) + D.group(D.circ(0, 0, 236, '#98a3ac') + D.circ(0, 0, 60, DARKSTEEL) + [0, 1, 2, 3].map(i => D.group(D.box(-12, -200, 24, 110, '#59636c'), `rotate(${i * 90})`)).join(''), `translate(${x} ${y}) rotate(${tw})`) + D.text('Rubber', x, y - 318, {c: '#fff', s: 40, o: r}); }, say: [{t: 'The damper'}, {t: 'A long crank can ring like a bell', at: 'A long crankshaft'}, {t: 'The rubber soaks it up', at: 'This soaks it up'}]},
+{engine: 'full', view: 'back', spin: 160, size: 6.8, title: 'The flywheel', small: 'Keeps it turning between pushes', enter: 'flywheel', go: {'At the back is': {add: 'flywheel'}, 'a heavy disc': {'look.flywheel': 1}}},
+{engine: 'full', view: 'back', spin: 60, size: 4.6, ty: 0, tx: 1.6, title: 'The starter motor', small: 'Gives it the first few turns', go: {'the starter motor': {'look.starter': 1}}},
+{draw: d => { const a = 5 * Math.sin(d.t * 7), x = 1180; return D.group(D.box(-300, -330, 600, 420, '#8d969e', {r: 24}) + D.box(-240, -420, 480, 100, '#c3cbd1', {r: 16}) + D.box(-360, 20, 720, 50, '#59636c'), `translate(${x} 560) rotate(${a})`) + D.box(x - 400, 630 - a * 4, 130, 130 + a * 4, FOCUS, {r: 20}) + D.box(x + 270, 630 + a * 4, 130, 130 - a * 4, FOCUS, {r: 20}) + D.box(620, 760, 1120, 50, STEEL, {r: 6}) + D.text('Car body', x, 880, {c: d.ink, s: 44}); }, day: 1, title: 'Rubber mounts', small: 'What shakes the engine doesn\'t shake you'}
+]);
+</script>

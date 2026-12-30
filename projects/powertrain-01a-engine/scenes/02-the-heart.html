@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 800], ["end", 800]]}, "sounds": [{"sound": "whoosh", "at": "But burn it inside"}, {"sound": "clunk", "at": "An engine is that box"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/car.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["The engine is the heart", 1], ["It has one job Take", 1], ["That's harder than it sounds", 1], ["An engine is that box", 1]], [
+{car: {engine: 1}, title: 'The engine is the heart', go: {'the clutch': {clutch: 1, engine: 0}, 'the gearbox': {gearbox: 1, clutch: 0}, 'the axles': {wheels: 1, gearbox: 0}, 'only passes on': {wheels: 0, engine: 1, path: 1}}},
+{car: {engine: 1, path: 0}, title: 'Its one job', small: 'Turn fuel into something that spins', go: {'something that spins': {path: .3}}},
+{draw: d => { const b = d.k('But burn it inside', .8), p = d.k('so it pushes', 1.2), m = d.k('If one wall', .8), pulse = .5 + .5 * Math.sin(d.t * 6); let s = D.group(D.flame(560, 760, 330, d.t) + [0, 1, 2].map(i => { const q = (d.t * .5 + i / 3) % 1; return D.path(`M${470 + i * 90},${400 - q * 170} c30,-30 -30,-50 0,-80`, '#ff9d00', 8, {o: (1 - q) * .8}); }).join('') + D.text('In the open: only warmth', 560, 870, {c: d.ink, s: 44}), `translate(${-b * 60} 0)`, 1 - .5 * b);
+  const lid = 330 - 170 * p * (1 + .04 * pulse); if (b > .01) { s += `<g opacity="${b}">` + D.box(1020, lid + 40, 520, 760 - lid - 40, '#ff8a1f', {r: 0, o: .35 + .4 * p}) + D.flame(1280, 756, 230 + 60 * p, d.t) + D.dots(40, 1024, lid + 44, 512, 700 - lid, '#ffd28a', d.t, 1 + 2 * p, 6) + D.box(970, 140, 50, 670, STEEL, {r: 0}) + D.box(1540, 140, 50, 670, STEEL, {r: 0}) + D.box(970, 760, 620, 50, STEEL, {r: 0}) + D.box(1022, lid, 516, 44, blend('#c3cbd1', FOCUS, m), {r: 4}); for (const x of [1130, 1280, 1430]) s += D.arrow(x, lid + 150, x, lid + 56, '#ff5a00', 20, p); s += D.text('In a box: it pushes', 1280, 870, {c: d.ink, s: 44, o: p}) + '</g>'; } return s; }},
+{engine: 'block', view: 'home', cut: 0, spin: 0, size: 6.4, title: 'Toyota 2JZ', small: '3 litres. Six cylinders in a line.', titleAt: 'The one we\'re building', go: {'An engine is that box': {cut: 1}, 'Toyota 2JZ': {cut: 0}, 'refusing to die': {'look.block': 1}}}
+]);
+</script>

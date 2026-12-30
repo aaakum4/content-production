@@ -1,0 +1,16 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["And it doesn't happen", 900], ["at full revs", 6400], ["every second", 6400], ["So why isn't", 700], ["Four things", 0], ["end", 0]]},
+ "sounds": [{"sound": "blast", "at": 0.3, "gain": -8}, {"sound": "engine", "curve": "engine", "gain": -5}, {"sound": "clunk", "at": "empty lump of iron"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["The gas inside your engine", 1], ["And it doesn't happen once", 1], ["So why isn't it a", 1], ["Four things are trying to", 1], ["To see how we're going", 1]], [
+{cylinder: {turn: 333, size: 210, y: -212}, go: {0.2: {turn: 352, dur: .5}, 0.7: {turn: 384, dur: 6}, 'The piston sitting': {'look.piston': 0, heatflow: .8}, 'aluminium': {'look.piston': 1, heatflow: 0}}, count: {to: 2200, from: 900, at: 'two thousand degrees', unit: ' °C', label: 'Burning gas', dur: 1}, say: [{t: 'Aluminium melts at 660 °C', at: 'which melts', style: 'top:290px'}]},
+{cylinder: {turn: 384, size: 330, rate: 700}, count: {at: 'three hundred and forty', to: 340, label: 'fires every second', dur: 1.6}, go: {'as long as': {size: 280}}},
+{photo: 'assets/media/engine-14.jpg', pos: '50% 60%', say: [{t: 'So why isn\'t it a puddle?'}, {t: 'How does a lump of metal survive thousands of explosions a minute?', at: 'How does'}]},
+{draw: d => { const n = [['heat', 'Heat'], ['pressure', 'Pressure'], ['speed', 'Speed'], ['friction', 'Friction']]; let s = ''; n.forEach(([w, t], i) => { const k = d.k(w === 'friction' ? 'and friction' : w, .5), x = 330 + i * 420, y = 540, c = blend('#59636c', '#ff6a00', k); s += D.circ(x, y, 118 + 8 * k, 'none', {line: c, lw: 9});
+  if (i === 0) s += D.flame(x, y + 66, 130 * (.6 + .4 * k), d.t, .35 + .65 * k); if (i === 1) for (let a = 0; a < 4; a++) s += D.group(D.arrow(-84, 0, -28 + 6 * Math.sin(d.t * 5), 0, c, 16), `translate(${x} ${y}) rotate(${a * 90 + 45})`); if (i === 2) { s += D.group(D.path('M0,-70 V70 M-24,-44 L0,-70 L24,-44 M-24,44 L0,70 L24,44', c, 14), `translate(${x} ${y + 14 * Math.sin(d.t * 9)})`); } if (i === 3) { s += D.box(x - 70, y - 40 + 0, 140, 34, c) + D.box(x - 70 + 26 * Math.sin(d.t * 5), y + 4, 140, 34, blend('#4c555d', '#ffb066', k)); }
+  s += D.text(t, x, y + 200, {c: d.ink, s: 54, w: 750, o: .3 + .7 * k}); }); return s + D.text('Four things are trying to destroy it', 960, 250, {c: d.ink, s: 72, w: 750, o: d.k(0)}); }},
+{engine: 'block', view: 'home', size: 6.2, spin: 0, title: 'So we\'ll build one', small: 'An empty lump of iron first', go: {'add each part': {add: 'crank bearings'}, 'only when we need it': {add: 'rods pistons'}, 'by the end': {size: 8.2, add: 'gasket head bolts valves springs cams belt cover pan plugs coils damper flywheel intake throttle rail injectors exhaust turbos filter drive starter'}}}
+]);
+</script>

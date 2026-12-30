@@ -1,0 +1,16 @@
+<script type="application/json" id="sound">
+{"curves": {"g": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": "The doors are called"}, {"sound": "clunk", "at": "It's called"}, {"sound": "shot", "from": "it has to snap", "to": "after:snap it shut", "gain": -12}, {"sound": "clunk", "at": "and they meet"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["Now for those doors The", 1], ["The doors are called valves", 1], ["Ours has four for each", 1], ["Spare a thought for this", 1], ["So what opens them A", 1], ["And what closes them A", 1], ["Now all of this has", 1], ["This is why your mechanic", 1]], [
+{cylinder: {turn: 0, size: 230, y: -235, rate: 170}, title: 'Who opens the doors?', go: {'open one to breathe in': {look: 'intake'}, 'shut both': {look: ''}, 'open the other': {look: 'exhaust'}}},
+{engine: 'valvesonly', view: 'home', spin: 0, size: 3.4, ty: 2.7, title: 'Valves', small: 'They open inwards, so pressure shuts them', titleAt: 'The doors are called', go: {'shaped like mushrooms': {size: 1.7, tx: 1.2, ty: 2.55}, 'They open inwards': {'look.valves': 1}}},
+{engine: 'valvesonly', view: 'below', spin: 0, size: 3.2, ty: 2.4, tx: 0, title: 'Four for each cylinder', go: {'Two to let air': {size: 2.6}}, say: [{t: '2 in, 2 out', at: 'Two to let air'}]},
+{cylinder: {turn: 520, size: 200, y: -248, rate: 40, glow: 1}, title: 'The exhaust valve', go: {'It gets rid of most': {turn: 720, dur: 1.5}, 'the ring of metal it rests on': {glow: .25, dur: 1.6}, 'If it can\'t close': {turn: 760, glow: 1}, 'and it burns': {look: 'exhaust'}}, say: [{t: 'It only cools while it\'s shut', at: 'in the brief moments'}], mark: {heat: 'The exhaust valve'}},
+{engine: 'camsonly', view: 'home', spin: 170, size: 3.8, ty: 3, title: 'The camshaft', small: 'Each lump pushes one valve', titleAt: 'called a camshaft', enter: 'cams', go: {'So what opens them': {add: 'cams'}, 'called a camshaft': {'look.cams': 1}, 'As it turns': {'look.cams': .2, size: 2.4, tx: 1.2}}},
+{cylinder: {turn: 20, size: 210, y: -262, rate: 420}, look: 'springs', say: [{t: 'Springs close them'}, {t: 'Crank: 6,800', s: 'Camshaft: 3,400', at: 'At six thousand'}, {t: '57 times a second', at: 'nearly sixty times'}, {t: 'Valve float', s: 'The spring can\'t keep up', at: 'If the spring'}], go: {'If the spring': {float: 1.4, look: 'intake'}}, mark: {speed: 'nearly sixty times'}},
+{engine: 'longblock cover', view: 'front', spin: 90, size: 7, title: 'The timing belt', small: 'Two turns of the crank, one of the cam', titleAt: 'So a toothed belt', engine: 'block bearings crank rods pistons pan gasket head valves springs cams belt cover damper', go: {'So a toothed belt': {'look.belt': 1, 'label.belt': 1}, 'one turn of the cam': {'look.belt': 0, 'look.cams': 1, 'label.belt': 0}}},
+{cylinder: {turn: 640, size: 210, y: -222, rate: 0}, title: 'If the belt breaks', titleAt: 'If the belt breaks', go: {0.2: {turn: 790, dur: 2.4}, 'If the belt breaks': {hold: 0, turn: 810}, 'the crankshaft keeps going': {look: 'crank'}, 'the valves stop': {look: 'intake'}, 'they meet': {turn: 735, dur: .25, float: 3.2}}}
+]);
+</script>

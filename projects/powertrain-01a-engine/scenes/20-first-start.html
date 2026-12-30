@@ -1,0 +1,16 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["The starter turns", 0], ["the crankshaft slowly", 220], ["Then the next one", 260], ["and the next", 700], ["And it doesn't need", 1400], ["the starter any more", 800], ["So how does a lump", 700], ["One hour on", 2400], ["the engine was there", 2400], ["it has air for", 4200], ["so much air", 900], ["end", 900]]}, "sounds": [{"sound": "clunk", "at": "The starter turns"}, {"sound": "engine", "curve": "engine", "gain": -2}, {"sound": "blast", "at": "The first plug fires", "gain": -10}, {"sound": "charge", "at": "force more in", "gain": -10}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["So does it live", 1], ["The starter turns the crankshaft", 1], ["The computer counts the teeth", 1], ["And it doesn't need the", 1], ["So how does a lump", 1], ["One hour on the motorway", 1], ["But right now this engine", 1], ["So what happens if you", 1]], [
+{engine: 'full', view: 'home', spin: 0, title: 'Does it live?'},
+{engine: 'longblock starter', view: 'home', cut: 1, spin: 45, engine: 'block bearings crank rods pistons pan pump jets gasket head bolts valves springs cams belt plugs coils damper flywheel starter', title: 'The starter turns it', go: {0.2: {'look.starter': 1}, 'The oil pump': {'look.starter': 0, 'look.pump': 1}, 'the shaft lifts': {'look.pump': 0, 'look.crank': .7}}},
+{engine: 'longblock', view: 'home', cut: 1, spin: 110, fire: 0, title: 'It fires', titleAt: 'The first plug fires', go: {'The first plug fires': {fire: 1, dur: .3}, 'Then the next one': {size: 7}}},
+{engine: 'full', view: 'home', spin: 320, warm: .4, title: 'It\'s alive'},
+{engine: 'longblock', view: 'home', cut: 1, fire: 1, water: 1, spin: 260, size: 7.4, say: [{t: 'So how does it survive?'}, {t: 'Heat is carried away', at: 'The heat gets carried'}, {t: 'Force is passed along', at: 'The force gets passed'}, {t: 'Oil keeps it apart', at: 'And everything that rubs'}], go: {'something thick enough': {size: 6.6}}},
+{photo: 'assets/media/traffic-01.jpg', count: {to: 450000, at: 'four hundred and fifty', label: 'little fires in one motorway hour', dur: 1.8}},
+{engine: 'full', view: 'intake', spin: 320, size: 6.6, title: 'It can only burn what it can breathe', titleAt: 'It can only burn', go: {'it has air for': {'look.throttle': 1, 'look.intake': 1}}},
+{engine: 'full', view: 'home', spin: 420, size: 7, go: {'force more in': {'look.turbos': 1, size: 4.4, ty: 1.5, dur: 2}, 'You get a lot more': {'look.turbos': 0, warm: 1, dur: 1.4}}, say: [{t: 'What if you force more in?'}, {t: 'Part 2: until it breaks', at: 'which part breaks first'}]}
+]);
+</script>

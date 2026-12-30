@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"e": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": "So what holds it"}, {"sound": "blast", "at": "when a cylinder fires", "gain": -10}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["So what holds it all", 1], ["It's got six cylinders in", 1], ["Think about what happens when", 1], ["On one piston at full", 1], ["If the block bends even", 1]], [
+{engine: 'block', view: 'home', spin: 0, size: 6.2, look: 'block', title: 'What holds it all together?', say: [{t: 'The engine block', s: 'Its job is to not move', at: 'It\'s the engine block'}], go: {'It\'s the engine block': {'label.block': 0}}},
+{engine: 'block', view: 'home', spin: 0, size: 5.6, say: [{t: 'Six cylinders'}, {t: 'Seats for the crankshaft', at: 'Underneath'}, {t: 'Water, oil and bolt holes', at: 'And if you look'}], go: {'Underneath': {view: 'below', dur: 2}, 'And if you look': {view: 'top', ox: -120, dur: 2}, 'Some carry water': {'look.deck': 1}}},
+{cylinder: {turn: 352, size: 300, y: -190, rate: 0}, day: 1, title: 'It pushes both ways', go: {'when a cylinder fires': {turn: 380, dur: .6}, 'pushes the piston down': {force: 1, look: 'piston'}, 'just as hard': {look: 'head'}, 'fly off': {up: .35, dur: 1.4}, 'fall out': {look: 'crank', up: 0}}, look: ''},
+{draw: d => { const k = d.k('three family cars', .5), y0 = 720; let s = D.piston(1200, 740, 330, '#c3cbd1') ; [0, 1, 2].forEach(i => { const q = smooth((d.since('three family cars') - i * .35) / .5); if (q > 0) s += D.car(950, mixn(-60, 738 - i * 168, q), 500, ['#1b4dff', '#5b86ff', '#9db8ff'][i], q); }); return s; }, day: 1, count: {to: 5, at: 'five tonnes', label: 'tonnes, on one piston', fmt: v => 'About ' + Math.round(v), dur: .8, show: 0.1, from: 0}, mark: {pressure: 'five tonnes'}},
+{cylinder: {turn: 385, size: 260, y: -190, rate: 0}, day: 1, title: 'If the block bends', small: 'Exaggerated', go: {'even slightly': {bend: 1.4, dur: 1.2}, 'gas leaks': {look: 'rings'}, 'That\'s why our block': {bend: 0, look: 'walls'}}, look: '', say: [{t: 'So it\'s thick, and it\'s iron', at: 'That\'s why our block'}], mark: {pressure: 'first answer to pressure'}}
+]);
+</script>

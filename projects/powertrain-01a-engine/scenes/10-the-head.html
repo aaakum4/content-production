@@ -1,0 +1,15 @@
+<script type="application/json" id="sound">
+{"curves": {"g": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": "The cylinder head"}, {"sound": "clunk", "at": "So we put a thin"}, {"sound": "clunk", "at": "And we clamp it"}, {"sound": "blast", "at": "a blown head gasket", "gain": -10}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["The bottom half is finished", 1], ["The cylinder head Its job", 1], ["Each cylinder gets a small", 1], ["Now we've got a joint", 1], ["So we put a thin", 1], ["And we clamp it with", 1], ["You've probably heard of a", 1]], [
+{engine: 'shortblock', view: 'top', spin: 0, size: 4.8, title: 'What closes the top?', ox: -60},
+{engine: 'midway', view: 'home', spin: 0, size: 6.8, enter: 'head gasket', title: 'The cylinder head', small: 'The roof of the fire, with doors in it', go: {'The cylinder head': {add: 'head gasket'}, 'the roof of the fire': {'look.head': 1}}},
+{cylinder: {turn: 384, rate: 0, size: 170, y: -245, valves: 1}, go: {'a small dome': {look: 'head'}, 'It carries heat away': {look: ''}}, title: 'A small dome over each cylinder', say: [{t: 'Aluminium', s: 'Carries heat about 3 times better than iron', at: 'is aluminium'}], mark: {heat: 'It carries heat away'}},
+{draw: d => { const k = d.k('it\'ll leak', 1); let s = D.box(300, 200, 1320, 290, '#c3c9ce', {r: 0}) + D.box(300, 510, 1320, 330, '#7f8a94', {r: 0}); let p = 'M300,490 '; for (let i = 0; i <= 44; i++) p += `L${300 + i * 30},${490 + 9 * Math.sin(i * 2.3)} `; s += D.shape(p + 'L1620,470 L300,470 Z', '#c3c9ce') + D.text('Head', 960, 350, {c: INK, s: 52}) + D.text('Block', 960, 690, {c: '#fff', s: 52}); s += D.box(300, 200, 170, 640, '#ff8a1f', {r: 0}) + D.text('Fire', 385, 540, {c: '#fff', s: 48}) + D.box(1450, 200, 170, 640, '#2f86ff', {r: 0}) + D.text('Water', 1535, 540, {c: '#fff', s: 44}); return s + D.flow([[470, 500], [1440, 500]], 26, '#ff6a00', d.t, .3, 8, k); }, day: 1, title: 'However flat, it leaks'},
+{engine: 'gasketed', view: 'home', spin: 0, size: 5, ty: 1.9, enter: 'gasket', title: 'The head gasket', small: 'Keeps fire, water and oil apart', titleAt: 'called the head gasket', go: {'So we put a thin': {add: 'gasket'}, 'called the head gasket': {'look.gasket': 1}}},
+{engine: 'boltsonly', view: 'home', cut: 1, spin: 0, size: 5.8, ty: 1.7, enter: 'bolts', title: 'Long bolts squeeze it shut', small: 'Harder than the fire can push', go: {'with long bolts': {add: 'bolts', 'look.bolts': 1}}, mark: {pressure: 'They have to squeeze'}},
+{cylinder: {turn: 384, rate: 0, size: 150, y: -218}, look: 'gasket', title: 'A blown head gasket', titleAt: 'You\'ve probably heard', go: {'This is it': {up: .16, force: 0, look: '', dur: .3}}}
+]);
+</script>

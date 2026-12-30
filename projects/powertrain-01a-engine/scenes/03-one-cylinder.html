@@ -1,0 +1,15 @@
+<script type="application/json" id="sound">
+{"curves": {"e": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": "The wall that moves"}, {"sound": "whoosh", "at": "The gas pushes"}, {"sound": "clunk", "at": "connecting rod is your shin"}, {"sound": "clunk", "at": "crankshaft is the pedal"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["Let's forget the other five", 1], ["The gas pushes and the", 1], ["You already know the fix", 1], ["In here the piston is", 1], ["Look closely at where the", 1], ["It's also a lever A", 1], ["And because the crankshaft is", 1]], [
+{engine: 'block', view: 'home', cut: 1, spin: 0, size: 5.4, ty: 1.4, title: 'Look at one cylinder', enter: 'pistons', go: {'look at one': {tx: -2.4, size: 3.2}, 'The wall that moves': {add: 'pistons'}, 'is the piston': {'look.pistons': 1}}},
+{cylinder: {bare: 1, rod: 0, crank: 0, turn: 372, force: 0, size: 300, y: -165}, day: 1, go: {'The gas pushes': {turn: 372, force: 1, dur: .2}, 'the piston slides': {turn: 535, dur: 1.6}, 'useful once': {force: 0}}, look: 'piston', say: [{t: 'A push down'}, {t: 'But a car needs something that turns', at: 'But a car needs'}]},
+{photo: 'assets/media/crankshaft-making-01.jpg', pos: '60% 50%', shade: 1, say: [{t: 'Your leg already does this'}, {t: 'The pedal sits off to one side', at: 'the pedal sits'}]},
+{cylinder: {bare: 1, turn: 380, size: 380, y: -105, rate: 150, fire: 1}, day: 1, say: [{t: 'Piston', s: 'Your knee', at: 'the piston is'}, {t: 'Connecting rod', s: 'Your shin', at: 'The connecting rod'}, {t: 'Crankshaft', s: 'The pedal', at: 'And the crankshaft'}], go: {'the piston is': {look: 'piston'}, 'The connecting rod': {look: 'rod'}, 'And the crankshaft': {look: 'crank pin'}}},
+{cylinder: {bare: 1, turn: 380, size: 170, y: -30, rate: 90, gas: 0, dots: 0, look: 0}, day: 1, title: 'The crankpin', small: 'Set off to one side, so it swings in a circle', titleAt: 'That\'s the crankpin', look: 'pin'},
+{draw: d => { const a = -.9 + d.t * .9, k = d.k('makes a twist', .8), x = 1220, y = 560, r = 250, px = x + r * Math.cos(a), py = y + r * Math.sin(a); return D.circ(x, y, r, 'none', {line: '#c3cbd1', lw: 5}) + D.path(`M${x},${y} L${px},${py}`, STEEL, 74) + D.circ(x, y, 66, DARKSTEEL) + D.circ(px, py, 46, FOCUS) + D.arrow(px, py - 230, px, py - 56, '#ff5a00', 26, d.k(0)) + `<g opacity="${k}">` + D.path(`M${x + 390 * Math.cos(-.5)},${y + 390 * Math.sin(-.5)} A390,390 0 0 1 ${x + 390 * Math.cos(1.15)},${y + 390 * Math.sin(1.15)}`, '#ff5a00', 24) + D.group(D.shape('M-44,-6 L44,-6 L0,64 Z', '#ff5a00'), `translate(${x + 390 * Math.cos(1.17)} ${y + 390 * Math.sin(1.17)}) rotate(68)`) + '</g>'; }, day: 1, say: [{t: 'It\'s also a lever'}, {t: 'Torque', s: 'Twisting force', at: 'It\'s called torque'}]},
+{cylinder: {bare: 1, turn: 540, size: 380, y: -105, rate: 130, fire: 1}, day: 1, title: 'It carries on round', small: 'Ready to be pushed again', go: {'brings the piston': {'look.crank': 1}}}
+]);
+</script>
