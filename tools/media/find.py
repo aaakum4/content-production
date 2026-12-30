@@ -67,10 +67,15 @@ def allowed(licence):
     return bool(re.match(r"(cc )?by\b|cc-by\b", name)), True
 
 
+# Wikimedia's codes for CC0, CC BY 2.0, 2.5, 3.0 and 4.0, and public domain.
+USABLE = "haswbstatement:" + "|".join(["P275=Q6938433", "P275=Q19125117", "P275=Q18810333", "P275=Q14947546",
+                                       "P275=Q20007257", "P6216=Q19652"])
+
+
 def commons(words, films):
     size = "" if films else f" filew:>{SMALLEST}"
     reply = ask("https://commons.wikimedia.org/w/api.php", action="query", format="json", generator="search",
-                gsrnamespace=6, gsrlimit=50, gsrsearch=f"{words} filetype:{'video' if films else 'bitmap'}{size}",
+                gsrnamespace=6, gsrlimit=50, gsrsearch=f"{words} {USABLE} filetype:{'video' if films else 'bitmap'}{size}",
                 prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=250)
     pages = sorted(reply.get("query", {}).get("pages", {}).values(), key=lambda page: page["index"])
     for page in pages:
@@ -90,6 +95,7 @@ def flickr_small(url):
 
 
 def openverse(words):
+    time.sleep(8)  # it allows few searches a minute
     reply = ask("https://api.openverse.org/v1/images/", q=words, license="by,cc0,pdm", page_size=20, size="large")
     for item in reply["results"]:
         if item.get("source") == "wikimedia" or (item.get("width") or 0) < SMALLEST:
