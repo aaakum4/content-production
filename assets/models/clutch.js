@@ -45,8 +45,18 @@ add('cover',lathe([[1.98,0],[1.98,.07],[1.80,.09],[1.76,.80],[1.66,.92],[1.10,.9
 around(9,1.89,(a,i,y,z)=>{const b=new T.CylinderGeometry(.06,.06,.09,6);b.rotateZ(PI/2);b.translate(.11,y,z);add('cover',b,zinc(),{cut:'#a58a4a'})},.2);
 // ring the spring pivots on, held by the cover
 {const t=new T.TorusGeometry(.0+1.24,.035,12,96);t.rotateY(PI/2);t.translate(.70,0,0);add('cover',t,brass(),{cut:'#a5793a'})}
+// the matching ring on the near side, never cut away so that the pivot can be seen
+{const t=new T.TorusGeometry(1.24,.032,12,96);t.rotateY(PI/2);t.translate(.775,0,0);add('ring',t,brass())}
 // pressure plate, with the raised ring that the spring pushes on
-add('plate',lathe([[.98,0],[1.64,0],[1.64,.20],[1.56,.23],[1.56,.31],[1.47,.31],[1.47,.23],[1.02,.20]]),iron(),{cut:C2});
+add('plate',lathe([[.98,0],[1.64,0],[1.64,.33],[1.51,.36],[1.51,.48],[1.44,.48],[1.44,.36],[1.02,.32]]),iron(),{cut:C2});
+// thin steel straps: one end on the cover, the other on the plate. They bend as the plate moves.
+const straps=[];around(3,0,(a,i)=>{const h=new T.Group();h.rotation.x=a;
+ for(let j=0;j<3;j++){const g=new T.BoxGeometry(.014,.085,.80,1,1,14),m=add('strap',g,steel(),{parent:h});m.userData={j,rest:g.attributes.position.clone()};straps.push(m)}
+ const c=cyl(.05,.28,.75,20);c.translate(0,1.57,-.36);add('strap',c,zinc(),{parent:h});
+ const p=cyl(.05,.17,.415,20);p.translate(0,1.57,.36);const post=add('strap',p,zinc(),{parent:h});post.userData.post=1;straps.push(post);all.strap.add(h)});
+// force arrows: they do not turn, and point the way the spring pushes
+const arrowMat=new T.MeshBasicMaterial({color:'#ff7a00',transparent:true,toneMapped:false});arrowMat.userData.base=arrowMat.color.clone();all.push=new T.Group();sc.add(all.push);
+for(const a of [.06,.52,1.05,1.51]){const g=new T.Group(),b=new T.Mesh(cyl(.028,.30,.17,20),arrowMat),c=new T.ConeGeometry(.075,.17,24);c.rotateZ(PI/2);g.add(b,new T.Mesh(c,arrowMat));g.position.set(0,1.475*Math.sin(a),1.475*Math.cos(a));all.push.add(g)}
 // diaphragm spring: 18 slotted leaves. Each one rocks on the pivot ring.
 const leaves=[];{const n=18,w=PI*2/n;for(let i=0;i<n;i++){const h=new T.Group();h.rotation.x=i*w;const k=new T.Group();k.position.y=1.24;h.add(k);
   const s=new T.Shape(),A=w/2*.995,B=w/2*.80;const P=(r,a)=>[r*Math.sin(a),r*Math.cos(a)-1.24];
@@ -68,7 +78,9 @@ add('bear',lathe([[.27,.0],[.44,.0],[.50,.03],[.50,.10],[.44,.12],[.62,.14],[.62
 const S={az:0,el:0,size:5,tx:0,ty:0,fov:29,ox:-170,oy:8, // camera: angles, visible height, target, lens, shift
  apart:0,open:0,cut:1,night:0,                           // gearbox side pulled away, pedal down, cutaway, dark stage
  engine:0,shaft:0,cover:0,fly:0,plate:0,spring:0,disc:0,bearing:0, // blue "look here", 0 to 1
- heat:0};
+ heat:0,strap:0,ring:0,crank:0,  // crank: the engine shaft without the flywheel
+ spread:0,rest:1,clear:0,free:0, // discs pulled apart; cover, spring and bearing in place; all but the spring moved away; spring uncompressed
+ push:0,turn:0};                // force arrows; extra turn of the engine side, in radians
 const FPS=60,N=Math.ceil(duration*FPS)+1,TURN=.7/60,aE=[0],aG=[0]; // spins in slow motion, so the eye can follow it
 for(let i=1;i<=N;i++){aE.push(aE[i-1]+engineRpm(i/FPS)/60*PI*2/FPS*TURN);aG.push(aG[i-1]+gearboxRpm(i/FPS)/60*PI*2/FPS*TURN)}
 const BLUE=new T.Color('#1f55ff'),HOT=new T.Color('#ff5a00');
@@ -81,8 +93,10 @@ const LABELS={
  disc:['Friction disc',()=>[at3.disc+.08,1.45,.01],[-420,40],[.08,1.33],[-560,-10]],
  plate:['Pressure plate',()=>[at3.plate+.1,1.36,.01],[440,-120],[.36,1.40],[330,-150]],
  spring:['Diaphragm spring',()=>[.73-.44*Math.sin(at3.th),.78,.12],[520,-190],[.72,1.05],[520,-90]],
- bearing:['Release bearing',()=>[at3.bear+.2,.6,.05],[430,60],[1.12,-.60],[330,190]],
+ bearing:['Release bearing',()=>[at3.bear+.28,.62,.05],[330,210],[1.25,-.36],[330,220]],
  gearbox:['Gearbox',()=>[at3.disc+1.7,.2,0],[70,-170],[2.75,.2],[120,-120]],
+ pivot:['Pivot ring',()=>[.79,.93,.82],[470,-330],[.70,1.24],[520,-90]],
+ strap:['Steel straps',()=>[.60,1.57*Math.cos(at3.turn),1.57*Math.sin(at3.turn)],[420,-170],[.60,1.57],[420,-120]],
  slip:['Slipping',()=>[at3.disc+.08,1.33,.01],[-430,40],[.08,1.33],[-560,-10]]};
 const NS='http://www.w3.org/2000/svg',svg=host.appendChild(document.createElementNS(NS,'svg'));svg.setAttribute('class','lines');svg.setAttribute('viewBox','0 0 1920 1080');
 const label={},parts={};S.side=0; // side: 1 places the labels for the side view
@@ -95,13 +109,18 @@ function placeLabel(k){const {l,c,e}=parts[k],o=label[k],side=S.side>.5,L=LABELS
 const REST=-.10,SWING=.42;
 function draw(t){const i=Math.min(N,Math.max(0,Math.round(t*FPS))),ex=S.apart*1.5;
  // One chain: bearing pushes the fingers, the spring rocks on its ring, its edge frees the plate, the plate frees the disc.
- const th=REST+SWING*S.open,plateX=.66+.275*Math.sin(th)-.34,discX=Math.max(0,(plateX-.16)/2);
- Object.assign(at3,{th,plate:plateX,disc:discX+ex,bear:.75-.78*Math.sin(th)});
- all.pads.position.x=all.disc.position.x=all.shaft.position.x=discX+ex;all.plate.position.x=plateX;all.spring.position.x=.70;for(const k of leaves)k.rotation.z=-th;all.bear.position.x=at3.bear;
- for(const n of ['cover','plate','spring','bear'])all[n].visible=S.apart<.02;
- for(const n of ['fly','eng','cover','plate','spring'])all[n].rotation.x=aE[i];for(const n of ['pads','disc','shaft'])all[n].rotation.x=aG[i];
+ const th=REST+SWING*S.open-.42*S.free,plateX=Math.max(.16,.67+.235*Math.sin(th)-.4866),discX=(plateX-.16)/2;
+ const off=(1-S.rest)*8,gone=S.clear*7,plateAt=plateX+2.5*S.spread-gone,discAt=discX+ex+1.25*S.spread-gone;
+ Object.assign(at3,{th,plate:plateAt,disc:discAt,bear:.75-.78*Math.sin(th)+off+gone,turn:aE[i]+S.turn});
+ all.pads.position.x=all.disc.position.x=all.shaft.position.x=discAt;all.plate.position.x=plateAt;all.spring.position.x=.70+off;all.cover.position.x=all.ring.position.x=off+gone;all.fly.position.x=all.eng.position.x=-gone;
+ for(const m of straps){if(m.userData.post){m.position.x=plateX;continue}const {j,rest}=m.userData,q=m.geometry.attributes.position;for(let n=0;n<q.count;n++){const z=rest.getZ(n),k=Math.min(1,Math.max(0,(z+.36)/.72));q.setXYZ(n,rest.getX(n)+.60+j*.017+(plateX+.44-.60)*k*k*(3-2*k),rest.getY(n)+1.57,z)}q.needsUpdate=true}
+ all.push.visible=S.push>.01;arrowMat.opacity=S.push;all.push.position.x=.78+.16*(1-S.push);for(const k of leaves)k.rotation.z=-th;all.bear.position.x=at3.bear;
+ for(const n of ['cover','plate','spring','bear'])all[n].visible=S.apart<.02;all.ring.visible=S.apart<.02&&S.clear<.02;for(const n of ['cover','spring','bear','ring'])all[n].visible&&=S.rest>.01;
+ for(const n of ['fly','eng','pads','disc','shaft'])all[n].visible=S.clear<.99;all.plate.visible&&=S.clear<.99;
+ all.strap.visible=S.apart<.02&&S.rest>.99&&S.spread<.01&&S.clear<.01;
+ for(const n of ['fly','eng','cover','plate','spring','strap'])all[n].rotation.x=aE[i]+S.turn;for(const n of ['pads','disc','shaft'])all[n].rotation.x=aG[i];
  cut[0].constant=cut[1].constant=(1-S.cut)*4;
- tint('fly',Math.max(S.engine,S.fly));tint('eng',S.engine);tint('cover',S.cover);tint('plate',S.plate);tint('spring',S.spring);tint('bear',S.bearing);tint('shaft',S.shaft);tint('disc',S.shaft);tint('pads',Math.max(S.shaft,S.disc));
+ tint('fly',Math.max(S.engine,S.fly));tint('ring',S.ring);tint('eng',Math.max(S.engine,S.crank));tint('cover',S.cover);tint('plate',S.plate);tint('spring',S.spring);tint('strap',Math.max(S.strap,S.cover));tint('bear',S.bearing);tint('shaft',S.shaft);tint('disc',S.shaft);tint('pads',Math.max(S.shaft,S.disc));
  if(S.heat>0)for(const m of all.pads.userData.m){m.color.lerp(HOT,S.heat*.9);if(m.emissive)m.emissive.copy(HOT).multiplyScalar(S.heat*1.5)}
  glow.position.set(.08,1.25,.7);glow.intensity=S.heat*9;
  sc.background.copy(LIGHT).lerp(DARK,S.night);sc.environmentIntensity=.95-.5*S.night;key.intensity=3.2-S.night;rim.intensity=2+4*S.night;
@@ -113,4 +132,4 @@ function draw(t){const i=Math.min(N,Math.max(0,Math.round(t*FPS))),ex=S.apart*1.
 const view=(x,y,z,tx,ty)=>{const a=x-tx,b=y-ty,d=Math.hypot(a,b,z);return{az:Math.atan2(a,z),el:Math.asin(b/d),size:2*d*Math.tan(29*PI/360),tx,ty,fov:29,ox:-170,oy:8}};
 // Square-on, with a long lens so nothing looks tilted.
 const SIDE={az:0,el:0,size:5.71,tx:.72,ty:0,fov:9.6,ox:0,oy:0};
-return{S,label,draw,view,SIDE}}
+return{S,label,LABELS,draw,view,SIDE}}
