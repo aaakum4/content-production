@@ -10,10 +10,12 @@ Claude handles ideas, research, scripts and image sourcing.
 3. **Narration**: `tools/narrator/narrate.py` voices `script.md` on the Mac.
    Pushing the result starts `check-narration.yml`, which compares the audio with the
    script and saves word timings.
-4. **Prepare and preview**: Whisper captions, then a draft render to review.
-5. **Final render**: runs only after the preview is approved.
+4. **Scenes**: `projects/<name>/scenes/<scene>.html`, timed to the spoken words.
+5. **Draft**: `build-video.yml` renders every scene on its own machine, then joins them with the
+   narration, captions and quality checks (`tools/video/build.py`).
+6. **Final render**: the same workflow, started by hand with quality set to `final`.
 
-Built so far: stages 1 and 3.
+Built so far: all except media fetching, Shorts, music and sound effects.
 
 ## Decisions
 - The repository is public, which makes standard GitHub machines free.
@@ -22,8 +24,12 @@ Built so far: stages 1 and 3.
 - Tool versions are pinned in `package.json` and `tools/requirements.txt`.
 - `CLAUDE.md` and `.agents/rules/` are the only instruction files. Leave out the
   `CLAUDE.md` and `AGENTS.md` that `hyperframes init` creates.
-- Final renders are started by hand, by entering the preview's run number and
-  typing `APPROVE`. They stop if the project or media changed since the preview.
+- Final renders are started by hand, which is the approval. They stop if any scene still lacks
+  graphics or narration, or if the script changed after it was voiced.
+- Scenes are rendered silent and the narration is added once at the end, so sound never drifts.
+- Drafts are full size at 15 frames a second, which halves the wait. Finals run at 30.
+- Three.js, GSAP, esbuild and the Archivo font are pinned in `package.json`. The scenes need them,
+  and GitHub installs them for each build.
 - Source media goes in GitHub Releases, which are public. No paid cloud services
   or external storage for now. Narration is the exception: it is committed as FLAC,
   about 18 MB for ten minutes, so one push hands it over.

@@ -20,12 +20,12 @@ The Mac only voices scripts and plays back results. It never renders video.
 | Step | Who | Status |
 | --- | --- | --- |
 | 1. Research and script | Claude, approved by you | Script format ready; research records not built |
-| 2. Storyboard | Claude, approved by you | Not built |
+| 2. Storyboard | The visual notes in the script; GitHub shows them as cards | **Working** |
 | 3. Narration | You, in VoiceStudio | **Working** |
 | 4. Word check and timings | GitHub | **Working** |
-| 5. Footage, images and graphics | Claude and GitHub | Not built |
-| 6. Preview | GitHub, approved by you | Not built |
-| 7. Final render | GitHub | Not built |
+| 5. Footage, images and graphics | Claude | **Working**, one scene file each |
+| 6. Draft video | GitHub, approved by you | **Working** |
+| 7. Final render | GitHub, started by you | **Working** |
 
 ## Voicing a script
 
@@ -47,6 +47,17 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
 - **A word sounds wrong:** add it to `projects/<name>/pronunciation.csv` as `word,say`.
 - **A paragraph came out badly:** add `--retake 02-friction.1` (scene, then paragraph number).
 
+## Building the video
+
+GitHub makes a draft by itself after new narration passes the word check, and whenever scenes change.
+Scenes without graphics yet appear as storyboard cards. Only changed scenes are rendered again.
+
+1. On GitHub, open **Actions**, then **Build video**, then the newest run.
+2. Read the report, then download the draft at the bottom of the page. It holds the video,
+   captions and an overview picture.
+3. When you are happy, open **Actions**, **Build video**, **Run workflow**. Enter the project name and
+   choose **final**. That makes the full-quality file for YouTube, kept for 90 days.
+
 ## What has been set up
 
 - **Environment:** pinned versions of HyperFrames, FFmpeg, PyTorch and Whisper, installed and
@@ -57,8 +68,8 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
 - **Claude skills:** `.claude/skills/make-video/` covers planning, scripts and quality checks.
   `.claude/skills/narration/` covers voicing.
 - **Evidence:** `references/longform/what-works.md` records what the reference videos do well.
-- **Style guide:** `.agents/rules/style-guide.md`, with a detailed 3D example in
-  `templates/longform/detailed-3d/`.
+- **Video builder:** `tools/video/build.py` and `build-video.yml`.
+- **Style guide:** `.agents/rules/style-guide.md`. Reusable 3D models are in `assets/models/`.
 - **Test project:** `projects/narration-test/` has been through the GitHub word check.
 
 ## Main rules
@@ -73,9 +84,9 @@ To change the wording, edit the script and repeat. Only changed paragraphs are v
 
 ## Next
 
-1. Define the storyboard, source and asset files.
-2. Build the scene, preview and final render workflows.
-3. Make a 60 to 90 second pilot, then the first full video.
+1. Voice the clutch script and make its scenes.
+2. Add music and sound effects to the builder.
+3. Continue the series in `projects/powertrain/series.md`.
 
 Decisions and their reasons are in [docs/pipeline.md](docs/pipeline.md). Instructions for Claude
 are in [CLAUDE.md](CLAUDE.md).

@@ -1,0 +1,14 @@
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+:root{--paper:#eef1f3;--night:#0e1216;--ink:#15191d;--focus:#1b4dff;--heat:#ff9d00}
+*{margin:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--paper)}
+#root,#scene{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;font-family:"Archivo",sans-serif;color:var(--ink)}
+#root{background:var(--paper)}
+canvas,.lines,.full{position:absolute;inset:0;width:1920px;height:1080px}
+.full{object-fit:cover}
+.title{position:absolute;left:112px;top:92px;font-weight:750;font-stretch:112%;font-size:76px;line-height:1.04;letter-spacing:-.025em;max-width:1250px;text-wrap:balance}
+.tag{position:absolute;left:0;top:0;font-weight:600;font-size:40px;letter-spacing:-.01em;white-space:nowrap;opacity:0;color:var(--c,var(--ink))}
+.lines line{stroke:var(--c,var(--ink));stroke-width:3}.lines circle{fill:var(--c,var(--ink))}
+.readouts{position:absolute;left:112px;top:96px;display:flex;gap:88px;color:var(--c,var(--ink))}
+.readouts b{display:block;font-weight:750;font-stretch:118%;font-size:104px;line-height:.95;letter-spacing:-.03em;font-variant-numeric:tabular-nums;min-width:330px}
+.readouts span{font-weight:550;font-size:32px;opacity:.72}

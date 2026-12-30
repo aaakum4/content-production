@@ -92,3 +92,6 @@ __pycache__/
 
 # --- Narration takes (the scene timings are kept) ---
 /projects/*/voice/parts/
+
+# --- Video builds ---
+/build/

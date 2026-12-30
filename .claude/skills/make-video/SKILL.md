@@ -36,6 +36,18 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 - **Last line** answers the first. Stop there.
 - Cut anything that does not help answer the question, even if it is interesting.
 
+## Making scenes
+
+One file per scene: `projects/<name>/scenes/<scene>.html`, holding only styles, markup and a script.
+The builder adds the page, fonts, colours and timeline (`tools/video/kit.css`, `kit.js`).
+
+- Time everything from the words: `tl.to(x, {...}, at('friction disc'))`. A phrase that is not
+  spoken stops the build. Never type a time in seconds.
+- Use a model from `assets/models/` where one exists. Copy `projects/narration-test/scenes/` to start.
+- Pictures and clips go in `projects/<name>/media/` and are used as `assets/media/<file>`. Log each
+  one in `credits.csv`.
+- Pushing scenes to `main` builds a draft. Look at the overview picture and report before sharing it.
+
 ## How deep to go
 
 Videos run 8 to 20 minutes, set by what the subject needs. Take the viewer down in this order:

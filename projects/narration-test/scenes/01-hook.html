@@ -1,0 +1,14 @@
+<div id="stage" class="full"></div>
+<div class="readouts" id="read"><div><b id="engine-rpm">3,000</b><span>Engine rpm</span></div><div><b>0</b><span>Gearbox rpm</span></div></div>
+<script src="assets/three.js"></script><script src="assets/models/clutch.js"></script>
+<script>
+const clutch = Clutch(document.querySelector('#stage'), {duration: SCENE.duration, engineRpm: () => 3000});
+const {S, label, view} = clutch, show = {duration: .45, ease: 'power3.out'};
+Object.assign(S, {apart: 1, cut: 0, ...view(-5.4, 2.3, 9.6, -.1, -.1)});
+tl.to(S, {...view(-3.6, 1.7, 10.8, -.1, -.1), duration: SCENE.duration, ease: 'sine.inOut'}, 0);
+tl.to(S, {engine: 1, ...show}, at('spinning engine')).to(label, {engine: 1, ...show}, at('spinning engine'));
+tl.to(S, {engine: 0, shaft: 1, ...show}, at('stationary gearbox')).to(label, {gearbox: 1, ...show}, at('stationary gearbox'));
+tl.to(S, {shaft: 0, ...show}, at('breaking')).to(label, {engine: 0, gearbox: 0, ...show}, until('of them'));
+tl.fromTo('#read', {opacity: 0, y: 24}, {opacity: 1, y: 0, ...show}, at('three thousand'));
+tl.eventCallback('onUpdate', () => clutch.draw(tl.time())); clutch.draw(0);
+</script>

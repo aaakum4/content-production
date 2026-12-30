@@ -1,0 +1,177 @@
+name: Build video
+
+# Renders a project's scenes side by side, then joins them with the narration,
+# captions and quality checks. The result is downloaded from the run's page.
+#   Draft: runs by itself when scenes or media are pushed, and after new narration is checked.
+#   Final: started by hand from the Actions tab once a draft is approved.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder name, for example powertrain-02-clutch
+        required: true
+        type: string
+      quality:
+        description: Draft for reviewing, final for uploading
+        type: choice
+        options: [draft, final]
+        default: draft
+  push:
+    branches: [main]
+    paths:
+      - projects/*/scenes/**
+      - projects/*/media/**
+  workflow_run:
+    workflows: [Check narration]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-video-${{ inputs.project || github.ref }}-${{ inputs.quality || 'draft' }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  DO_NOT_TRACK: "1"
+  HYPERFRAMES_NO_TELEMETRY: "1"
+  HYPERFRAMES_SKIP_SKILLS: "1"
+  QUALITY: ${{ inputs.quality || 'draft' }}
+
+jobs:
+  plan:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      commit: ${{ steps.plan.outputs.commit }}
+      projects: ${{ steps.plan.outputs.projects }}
+      scenes: ${{ steps.plan.outputs.scenes }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
+          fetch-depth: 50
+          persist-credentials: false
+
+      - name: List scenes
+        id: plan
+        env:
+          PROJECT: ${{ inputs.project }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          case "$GITHUB_EVENT_NAME" in
+            workflow_dispatch) printf '%s\n' "$PROJECT" ;;
+            push) git diff --name-only "$BEFORE" HEAD -- 'projects/*/scenes/*' 'projects/*/media/*' | cut -d/ -f2 ;;
+            workflow_run) git diff --name-only HEAD~1 HEAD -- 'projects/*/voice/timings.json' | cut -d/ -f2 ;;
+          esac | sort -u > projects.txt
+          : > scenes.txt
+          while read -r project; do
+            python3 tools/video/build.py plan "$project" --quality "$QUALITY" \
+              | jq -c --arg project "$project" '.[] | {project: $project, scene: .}' >> scenes.txt
+          done < projects.txt
+          {
+            echo "commit=$(git rev-parse HEAD)"
+            echo "projects=$(jq -Rsc 'split("\n") | map(select(. != ""))' projects.txt)"
+            echo "scenes=$(jq -sc . scenes.txt)"
+          } | tee -a "$GITHUB_OUTPUT"
+
+  scene:
+    needs: plan
+    if: needs.plan.outputs.scenes != '[]'
+    name: ${{ matrix.item.scene }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.scenes) }}
+    env:
+      PROJECT: ${{ matrix.item.project }}
+      SCENE: ${{ matrix.item.scene }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.commit }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install tools
+        run: npm ci
+
+      - name: Prepare scene
+        id: prepare
+        run: |
+          key="$(python3 tools/video/build.py prepare "$PROJECT" "$SCENE" --quality "$QUALITY")"
+          echo "key=$key" >> "$GITHUB_OUTPUT"
+
+      - name: Reuse the last render if nothing changed
+        id: cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.mp4
+          key: scene-${{ steps.prepare.outputs.key }}
+
+      - name: Render
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+          npx --no-install hyperframes browser ensure
+          python3 tools/video/build.py render "$PROJECT" "$SCENE" --quality "$QUALITY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: scene-${{ matrix.item.project }}-${{ matrix.item.scene }}
+          path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.mp4
+          if-no-files-found: error
+          retention-days: 1
+
+  finish:
+    needs: [plan, scene]
+    name: Join ${{ matrix.project }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ${{ fromJSON(needs.plan.outputs.projects) }}
+    env:
+      PROJECT: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.commit }}
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: scene-${{ matrix.project }}-*
+          path: build/${{ matrix.project }}
+          merge-multiple: true
+
+      - name: Join, add sound and check
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+          python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
+
+      - name: Show report
+        if: always()
+        run: cat "build/$PROJECT/output/report.md" >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.project }}-${{ env.QUALITY }}
+          path: build/${{ matrix.project }}/output/
+          if-no-files-found: error
+          retention-days: ${{ env.QUALITY == 'final' && 90 || 14 }}
