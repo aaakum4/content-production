@@ -120,11 +120,11 @@ def storyboard(name, scene):
                for s, paragraphs in read_script(ROOT / "projects" / name / "script.md")
                if s == scene["scene"] for p in paragraphs]
     cards = []
-    for number, note in visual_notes(name, scene) or [(0, "No visual notes yet")]:
+    for number, note in visual_notes(name, scene["scene"]) or [(0, "No visual notes yet")]:
         first = min(sum(lengths[:number]), len(scene["words"]) - 1)
         cards.append((0 if not cards else scene["words"][first]["start"] + LEAD, note))
     body = "".join(f'<p class="note" style="opacity:0">{html.escape(note)}</p>' for _, note in cards)
-    return f"""<style>#root{{background:#0e1216;color:#f4f7f9}}
+    return f"""<style>#scene{{background:#0e1216;color:#f4f7f9}}
 .note{{position:absolute;left:192px;right:192px;top:380px;font:650 64px/1.2 Archivo;letter-spacing:-.02em;text-wrap:balance}}
 .id{{position:absolute;left:192px;top:120px;font:600 32px Archivo;color:#8b96a0}}</style>
 <div class="id">Storyboard: {html.escape(scene["scene"])}</div>{body}
@@ -247,12 +247,15 @@ def captions(scenes):
     return "\n".join(lines)
 
 
-def inspect(video, scenes, voiced):
+def inspect(video, fps, scenes, cards, voiced):
     """Looks for faults a viewer would notice. Returns (measurements, warnings)."""
     log = run(["ffmpeg", "-hide_banner", "-i", video, "-vf",
                "blackdetect=d=0.4:pix_th=0.04,freezedetect=n=-60dB:d=5",
                *(["-af", "ebur128=peak=true"] if voiced else ["-an"]), "-f", "null", "-"])
     found, warnings = {}, []
+
+    def is_card(seconds):  # storyboard cards are meant to sit still
+        return [s["scene"] for s in scenes if s["first_frame"] <= round(seconds * fps)][-1] in cards
 
     def where(seconds):
         return f"{int(seconds // 60)}:{seconds % 60:04.1f}"
@@ -261,6 +264,8 @@ def inspect(video, scenes, voiced):
         warnings.append(f"Black picture at {where(float(start))} for {float(length):.1f} s")
     for start, length in zip(re.findall(r"freeze_start: ([\d.]+)", log),
                              re.findall(r"freeze_duration: ([\d.]+)", log) + ["to the end"]):
+        if is_card(float(start)):
+            continue
         length = length if length == "to the end" else f"for {float(length):.1f} s"
         warnings.append(f"Nothing moves at {where(float(start))} {length}")
     if voiced:
@@ -315,8 +320,8 @@ def finish(name, quality):
          f"fps=1/{every:.3f},scale=480:-1,tile=5x8:padding=6", "-frames:v", "1", "-q:v", "4",
          output / "overview.jpg"])
 
-    found, warnings = inspect(video, scenes, voiced)
     cards = [s["scene"] for s in scenes if not (project / "scenes" / f"{s['scene']}.html").exists()]
+    found, warnings = inspect(video, fps, scenes, cards, voiced)
     if cards:
         warnings.append("Still storyboard cards: " + ", ".join(cards))
     if not voiced:
