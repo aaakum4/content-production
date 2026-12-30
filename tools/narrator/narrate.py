@@ -14,6 +14,7 @@ import argparse
 import csv
 import difflib
 import hashlib
+import io
 import json
 import os
 import re
@@ -71,8 +72,7 @@ def speak(text, voice, engine, seed):
     }).encode())
 
 
-def listen(path):
-    """Transcribes a file and returns its words with start and end times."""
+def transcribe(audio):
     mark = uuid.uuid4().hex
     fields = {"model": "whisper-1", "language": "en", "response_format": "verbose_json",
               "timestamp_granularities[]": "word"}
@@ -80,9 +80,13 @@ def listen(path):
              for name, value in fields.items()]
     parts.append(f'--{mark}\r\nContent-Disposition: form-data; name="file"; '
                  f'filename="take.wav"\r\nContent-Type: audio/wav\r\n\r\n'.encode())
-    body = b"".join(parts) + path.read_bytes() + f"\r\n--{mark}--\r\n".encode()
-    reply = json.loads(call("/v1/audio/transcriptions", body, f"multipart/form-data; boundary={mark}"))
-    words = reply.get("words")
+    body = b"".join(parts) + audio + f"\r\n--{mark}--\r\n".encode()
+    return json.loads(call("/v1/audio/transcriptions", body, f"multipart/form-data; boundary={mark}"))
+
+
+def listen(path):
+    """Transcribes a file and returns its words with start and end times."""
+    words = transcribe(path.read_bytes()).get("words")
     if not words:
         raise NarrationError("VoiceStudio returned no word timings. Choose a Whisper engine "
                              "under Settings > Models > speech recognition.")
@@ -101,7 +105,13 @@ def check_setup(voice, engine):
     if not match:
         raise NarrationError(f"Voice '{voice['profile_name']}' ({voice['profile_id']}) is not in "
                              "VoiceStudio. Update tools/narrator/voice.json.")
-    print(f"Voice: {match[0].get('name')}   Engine: {engine}")
+    try:
+        transcribe(silence())
+    except NarrationError as error:
+        raise NarrationError("The voice is ready, but VoiceStudio cannot check the words yet. "
+                             "Install a speech-to-text model in its Model Catalogue. "
+                             f"Details: {error}") from error
+    print(f"Voice: {match[0].get('name')}   Engine: {engine}   Word check: ready")
 
 
 # --- Script ----------------------------------------------------------------
@@ -197,6 +207,17 @@ def caption_words(text, heard, duration):
 
 
 # --- Audio -----------------------------------------------------------------
+
+def silence():
+    """One quiet second, used to test speech recognition before voicing anything."""
+    file = io.BytesIO()
+    with wave.open(file, "wb") as target:
+        target.setnchannels(1)
+        target.setsampwidth(2)
+        target.setframerate(16000)
+        target.writeframes(b"\0" * 32000)
+    return file.getvalue()
+
 
 def audio_info(path):
     with wave.open(str(path)) as file:
