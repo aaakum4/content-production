@@ -8,7 +8,7 @@ The gas inside your engine burns at more than two thousand degrees. The piston s
 And it doesn't happen once. Take a straight six at full revs. It fires three hundred and forty times, every second, for as long as you hold your foot down.
 
 > Full screen photo: an engine bay, everything quiet and ordinary
-So why isn't it a puddle? Why does the average engine do this for years, with nothing more than an oil change?
+So why isn't it a puddle? How does a lump of metal survive thousands of explosions a minute, for years, with little more than an oil change?
 
 > Four small markers appear one by one: heat, pressure, speed, friction
 Four things are trying to destroy it. Heat. Pressure. Speed. And friction. Every part in an engine is there to beat at least one of them, or to feed the fire that causes them.

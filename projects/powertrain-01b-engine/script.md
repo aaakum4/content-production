@@ -11,7 +11,7 @@ Try that with most engines, and you'll be sweeping up the pieces.
 So what's the difference? To find out, we're going to push an engine until something breaks. And along the way we'll meet the engines that tried a completely different idea.
 
 > Ten second recap: in, squeeze, push, out, then the whole labelled engine flashes by
-If you missed part one, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.
+In part one, we asked how a lump of metal survives thousands of explosions a minute. If you missed it, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.
 
 ## 02-more-air
 > Question on screen: How do you get more power? A hand pours fuel into a cylinder. Nothing improves, black smoke
@@ -141,7 +141,7 @@ So that's the choice. A supercharger answers instantly, and you pay for it. A tu
 So now we can add as much air as we like. Turn up the boost, add more fuel, and power keeps going up. Why not keep going forever?
 
 > The word "explosion" on screen. A line goes through it. "Burn" replaces it
-Because of something I've been saying all along, that isn't quite true. We talk about explosions in an engine. In a healthy one, there aren't any.
+Because of a word we've been a bit loose with. Everybody talks about the explosions in an engine. In a healthy one, there aren't any.
 
 > Slow motion, one cylinder: a smooth flame front spreads from the plug
 Watch the flame. It starts at the spark plug, and spreads outwards, very fast, but smoothly. The pressure builds up like a shove from a big hand. Metal can live with that.
@@ -250,7 +250,10 @@ An electric motor is the opposite. It pulls hard from a standstill. So a hybrid 
 And that lets engineers do something they could never get away with before. They hold the intake door open a little too long, so some of the air gets pushed back out. It's a smaller squeeze, but still a full length push. So the hot gas does more work before it's thrown away.
 
 > Two bars: power down, efficiency up. The motor fills the gap
-On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota quotes about forty one percent for its best ones. That's the share of the fuel's energy that becomes work, and it's a peak. It's the engine at its happiest speed and load. The rest of the time it's lower, and the hybrid's job is to keep it near that sweet spot as often as it can.
+On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota quotes about forty one percent for its best ones. That's the share of the fuel's energy that becomes work, and it's a peak. It's the engine at its happiest speed and load.
+
+> The needle drifts out of the best zone, and the motor nudges it back
+The rest of the time it's lower, and the hybrid's job is to keep it near that sweet spot as often as it can.
 
 > Brakes glow, then arrows run back into a battery instead
 And when you slow down, the motor runs backwards as a generator. Energy that would have been heat in your brakes goes back in the battery. So is a peak of forty one percent good? To answer that, you need to see where we started.
