@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"g": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": 0.3}, {"sound": "blast", "at": "Mercedes ran one", "gain": -12}]}
+</script>
+<script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["Eighteen sixty Etienne Lenoir builds", 1], ["Eighteen seventy six Nikolaus Otto", 1], ["Then come a hundred years", 1], ["And then there's Formula One", 1], ["Think about that It took", 1]], [
+{draw: d => { const a = d.t * 1.7; return D.box(700, 830, 1100, 8, '#59636c') + D.box(780, 590, 640, 140, '#5b4a3a') + D.box(830, 730, 70, 100, '#473a2e') + D.box(1290, 730, 70, 100, '#473a2e') + D.box(810, 555, 280, 190, '#7a6249', {r: 18}) + D.box(1080, 630, 170 + 50 * Math.cos(a), 32, '#b9a58c') + D.group(D.circ(0, 0, 215, 'none', {line: '#8a6f52', lw: 30}) + [0, 1, 2, 3, 4, 5].map(i => D.path(`M0,0 L${205 * Math.cos(i * 1.047)},${205 * Math.sin(i * 1.047)}`, '#8a6f52', 14)).join('') + D.circ(0, 0, 32, '#b9a58c'), `translate(1420 600) rotate(${a * 57})`); }, count: {to: 4, at: 'about four percent', label: 'of the fuel becomes work', unit: '%', dur: .6, from: 0, show: 'about four percent'}, say: [{t: '1860: Lenoir', to: 'about four percent'}]},
+{cylinder: {turn: 0, size: 400, y: -150, rate: 230, water: 0}, count: {from: 4, to: 15, at: 'around fifteen percent', label: 'of the fuel becomes work', unit: '%', dur: .8, show: 'Over the next twenty'}, say: [{t: '1876: Otto', s: 'Four strokes, with the squeeze', to: 'Over the next twenty'}]},
+{photo: 'assets/media/car-factory-10.jpg', pos: '50% 60%', zoom: [1.05, 1.25], count: {from: 15, to: 35, at: 'about thirty five percent', label: 'at its best, in an average petrol engine', unit: '%', dur: 1, show: 'An average petrol engine'}, say: [{t: 'A hundred years of small wins', to: 'An average petrol engine'}]},
+{photo: 'assets/media/f1-cars-04.jpg', pos: '50% 55%', count: {from: 29, to: 50, at: 'past fifty percent', label: 'in the lab, with its hybrid system', unit: '%', dur: 1, show: 'In twenty seventeen'}, say: [{t: '2013: about 29%', at: 'In twenty thirteen'}, {t: 'So waste less', at: 'The only way to win', to: 'In twenty seventeen'}]},
+{draw: d => { const k = d.k('And the other half', .8); return D.box(560, 400, 540, 260, FOCUS, {r: 0}) + D.box(1100, 400, 540, 260, blend('#22303f', '#ff6a00', k), {r: 0}) + D.text('Work', 830, 552, {c: '#fff', s: 72, w: 750}) + D.text('Heat', 1370, 552, {c: '#fff', s: 72, w: 750, o: k}) + [0, 1, 2, 3, 4].map(i => D.flame(1170 + i * 100, 402, 150, d.t + i, k)).join('') + D.text('All the energy in the fuel', 1100, 760, {c: d.ink, s: 44}); }, title: '157 years to use half'}
+]);
+</script>

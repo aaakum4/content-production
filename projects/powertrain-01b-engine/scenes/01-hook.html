@@ -1,0 +1,12 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["People have pulled", 900], ["seven hundred out", 5600], ["part inside", 5600], ["Try that with", 6200], ["sweeping up", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -3}, {"sound": "blast", "at": "sweeping up the pieces", "gain": -4}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["This engine left the factory", 1], ["Try that with most engines", 1], ["So what's the difference To", 1], ["In part one we asked", 1]], [
+{engine: 'full', view: 'home', spin: 260, warm: .3, count: {from: 320, to: 700, at: 'seven hundred out', label: 'horsepower', dur: 1.5}, go: {'seven hundred out': {warm: 1, size: 6.8, dur: 1.5}}, say: [{t: 'Without changing a part inside', at: 'without opening it up', style: 'top:290px'}]},
+{cylinder: {turn: 350, rate: 60, size: 200, y: -205}, title: 'Try that with most engines', go: {'sweeping up': {knock: 1, heatflow: 1, dur: .2}}},
+{draw: d => { const n = ['heat', 'Heat', 'pressure', 'Pressure', 'speed', 'Speed', 'friction', 'Friction']; let s = D.text('We push until something breaks', 960, 250, {c: d.ink, s: 72, w: 750}); for (let i = 0; i < 4; i++) { const v = clamp01(.2 + d.t * .11 + .1 * Math.sin(d.t * (3 + i))), x = 330 + i * 420; s += D.dial(x, 560, 160, v, n[i * 2 + 1], d.ink, .8); } return s; }},
+{engine: 'longblock', view: 'side', cut: 1, water: 1, fire: 1, spin: 130, day: 1, say: [{t: '1. In'}, {t: '2. Squeeze', at: 'squeezes it'}, {t: '3. Burn', at: 'burns it'}, {t: '4. Turn a shaft', at: 'to turn a shaft'}]}
+]);
+</script>

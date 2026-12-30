@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"g": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "whoosh", "at": "you've ever blown"}, {"sound": "clunk", "at": "Build a bigger"}, {"sound": "clunk", "at": "Spin it faster"}, {"sound": "clunk", "at": "Or force extra"}]}
+</script>
+<script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["So how do you get", 1], ["Fire needs oxygen You know", 1], ["Fuel is easy to add", 1], ["And there are only three", 1], ["Bigger works but it's heavy", 1]], [
+{cylinder: {turn: 20, rate: 110, size: 250, y: -215, injector: 1}, day: 1, say: [{t: 'How do you get more power?'}, {t: 'More fuel?', at: 'The obvious answer'}, {t: 'Most of it goes out unburnt', at: 'most of it goes'}]},
+{photo: 'assets/media/campfire-01.jpg', zoom: [1.02, 1.22], say: [{t: 'Fire needs oxygen'}, {t: 'You added air, not wood', at: 'You added air'}]},
+{draw: d => { const a = d.k('it\'s hard to get', 2), z = D.scales(1080, 330, .8 - .5 * a, d.ink); let s = z.svg; for (let i = 0; i < Math.round(18 * a); i++) s += D.circ(z.left[0] - 120 + i % 6 * 48 + 5 * Math.sin(d.t * 3 + i), z.left[1] + 120 - Math.floor(i / 6) * 70 + 5 * Math.cos(d.t * 2 + i), 11, '#5b8dff'); s += D.shape(`M${z.right[0] - 130},${z.right[1] + 186} v-60 h260 v60 Z`, '#ff9d00'); return s + D.text('Air: mostly empty space', z.left[0], 830, {c: d.ink, s: 44}) + D.text('Fuel: easy', z.right[0], 830, {c: d.ink, s: 44}); }, day: 1, say: [{t: 'Air is always the limit', at: 'The air is always'}]},
+{draw: d => { const n = [['Bigger', 'Build a bigger', 'Bigger breaths'], ['Faster', 'Spin it faster', 'More breaths'], ['Forced', 'Or force extra', 'Fuller breaths']]; let s = D.text('Three ways to get more air in', 960, 220, {c: d.ink, s: 72, w: 750}); n.forEach(([t, w, u], i) => { const k = d.k(w, .5), x = 420 + i * 540, c = blend('#2b3238', FOCUS, k); s += D.box(x - 220, 330, 440, 520, c, {r: 28}); if (i === 0) s += D.piston(x, 420 - 30 * k, 190 + 90 * k); if (i === 1) s += D.group(D.piston(0, 0, 190), `translate(${x} ${440 + 60 * Math.sin(d.t * (3 + 12 * k))})`); if (i === 2) { s += D.piston(x, 520, 190); for (const q of [-60, 0, 60]) s += D.arrow(x + q, 390 + 12 * Math.sin(d.t * 6), x + q, 490, '#9fc4ff', 18, .3 + .7 * k); } s += D.text(t, x, 750, {c: '#fff', s: 60, w: 750}) + D.text(u, x, 805, {c: '#fff', s: 36, o: k}); }); return s; }},
+{photo: 'assets/media/engine-02.jpg', title: 'Bigger works', small: 'But you carry the weight everywhere'}
+]);
+</script>
