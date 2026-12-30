@@ -125,8 +125,10 @@ jobs:
       - name: Render
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends ffmpeg
+          for try in 1 2 3; do  # Ubuntu's download servers sometimes stall
+            sudo timeout 60 apt-get update && sudo timeout 150 apt-get install --yes --no-install-recommends ffmpeg && break
+          done
+          command -v ffmpeg
           npx --no-install hyperframes browser ensure
           python3 tools/video/build.py render "$PROJECT" "$SCENE" --part "$PART" --quality "$QUALITY"
 
@@ -162,8 +164,10 @@ jobs:
 
       - name: Join, add sound and check
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends ffmpeg python3-numpy
+          for try in 1 2 3; do  # Ubuntu's download servers sometimes stall
+            sudo timeout 60 apt-get update && sudo timeout 150 apt-get install --yes --no-install-recommends ffmpeg python3-numpy && break
+          done
+          command -v ffmpeg
           /usr/bin/python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
 
       - name: Show report
