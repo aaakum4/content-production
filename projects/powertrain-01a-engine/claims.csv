@@ -9,7 +9,7 @@ scene,claim,source_url,checked
 06,"Blocks are cast round sand cores, and core plugs fill the holes",https://prog.lmu.edu.ng/colleges_CMS/document/books/MCE544 - LECTURE 2.pdf ; https://www.slideshare.net/slideshow/halderman-ch034-lecture/9047652,yes
 06,"Honing leaves a crosshatch that holds oil, with peaks smoothed flat",https://www.enginelabs.com/?p=6481 ; https://www.sme.org/technologies/articles/2008/high-performance-honing/,yes
 06,Torque plates copy the squash of the head bolts during honing,https://saemobilus.sae.org/content/931679 ; https://hpacademy.com/courses/engine-building-fundamentals/engine-machining-basics-boringhoning-and-torque-plate-honing,yes
-07,2JZ-GTE has a forged steel crankshaft and seven main bearings,https://www.hotcars.com/japans-276-hp-cap-pushed-toyota-to-overbuild-2jz/ ; https://autotrimdb.com/engines/toyota/2jz/,yes
+07,2JZ-GTE has a forged steel crankshaft and seven main bearings,https://www.hotcars.com/japans-276-hp-cap-pushed-toyota-to-overbuild-2jz/ ; https://autotrimdb.com/engines/toyota/2jz/,yes. Neighbouring cylinders share a bearing
 07,Forging makes the grain follow the shape and resists fatigue better,https://www.enginelabs.com/?p=299760 ; https://speedwaymotors.com/the-toolbox/types-of-pistons-explained-dished-vs-domed-forged-vs-cast/137323,yes
 07,"The crank floats on oil: clearance about 0.05 mm, film down to about 1.5 microns",https://www.cycleworld.com/tdc-6/ ; https://workshop-heroes.mahle.com/en/article/kickoff-for-a-long-life,yes. Hair taken as about 60 to 70 microns
 08,"Piston peaks near 115 km/h and makes 227 strokes a second at 6,800 rpm","Calculated: 86 mm stroke, 142 mm rod",calculation
@@ -17,7 +17,7 @@ scene,claim,source_url,checked
 08,Rods are pulled apart at the top of the exhaust stroke,https://CARiD.com/k1-technologies/info/tech-tips.html ; https://www.racingjunk.com/news/wp-json/wp/v2/posts/102970 ; https://eng-tips.com/threads/conrod-stress-during-each-stroke-and-failure.333643,yes
 08,"Double the revs, four times the pull",Physics (speed squared) ; https://www.enginelabs.com/?p=8553,yes
 08,"Three rings: seal, scrape, oil control. About 70 percent of piston heat leaves through them",https://prog.lmu.edu.ng/colleges_CMS/document/books/MCE544 - PISTON RING NEW.pdf ; https://www.enginelabs.com/?p=246774 ; https://www.jalopnik.com/2133858/why-pistons-have-three-rings/,"yes, less where oil jets are fitted"
-08,A valve and hose return leaked gas to the intake (PCV),,"TO CHECK before voicing: standard practice, no link yet"
+08,A valve and hose return leaked gas to the intake (PCV),https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10036290 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5697351,yes
 09,2JZ-GTE sprays oil under its pistons,https://www.hotcars.com/japans-276-hp-cap-pushed-toyota-to-overbuild-2jz/ ; https://www.carsforsale.com/how-to/what-makes-the-2jz-engine-such-a-legend/,yes
 09,Cold starts are hard on bearings; oil loss destroys them fast,https://workshop-heroes.mahle.com/en/article/kickoff-for-a-long-life ; https://engineerfix.com/what-are-the-main-causes-of-engine-failure/,yes
 10,2JZ head is aluminium,https://projectjdm.org/blog/engine-2jz-gte-deep-dive ; https://autotrimdb.com/engines/toyota/2jz/,yes
@@ -28,16 +28,16 @@ scene,claim,source_url,checked
 12,"One litre of petrol needs about 9,000 litres of air","Calculated: 14.7 to 1 by weight, petrol 0.745 kg/l, air 1.2 kg/m3, 180 l bath",calculation
 12,"The petrol pedal controls air, and the computer matches fuel",https://www.hpacademy.com/technical-articles/diesel-vs-petrol-key-differences-for-tuners/ ; https://autocarpro.in/feature/tech-talk-how-diesel-engines-prove-more-beneficial-than-petrol-engines-44951,yes
 13,Direct injection sprays into the cylinder at higher pressure,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10050418,yes
-13,Direct injection lets deposits build on intake valves; some makers fit both kinds,,"TO CHECK before voicing: widely reported, no link yet"
+13,Direct injection lets deposits build on intake valves; some makers fit both kinds,https://www.carscoops.com/2332174/direct-injection-engine-cleaning-and-prevention/ ; https://www.aa1car.com/library/intake_valve_deposits_gdi_engines.htm ; https://jalopnik.com/1896337/direct-injection-engine-carbon-buildup-causes-fixes/,yes
 14,"Coils turn 12 volts into 20,000 or more",https://www.denso-am.eu/news/deneur21_04_ignition-coil-basic-principles ; https://www.mvwautotechniek.nl/en/ignition,yes
 14,"Spark comes before the top, and earlier at higher revs",https://www.howstuffworks.com/ignition-system.htm ; https://www.mvwautotechniek.nl/en/ignition,yes
 15,An oxygen sensor trims the fuel in a loop,https://uk-air.defra.gov.uk/assets/documents/reports/cat15/0408171320_SIPhase1reportAppendix6Issue3.pdf ; https://archive.nptel.ac.in/content/storage2/courses/112104033/lecture22/22_8.htm,yes
-16,Metal round the fire measured up to about 250 C at full throttle,https://www.doi.org/10.4271/930217,"yes: 130 to 258 C, pistons 10 to 25 C hotter, tested up to 3,200 rpm"
+16,Metal round the fire measured up to about 250 C at full throttle,https://www.doi.org/10.4271/930217,"yes: 2.2 l four cylinder at full throttle, 1,400 to 3,200 rpm. Chamber surface up to 258 C, pistons 10 to 25 C hotter. Say so on screen"
 16,Thin layer of cooler gas at the wall,https://link.springer.com/article/10.1007/s10494-024-00576-w ; https://saemobilus.sae.org/content/2007-01-1436,yes
 16,About a third of fuel energy goes to coolant,https://www.slideshare.net/slideshow/halderman-ch021-lecture/9045837 ; https://www.carmag.co.za/technical-blog/why-your-engine-doesnt-melt/,yes
 16,Thermostat keeps coolant from the radiator until warm; pressure raises boiling point,https://www.caltech.edu/about/news/question-week-why-does-engine-cooling-system-have-thermostat-and-hos-does-it-relate-coolant,yes
 17,"Catalyst converts about 90 percent using platinum, palladium and rhodium",https://seat.com/car-terms/t/three-way-catalyst ; https://direns.minesparis.psl.eu/Sites/Thopt/en/res/EmissionsReciproc.pdf ; https://oica.net/catalytic-converters-catalysts,yes
-18,A rubber damper soaks up crankshaft twisting,https://Www.wikipedia.org/wiki/Harmonic_damper,TO CHECK before voicing: needs a second source
+18,A rubber damper soaks up crankshaft twisting,https://Www.wikipedia.org/wiki/Harmonic_damper ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5579665,"yes, the second source covers crankshaft balancers in general"
 19,Firing order 1-5-3-6-2-4,https://www.cjponyparts.com/resources/inline-6-vs-v6,"yes, normal for a straight six"
 19,A straight six cancels its primary and secondary shaking,https://en.wikipedia.org/wiki/Straight-six_engine ; https://www.autocar.co.uk/node/104726,yes
 20,"One motorway hour is about 450,000 firings","Calculated: 2,500 rpm for an hour, six cylinders",calculation

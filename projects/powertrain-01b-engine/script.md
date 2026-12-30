@@ -42,8 +42,11 @@ So the length of that pipe matters. A long one times the echo for low revs. A sh
 > A side view of the cam: open time marked in blue. Two settings, one gentle, one wild
 The valves have the same problem. At low revs, you want them open for a short time, so nothing leaks back out. At high revs, you want them open for longer, because the air needs more time. But the shape of a camshaft is ground into steel.
 
-> The cam twists ahead on its pulley. Then a second, taller lobe locks in with a click
-So engineers cheated. Some engines twist the camshaft slightly as you drive, to open the valves earlier or later. Honda went further. It put two sets of lumps on the same shaft. A gentle set for town, and a wild one. Past a certain point, a pin locks across, and the engine switches over to the wild one.
+> Label: cam phasing. The whole cam twists ahead on its pulley, its shape unchanged
+Engineers found two different ways round that. The first is to shift the timing. A device on the end of the camshaft twists it slightly, forwards or back. The lumps are the same shape, so the valves open just as far and for just as long. They only do it earlier, or later. That's called cam phasing.
+
+> Two lobes side by side on one shaft, one small, one tall. A pin slides across and locks
+The second way is to change the shape itself. That's what Honda's VTEC does. There are two sets of lumps on the same shaft, a gentle set and a wild one. Past a certain point, a pin locks across, and the valves start following the wild one. Now they open further, and for longer.
 
 > Photo, full screen: Honda S2000 or its engine. Live number: 9,000 rpm
 That's how the engine in the Honda S two thousand made around a hundred and twenty horsepower from every litre, with no turbo at all. It ran to nine thousand revs a minute.
@@ -53,7 +56,7 @@ But remember the rod, being stretched every time the piston stops. Double the re
 
 ## 04-turbo
 > Orange gas rushes out of the exhaust and disappears. Label: about a third of the fuel's energy
-Let's look at what we're throwing away. Roughly a third of the energy in your fuel goes straight out of the exhaust, as hot, fast gas. You paid for that. What if you made it do some work?
+Let's look at what we're throwing away. Roughly a third of the energy in your fuel leaves through the exhaust, as hot gas that's still under pressure. You can't get all of that back. But you can catch some of it, and make it do some work.
 
 > A child's pinwheel in the wind, then the same shape made of metal in the exhaust pipe
 Hold a pinwheel in the wind, and it spins. So put one in the exhaust. The gas rushing out hits the blades, and spins it.
@@ -128,10 +131,10 @@ People do. It's called a supercharger. There's no waiting, because the moment th
 There are three main kinds. The Roots type is two fat rotors that turn against each other, and carry air round the outside in scoops. The twin screw looks similar, but the rotors twist together and squeeze the air as it travels along. And the centrifugal type is really the front half of a turbo, on a belt.
 
 > Two bars: power gained, and power eaten by the belt
-But nothing's free. That belt is pulling on the crankshaft, so the engine has to spend some of its power to make more power. A big one can eat dozens of horsepower at full speed.
+But nothing's free. That belt is pulling on the crankshaft, so the engine has to spend some of its power to make more power. The one on Dodge's seven hundred horsepower Hellcat takes about eighty horsepower to turn. That's as much as some small cars make.
 
 > Split screen. Left: supercharger, instant, costs power. Right: turbo, uses waste, makes you wait
-So that's the choice. A supercharger answers instantly, and you pay for it. A turbo runs mostly on energy you were throwing away, but you have to wait. That free energy is a big part of why turbos are so common now.
+So that's the choice. A supercharger answers instantly, and you pay for it. A turbo runs mostly on energy that was on its way out of the exhaust. It isn't completely free, because it makes the engine push a bit harder to breathe out. And you have to wait for it. But getting something back from the exhaust is a big part of why turbos are so common now.
 
 ## 08-knock
 > Boost number climbs steadily. Power climbs with it. Question: Why not keep going?
@@ -150,7 +153,7 @@ But look at the far corner. As the flame spreads, it squeezes the gas that hasn'
 It goes off by itself, nearly all at once. That really is an explosion. The pressure slams from one side of the cylinder to the other, and it rings the metal like a hammer. This is called knock.
 
 > Extreme close up: waves scrub across the piston. The thin cool layer is torn up
-In part one, we said a thin layer of cooler gas protects the metal, like a blanket. When an engine knocks hard, far more heat gets through to the metal. So now it's being hammered, and cooked, at the same time.
+In part one, we saw a thin layer of cooler gas at the surface, slowing the heat down. When an engine knocks hard, far more heat gets through to the metal. So now it's being hammered, and cooked, at the same time.
 
 > A piston: the narrow strip between the rings cracks and breaks away. Pressure and heat markers go red
 Light knock now and then does little harm. Heavy knock can crack a piston in between its rings, eat away its edge, or jam the rings so they can't seal. It's one of the main things that limits how hard you can push a petrol engine.
@@ -174,8 +177,11 @@ Because it's long. Turn it sideways in a small car, and there's no room left. Ev
 > The line folds into a V. Label: V6. Two heads, one crank
 So fold it in half. Three cylinders on one side, three on the other, all pushing on the same crankshaft. That's a V6, and it's much shorter. But now you need two heads, and it doesn't cancel its own shaking the way a straight six does. Engineers have to work to hide that.
 
-> The V gains two more. Label: V8. The sound changes to an uneven burble
-Add two more, and you've got a V8. Most big American ones have a crankshaft shaped like a cross. The two sides don't fire evenly, left, right, left, right, and that's where the famous burble comes from. Some race and sports cars use a flat crankshaft instead. It's lighter, and it screams, but it shakes more.
+> The V gains two more. Label: V8. Label: cross-plane. Eight dots light in firing order, coloured by side
+Add two more, and you've got a V8. Most road car V8s have a crankshaft that looks like a cross from the end. The engine as a whole fires evenly, once every quarter turn. But look at one side on its own, and the gaps are uneven. Sometimes two cylinders on the same side fire back to back. Each side usually has its own exhaust, so you hear that uneven rhythm. That's the burble.
+
+> The crank changes shape: a cross, then flat. Firing now swaps neatly from side to side
+Some sports and race cars use a flat crankshaft instead. Now the firing swaps from side to side, every time. It breathes out more cleanly, and it screams instead of burbling. But it shakes more.
 
 > The V opens out completely. Label: flat, or boxer. Two pistons punch towards each other and away
 Keep opening the V until it's flat, and you get the kind Porsche and Subaru are known for. The pistons move out and in together, like two boxers knocking their gloves. So their forces cancel out. And because it's flat, the weight sits low, which helps the car in corners. It's wide, though, and it needs two of nearly everything.
@@ -191,7 +197,7 @@ So there's no best shape. Every one of them is a deal between smooth, short, low
 In the eighteen nineties, Rudolf Diesel had a simple idea. We've seen that if you squeeze gas hard enough, it gets hot enough to light fuel. In a petrol engine, that's a disaster. He built an engine that does it on purpose.
 
 > One cylinder draws in only blue air, and squeezes it to a sliver. It glows
-A diesel breathes in air, and nothing else. Then it squeezes it, far harder than petrol. Around sixteen to twenty times smaller, instead of about ten. The air gets so hot that when the fuel is sprayed in, it catches fire by itself.
+A diesel breathes in air, and nothing else. Then it squeezes it, far harder than a petrol engine does. How hard is called the compression ratio. For petrol, it's often around ten to one. For a diesel, it's roughly sixteen to one, up to twenty to one. The air gets so hot that when the fuel is sprayed in, it catches fire by itself.
 
 > No throttle: the open pipe turns blue. Then a small and a big spray of fuel
 So there's no spark plug. And in most of them there's no throttle, either. You always get a full breath of air. To go faster, you just spray in more fuel.
@@ -216,10 +222,13 @@ This is a Wankel rotary, the engine Mazda made famous. A triangle with bulging s
 Follow one side. As it goes round, the space next to it gets bigger, and draws in air and fuel. Then smaller, and squeezes it. The spark plugs fire, and it pushes. Then it sweeps the burnt gas out. It's the same four steps, but they happen in different places instead of at different times.
 
 > All three sides light up, each at a different step
-And there are three sides, all doing it at once. So you get three pushes for every turn of the triangle.
+And there are three sides, all doing it at once. So one full turn of the triangle gives you three pushes.
+
+> Two counters: rotor turns, 1. Shaft turns, 3. A push flashes on each shaft turn
+But the triangle isn't what drives the car. It rolls around an off centre shaft in the middle, and it's geared so that the shaft turns three times for every one turn of the triangle. So at the shaft, where it counts, that's one push per turn. A single piston in our engine only manages one push every two turns.
 
 > Two parts lift out: the rotor and the shaft. Beside them, a heap of valves, springs and rods
-There are no valves, no camshaft, no connecting rods. With one rotor, there are only two main moving parts. It's tiny, it's light, it's smooth, and it'll spin to nine thousand and beyond without complaint.
+There are no valves, no camshaft, no connecting rods. With one rotor, there are only two main moving parts. It's tiny, it's light, it's smooth, and that shaft will spin to nine thousand and beyond without complaint.
 
 > The long thin burning space. Heat bleeds out of it on all sides
 So why isn't everyone driving one? Look at the shape of the fire. It's long, thin and flat, so a lot of heat leaks into the metal before it can push. It drinks fuel.
@@ -241,10 +250,10 @@ An electric motor is the opposite. It pulls hard from a standstill. So a hybrid 
 And that lets engineers do something they could never get away with before. They hold the intake door open a little too long, so some of the air gets pushed back out. It's a smaller squeeze, but still a full length push. So the hot gas does more work before it's thrown away.
 
 > Two bars: power down, efficiency up. The motor fills the gap
-On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota says its best ones turn about forty one percent of the fuel into work.
+On its own, an engine like that feels weak. But the motor fills the gap, so you never notice. Toyota quotes about forty one percent for its best ones. That's the share of the fuel's energy that becomes work, and it's a peak. It's the engine at its happiest speed and load. The rest of the time it's lower, and the hybrid's job is to keep it near that sweet spot as often as it can.
 
 > Brakes glow, then arrows run back into a battery instead
-And when you slow down, the motor runs backwards as a generator. Energy that would have been heat in your brakes goes back in the battery. So is forty one percent good? To answer that, you need to see where we started.
+And when you slow down, the motor runs backwards as a generator. Energy that would have been heat in your brakes goes back in the battery. So is a peak of forty one percent good? To answer that, you need to see where we started.
 
 ## 13-history
 > One number, huge, centre: 4 percent. Behind it, drawings of an old gas engine, eighteen sixty
@@ -254,7 +263,7 @@ Eighteen sixty. Etienne Lenoir builds the first engine of this kind that people 
 Eighteen seventy six. Nikolaus Otto gets the four strokes working, with the squeeze. Over the next twenty years or so, that takes engines to around fifteen percent. In, squeeze, push, out. We still do it his way.
 
 > Old factory film, cars rolling past. The number creeps up through the decades
-Then come a hundred years of small wins. Better fuel, so you can squeeze harder. Better metal. Fuel injection instead of dribbling petrol into the air. Computers. An average petrol engine today gets to about thirty five percent, on a good day.
+Then come a hundred years of small wins. Better fuel, so you can squeeze harder. Better metal. Fuel injection instead of dribbling petrol into the air. Computers. An average petrol engine today peaks at about thirty five percent.
 
 > Photo: modern Formula 1 car. The number: 29, then 44, then 50
 And then there's Formula One. In twenty thirteen, its engines were at about twenty nine percent. Then the rules changed, and limited how fast you could burn fuel. The only way to win was to waste less of it. In twenty seventeen, with help from its hybrid system, Mercedes ran one past fifty percent in the lab.
@@ -267,7 +276,7 @@ Think about that. It took more than a century and a half to build an engine that
 So, back to our engine. We know how to feed it. Now, what gives up first? It depends on which enemy gets through.
 
 > Heat: coolant drips away. The head bows upwards in the middle, exaggerated. The gasket opens
-Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for white, sweet smelling smoke, or oil that's turned milky. That's coolant, somewhere it shouldn't be.
+Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for thick white smoke that doesn't go away, or oil that's turned milky. That's coolant, somewhere it shouldn't be.
 
 > Friction: the oil level falls. A bearing shell smears, then turns on its seat. A deep knock
 Friction is the quick one. The oil gets low, or old, and a bearing runs dry. You'd hear a deep, heavy knocking that speeds up with the engine. That's a rod with room to rattle. By then, it's nearly over.
@@ -339,7 +348,7 @@ Squeezing packs the metal together and lines up its grain. So a forged piston is
 So why not forge everything? It costs more. And the aluminium used for many forged pistons swells more as it heats up, so it has to start out looser. On a cold morning, you can hear them rattle until they warm up. For most cars, a cast piston is quieter, cheaper, and completely fine.
 
 > The 2JZ comes apart. Labels: block, cast iron. Crank, forged steel. Pistons, a question mark
-Now, here's a myth. Go looking for the 2JZ, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast.
+Now, here's a myth. Go looking for the 2JZ, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast. They're good ones, with a lot of silicon in them to make them hard. But they're cast.
 
 > Power number climbs. Block stays blue, crank stays blue. The pistons start to glow orange
 And that fits what people find when they push it. The block and the crankshaft shrug. It's the pistons, and the bolts in the rods, that go first.

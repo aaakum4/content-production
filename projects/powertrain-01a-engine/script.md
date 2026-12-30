@@ -42,8 +42,11 @@ You already know the fix. When you ride a bike, your knee only goes up and down.
 > 3D: the rod and crankshaft join the piston. Knee, shin and pedal labels sit beside each part, then fade
 In here, the piston is your knee. The connecting rod is your shin. And the crankshaft is the pedal. Push the piston down, and the crankshaft has to turn.
 
-> Watch the crank: arrows show the push, then the distance from the centre, 43 mm
-Look at how far the crank sticks out from its centre. That distance is what turns a straight push into a twist. The twisting force has a name you'll hear a lot in this series. It's called torque.
+> Watch the crank: the crankpin turns blue, then its distance from the centre line, 43 mm
+Look closely at where the rod joins on. That's the crankpin, and it doesn't sit on the centre line of the shaft. It's set off to one side, so as it's pushed, it has to swing round in a circle. That offset is what turns up and down into round and round.
+
+> The offset turns into a lever. A twisting arrow grows around the shaft. Label: torque
+It's also a lever. A push on something off to one side makes a twist, and that twisting force has a name you'll hear a lot in this series. It's called torque.
 
 > The crank carries on turning by itself and lifts the piston back up
 And because the crankshaft is heavy and already spinning, it carries on round and brings the piston back up. Ready to be pushed again.
@@ -68,7 +71,10 @@ Fourth, the other door opens, and the piston pushes the burnt gas out. Then it s
 In, squeeze, push, out. That's two full turns of the crankshaft, and only one of those four strokes makes any power. The other three are living off it.
 
 > Split screen: a loose push and a squeezed push. The squeezed piston goes much further down with force
-So why bother with the squeeze? Because it's where most of the benefit comes from. Squeeze the mixture first, and the burning gas starts from a much tighter space. It has further to expand, so it does more pushing before it's thrown away.
+So why bother with the squeeze? Because it changes how much of the heat you can use. Squeezing the mixture raises its pressure and its temperature before it's even lit. Then it burns, and the pressure shoots up from there.
+
+> The piston moves down. Pressure and temperature numbers fall as the push arrow does its work
+Now that high pressure pushes the piston all the way down. As the gas expands, it cools, and that's the important bit. The heat it loses is being turned into movement. The tighter you squeeze at the start, the more of that you get before the gas is let out.
 
 > Full screen photo: an old stationary gas engine
 Early engines skipped that step. One from eighteen sixty was eighteen litres, six times the size of ours, and made about two horsepower.
@@ -140,7 +146,7 @@ Metal has a grain, a bit like wood. When you squeeze it into shape, the grain be
 See these heavy lumps on the opposite side? They're counterweights. Each piston and rod is thrown around as the crank turns, and without something pulling back the other way, the engine would try to shake itself out of the car.
 
 > Seven rings light up along the crank. Label: main bearings, 7
-Now look at where it sits. Our crankshaft is held in seven places, one on each side of every cylinder. So no hit ever lands on a stretch of crank that isn't held up on both sides.
+Now look at where it sits. Our crankshaft is held in seven places along its length. There's one at each end, and one between each pair of neighbouring cylinders, which share it. Spread out like that, they stop the long shaft from bending when it's hit.
 
 > A bearing shell slides in: thin, smooth, two half circles. Question: What stops metal grinding on metal?
 In each of those places is a bearing. You might expect rollers or balls. But it's only a thin, smooth shell, in two halves. So what stops the crankshaft grinding itself to pieces?
@@ -159,7 +165,10 @@ So the hardest working part in the engine spends its life floating.
 Next, the pistons and connecting rods. And here's where the danger isn't what you'd expect.
 
 > Question: What is worse than the fire? The piston races up, stops, races down
-A piston's journey is only eighty six millimetres. It starts from a dead stop, hits about a hundred and fifteen kilometres an hour, and stops dead again. At full revs, it does that more than two hundred times a second.
+One stroke is a single trip, up or down, and here it's only eighty six millimetres long. At six thousand eight hundred revs a minute, the piston starts that trip from a dead stop, peaks at about a hundred and fifteen kilometres an hour, and stops dead at the other end.
+
+> A counter for one turn of the crank: down, stop, up, stop. Then 2 strokes a turn, 227 strokes a second
+Then it turns round and does it again. That's two strokes for every turn of the crank, so at those revs, it's more than two hundred strokes every second. And every one of them ends with a complete change of direction.
 
 > The piston at the top. A big arrow points up, away from the crank. Live number: over 1 tonne
 Watch the very top. The piston is flying upwards, and it wants to keep going, straight through the roof. The only thing stopping it is the rod, hauling it back down. For an instant, a piston that weighs about as much as a can of drink pulls on that rod with more than a tonne.
@@ -249,10 +258,10 @@ Spare a thought for this one. The exhaust valve sits right in the path of burnin
 So what opens them? A shaft with egg shaped lumps on it, called a camshaft. As it turns, the pointed side of the egg comes round and pushes the valve down. The shape of that egg decides how far the valve opens, and for how long.
 
 > Springs turn blue. The valve follows the cam closely, then at high revs it floats free
-And what closes them? A spring. At full revs, each valve opens nearly sixty times a second, and the spring has to snap it shut every time. If the spring is too weak, the valve can't keep up. It's still hanging open when it should be shut, and that's called valve float.
+And what closes them? A spring. At six thousand eight hundred revs a minute, the camshaft is turning at half that, three thousand four hundred. So each valve opens nearly sixty times a second, and the spring has to snap it shut every time. If the spring is too weak, the valve can't keep up. It's still hanging open when it should be shut, and that's called valve float.
 
 > A toothed belt connects crank and cams. The crank turns twice, the cam once
-Now, all of this has to match the pistons exactly. So a toothed belt, or on many engines a chain, joins the camshafts to the crankshaft. The four strokes take two turns of the crank, but each valve only opens once in that time. So the camshaft turns at exactly half the speed.
+Now, all of this has to match the pistons exactly. So a toothed belt, or on many engines a chain, joins the camshafts to the crankshaft. And here's why the camshaft goes at half speed. The four strokes take two turns of the crank, but each valve only needs to open once in that time. So it's one turn of the cam, for every two of the crank.
 
 > The belt snaps. In slow motion a piston rises and bends an open valve
 This is why your mechanic nags you about the timing belt. In many engines, the open valves and the pistons use the same space, at different times. If the belt breaks, the crankshaft keeps going, the valves stop, and they meet.
@@ -332,16 +341,19 @@ And there's one more, bolted to the side of the block. It's basically a micropho
 Now we can go back to the first question. The gas is over two thousand degrees. The metal melts at six hundred and sixty. Why doesn't it?
 
 > Extreme close up at the piston surface. A thin blue layer lies between the flame and the metal
-The first answer is a layer of gas so thin you'd never see it. Right against the metal, the gas is held almost still, and it's far cooler than the fire above it. It acts like a blanket.
+There isn't one answer. There are three, and they work together. The first is right at the surface. The gas touching the metal is slowed down by it, and cooled by it. So between the fire and the wall there's a very thin layer where the temperature drops steeply. It's called the boundary layer. It doesn't block the heat, but it does slow down how fast it gets through.
 
 > Slow down one cycle: a short orange flash, then a long blue breath
 The second answer is time. The fire only lasts for a fraction of each cycle. Then the cylinder fills with cool, fresh air, and gets a rest.
 
-> Live number: metal surface, about 250 °C
-Put those together, and something surprising happens. When engineers measured the inside of a running engine at full throttle, the metal around the fire was only up to about two hundred and fifty degrees. That's a hot kitchen oven.
+> Heat arrows run from the piston crown down through the aluminium
+The third answer is the metal itself. Aluminium passes heat along quickly, so instead of building up at the surface, it's carried away to somewhere cooler. As long as there's somewhere cooler to go.
+
+> Test engine drawn on a lab bench: 2.2 litre four cylinder, full throttle. Two numbers: chamber wall up to 258 °C, piston 10 to 25 hotter
+Put those together, and something surprising happens. In one lab test, engineers measured a two point two litre petrol engine, at full throttle but fairly modest revs. The roof of the chamber never got past about two hundred and sixty degrees. The pistons were only a little hotter. That's a hot kitchen oven. An engine that's worked harder than that will run hotter, but it's the same idea.
 
 > The orange builds up in the metal with nothing to remove it. The metal glows deeper. No number shown
-But it only stays there if the heat keeps leaving. About a third of the energy in the fuel ends up in the cooling system. Block the way out, and the temperature climbs until something gives.
+But the metal only stays that cool if the heat keeps leaving. About a third of the energy in the fuel ends up in the cooling system. Block the way out, and the temperature climbs until something gives.
 
 > See-through engine: blue water flows round each cylinder, up into the head, out through a hose
 So the block and head are hollow, and water flows round every cylinder and over the top of every fire. A pump keeps it moving. It isn't plain water, either. It's mixed with a coolant that stops it freezing, and stops it eating the metal.

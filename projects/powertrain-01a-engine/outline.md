@@ -1,6 +1,6 @@
 # Engine (Powertrain, episode 1, in two parts): outline
 
-Status: approved 31 December 2026. Scripts written, waiting for the owner to read them. Two videos of about 28 to 32 minutes each, roughly 5,000 to 5,800 words each.
+Status: approved 31 December 2026. Scripts written, corrected after the owner's review and ready to voice. Two videos of about 28 to 32 minutes each, roughly 5,000 to 5,800 words each.
 Allowed past the usual 20-minute limit. Anything that repeats or drags is cut, even if it ends shorter.
 
 **Question for both:** How does a lump of metal survive thousands of explosions a minute?
