@@ -1,13 +1,13 @@
 {
- "duration": 18.189,
+ "duration": 18.177,
  "review": [],
  "scenes": [
   {
    "scene": "01-hook",
    "file": "01-hook.flac",
-   "sha256": "f17b6100a2d1914c31a231517212b28c4b235389ac4040313b1d765c298570c0",
+   "sha256": "4a7557073d9ffa07cb5526e421e547bb42bb40221dc881ad88964aeb82b1619c",
    "start": 0.0,
-   "duration": 9.801,
+   "duration": 9.909,
    "words": [
     {
      "word": "A",
@@ -22,276 +22,276 @@
     {
      "word": "has",
      "start": 0.36,
-     "end": 0.56
+     "end": 0.6
     },
     {
      "word": "one",
-     "start": 0.56,
-     "end": 0.82
+     "start": 0.6,
+     "end": 0.92
     },
     {
      "word": "job.",
-     "start": 0.82,
-     "end": 1.18
+     "start": 0.92,
+     "end": 1.3
     },
     {
      "word": "It",
-     "start": 1.64,
-     "end": 1.72
+     "start": 1.72,
+     "end": 1.82
     },
     {
      "word": "connects",
-     "start": 1.72,
-     "end": 1.96
+     "start": 1.82,
+     "end": 2.06
     },
     {
      "word": "a",
-     "start": 1.96,
-     "end": 2.16
+     "start": 2.06,
+     "end": 2.24
     },
     {
      "word": "spinning",
-     "start": 2.16,
-     "end": 2.42
+     "start": 2.24,
+     "end": 2.5
     },
     {
      "word": "engine",
-     "start": 2.42,
-     "end": 2.74
+     "start": 2.5,
+     "end": 2.82
     },
     {
      "word": "to",
-     "start": 2.74,
-     "end": 3.0
+     "start": 2.82,
+     "end": 3.04
     },
     {
      "word": "a",
-     "start": 3.0,
-     "end": 3.14
+     "start": 3.04,
+     "end": 3.2
     },
     {
      "word": "stationary",
-     "start": 3.14,
-     "end": 3.48
+     "start": 3.2,
+     "end": 3.56
     },
     {
      "word": "gearbox,",
-     "start": 3.48,
-     "end": 4.14
+     "start": 3.56,
+     "end": 4.24
     },
     {
      "word": "without",
-     "start": 4.14,
-     "end": 4.52
+     "start": 4.24,
+     "end": 4.66
     },
     {
      "word": "breaking",
-     "start": 4.52,
-     "end": 4.88
+     "start": 4.66,
+     "end": 5.02
     },
     {
      "word": "either",
-     "start": 4.88,
-     "end": 5.18
+     "start": 5.02,
+     "end": 5.26
     },
     {
      "word": "of",
-     "start": 5.18,
-     "end": 5.38
+     "start": 5.26,
+     "end": 5.44
     },
     {
      "word": "them.",
-     "start": 5.38,
-     "end": 5.56
+     "start": 5.44,
+     "end": 5.58
     },
     {
      "word": "At",
-     "start": 6.243,
-     "end": 6.603
+     "start": 6.269,
+     "end": 6.669
     },
     {
      "word": "three",
-     "start": 6.603,
-     "end": 6.913
+     "start": 6.669,
+     "end": 7.049
     },
     {
      "word": "thousand",
-     "start": 6.913,
-     "end": 7.223
+     "start": 7.049,
+     "end": 7.429
     },
     {
      "word": "revolutions",
-     "start": 7.223,
-     "end": 7.623
+     "start": 7.429,
+     "end": 7.829
     },
     {
      "word": "per",
-     "start": 7.623,
-     "end": 7.883
+     "start": 7.829,
+     "end": 8.109
     },
     {
      "word": "minute,",
-     "start": 7.883,
-     "end": 8.123
+     "start": 8.109,
+     "end": 8.329
     },
     {
      "word": "that",
-     "start": 8.523,
-     "end": 8.663
+     "start": 8.609,
+     "end": 8.729
     },
     {
      "word": "sounds",
-     "start": 8.663,
-     "end": 8.963
+     "start": 8.729,
+     "end": 9.049
     },
     {
      "word": "impossible.",
-     "start": 8.963,
-     "end": 9.383
+     "start": 9.049,
+     "end": 9.489
     }
    ]
   },
   {
    "scene": "02-friction",
    "file": "02-friction.flac",
-   "sha256": "fd870d7c67cc47d7a2036ac21750ac3a7eae56f4f9f5b4f790baaedc12d743f3",
-   "start": 10.601,
-   "duration": 7.588,
+   "sha256": "243f60ff3007cf3e5890f4dc63d7e3dcfc9b3118731616cb3d4301aaf9098364",
+   "start": 10.709,
+   "duration": 7.468,
    "words": [
     {
      "word": "So",
      "start": 0.0,
-     "end": 0.16
+     "end": 0.18
     },
     {
      "word": "it",
-     "start": 0.16,
-     "end": 0.26
+     "start": 0.18,
+     "end": 0.28
     },
     {
      "word": "doesn't",
-     "start": 0.26,
-     "end": 0.52
+     "start": 0.28,
+     "end": 0.54
     },
     {
      "word": "connect",
-     "start": 0.52,
-     "end": 0.8
+     "start": 0.54,
+     "end": 0.74
     },
     {
      "word": "them",
-     "start": 0.8,
-     "end": 0.98
+     "start": 0.74,
+     "end": 0.92
     },
     {
      "word": "all",
-     "start": 0.98,
-     "end": 1.2
+     "start": 0.92,
+     "end": 1.1
     },
     {
      "word": "at",
-     "start": 1.2,
-     "end": 1.36
+     "start": 1.1,
+     "end": 1.26
     },
     {
      "word": "once.",
-     "start": 1.36,
-     "end": 1.72
+     "start": 1.26,
+     "end": 1.68
     },
     {
      "word": "A",
-     "start": 2.08,
-     "end": 2.12
+     "start": 2.22,
+     "end": 2.32
     },
     {
      "word": "spring",
-     "start": 2.12,
-     "end": 2.42
+     "start": 2.32,
+     "end": 2.68
     },
     {
      "word": "presses",
-     "start": 2.42,
-     "end": 2.8
+     "start": 2.68,
+     "end": 2.98
     },
     {
      "word": "a",
-     "start": 2.8,
-     "end": 3.08
+     "start": 2.98,
+     "end": 3.2
     },
     {
      "word": "friction",
-     "start": 3.08,
-     "end": 3.34
+     "start": 3.2,
+     "end": 3.4
     },
     {
      "word": "disc",
-     "start": 3.34,
-     "end": 3.68
+     "start": 3.4,
+     "end": 3.76
     },
     {
      "word": "against",
-     "start": 3.68,
-     "end": 3.92
+     "start": 3.76,
+     "end": 4.02
     },
     {
      "word": "the",
-     "start": 3.92,
-     "end": 4.14
+     "start": 4.02,
+     "end": 4.22
     },
     {
      "word": "flywheel,",
-     "start": 4.14,
-     "end": 4.64
+     "start": 4.22,
+     "end": 4.62
     },
     {
      "word": "and",
-     "start": 4.96,
-     "end": 5.18
+     "start": 4.9,
+     "end": 5.02
     },
     {
      "word": "for",
-     "start": 5.18,
-     "end": 5.36
+     "start": 5.02,
+     "end": 5.2
     },
     {
      "word": "a",
-     "start": 5.36,
-     "end": 5.5
+     "start": 5.2,
+     "end": 5.34
     },
     {
      "word": "moment,",
-     "start": 5.5,
-     "end": 5.78
+     "start": 5.34,
+     "end": 5.6
     },
     {
      "word": "the",
-     "start": 5.98,
-     "end": 6.12
+     "start": 5.84,
+     "end": 5.96
     },
     {
      "word": "disc",
-     "start": 6.12,
-     "end": 6.38
+     "start": 5.96,
+     "end": 6.26
     },
     {
      "word": "is",
-     "start": 6.38,
-     "end": 6.58
+     "start": 6.26,
+     "end": 6.48
     },
     {
      "word": "allowed",
-     "start": 6.58,
-     "end": 6.84
+     "start": 6.48,
+     "end": 6.74
     },
     {
      "word": "to",
-     "start": 6.84,
-     "end": 7.06
+     "start": 6.74,
+     "end": 6.94
     },
     {
      "word": "slip.",
-     "start": 7.06,
-     "end": 7.3
+     "start": 6.94,
+     "end": 7.18
     }
    ]
   }
