@@ -1,0 +1,64 @@
+name: Find media
+
+# Searches free photo and film libraries for the topics in assets/library/topics.csv, and
+# downloads the photos listed in a project's credits.csv.
+on:
+  workflow_dispatch:
+    inputs:
+      topics:
+        description: Topics to search again, separated by spaces. Leave empty for new topics only
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - assets/library/topics.csv
+      - projects/*/credits.csv
+
+permissions:
+  contents: write
+
+concurrency:
+  group: find-media
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  media:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Install Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends python3-pil
+
+      - name: Search new topics
+        env:
+          TOPICS: ${{ inputs.topics }}
+        run: |
+          read -ra topics <<< "$TOPICS"
+          /usr/bin/python3 tools/media/find.py "${topics[@]}"
+
+      - name: Download project photos
+        run: |
+          for credits in projects/*/credits.csv; do
+            [ -f "$credits" ] || continue
+            /usr/bin/python3 tools/media/fetch.py "$(dirname "$credits")"
+          done
+
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/library projects/*/media
+          git diff --cached --quiet && exit 0
+          git commit -m "Save media"
+          git pull --rebase origin main
+          git push origin HEAD:main
