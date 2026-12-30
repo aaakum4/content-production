@@ -1,6 +1,6 @@
 # Engine (Powertrain, episode 1, in two parts): outline
 
-Status: waiting for approval. Two videos of about 28 to 32 minutes each, roughly 5,000 to 5,800 words each.
+Status: approved 31 December 2026. Scripts written, waiting for the owner to read them. Two videos of about 28 to 32 minutes each, roughly 5,000 to 5,800 words each.
 Allowed past the usual 20-minute limit. Anything that repeats or drags is cut, even if it ends shorter.
 
 **Question for both:** How does a lump of metal survive thousands of explosions a minute?
@@ -53,10 +53,10 @@ Each has a small marker on screen that lights when a part deals with it.
 | 03 without a turbo | How do you breathe better for free? | Intake length, more valves, variable valve timing and lift, higher revs |
 | 04 turbo | How does waste make power? | Turbine, shaft, compressor, bearings, and why it runs so hot and so fast |
 | 05 controlling it | What stops it running away? | Wastegate, intercooler, blow-off valve, boost control |
-| 06 lag | Why the wait? | Small against big turbos, twin scroll, and how the 2JZ uses one turbo and then two |
+| 06 lag | Why the wait? | Small against big turbos, and how the 2JZ uses one turbo and then two |
 | 07 superchargers | Why not drive it from the engine? | Roots, twin screw, centrifugal. Instant, but it costs power. Turbo against supercharger |
 | 08 knock | What stops you adding more forever? | A healthy engine burns, it does not explode. Knock is the real explosion. Octane, timing, compression |
-| 09 shapes | Why are engines different shapes? | Inline, V, flat and W: size, balance and sound, on one moving comparison |
+| 09 shapes | Why are engines different shapes? | Inline, V and flat: size, balance and sound, on one moving comparison |
 | 10 diesel | What if there is no spark? | Squeeze until it lights itself. Stronger, slower, more efficient |
 | 11 rotary | What if there are no pistons? | Rotor, eccentric shaft, three chambers, apex seals, thirst |
 | 12 hybrids | What if it had help? | A motor covers the weak spots, so the engine can run where it wastes least |
@@ -66,7 +66,7 @@ Each has a small marker on screen that lights when a part deals with it.
 | 16 the deck | Open or closed? | Looking down on the block: cylinders standing alone against cylinders held at the top |
 | 17 forged or cast | Which part gives up first? | Weakest link, grain, and the myth that the 2JZ is "all forged" |
 | 18 the legend | Why the 2JZ? | Everything above in one engine, then why nobody builds one like it now |
-| 19 other legends | Is it the only one? | Three short ones, each famous for a different reason. Choose from those with free photos and good sources |
+| 19 other legends | Is it the only one? | The Honda F20C for speed and the GM LS for simplicity |
 | 20 end | So how does it survive? | The answer in four lines. Then: it cannot stop, but the car must. On to the clutch |
 
 # Kept short on purpose
