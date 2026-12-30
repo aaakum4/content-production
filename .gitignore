@@ -87,3 +87,6 @@ token*.json
 
 # --- Installed packages ---
 node_modules/
+
+# --- Narration takes (the scene timings are kept) ---
+/projects/*/voice/parts/

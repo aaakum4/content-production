@@ -1,14 +1,17 @@
 # Production pipeline
 
-Production tools run on GitHub Actions, not on a personal computer.
+Production tools run on GitHub Actions, not on a personal computer. Narration is
+the exception: it is voiced in VoiceStudio on the Mac.
 
 ## Stages
 1. **Environment check**: `tools/check.sh`, run by `check-environment.yml`.
 2. **Templates and media fetching**: Shorts (1080x1920) and long-form (1920x1080).
-3. **Prepare and preview**: Whisper captions, then a draft render to review.
-4. **Final render**: runs only after the preview is approved.
+3. **Narration**: `tools/narrator/narrate.py` voices `script.md` and writes scene
+   audio and word timings. Runs where VoiceStudio is open.
+4. **Prepare and preview**: Whisper captions, then a draft render to review.
+5. **Final render**: runs only after the preview is approved.
 
-Built so far: stage 1.
+Built so far: stages 1 and 3.
 
 ## Decisions
 - The repository is public, which makes standard GitHub machines free.
@@ -30,6 +33,13 @@ Built so far: stage 1.
   fonts only if their licence allows redistribution. Everything here is public.
 - Long-form YouTube videos come first. The old `reel-style.md` is not reused; it
   was made for Roblox shorts.
+- The narrator is the VoiceStudio voice "better... pls", set in
+  `tools/narrator/voice.json`. The owner has permission to use its reference clip.
+- Narration uses VoiceStudio's default engine, OmniVoice. Its weights are licensed
+  for non-commercial use, which is acceptable while the channel is not monetised.
+  Before monetising, switch to an engine such as VoxCPM2.
+- Open footage and images come first. Render 3D only when no open asset, 2D diagram
+  or simple 3D can show the point.
 
 ## Open questions
 - **Style guide**: a new one is being written. Templates and media fetching wait
