@@ -10,7 +10,7 @@ scene,take,seconds,look,setup,on_screen
 02-the-heart,4,16.4,engine,block v=home cut=1 size=6,Toyota 2JZ. 3.0 litres
 03-one-cylinder,1,9.4,engine,bottomend v=home cut=1 look=pistons label=pistons,One cylinder
 03-one-cylinder,2,8.4,cylinder,bare t=400 force=1 look=piston,A push down
-03-one-cylinder,3,15.7,photo,crankshaft-making-04,Your leg already does this
+03-one-cylinder,3,15.7,photo,crankshaft-making-01,Your leg already does this
 03-one-cylinder,4,10.1,cylinder,bare t=430 look=rod,"Knee, shin, pedal"
 03-one-cylinder,5,17.7,engine,crank v=crank look=crank size=3.4 tx=-.5,The crankpin sits off centre
 03-one-cylinder,6,11.1,cylinder,bare t=450 force=1 look=pin size=300 y=-60,Torque
@@ -42,7 +42,7 @@ scene,take,seconds,look,setup,on_screen
 06-casting,9,17.0,drawing,"thick steel plate squashes the bore, then it is honed round",Honed while squashed
 07-the-crank,1,6.7,engine,bottom v=home cut=1 look=crank label=crank,The crankshaft
 07-the-crank,2,12.1,engine,crank v=crank,Why doesn't it snap?
-07-the-crank,3,11.1,photo,forging-press-02,"Forged, not poured"
+07-the-crank,3,11.1,photo,forging-press-01,"Forged, not poured"
 07-the-crank,4,11.1,drawing,"grain lines cut straight, then flowing round a bend",The grain follows the shape
 07-the-crank,5,13.7,engine,crank v=crank look=crank,Counterweights
 07-the-crank,6,15.7,engine,bottom v=crank cut=1 look=bearings label=bearings size=5,Seven main bearings

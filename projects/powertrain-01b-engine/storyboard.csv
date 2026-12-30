@@ -4,7 +4,7 @@ scene,take,seconds,look,setup,on_screen
 01-hook,3,10.4,card,"markers, flickering towards red",What makes the difference?
 01-hook,4,17.7,engine,longblock v=side cut=1 water=1 day fire=1,Part one in ten seconds
 02-more-air,1,10.7,cylinder,t=95 day injector=1 size=300 y=-220,More fuel?
-02-more-air,2,8.4,photo,campfire-05,Fire needs oxygen
+02-more-air,2,8.4,photo,campfire-01,Fire needs oxygen
 02-more-air,3,15.4,chart,"scales: fuel is easy to add, air is not",Air is the limit
 02-more-air,4,11.4,card,"three doors: bigger, faster, forced",Three ways in
 02-more-air,5,9.1,photo,engine-02,"Bigger works, but it is heavy"
@@ -14,7 +14,7 @@ scene,take,seconds,look,setup,on_screen
 03-without-a-turbo,4,16.0,chart,valve opening over time: gentle and wild,"One cam, two jobs"
 03-without-a-turbo,5,19.3,engine,camsonly v=front look=cams ty=3 size=4,Cam phasing: earlier or later
 03-without-a-turbo,6,18.4,drawing,"two lobes, one pin: small lobe, then tall lobe",VTEC: a different shape
-03-without-a-turbo,7,11.4,photo,honda-s2000-30,"9,000 revs, no turbo"
+03-without-a-turbo,7,11.4,photo,honda-s2000-10,"9,000 revs, no turbo"
 03-without-a-turbo,8,11.1,cylinder,bare t=718 night pull=1 look=rod,Speed gets expensive
 04-turbo,1,16.0,engine,full v=home look=exhaust warm=1 size=5 ty=2,A third leaves through here
 04-turbo,2,8.7,drawing,a child's pinwheel becomes a metal wheel,Put a wheel in the way
@@ -36,7 +36,7 @@ scene,take,seconds,look,setup,on_screen
 06-lag,2,9.4,turbo,wheel barely turning in a trickle of gas,Chicken and egg
 06-lag,3,14.0,turbo,small and big turbo racing each other,Small wakes first. Big goes further.
 06-lag,4,13.4,engine,full v=home look=turbos label=turbos size=4.6 ty=1.6,"One turbo, then two"
-06-lag,5,14.7,photo,toyota-supra-15,Many people swap them for one
+06-lag,5,14.7,photo,toyota-supra-07,Many people swap them for one
 07-superchargers,1,7.4,photo,supercharger-03,Why not use a belt?
 07-superchargers,2,6.1,chart,foot down: boost rises with the revs,No waiting
 07-superchargers,3,19.7,supercharger,"Roots, twin screw and centrifugal, cut open",Three kinds
@@ -60,7 +60,7 @@ scene,take,seconds,look,setup,on_screen
 09-shapes,6,20.3,layout,"flat, two pistons punching apart",Flat: low and balanced
 09-shapes,7,15.7,layout,four in a line,"Four: short, cheap, simple"
 09-shapes,8,12.7,layout,all running side by side,No best shape
-10-diesel,1,14.4,photo,diesel-22,What if there were no spark?
+10-diesel,1,14.4,photo,diesel-07,What if there were no spark?
 10-diesel,2,21.7,cylinder,t=340 day diesel=1 size=260 y=-205,"About 16 to 1, up to 20 to 1"
 10-diesel,3,10.7,cylinder,t=360 day diesel=1 injector=1 size=300 y=-220,"More fuel, not more air"
 10-diesel,4,9.7,drawing,"two pipes: one nearly shut, one open",No straw
@@ -71,7 +71,7 @@ scene,take,seconds,look,setup,on_screen
 11-rotary,3,18.7,rotary,follow one side through four steps,Same four steps
 11-rotary,4,7.4,rotary,"three sides, three steps at once",Three pushes a turn
 11-rotary,5,20.3,rotary,"counters: rotor 1, shaft 3",The shaft turns three times
-11-rotary,6,12.7,photo,rotary-29,Two main moving parts
+11-rotary,6,12.7,photo,rotary-08,Two main moving parts
 11-rotary,7,11.7,rotary,heat leaks from the long flat fire,Thirsty
 11-rotary,8,21.0,rotary,tip seal against the wall,The weak spot: the tips
 11-rotary,9,6.1,rotary,"spins, then fades",Caught by friction instead
@@ -115,12 +115,12 @@ scene,take,seconds,look,setup,on_screen
 18-the-legend,1,4.4,engine,full v=home size=6.6,What makes a legend?
 18-the-legend,2,15.0,engine,longblock v=home cut=1 look=block+bearings+crank,Reason by reason
 18-the-legend,3,7.7,card,"markers, all calm",No weak link
-18-the-legend,4,15.7,photo,toyota-supra-20,280 on paper. 320 in America
+18-the-legend,4,15.7,photo,toyota-supra-09,280 on paper. 320 in America
 18-the-legend,5,20.7,chart,"gauge: 500 to 700, fading out",How much can it take?
 18-the-legend,6,12.1,card,headlines blur past: no official figure,Nobody at Toyota said double
 18-the-legend,7,21.7,chart,length and weight arrows beside a modern engine,Strength you carry every day
 19-other-legends,1,5.4,card,three shapes in shadow,Other legends
-19-other-legends,2,12.7,photo,honda-s2000-26,Speed: 90 km/h on average
+19-other-legends,2,12.7,photo,honda-s2000-07,Speed: 90 km/h on average
 19-other-legends,3,16.7,photo,engine-01,Simplicity: one camshaft
 19-other-legends,4,11.7,drawing,the V8 drops into one car outline after another,It fits almost anything
 19-other-legends,5,10.4,card,"strength, speed, simplicity",Clear about what they were for
