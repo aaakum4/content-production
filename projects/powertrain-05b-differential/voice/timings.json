@@ -1,0 +1,9513 @@
+{
+ "duration": 594.564,
+ "review": [
+  {
+   "paragraph": "05-brake.1",
+   "difference": 0.15,
+   "script": "That's such a good trick that carmakers taught it to a computer.",
+   "heard": "That's such a good trick that car makers taught it to a computer."
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "sha256": "fbaf42a32d4428bd503501c5d90027d523cb019bc0bbf6d50df00558bebeda02",
+   "start": 0.0,
+   "duration": 52.175,
+   "words": [
+    {
+     "word": "One",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "wheel's",
+     "start": 0.26,
+     "end": 0.62
+    },
+    {
+     "word": "spinning",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "word": "like",
+     "start": 0.92,
+     "end": 1.22
+    },
+    {
+     "word": "mad.",
+     "start": 1.22,
+     "end": 1.6
+    },
+    {
+     "word": "The",
+     "start": 2.04,
+     "end": 2.22
+    },
+    {
+     "word": "other",
+     "start": 2.22,
+     "end": 2.52
+    },
+    {
+     "word": "one's",
+     "start": 2.52,
+     "end": 2.78
+    },
+    {
+     "word": "on",
+     "start": 2.78,
+     "end": 2.92
+    },
+    {
+     "word": "dry",
+     "start": 2.92,
+     "end": 3.16
+    },
+    {
+     "word": "road,",
+     "start": 3.16,
+     "end": 3.54
+    },
+    {
+     "word": "with",
+     "start": 3.54,
+     "end": 3.78
+    },
+    {
+     "word": "all",
+     "start": 3.78,
+     "end": 4.06
+    },
+    {
+     "word": "the",
+     "start": 4.06,
+     "end": 4.22
+    },
+    {
+     "word": "grip",
+     "start": 4.22,
+     "end": 4.42
+    },
+    {
+     "word": "you",
+     "start": 4.42,
+     "end": 4.58
+    },
+    {
+     "word": "could",
+     "start": 4.58,
+     "end": 4.72
+    },
+    {
+     "word": "want,",
+     "start": 4.72,
+     "end": 5.04
+    },
+    {
+     "word": "and",
+     "start": 5.36,
+     "end": 5.52
+    },
+    {
+     "word": "it",
+     "start": 5.52,
+     "end": 5.62
+    },
+    {
+     "word": "isn't",
+     "start": 5.62,
+     "end": 5.92
+    },
+    {
+     "word": "doing",
+     "start": 5.92,
+     "end": 6.08
+    },
+    {
+     "word": "a",
+     "start": 6.08,
+     "end": 6.26
+    },
+    {
+     "word": "thing.",
+     "start": 6.26,
+     "end": 6.5
+    },
+    {
+     "word": "There's",
+     "start": 7.265,
+     "end": 7.585
+    },
+    {
+     "word": "more",
+     "start": 7.585,
+     "end": 7.725
+    },
+    {
+     "word": "than",
+     "start": 7.725,
+     "end": 7.905
+    },
+    {
+     "word": "enough",
+     "start": 7.905,
+     "end": 8.105
+    },
+    {
+     "word": "grip",
+     "start": 8.105,
+     "end": 8.405
+    },
+    {
+     "word": "here",
+     "start": 8.405,
+     "end": 8.665
+    },
+    {
+     "word": "to",
+     "start": 8.665,
+     "end": 8.825
+    },
+    {
+     "word": "drive",
+     "start": 8.825,
+     "end": 9.025
+    },
+    {
+     "word": "away.",
+     "start": 9.025,
+     "end": 9.385
+    },
+    {
+     "word": "The",
+     "start": 9.925,
+     "end": 10.025
+    },
+    {
+     "word": "car",
+     "start": 10.025,
+     "end": 10.245
+    },
+    {
+     "word": "just",
+     "start": 10.245,
+     "end": 10.565
+    },
+    {
+     "word": "can't",
+     "start": 10.565,
+     "end": 11.005
+    },
+    {
+     "word": "get",
+     "start": 11.005,
+     "end": 11.205
+    },
+    {
+     "word": "at",
+     "start": 11.205,
+     "end": 11.385
+    },
+    {
+     "word": "it.",
+     "start": 11.385,
+     "end": 11.565
+    },
+    {
+     "word": "In",
+     "start": 12.247,
+     "end": 12.467
+    },
+    {
+     "word": "part",
+     "start": 12.467,
+     "end": 12.587
+    },
+    {
+     "word": "one,",
+     "start": 12.587,
+     "end": 12.887
+    },
+    {
+     "word": "we",
+     "start": 13.067,
+     "end": 13.147
+    },
+    {
+     "word": "asked",
+     "start": 13.147,
+     "end": 13.367
+    },
+    {
+     "word": "how",
+     "start": 13.367,
+     "end": 13.647
+    },
+    {
+     "word": "one",
+     "start": 13.647,
+     "end": 13.907
+    },
+    {
+     "word": "shaft",
+     "start": 13.907,
+     "end": 14.167
+    },
+    {
+     "word": "can",
+     "start": 14.167,
+     "end": 14.387
+    },
+    {
+     "word": "drive",
+     "start": 14.387,
+     "end": 14.607
+    },
+    {
+     "word": "two",
+     "start": 14.607,
+     "end": 14.907
+    },
+    {
+     "word": "wheels",
+     "start": 14.907,
+     "end": 15.287
+    },
+    {
+     "word": "that",
+     "start": 15.287,
+     "end": 15.567
+    },
+    {
+     "word": "never",
+     "start": 15.567,
+     "end": 15.827
+    },
+    {
+     "word": "agree.",
+     "start": 15.827,
+     "end": 16.187
+    },
+    {
+     "word": "If",
+     "start": 16.747,
+     "end": 16.867
+    },
+    {
+     "word": "you",
+     "start": 16.867,
+     "end": 16.987
+    },
+    {
+     "word": "missed",
+     "start": 16.987,
+     "end": 17.147
+    },
+    {
+     "word": "it,",
+     "start": 17.147,
+     "end": 17.507
+    },
+    {
+     "word": "here's",
+     "start": 17.807,
+     "end": 18.027
+    },
+    {
+     "word": "all",
+     "start": 18.027,
+     "end": 18.147
+    },
+    {
+     "word": "you",
+     "start": 18.147,
+     "end": 18.287
+    },
+    {
+     "word": "need.",
+     "start": 18.287,
+     "end": 18.507
+    },
+    {
+     "word": "In",
+     "start": 19.187,
+     "end": 19.307
+    },
+    {
+     "word": "a",
+     "start": 19.307,
+     "end": 19.447
+    },
+    {
+     "word": "corner,",
+     "start": 19.447,
+     "end": 19.647
+    },
+    {
+     "word": "the",
+     "start": 20.047,
+     "end": 20.127
+    },
+    {
+     "word": "outside",
+     "start": 20.127,
+     "end": 20.447
+    },
+    {
+     "word": "wheel",
+     "start": 20.447,
+     "end": 20.687
+    },
+    {
+     "word": "has",
+     "start": 20.687,
+     "end": 20.887
+    },
+    {
+     "word": "further",
+     "start": 20.887,
+     "end": 21.167
+    },
+    {
+     "word": "to",
+     "start": 21.167,
+     "end": 21.367
+    },
+    {
+     "word": "go.",
+     "start": 21.367,
+     "end": 21.667
+    },
+    {
+     "word": "So",
+     "start": 22.087,
+     "end": 22.307
+    },
+    {
+     "word": "a",
+     "start": 22.307,
+     "end": 22.407
+    },
+    {
+     "word": "small",
+     "start": 22.407,
+     "end": 22.727
+    },
+    {
+     "word": "gear",
+     "start": 22.727,
+     "end": 22.967
+    },
+    {
+     "word": "called",
+     "start": 22.967,
+     "end": 23.247
+    },
+    {
+     "word": "a",
+     "start": 23.247,
+     "end": 23.407
+    },
+    {
+     "word": "spider",
+     "start": 23.407,
+     "end": 23.807
+    },
+    {
+     "word": "gear,",
+     "start": 23.807,
+     "end": 24.187
+    },
+    {
+     "word": "held",
+     "start": 24.487,
+     "end": 24.727
+    },
+    {
+     "word": "in",
+     "start": 24.727,
+     "end": 24.927
+    },
+    {
+     "word": "a",
+     "start": 24.927,
+     "end": 25.027
+    },
+    {
+     "word": "frame",
+     "start": 25.027,
+     "end": 25.267
+    },
+    {
+     "word": "between",
+     "start": 25.267,
+     "end": 25.567
+    },
+    {
+     "word": "the",
+     "start": 25.567,
+     "end": 25.727
+    },
+    {
+     "word": "two,",
+     "start": 25.727,
+     "end": 25.967
+    },
+    {
+     "word": "lets",
+     "start": 26.187,
+     "end": 26.327
+    },
+    {
+     "word": "one",
+     "start": 26.327,
+     "end": 26.567
+    },
+    {
+     "word": "get",
+     "start": 26.567,
+     "end": 26.767
+    },
+    {
+     "word": "ahead",
+     "start": 26.767,
+     "end": 27.007
+    },
+    {
+     "word": "of",
+     "start": 27.007,
+     "end": 27.147
+    },
+    {
+     "word": "the",
+     "start": 27.147,
+     "end": 27.247
+    },
+    {
+     "word": "other.",
+     "start": 27.247,
+     "end": 27.487
+    },
+    {
+     "word": "That's",
+     "start": 28.047,
+     "end": 28.367
+    },
+    {
+     "word": "the",
+     "start": 28.367,
+     "end": 28.487
+    },
+    {
+     "word": "differential.",
+     "start": 28.487,
+     "end": 28.827
+    },
+    {
+     "word": "But",
+     "start": 29.68,
+     "end": 30.08
+    },
+    {
+     "word": "it",
+     "start": 30.08,
+     "end": 30.18
+    },
+    {
+     "word": "always",
+     "start": 30.18,
+     "end": 30.48
+    },
+    {
+     "word": "pushes",
+     "start": 30.48,
+     "end": 30.84
+    },
+    {
+     "word": "both",
+     "start": 30.84,
+     "end": 31.1
+    },
+    {
+     "word": "sides",
+     "start": 31.1,
+     "end": 31.5
+    },
+    {
+     "word": "equally",
+     "start": 31.5,
+     "end": 31.86
+    },
+    {
+     "word": "hard.",
+     "start": 31.86,
+     "end": 32.28
+    },
+    {
+     "word": "If",
+     "start": 32.86,
+     "end": 33.0
+    },
+    {
+     "word": "the",
+     "start": 33.0,
+     "end": 33.14
+    },
+    {
+     "word": "wheel",
+     "start": 33.14,
+     "end": 33.36
+    },
+    {
+     "word": "on",
+     "start": 33.36,
+     "end": 33.58
+    },
+    {
+     "word": "the",
+     "start": 33.58,
+     "end": 33.7
+    },
+    {
+     "word": "ice",
+     "start": 33.7,
+     "end": 33.92
+    },
+    {
+     "word": "can",
+     "start": 33.92,
+     "end": 34.12
+    },
+    {
+     "word": "only",
+     "start": 34.12,
+     "end": 34.44
+    },
+    {
+     "word": "push",
+     "start": 34.44,
+     "end": 34.74
+    },
+    {
+     "word": "with",
+     "start": 34.74,
+     "end": 34.98
+    },
+    {
+     "word": "the",
+     "start": 34.98,
+     "end": 35.12
+    },
+    {
+     "word": "weight",
+     "start": 35.12,
+     "end": 35.3
+    },
+    {
+     "word": "of",
+     "start": 35.3,
+     "end": 35.48
+    },
+    {
+     "word": "forty",
+     "start": 35.48,
+     "end": 35.8
+    },
+    {
+     "word": "kilos,",
+     "start": 35.8,
+     "end": 36.34
+    },
+    {
+     "word": "the",
+     "start": 36.8,
+     "end": 36.84
+    },
+    {
+     "word": "one",
+     "start": 36.84,
+     "end": 37.14
+    },
+    {
+     "word": "on",
+     "start": 37.14,
+     "end": 37.38
+    },
+    {
+     "word": "the",
+     "start": 37.38,
+     "end": 37.5
+    },
+    {
+     "word": "dry",
+     "start": 37.5,
+     "end": 37.74
+    },
+    {
+     "word": "road",
+     "start": 37.74,
+     "end": 38.02
+    },
+    {
+     "word": "gets",
+     "start": 38.02,
+     "end": 38.28
+    },
+    {
+     "word": "forty",
+     "start": 38.28,
+     "end": 38.64
+    },
+    {
+     "word": "as",
+     "start": 38.64,
+     "end": 38.78
+    },
+    {
+     "word": "well,",
+     "start": 38.78,
+     "end": 39.12
+    },
+    {
+     "word": "when",
+     "start": 39.68,
+     "end": 39.86
+    },
+    {
+     "word": "it",
+     "start": 39.86,
+     "end": 39.98
+    },
+    {
+     "word": "could",
+     "start": 39.98,
+     "end": 40.1
+    },
+    {
+     "word": "have",
+     "start": 40.1,
+     "end": 40.18
+    },
+    {
+     "word": "managed",
+     "start": 40.18,
+     "end": 40.54
+    },
+    {
+     "word": "three",
+     "start": 40.54,
+     "end": 40.916
+    },
+    {
+     "word": "hundred",
+     "start": 40.916,
+     "end": 41.293
+    },
+    {
+     "word": "and",
+     "start": 41.293,
+     "end": 41.67
+    },
+    {
+     "word": "fifty.",
+     "start": 41.67,
+     "end": 42.046
+    },
+    {
+     "word": "You",
+     "start": 42.495,
+     "end": 42.635
+    },
+    {
+     "word": "could",
+     "start": 42.635,
+     "end": 42.755
+    },
+    {
+     "word": "join",
+     "start": 42.755,
+     "end": 42.935
+    },
+    {
+     "word": "the",
+     "start": 42.935,
+     "end": 43.075
+    },
+    {
+     "word": "two",
+     "start": 43.075,
+     "end": 43.255
+    },
+    {
+     "word": "wheels",
+     "start": 43.255,
+     "end": 43.475
+    },
+    {
+     "word": "solidly,",
+     "start": 43.475,
+     "end": 43.895
+    },
+    {
+     "word": "and",
+     "start": 43.895,
+     "end": 44.455
+    },
+    {
+     "word": "get",
+     "start": 44.455,
+     "end": 44.655
+    },
+    {
+     "word": "all",
+     "start": 44.655,
+     "end": 44.895
+    },
+    {
+     "word": "of",
+     "start": 44.895,
+     "end": 44.995
+    },
+    {
+     "word": "it.",
+     "start": 44.995,
+     "end": 45.275
+    },
+    {
+     "word": "But",
+     "start": 45.595,
+     "end": 45.695
+    },
+    {
+     "word": "then",
+     "start": 45.695,
+     "end": 45.935
+    },
+    {
+     "word": "a",
+     "start": 45.935,
+     "end": 46.175
+    },
+    {
+     "word": "tyre",
+     "start": 46.175,
+     "end": 46.435
+    },
+    {
+     "word": "would",
+     "start": 46.435,
+     "end": 46.635
+    },
+    {
+     "word": "have",
+     "start": 46.635,
+     "end": 46.835
+    },
+    {
+     "word": "to",
+     "start": 46.835,
+     "end": 46.995
+    },
+    {
+     "word": "skid",
+     "start": 46.995,
+     "end": 47.335
+    },
+    {
+     "word": "round",
+     "start": 47.335,
+     "end": 47.635
+    },
+    {
+     "word": "every",
+     "start": 47.635,
+     "end": 48.015
+    },
+    {
+     "word": "corner.",
+     "start": 48.015,
+     "end": 48.295
+    },
+    {
+     "word": "So",
+     "start": 48.955,
+     "end": 49.175
+    },
+    {
+     "word": "how",
+     "start": 49.175,
+     "end": 49.455
+    },
+    {
+     "word": "do",
+     "start": 49.455,
+     "end": 49.575
+    },
+    {
+     "word": "you",
+     "start": 49.575,
+     "end": 49.655
+    },
+    {
+     "word": "get",
+     "start": 49.655,
+     "end": 49.755
+    },
+    {
+     "word": "the",
+     "start": 49.755,
+     "end": 49.895
+    },
+    {
+     "word": "grip",
+     "start": 49.895,
+     "end": 50.095
+    },
+    {
+     "word": "back,",
+     "start": 50.095,
+     "end": 50.475
+    },
+    {
+     "word": "and",
+     "start": 50.475,
+     "end": 50.935
+    },
+    {
+     "word": "still",
+     "start": 50.935,
+     "end": 51.195
+    },
+    {
+     "word": "let",
+     "start": 51.195,
+     "end": 51.355
+    },
+    {
+     "word": "the",
+     "start": 51.355,
+     "end": 51.475
+    },
+    {
+     "word": "car",
+     "start": 51.475,
+     "end": 51.655
+    },
+    {
+     "word": "turn?",
+     "start": 51.655,
+     "end": 51.895
+    }
+   ]
+  },
+  {
+   "scene": "02-lock",
+   "file": "02-lock.flac",
+   "sha256": "482c3be7812fc32ffeefa9854edb5eaa26c4a3b6ab5a71de38e222b36769e095",
+   "start": 52.975,
+   "duration": 44.412,
+   "words": [
+    {
+     "word": "The",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "simplest",
+     "start": 0.16,
+     "end": 0.46
+    },
+    {
+     "word": "idea",
+     "start": 0.46,
+     "end": 0.82
+    },
+    {
+     "word": "is",
+     "start": 0.82,
+     "end": 1.08
+    },
+    {
+     "word": "a",
+     "start": 1.08,
+     "end": 1.28
+    },
+    {
+     "word": "switch.",
+     "start": 1.28,
+     "end": 1.48
+    },
+    {
+     "word": "Most",
+     "start": 1.94,
+     "end": 2.04
+    },
+    {
+     "word": "of",
+     "start": 2.04,
+     "end": 2.2
+    },
+    {
+     "word": "the",
+     "start": 2.2,
+     "end": 2.3
+    },
+    {
+     "word": "time,",
+     "start": 2.3,
+     "end": 2.58
+    },
+    {
+     "word": "let",
+     "start": 2.86,
+     "end": 3.02
+    },
+    {
+     "word": "it",
+     "start": 3.02,
+     "end": 3.18
+    },
+    {
+     "word": "work.",
+     "start": 3.18,
+     "end": 3.44
+    },
+    {
+     "word": "When",
+     "start": 3.86,
+     "end": 3.94
+    },
+    {
+     "word": "you're",
+     "start": 3.94,
+     "end": 4.16
+    },
+    {
+     "word": "stuck,",
+     "start": 4.16,
+     "end": 4.36
+    },
+    {
+     "word": "turn",
+     "start": 4.64,
+     "end": 4.72
+    },
+    {
+     "word": "it",
+     "start": 4.72,
+     "end": 4.84
+    },
+    {
+     "word": "off.",
+     "start": 4.84,
+     "end": 5.04
+    },
+    {
+     "word": "This",
+     "start": 5.794,
+     "end": 6.074
+    },
+    {
+     "word": "is",
+     "start": 6.074,
+     "end": 6.294
+    },
+    {
+     "word": "a",
+     "start": 6.294,
+     "end": 6.454
+    },
+    {
+     "word": "locking",
+     "start": 6.454,
+     "end": 6.754
+    },
+    {
+     "word": "differential.",
+     "start": 6.754,
+     "end": 7.354
+    },
+    {
+     "word": "A",
+     "start": 7.914,
+     "end": 8.054
+    },
+    {
+     "word": "collar",
+     "start": 8.054,
+     "end": 8.314
+    },
+    {
+     "word": "with",
+     "start": 8.314,
+     "end": 8.554
+    },
+    {
+     "word": "teeth",
+     "start": 8.554,
+     "end": 8.874
+    },
+    {
+     "word": "slides",
+     "start": 8.874,
+     "end": 9.534
+    },
+    {
+     "word": "across,",
+     "start": 9.534,
+     "end": 9.914
+    },
+    {
+     "word": "and",
+     "start": 9.914,
+     "end": 10.234
+    },
+    {
+     "word": "joins",
+     "start": 10.234,
+     "end": 10.494
+    },
+    {
+     "word": "one",
+     "start": 10.494,
+     "end": 10.734
+    },
+    {
+     "word": "of",
+     "start": 10.734,
+     "end": 10.834
+    },
+    {
+     "word": "the",
+     "start": 10.834,
+     "end": 10.934
+    },
+    {
+     "word": "wheels",
+     "start": 10.934,
+     "end": 11.254
+    },
+    {
+     "word": "straight",
+     "start": 11.254,
+     "end": 11.914
+    },
+    {
+     "word": "to",
+     "start": 11.914,
+     "end": 12.154
+    },
+    {
+     "word": "the",
+     "start": 12.154,
+     "end": 12.274
+    },
+    {
+     "word": "frame.",
+     "start": 12.274,
+     "end": 12.574
+    },
+    {
+     "word": "If",
+     "start": 13.034,
+     "end": 13.134
+    },
+    {
+     "word": "you've",
+     "start": 13.134,
+     "end": 13.314
+    },
+    {
+     "word": "seen",
+     "start": 13.314,
+     "end": 13.474
+    },
+    {
+     "word": "the",
+     "start": 13.474,
+     "end": 13.634
+    },
+    {
+     "word": "gearbox",
+     "start": 13.634,
+     "end": 14.014
+    },
+    {
+     "word": "episode,",
+     "start": 14.014,
+     "end": 14.474
+    },
+    {
+     "word": "it's",
+     "start": 14.814,
+     "end": 14.994
+    },
+    {
+     "word": "the",
+     "start": 14.994,
+     "end": 15.174
+    },
+    {
+     "word": "same",
+     "start": 15.174,
+     "end": 15.414
+    },
+    {
+     "word": "trick",
+     "start": 15.414,
+     "end": 15.674
+    },
+    {
+     "word": "as",
+     "start": 15.674,
+     "end": 15.854
+    },
+    {
+     "word": "the",
+     "start": 15.854,
+     "end": 16.014
+    },
+    {
+     "word": "sleeve.",
+     "start": 16.014,
+     "end": 16.314
+    },
+    {
+     "word": "Now",
+     "start": 16.934,
+     "end": 17.094
+    },
+    {
+     "word": "nothing",
+     "start": 17.094,
+     "end": 17.394
+    },
+    {
+     "word": "in",
+     "start": 17.394,
+     "end": 17.594
+    },
+    {
+     "word": "there",
+     "start": 17.594,
+     "end": 17.774
+    },
+    {
+     "word": "can",
+     "start": 17.774,
+     "end": 17.954
+    },
+    {
+     "word": "roll.",
+     "start": 17.954,
+     "end": 18.234
+    },
+    {
+     "word": "Both",
+     "start": 18.982,
+     "end": 19.262
+    },
+    {
+     "word": "wheels",
+     "start": 19.262,
+     "end": 19.582
+    },
+    {
+     "word": "have",
+     "start": 19.582,
+     "end": 19.902
+    },
+    {
+     "word": "to",
+     "start": 19.902,
+     "end": 20.062
+    },
+    {
+     "word": "turn",
+     "start": 20.062,
+     "end": 20.262
+    },
+    {
+     "word": "together.",
+     "start": 20.262,
+     "end": 20.642
+    },
+    {
+     "word": "So",
+     "start": 21.102,
+     "end": 21.262
+    },
+    {
+     "word": "on",
+     "start": 21.262,
+     "end": 21.382
+    },
+    {
+     "word": "our",
+     "start": 21.382,
+     "end": 21.502
+    },
+    {
+     "word": "icy",
+     "start": 21.502,
+     "end": 21.722
+    },
+    {
+     "word": "road,",
+     "start": 21.722,
+     "end": 22.102
+    },
+    {
+     "word": "you",
+     "start": 22.442,
+     "end": 22.522
+    },
+    {
+     "word": "get",
+     "start": 22.522,
+     "end": 22.682
+    },
+    {
+     "word": "everything.",
+     "start": 22.682,
+     "end": 23.202
+    },
+    {
+     "word": "Forty",
+     "start": 23.202,
+     "end": 24.042
+    },
+    {
+     "word": "from",
+     "start": 24.042,
+     "end": 24.262
+    },
+    {
+     "word": "one",
+     "start": 24.262,
+     "end": 24.462
+    },
+    {
+     "word": "side,",
+     "start": 24.462,
+     "end": 24.822
+    },
+    {
+     "word": "and",
+     "start": 24.822,
+     "end": 25.142
+    },
+    {
+     "word": "three",
+     "start": 25.142,
+     "end": 25.287
+    },
+    {
+     "word": "hundred",
+     "start": 25.287,
+     "end": 25.432
+    },
+    {
+     "word": "and",
+     "start": 25.432,
+     "end": 25.577
+    },
+    {
+     "word": "fifty",
+     "start": 25.577,
+     "end": 25.722
+    },
+    {
+     "word": "from",
+     "start": 25.722,
+     "end": 26.442
+    },
+    {
+     "word": "the",
+     "start": 26.442,
+     "end": 26.582
+    },
+    {
+     "word": "other.",
+     "start": 26.582,
+     "end": 26.742
+    },
+    {
+     "word": "But",
+     "start": 27.622,
+     "end": 27.782
+    },
+    {
+     "word": "now",
+     "start": 27.782,
+     "end": 28.002
+    },
+    {
+     "word": "your",
+     "start": 28.002,
+     "end": 28.182
+    },
+    {
+     "word": "two",
+     "start": 28.182,
+     "end": 28.422
+    },
+    {
+     "word": "wheels",
+     "start": 28.422,
+     "end": 28.722
+    },
+    {
+     "word": "are",
+     "start": 28.722,
+     "end": 29.042
+    },
+    {
+     "word": "stuck",
+     "start": 29.042,
+     "end": 29.342
+    },
+    {
+     "word": "together",
+     "start": 29.342,
+     "end": 29.662
+    },
+    {
+     "word": "again,",
+     "start": 29.662,
+     "end": 30.002
+    },
+    {
+     "word": "with",
+     "start": 30.002,
+     "end": 30.202
+    },
+    {
+     "word": "everything",
+     "start": 30.202,
+     "end": 30.622
+    },
+    {
+     "word": "that's",
+     "start": 30.622,
+     "end": 30.862
+    },
+    {
+     "word": "wrong",
+     "start": 30.862,
+     "end": 31.042
+    },
+    {
+     "word": "with",
+     "start": 31.042,
+     "end": 31.222
+    },
+    {
+     "word": "that.",
+     "start": 31.222,
+     "end": 31.522
+    },
+    {
+     "word": "In",
+     "start": 32.182,
+     "end": 32.322
+    },
+    {
+     "word": "mud,",
+     "start": 32.322,
+     "end": 32.602
+    },
+    {
+     "word": "or",
+     "start": 32.602,
+     "end": 32.942
+    },
+    {
+     "word": "on",
+     "start": 32.942,
+     "end": 33.102
+    },
+    {
+     "word": "rocks,",
+     "start": 33.102,
+     "end": 33.422
+    },
+    {
+     "word": "that's",
+     "start": 33.762,
+     "end": 33.982
+    },
+    {
+     "word": "fine.",
+     "start": 33.982,
+     "end": 34.242
+    },
+    {
+     "word": "The",
+     "start": 34.782,
+     "end": 34.882
+    },
+    {
+     "word": "ground's",
+     "start": 34.882,
+     "end": 35.282
+    },
+    {
+     "word": "loose,",
+     "start": 35.282,
+     "end": 35.482
+    },
+    {
+     "word": "so",
+     "start": 35.482,
+     "end": 35.962
+    },
+    {
+     "word": "the",
+     "start": 35.962,
+     "end": 36.082
+    },
+    {
+     "word": "tyres",
+     "start": 36.082,
+     "end": 36.382
+    },
+    {
+     "word": "can",
+     "start": 36.382,
+     "end": 36.642
+    },
+    {
+     "word": "slip.",
+     "start": 36.642,
+     "end": 36.942
+    },
+    {
+     "word": "On",
+     "start": 37.622,
+     "end": 37.762
+    },
+    {
+     "word": "a",
+     "start": 37.762,
+     "end": 37.862
+    },
+    {
+     "word": "dry",
+     "start": 37.862,
+     "end": 38.062
+    },
+    {
+     "word": "road,",
+     "start": 38.062,
+     "end": 38.402
+    },
+    {
+     "word": "you'd",
+     "start": 38.502,
+     "end": 38.682
+    },
+    {
+     "word": "be",
+     "start": 38.682,
+     "end": 38.782
+    },
+    {
+     "word": "dragging",
+     "start": 38.782,
+     "end": 39.082
+    },
+    {
+     "word": "a",
+     "start": 39.082,
+     "end": 39.282
+    },
+    {
+     "word": "tyre",
+     "start": 39.282,
+     "end": 39.532
+    },
+    {
+     "word": "round",
+     "start": 39.532,
+     "end": 39.782
+    },
+    {
+     "word": "every",
+     "start": 39.782,
+     "end": 40.182
+    },
+    {
+     "word": "corner.",
+     "start": 40.182,
+     "end": 40.542
+    },
+    {
+     "word": "So",
+     "start": 41.162,
+     "end": 41.442
+    },
+    {
+     "word": "it's",
+     "start": 41.442,
+     "end": 41.642
+    },
+    {
+     "word": "perfect",
+     "start": 41.642,
+     "end": 41.882
+    },
+    {
+     "word": "for",
+     "start": 41.882,
+     "end": 42.122
+    },
+    {
+     "word": "crawling,",
+     "start": 42.122,
+     "end": 42.542
+    },
+    {
+     "word": "and",
+     "start": 42.542,
+     "end": 42.962
+    },
+    {
+     "word": "useless",
+     "start": 42.962,
+     "end": 43.322
+    },
+    {
+     "word": "for",
+     "start": 43.322,
+     "end": 43.682
+    },
+    {
+     "word": "driving",
+     "start": 43.682,
+     "end": 43.962
+    },
+    {
+     "word": "home.",
+     "start": 43.962,
+     "end": 44.242
+    }
+   ]
+  },
+  {
+   "scene": "03-rub",
+   "file": "03-rub.flac",
+   "sha256": "0a562c6be5e9fb7df427daef2f47c02ea5d998f67d4f2440c659146a4ea96a3e",
+   "start": 98.187,
+   "duration": 53.844,
+   "words": [
+    {
+     "word": "What",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "you'd",
+     "start": 0.16,
+     "end": 0.34
+    },
+    {
+     "word": "really",
+     "start": 0.34,
+     "end": 0.62
+    },
+    {
+     "word": "like",
+     "start": 0.62,
+     "end": 0.94
+    },
+    {
+     "word": "is",
+     "start": 0.94,
+     "end": 1.22
+    },
+    {
+     "word": "something",
+     "start": 1.22,
+     "end": 1.48
+    },
+    {
+     "word": "in",
+     "start": 1.48,
+     "end": 1.7
+    },
+    {
+     "word": "the",
+     "start": 1.7,
+     "end": 1.8
+    },
+    {
+     "word": "middle.",
+     "start": 1.8,
+     "end": 2.04
+    },
+    {
+     "word": "Mostly",
+     "start": 2.46,
+     "end": 2.76
+    },
+    {
+     "word": "free,",
+     "start": 2.76,
+     "end": 3.18
+    },
+    {
+     "word": "but",
+     "start": 3.74,
+     "end": 3.92
+    },
+    {
+     "word": "it",
+     "start": 3.92,
+     "end": 4.02
+    },
+    {
+     "word": "fights",
+     "start": 4.02,
+     "end": 4.32
+    },
+    {
+     "word": "back",
+     "start": 4.32,
+     "end": 4.68
+    },
+    {
+     "word": "when",
+     "start": 4.68,
+     "end": 4.92
+    },
+    {
+     "word": "things",
+     "start": 4.92,
+     "end": 5.16
+    },
+    {
+     "word": "get",
+     "start": 5.16,
+     "end": 5.34
+    },
+    {
+     "word": "silly.",
+     "start": 5.34,
+     "end": 5.64
+    },
+    {
+     "word": "So",
+     "start": 6.467,
+     "end": 6.667
+    },
+    {
+     "word": "take",
+     "start": 6.667,
+     "end": 6.827
+    },
+    {
+     "word": "a",
+     "start": 6.827,
+     "end": 7.007
+    },
+    {
+     "word": "stack",
+     "start": 7.007,
+     "end": 7.207
+    },
+    {
+     "word": "of",
+     "start": 7.207,
+     "end": 7.407
+    },
+    {
+     "word": "thin",
+     "start": 7.407,
+     "end": 7.607
+    },
+    {
+     "word": "plates.",
+     "start": 7.607,
+     "end": 8.007
+    },
+    {
+     "word": "Fix",
+     "start": 8.487,
+     "end": 8.507
+    },
+    {
+     "word": "every",
+     "start": 8.507,
+     "end": 8.887
+    },
+    {
+     "word": "second",
+     "start": 8.887,
+     "end": 9.107
+    },
+    {
+     "word": "one",
+     "start": 9.107,
+     "end": 9.387
+    },
+    {
+     "word": "to",
+     "start": 9.387,
+     "end": 9.527
+    },
+    {
+     "word": "the",
+     "start": 9.527,
+     "end": 9.647
+    },
+    {
+     "word": "wheel,",
+     "start": 9.647,
+     "end": 9.907
+    },
+    {
+     "word": "and",
+     "start": 9.907,
+     "end": 10.167
+    },
+    {
+     "word": "the",
+     "start": 10.167,
+     "end": 10.287
+    },
+    {
+     "word": "ones",
+     "start": 10.287,
+     "end": 10.647
+    },
+    {
+     "word": "in",
+     "start": 10.647,
+     "end": 10.927
+    },
+    {
+     "word": "between",
+     "start": 10.927,
+     "end": 11.267
+    },
+    {
+     "word": "to",
+     "start": 11.267,
+     "end": 11.527
+    },
+    {
+     "word": "the",
+     "start": 11.527,
+     "end": 11.647
+    },
+    {
+     "word": "frame,",
+     "start": 11.647,
+     "end": 11.967
+    },
+    {
+     "word": "and",
+     "start": 11.967,
+     "end": 12.207
+    },
+    {
+     "word": "squeeze",
+     "start": 12.207,
+     "end": 12.647
+    },
+    {
+     "word": "them",
+     "start": 12.647,
+     "end": 12.887
+    },
+    {
+     "word": "together.",
+     "start": 12.887,
+     "end": 13.187
+    },
+    {
+     "word": "It's",
+     "start": 13.787,
+     "end": 13.967
+    },
+    {
+     "word": "a",
+     "start": 13.967,
+     "end": 14.047
+    },
+    {
+     "word": "clutch.",
+     "start": 14.047,
+     "end": 14.247
+    },
+    {
+     "word": "When",
+     "start": 14.807,
+     "end": 14.947
+    },
+    {
+     "word": "one",
+     "start": 14.947,
+     "end": 15.207
+    },
+    {
+     "word": "wheel",
+     "start": 15.207,
+     "end": 15.467
+    },
+    {
+     "word": "tries",
+     "start": 15.467,
+     "end": 15.747
+    },
+    {
+     "word": "to",
+     "start": 15.747,
+     "end": 15.947
+    },
+    {
+     "word": "run",
+     "start": 15.947,
+     "end": 16.107
+    },
+    {
+     "word": "away,",
+     "start": 16.107,
+     "end": 16.447
+    },
+    {
+     "word": "the",
+     "start": 16.827,
+     "end": 16.887
+    },
+    {
+     "word": "plates",
+     "start": 16.887,
+     "end": 17.167
+    },
+    {
+     "word": "rub,",
+     "start": 17.167,
+     "end": 17.627
+    },
+    {
+     "word": "and",
+     "start": 17.627,
+     "end": 17.967
+    },
+    {
+     "word": "hold",
+     "start": 17.967,
+     "end": 18.167
+    },
+    {
+     "word": "it",
+     "start": 18.167,
+     "end": 18.307
+    },
+    {
+     "word": "back.",
+     "start": 18.307,
+     "end": 18.547
+    },
+    {
+     "word": "You",
+     "start": 19.303,
+     "end": 19.443
+    },
+    {
+     "word": "already",
+     "start": 19.443,
+     "end": 19.743
+    },
+    {
+     "word": "know",
+     "start": 19.743,
+     "end": 20.003
+    },
+    {
+     "word": "what",
+     "start": 20.003,
+     "end": 20.163
+    },
+    {
+     "word": "decides",
+     "start": 20.163,
+     "end": 20.543
+    },
+    {
+     "word": "how",
+     "start": 20.543,
+     "end": 20.823
+    },
+    {
+     "word": "strong",
+     "start": 20.823,
+     "end": 21.163
+    },
+    {
+     "word": "it",
+     "start": 21.163,
+     "end": 21.343
+    },
+    {
+     "word": "is.",
+     "start": 21.343,
+     "end": 21.703
+    },
+    {
+     "word": "How",
+     "start": 21.903,
+     "end": 22.003
+    },
+    {
+     "word": "hard",
+     "start": 22.003,
+     "end": 22.323
+    },
+    {
+     "word": "you",
+     "start": 22.323,
+     "end": 22.523
+    },
+    {
+     "word": "squeeze,",
+     "start": 22.523,
+     "end": 22.823
+    },
+    {
+     "word": "how",
+     "start": 23.243,
+     "end": 23.383
+    },
+    {
+     "word": "well",
+     "start": 23.383,
+     "end": 23.583
+    },
+    {
+     "word": "it",
+     "start": 23.583,
+     "end": 23.723
+    },
+    {
+     "word": "grips,",
+     "start": 23.723,
+     "end": 23.963
+    },
+    {
+     "word": "how",
+     "start": 24.423,
+     "end": 24.483
+    },
+    {
+     "word": "big",
+     "start": 24.483,
+     "end": 24.723
+    },
+    {
+     "word": "it",
+     "start": 24.723,
+     "end": 24.863
+    },
+    {
+     "word": "is,",
+     "start": 24.863,
+     "end": 25.063
+    },
+    {
+     "word": "and",
+     "start": 25.183,
+     "end": 25.203
+    },
+    {
+     "word": "how",
+     "start": 25.203,
+     "end": 25.423
+    },
+    {
+     "word": "many",
+     "start": 25.423,
+     "end": 25.623
+    },
+    {
+     "word": "faces",
+     "start": 25.623,
+     "end": 26.043
+    },
+    {
+     "word": "there",
+     "start": 26.043,
+     "end": 26.363
+    },
+    {
+     "word": "are.",
+     "start": 26.363,
+     "end": 26.643
+    },
+    {
+     "word": "A",
+     "start": 27.394,
+     "end": 27.574
+    },
+    {
+     "word": "lot",
+     "start": 27.574,
+     "end": 27.754
+    },
+    {
+     "word": "of",
+     "start": 27.754,
+     "end": 27.914
+    },
+    {
+     "word": "them",
+     "start": 27.914,
+     "end": 28.054
+    },
+    {
+     "word": "have",
+     "start": 28.054,
+     "end": 28.254
+    },
+    {
+     "word": "a",
+     "start": 28.254,
+     "end": 28.374
+    },
+    {
+     "word": "neat",
+     "start": 28.374,
+     "end": 28.574
+    },
+    {
+     "word": "extra.",
+     "start": 28.574,
+     "end": 28.974
+    },
+    {
+     "word": "The",
+     "start": 29.594,
+     "end": 29.694
+    },
+    {
+     "word": "spider",
+     "start": 29.694,
+     "end": 29.974
+    },
+    {
+     "word": "gears",
+     "start": 29.974,
+     "end": 30.274
+    },
+    {
+     "word": "sit",
+     "start": 30.274,
+     "end": 30.554
+    },
+    {
+     "word": "in",
+     "start": 30.554,
+     "end": 30.734
+    },
+    {
+     "word": "sloped",
+     "start": 30.734,
+     "end": 31.094
+    },
+    {
+     "word": "slots.",
+     "start": 31.094,
+     "end": 31.534
+    },
+    {
+     "word": "Put",
+     "start": 32.014,
+     "end": 32.134
+    },
+    {
+     "word": "your",
+     "start": 32.134,
+     "end": 32.254
+    },
+    {
+     "word": "foot",
+     "start": 32.254,
+     "end": 32.414
+    },
+    {
+     "word": "down,",
+     "start": 32.414,
+     "end": 32.674
+    },
+    {
+     "word": "and",
+     "start": 32.674,
+     "end": 33.014
+    },
+    {
+     "word": "they",
+     "start": 33.014,
+     "end": 33.154
+    },
+    {
+     "word": "get",
+     "start": 33.154,
+     "end": 33.334
+    },
+    {
+     "word": "pushed",
+     "start": 33.334,
+     "end": 33.554
+    },
+    {
+     "word": "up",
+     "start": 33.554,
+     "end": 33.734
+    },
+    {
+     "word": "the",
+     "start": 33.734,
+     "end": 33.874
+    },
+    {
+     "word": "slopes,",
+     "start": 33.874,
+     "end": 34.174
+    },
+    {
+     "word": "and",
+     "start": 34.174,
+     "end": 34.614
+    },
+    {
+     "word": "force",
+     "start": 34.614,
+     "end": 34.894
+    },
+    {
+     "word": "the",
+     "start": 34.894,
+     "end": 35.094
+    },
+    {
+     "word": "plates",
+     "start": 35.094,
+     "end": 35.474
+    },
+    {
+     "word": "together.",
+     "start": 35.474,
+     "end": 35.734
+    },
+    {
+     "word": "The",
+     "start": 36.374,
+     "end": 36.574
+    },
+    {
+     "word": "harder",
+     "start": 36.574,
+     "end": 36.774
+    },
+    {
+     "word": "you",
+     "start": 36.774,
+     "end": 37.034
+    },
+    {
+     "word": "drive,",
+     "start": 37.034,
+     "end": 37.394
+    },
+    {
+     "word": "the",
+     "start": 37.674,
+     "end": 37.754
+    },
+    {
+     "word": "harder",
+     "start": 37.754,
+     "end": 37.974
+    },
+    {
+     "word": "it",
+     "start": 37.974,
+     "end": 38.174
+    },
+    {
+     "word": "holds.",
+     "start": 38.174,
+     "end": 38.434
+    },
+    {
+     "word": "This",
+     "start": 39.256,
+     "end": 39.556
+    },
+    {
+     "word": "is",
+     "start": 39.556,
+     "end": 39.756
+    },
+    {
+     "word": "what's",
+     "start": 39.756,
+     "end": 40.036
+    },
+    {
+     "word": "called",
+     "start": 40.036,
+     "end": 40.196
+    },
+    {
+     "word": "a",
+     "start": 40.196,
+     "end": 40.416
+    },
+    {
+     "word": "limited",
+     "start": 40.416,
+     "end": 40.716
+    },
+    {
+     "word": "slip",
+     "start": 40.716,
+     "end": 41.156
+    },
+    {
+     "word": "differential.",
+     "start": 41.156,
+     "end": 41.616
+    },
+    {
+     "word": "It",
+     "start": 42.456,
+     "end": 42.696
+    },
+    {
+     "word": "works",
+     "start": 42.696,
+     "end": 42.916
+    },
+    {
+     "word": "well,",
+     "start": 42.916,
+     "end": 43.276
+    },
+    {
+     "word": "but",
+     "start": 43.496,
+     "end": 43.676
+    },
+    {
+     "word": "it's",
+     "start": 43.676,
+     "end": 43.816
+    },
+    {
+     "word": "a",
+     "start": 43.816,
+     "end": 43.876
+    },
+    {
+     "word": "clutch,",
+     "start": 43.876,
+     "end": 44.116
+    },
+    {
+     "word": "so",
+     "start": 44.396,
+     "end": 44.636
+    },
+    {
+     "word": "the",
+     "start": 44.636,
+     "end": 44.756
+    },
+    {
+     "word": "plates",
+     "start": 44.756,
+     "end": 44.996
+    },
+    {
+     "word": "wear",
+     "start": 44.996,
+     "end": 45.216
+    },
+    {
+     "word": "out.",
+     "start": 45.216,
+     "end": 45.436
+    },
+    {
+     "word": "There's",
+     "start": 46.036,
+     "end": 46.276
+    },
+    {
+     "word": "another",
+     "start": 46.276,
+     "end": 46.496
+    },
+    {
+     "word": "kind",
+     "start": 46.496,
+     "end": 46.776
+    },
+    {
+     "word": "that",
+     "start": 46.776,
+     "end": 46.976
+    },
+    {
+     "word": "uses",
+     "start": 46.976,
+     "end": 47.176
+    },
+    {
+     "word": "very",
+     "start": 47.176,
+     "end": 47.656
+    },
+    {
+     "word": "thick",
+     "start": 47.656,
+     "end": 47.976
+    },
+    {
+     "word": "fluid",
+     "start": 47.976,
+     "end": 48.376
+    },
+    {
+     "word": "instead",
+     "start": 48.376,
+     "end": 48.756
+    },
+    {
+     "word": "of",
+     "start": 48.756,
+     "end": 48.916
+    },
+    {
+     "word": "plates.",
+     "start": 48.916,
+     "end": 49.196
+    },
+    {
+     "word": "It",
+     "start": 49.956,
+     "end": 50.196
+    },
+    {
+     "word": "lasts,",
+     "start": 50.196,
+     "end": 50.616
+    },
+    {
+     "word": "but",
+     "start": 50.956,
+     "end": 51.116
+    },
+    {
+     "word": "it",
+     "start": 51.116,
+     "end": 51.216
+    },
+    {
+     "word": "has",
+     "start": 51.216,
+     "end": 51.376
+    },
+    {
+     "word": "to",
+     "start": 51.376,
+     "end": 51.576
+    },
+    {
+     "word": "start",
+     "start": 51.576,
+     "end": 51.776
+    },
+    {
+     "word": "slipping",
+     "start": 51.776,
+     "end": 52.176
+    },
+    {
+     "word": "before",
+     "start": 52.176,
+     "end": 52.516
+    },
+    {
+     "word": "it",
+     "start": 52.516,
+     "end": 52.636
+    },
+    {
+     "word": "does",
+     "start": 52.636,
+     "end": 52.776
+    },
+    {
+     "word": "anything",
+     "start": 52.776,
+     "end": 53.136
+    },
+    {
+     "word": "about",
+     "start": 53.136,
+     "end": 53.456
+    },
+    {
+     "word": "it.",
+     "start": 53.456,
+     "end": 53.636
+    }
+   ]
+  },
+  {
+   "scene": "04-sense",
+   "file": "04-sense.flac",
+   "sha256": "a38a9829d5f8da90586a87a22a353e04315d967d38e04e9131cb1effbd5b2c89",
+   "start": 152.831,
+   "duration": 82.928,
+   "words": [
+    {
+     "word": "Our",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "Supra",
+     "start": 0.2,
+     "end": 0.58
+    },
+    {
+     "word": "does",
+     "start": 0.58,
+     "end": 0.76
+    },
+    {
+     "word": "something",
+     "start": 0.76,
+     "end": 1.1
+    },
+    {
+     "word": "cleverer.",
+     "start": 1.1,
+     "end": 1.86
+    },
+    {
+     "word": "The",
+     "start": 2.06,
+     "end": 2.16
+    },
+    {
+     "word": "model",
+     "start": 2.16,
+     "end": 2.4
+    },
+    {
+     "word": "before",
+     "start": 2.4,
+     "end": 2.76
+    },
+    {
+     "word": "it",
+     "start": 2.76,
+     "end": 2.92
+    },
+    {
+     "word": "used",
+     "start": 2.92,
+     "end": 3.16
+    },
+    {
+     "word": "plates.",
+     "start": 3.16,
+     "end": 3.52
+    },
+    {
+     "word": "For",
+     "start": 4.24,
+     "end": 4.36
+    },
+    {
+     "word": "this",
+     "start": 4.36,
+     "end": 4.5
+    },
+    {
+     "word": "one,",
+     "start": 4.5,
+     "end": 4.76
+    },
+    {
+     "word": "Toyota",
+     "start": 5.0,
+     "end": 5.12
+    },
+    {
+     "word": "got",
+     "start": 5.12,
+     "end": 5.38
+    },
+    {
+     "word": "rid",
+     "start": 5.38,
+     "end": 5.52
+    },
+    {
+     "word": "of",
+     "start": 5.52,
+     "end": 5.66
+    },
+    {
+     "word": "them.",
+     "start": 5.66,
+     "end": 5.86
+    },
+    {
+     "word": "There's",
+     "start": 6.5,
+     "end": 6.72
+    },
+    {
+     "word": "nothing",
+     "start": 6.72,
+     "end": 6.86
+    },
+    {
+     "word": "to",
+     "start": 6.86,
+     "end": 7.06
+    },
+    {
+     "word": "squeeze,",
+     "start": 7.06,
+     "end": 7.4
+    },
+    {
+     "word": "and",
+     "start": 7.4,
+     "end": 7.94
+    },
+    {
+     "word": "nothing",
+     "start": 7.94,
+     "end": 8.1
+    },
+    {
+     "word": "to",
+     "start": 8.1,
+     "end": 8.3
+    },
+    {
+     "word": "switch",
+     "start": 8.3,
+     "end": 8.48
+    },
+    {
+     "word": "on.",
+     "start": 8.48,
+     "end": 8.8
+    },
+    {
+     "word": "It's",
+     "start": 9.2,
+     "end": 9.4
+    },
+    {
+     "word": "all",
+     "start": 9.4,
+     "end": 9.58
+    },
+    {
+     "word": "gears.",
+     "start": 9.58,
+     "end": 9.86
+    },
+    {
+     "word": "It's",
+     "start": 10.744,
+     "end": 10.964
+    },
+    {
+     "word": "called",
+     "start": 10.964,
+     "end": 11.144
+    },
+    {
+     "word": "a",
+     "start": 11.144,
+     "end": 11.344
+    },
+    {
+     "word": "Torsen,",
+     "start": 11.344,
+     "end": 12.084
+    },
+    {
+     "word": "which",
+     "start": 12.084,
+     "end": 12.264
+    },
+    {
+     "word": "is",
+     "start": 12.264,
+     "end": 12.384
+    },
+    {
+     "word": "short",
+     "start": 12.384,
+     "end": 12.664
+    },
+    {
+     "word": "for",
+     "start": 12.664,
+     "end": 12.924
+    },
+    {
+     "word": "torque",
+     "start": 12.924,
+     "end": 13.124
+    },
+    {
+     "word": "sensing.",
+     "start": 13.124,
+     "end": 13.504
+    },
+    {
+     "word": "Instead",
+     "start": 13.984,
+     "end": 14.204
+    },
+    {
+     "word": "of",
+     "start": 14.204,
+     "end": 14.364
+    },
+    {
+     "word": "spider",
+     "start": 14.364,
+     "end": 14.644
+    },
+    {
+     "word": "gears,",
+     "start": 14.644,
+     "end": 15.004
+    },
+    {
+     "word": "it's",
+     "start": 15.264,
+     "end": 15.384
+    },
+    {
+     "word": "got",
+     "start": 15.384,
+     "end": 15.504
+    },
+    {
+     "word": "six",
+     "start": 15.504,
+     "end": 15.844
+    },
+    {
+     "word": "slanted",
+     "start": 15.844,
+     "end": 16.224
+    },
+    {
+     "word": "ones,",
+     "start": 16.224,
+     "end": 16.604
+    },
+    {
+     "word": "working",
+     "start": 16.884,
+     "end": 17.204
+    },
+    {
+     "word": "in",
+     "start": 17.204,
+     "end": 17.404
+    },
+    {
+     "word": "pairs.",
+     "start": 17.404,
+     "end": 17.624
+    },
+    {
+     "word": "Remember",
+     "start": 18.481,
+     "end": 18.781
+    },
+    {
+     "word": "what",
+     "start": 18.781,
+     "end": 19.001
+    },
+    {
+     "word": "slanted",
+     "start": 19.001,
+     "end": 19.381
+    },
+    {
+     "word": "teeth",
+     "start": 19.381,
+     "end": 19.581
+    },
+    {
+     "word": "do?",
+     "start": 19.581,
+     "end": 19.881
+    },
+    {
+     "word": "They",
+     "start": 20.281,
+     "end": 20.461
+    },
+    {
+     "word": "try",
+     "start": 20.461,
+     "end": 20.661
+    },
+    {
+     "word": "to",
+     "start": 20.661,
+     "end": 20.881
+    },
+    {
+     "word": "push",
+     "start": 20.881,
+     "end": 21.201
+    },
+    {
+     "word": "themselves",
+     "start": 21.201,
+     "end": 21.581
+    },
+    {
+     "word": "along.",
+     "start": 21.581,
+     "end": 21.981
+    },
+    {
+     "word": "In",
+     "start": 22.641,
+     "end": 22.721
+    },
+    {
+     "word": "a",
+     "start": 22.721,
+     "end": 22.821
+    },
+    {
+     "word": "gearbox,",
+     "start": 22.821,
+     "end": 23.221
+    },
+    {
+     "word": "that's",
+     "start": 23.561,
+     "end": 23.741
+    },
+    {
+     "word": "a",
+     "start": 23.741,
+     "end": 23.821
+    },
+    {
+     "word": "nuisance.",
+     "start": 23.821,
+     "end": 24.081
+    },
+    {
+     "word": "In",
+     "start": 25.001,
+     "end": 25.121
+    },
+    {
+     "word": "here,",
+     "start": 25.121,
+     "end": 25.361
+    },
+    {
+     "word": "it's",
+     "start": 25.441,
+     "end": 25.621
+    },
+    {
+     "word": "the",
+     "start": 25.621,
+     "end": 25.721
+    },
+    {
+     "word": "whole",
+     "start": 25.721,
+     "end": 25.941
+    },
+    {
+     "word": "idea.",
+     "start": 25.941,
+     "end": 26.341
+    },
+    {
+     "word": "Put",
+     "start": 26.921,
+     "end": 27.081
+    },
+    {
+     "word": "torque",
+     "start": 27.081,
+     "end": 27.301
+    },
+    {
+     "word": "through",
+     "start": 27.301,
+     "end": 27.561
+    },
+    {
+     "word": "these",
+     "start": 27.561,
+     "end": 27.801
+    },
+    {
+     "word": "gears,",
+     "start": 27.801,
+     "end": 28.101
+    },
+    {
+     "word": "and",
+     "start": 28.101,
+     "end": 28.441
+    },
+    {
+     "word": "they",
+     "start": 28.441,
+     "end": 28.601
+    },
+    {
+     "word": "shove",
+     "start": 28.601,
+     "end": 28.801
+    },
+    {
+     "word": "themselves",
+     "start": 28.801,
+     "end": 29.161
+    },
+    {
+     "word": "hard",
+     "start": 29.161,
+     "end": 29.441
+    },
+    {
+     "word": "against",
+     "start": 29.441,
+     "end": 29.661
+    },
+    {
+     "word": "the",
+     "start": 29.661,
+     "end": 29.841
+    },
+    {
+     "word": "case,",
+     "start": 29.841,
+     "end": 30.101
+    },
+    {
+     "word": "and",
+     "start": 30.101,
+     "end": 30.561
+    },
+    {
+     "word": "rub.",
+     "start": 30.561,
+     "end": 30.801
+    },
+    {
+     "word": "The",
+     "start": 31.741,
+     "end": 31.941
+    },
+    {
+     "word": "more",
+     "start": 31.941,
+     "end": 32.101
+    },
+    {
+     "word": "torque",
+     "start": 32.101,
+     "end": 32.341
+    },
+    {
+     "word": "there",
+     "start": 32.341,
+     "end": 32.521
+    },
+    {
+     "word": "is,",
+     "start": 32.521,
+     "end": 32.861
+    },
+    {
+     "word": "the",
+     "start": 33.001,
+     "end": 33.081
+    },
+    {
+     "word": "more",
+     "start": 33.081,
+     "end": 33.241
+    },
+    {
+     "word": "they",
+     "start": 33.241,
+     "end": 33.401
+    },
+    {
+     "word": "rub.",
+     "start": 33.401,
+     "end": 33.601
+    },
+    {
+     "word": "And",
+     "start": 34.337,
+     "end": 34.697
+    },
+    {
+     "word": "that",
+     "start": 34.697,
+     "end": 34.877
+    },
+    {
+     "word": "rubbing",
+     "start": 34.877,
+     "end": 35.217
+    },
+    {
+     "word": "means",
+     "start": 35.217,
+     "end": 35.497
+    },
+    {
+     "word": "the",
+     "start": 35.497,
+     "end": 35.737
+    },
+    {
+     "word": "two",
+     "start": 35.737,
+     "end": 35.937
+    },
+    {
+     "word": "sides",
+     "start": 35.937,
+     "end": 36.337
+    },
+    {
+     "word": "don't",
+     "start": 36.337,
+     "end": 36.657
+    },
+    {
+     "word": "have",
+     "start": 36.657,
+     "end": 36.857
+    },
+    {
+     "word": "to",
+     "start": 36.857,
+     "end": 36.977
+    },
+    {
+     "word": "be",
+     "start": 36.977,
+     "end": 37.117
+    },
+    {
+     "word": "equal",
+     "start": 37.117,
+     "end": 37.437
+    },
+    {
+     "word": "any",
+     "start": 37.437,
+     "end": 37.917
+    },
+    {
+     "word": "more.",
+     "start": 37.917,
+     "end": 38.397
+    },
+    {
+     "word": "The",
+     "start": 38.397,
+     "end": 38.497
+    },
+    {
+     "word": "wheel",
+     "start": 38.497,
+     "end": 38.697
+    },
+    {
+     "word": "with",
+     "start": 38.697,
+     "end": 38.937
+    },
+    {
+     "word": "grip",
+     "start": 38.937,
+     "end": 39.217
+    },
+    {
+     "word": "can",
+     "start": 39.217,
+     "end": 39.617
+    },
+    {
+     "word": "take",
+     "start": 39.617,
+     "end": 39.817
+    },
+    {
+     "word": "several",
+     "start": 39.817,
+     "end": 40.257
+    },
+    {
+     "word": "times",
+     "start": 40.257,
+     "end": 40.657
+    },
+    {
+     "word": "as",
+     "start": 40.657,
+     "end": 40.857
+    },
+    {
+     "word": "much",
+     "start": 40.857,
+     "end": 41.057
+    },
+    {
+     "word": "as",
+     "start": 41.057,
+     "end": 41.297
+    },
+    {
+     "word": "the",
+     "start": 41.297,
+     "end": 41.437
+    },
+    {
+     "word": "one",
+     "start": 41.437,
+     "end": 41.617
+    },
+    {
+     "word": "without.",
+     "start": 41.617,
+     "end": 41.977
+    },
+    {
+     "word": "Four",
+     "start": 42.557,
+     "end": 42.857
+    },
+    {
+     "word": "times,",
+     "start": 42.857,
+     "end": 43.137
+    },
+    {
+     "word": "say,",
+     "start": 43.237,
+     "end": 43.417
+    },
+    {
+     "word": "depending",
+     "start": 43.737,
+     "end": 43.997
+    },
+    {
+     "word": "on",
+     "start": 43.997,
+     "end": 44.277
+    },
+    {
+     "word": "how",
+     "start": 44.277,
+     "end": 44.477
+    },
+    {
+     "word": "it's",
+     "start": 44.477,
+     "end": 44.677
+    },
+    {
+     "word": "built.",
+     "start": 44.677,
+     "end": 44.877
+    },
+    {
+     "word": "So",
+     "start": 45.637,
+     "end": 45.837
+    },
+    {
+     "word": "back",
+     "start": 45.837,
+     "end": 46.037
+    },
+    {
+     "word": "to",
+     "start": 46.037,
+     "end": 46.177
+    },
+    {
+     "word": "the",
+     "start": 46.177,
+     "end": 46.297
+    },
+    {
+     "word": "ice.",
+     "start": 46.297,
+     "end": 46.517
+    },
+    {
+     "word": "The",
+     "start": 47.137,
+     "end": 47.177
+    },
+    {
+     "word": "slippery",
+     "start": 47.177,
+     "end": 47.517
+    },
+    {
+     "word": "wheel",
+     "start": 47.517,
+     "end": 47.877
+    },
+    {
+     "word": "can",
+     "start": 47.877,
+     "end": 48.097
+    },
+    {
+     "word": "hold",
+     "start": 48.097,
+     "end": 48.337
+    },
+    {
+     "word": "forty.",
+     "start": 48.337,
+     "end": 49.277
+    },
+    {
+     "word": "The",
+     "start": 49.277,
+     "end": 49.477
+    },
+    {
+     "word": "good",
+     "start": 49.477,
+     "end": 49.617
+    },
+    {
+     "word": "one",
+     "start": 49.617,
+     "end": 49.777
+    },
+    {
+     "word": "now",
+     "start": 49.777,
+     "end": 49.957
+    },
+    {
+     "word": "gets",
+     "start": 49.957,
+     "end": 50.137
+    },
+    {
+     "word": "up",
+     "start": 50.137,
+     "end": 50.317
+    },
+    {
+     "word": "to",
+     "start": 50.317,
+     "end": 50.557
+    },
+    {
+     "word": "a",
+     "start": 50.557,
+     "end": 50.907
+    },
+    {
+     "word": "hundred",
+     "start": 50.907,
+     "end": 51.257
+    },
+    {
+     "word": "and",
+     "start": 51.257,
+     "end": 51.607
+    },
+    {
+     "word": "sixty.",
+     "start": 51.607,
+     "end": 51.957
+    },
+    {
+     "word": "That's",
+     "start": 51.957,
+     "end": 52.197
+    },
+    {
+     "word": "two",
+     "start": 52.197,
+     "end": 52.427
+    },
+    {
+     "word": "hundred",
+     "start": 52.427,
+     "end": 52.657
+    },
+    {
+     "word": "altogether,",
+     "start": 52.657,
+     "end": 53.237
+    },
+    {
+     "word": "instead",
+     "start": 53.577,
+     "end": 53.877
+    },
+    {
+     "word": "of",
+     "start": 53.877,
+     "end": 53.997
+    },
+    {
+     "word": "eighty.",
+     "start": 53.997,
+     "end": 54.977
+    },
+    {
+     "word": "And",
+     "start": 54.977,
+     "end": 55.157
+    },
+    {
+     "word": "it",
+     "start": 55.157,
+     "end": 55.297
+    },
+    {
+     "word": "did",
+     "start": 55.297,
+     "end": 55.457
+    },
+    {
+     "word": "it",
+     "start": 55.457,
+     "end": 55.617
+    },
+    {
+     "word": "without",
+     "start": 55.617,
+     "end": 55.937
+    },
+    {
+     "word": "waiting",
+     "start": 55.937,
+     "end": 56.257
+    },
+    {
+     "word": "for",
+     "start": 56.257,
+     "end": 56.517
+    },
+    {
+     "word": "anything",
+     "start": 56.517,
+     "end": 56.877
+    },
+    {
+     "word": "to",
+     "start": 56.877,
+     "end": 57.177
+    },
+    {
+     "word": "slip.",
+     "start": 57.177,
+     "end": 57.417
+    },
+    {
+     "word": "But",
+     "start": 58.145,
+     "end": 58.505
+    },
+    {
+     "word": "people",
+     "start": 58.505,
+     "end": 58.725
+    },
+    {
+     "word": "get",
+     "start": 58.725,
+     "end": 58.925
+    },
+    {
+     "word": "carried",
+     "start": 58.925,
+     "end": 59.225
+    },
+    {
+     "word": "away",
+     "start": 59.225,
+     "end": 59.465
+    },
+    {
+     "word": "with",
+     "start": 59.465,
+     "end": 59.665
+    },
+    {
+     "word": "these.",
+     "start": 59.665,
+     "end": 59.965
+    },
+    {
+     "word": "Lift",
+     "start": 60.725,
+     "end": 60.905
+    },
+    {
+     "word": "that",
+     "start": 60.905,
+     "end": 61.145
+    },
+    {
+     "word": "wheel",
+     "start": 61.145,
+     "end": 61.385
+    },
+    {
+     "word": "right",
+     "start": 61.385,
+     "end": 61.745
+    },
+    {
+     "word": "off",
+     "start": 61.745,
+     "end": 61.925
+    },
+    {
+     "word": "the",
+     "start": 61.925,
+     "end": 62.085
+    },
+    {
+     "word": "ground,",
+     "start": 62.085,
+     "end": 62.365
+    },
+    {
+     "word": "and",
+     "start": 62.705,
+     "end": 62.805
+    },
+    {
+     "word": "it",
+     "start": 62.805,
+     "end": 62.925
+    },
+    {
+     "word": "can't",
+     "start": 62.925,
+     "end": 63.245
+    },
+    {
+     "word": "hold",
+     "start": 63.245,
+     "end": 63.365
+    },
+    {
+     "word": "anything.",
+     "start": 63.365,
+     "end": 63.745
+    },
+    {
+     "word": "And",
+     "start": 64.445,
+     "end": 64.585
+    },
+    {
+     "word": "four",
+     "start": 64.585,
+     "end": 64.885
+    },
+    {
+     "word": "times",
+     "start": 64.885,
+     "end": 65.225
+    },
+    {
+     "word": "nothing",
+     "start": 65.225,
+     "end": 65.565
+    },
+    {
+     "word": "is",
+     "start": 65.565,
+     "end": 65.985
+    },
+    {
+     "word": "still",
+     "start": 65.985,
+     "end": 66.265
+    },
+    {
+     "word": "nothing.",
+     "start": 66.265,
+     "end": 66.565
+    },
+    {
+     "word": "So",
+     "start": 67.025,
+     "end": 67.245
+    },
+    {
+     "word": "the",
+     "start": 67.245,
+     "end": 67.385
+    },
+    {
+     "word": "cleverest",
+     "start": 67.385,
+     "end": 67.865
+    },
+    {
+     "word": "one",
+     "start": 67.865,
+     "end": 68.085
+    },
+    {
+     "word": "of",
+     "start": 68.085,
+     "end": 68.205
+    },
+    {
+     "word": "the",
+     "start": 68.205,
+     "end": 68.325
+    },
+    {
+     "word": "lot",
+     "start": 68.325,
+     "end": 68.525
+    },
+    {
+     "word": "can",
+     "start": 68.525,
+     "end": 68.745
+    },
+    {
+     "word": "be",
+     "start": 68.745,
+     "end": 68.885
+    },
+    {
+     "word": "beaten",
+     "start": 68.885,
+     "end": 69.185
+    },
+    {
+     "word": "by",
+     "start": 69.185,
+     "end": 69.505
+    },
+    {
+     "word": "a",
+     "start": 69.505,
+     "end": 69.645
+    },
+    {
+     "word": "wheel",
+     "start": 69.645,
+     "end": 69.865
+    },
+    {
+     "word": "in",
+     "start": 69.865,
+     "end": 70.205
+    },
+    {
+     "word": "the",
+     "start": 70.205,
+     "end": 70.325
+    },
+    {
+     "word": "air.",
+     "start": 70.325,
+     "end": 70.525
+    },
+    {
+     "word": "There's",
+     "start": 71.256,
+     "end": 71.496
+    },
+    {
+     "word": "an",
+     "start": 71.496,
+     "end": 71.596
+    },
+    {
+     "word": "old",
+     "start": 71.596,
+     "end": 71.876
+    },
+    {
+     "word": "trick",
+     "start": 71.876,
+     "end": 72.176
+    },
+    {
+     "word": "for",
+     "start": 72.176,
+     "end": 72.376
+    },
+    {
+     "word": "that.",
+     "start": 72.376,
+     "end": 72.716
+    },
+    {
+     "word": "Touch",
+     "start": 73.176,
+     "end": 73.276
+    },
+    {
+     "word": "the",
+     "start": 73.276,
+     "end": 73.476
+    },
+    {
+     "word": "brake,",
+     "start": 73.476,
+     "end": 73.696
+    },
+    {
+     "word": "very",
+     "start": 73.956,
+     "end": 74.236
+    },
+    {
+     "word": "gently,",
+     "start": 74.236,
+     "end": 74.596
+    },
+    {
+     "word": "while",
+     "start": 74.876,
+     "end": 75.036
+    },
+    {
+     "word": "you're",
+     "start": 75.036,
+     "end": 75.236
+    },
+    {
+     "word": "on",
+     "start": 75.236,
+     "end": 75.356
+    },
+    {
+     "word": "the",
+     "start": 75.356,
+     "end": 75.476
+    },
+    {
+     "word": "power.",
+     "start": 75.476,
+     "end": 75.796
+    },
+    {
+     "word": "Now",
+     "start": 76.536,
+     "end": 76.676
+    },
+    {
+     "word": "the",
+     "start": 76.676,
+     "end": 76.856
+    },
+    {
+     "word": "wheel",
+     "start": 76.856,
+     "end": 77.096
+    },
+    {
+     "word": "in",
+     "start": 77.096,
+     "end": 77.316
+    },
+    {
+     "word": "the",
+     "start": 77.316,
+     "end": 77.416
+    },
+    {
+     "word": "air",
+     "start": 77.416,
+     "end": 77.716
+    },
+    {
+     "word": "has",
+     "start": 77.716,
+     "end": 77.976
+    },
+    {
+     "word": "got",
+     "start": 77.976,
+     "end": 78.176
+    },
+    {
+     "word": "something",
+     "start": 78.176,
+     "end": 78.416
+    },
+    {
+     "word": "to",
+     "start": 78.416,
+     "end": 78.656
+    },
+    {
+     "word": "push",
+     "start": 78.656,
+     "end": 78.836
+    },
+    {
+     "word": "against.",
+     "start": 78.836,
+     "end": 79.176
+    },
+    {
+     "word": "So",
+     "start": 79.796,
+     "end": 79.956
+    },
+    {
+     "word": "the",
+     "start": 79.956,
+     "end": 80.076
+    },
+    {
+     "word": "other",
+     "start": 80.076,
+     "end": 80.256
+    },
+    {
+     "word": "side",
+     "start": 80.256,
+     "end": 80.516
+    },
+    {
+     "word": "gets",
+     "start": 80.516,
+     "end": 80.716
+    },
+    {
+     "word": "four",
+     "start": 80.716,
+     "end": 81.016
+    },
+    {
+     "word": "times",
+     "start": 81.016,
+     "end": 81.276
+    },
+    {
+     "word": "that,",
+     "start": 81.276,
+     "end": 81.596
+    },
+    {
+     "word": "and",
+     "start": 81.916,
+     "end": 82.016
+    },
+    {
+     "word": "off",
+     "start": 82.016,
+     "end": 82.236
+    },
+    {
+     "word": "you",
+     "start": 82.236,
+     "end": 82.436
+    },
+    {
+     "word": "go.",
+     "start": 82.436,
+     "end": 82.656
+    }
+   ]
+  },
+  {
+   "scene": "05-brake",
+   "file": "05-brake.flac",
+   "sha256": "e44129b3e2b4258324bd1161fb212e0d8c7f0a90c584264cbd60dbdb281852f9",
+   "start": 236.559,
+   "duration": 38.618,
+   "words": [
+    {
+     "word": "That's",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "such",
+     "start": 0.32,
+     "end": 0.46
+    },
+    {
+     "word": "a",
+     "start": 0.46,
+     "end": 0.66
+    },
+    {
+     "word": "good",
+     "start": 0.66,
+     "end": 0.88
+    },
+    {
+     "word": "trick",
+     "start": 0.88,
+     "end": 1.26
+    },
+    {
+     "word": "that",
+     "start": 1.26,
+     "end": 1.62
+    },
+    {
+     "word": "carmakers",
+     "start": 1.62,
+     "end": 2.2
+    },
+    {
+     "word": "taught",
+     "start": 2.2,
+     "end": 2.68
+    },
+    {
+     "word": "it",
+     "start": 2.68,
+     "end": 2.86
+    },
+    {
+     "word": "to",
+     "start": 2.86,
+     "end": 3.0
+    },
+    {
+     "word": "a",
+     "start": 3.0,
+     "end": 3.12
+    },
+    {
+     "word": "computer.",
+     "start": 3.12,
+     "end": 3.42
+    },
+    {
+     "word": "Your",
+     "start": 4.204,
+     "end": 4.584
+    },
+    {
+     "word": "car",
+     "start": 4.584,
+     "end": 4.884
+    },
+    {
+     "word": "already",
+     "start": 4.884,
+     "end": 5.264
+    },
+    {
+     "word": "has",
+     "start": 5.264,
+     "end": 5.504
+    },
+    {
+     "word": "a",
+     "start": 5.504,
+     "end": 5.644
+    },
+    {
+     "word": "sensor",
+     "start": 5.644,
+     "end": 5.864
+    },
+    {
+     "word": "on",
+     "start": 5.864,
+     "end": 6.084
+    },
+    {
+     "word": "every",
+     "start": 6.084,
+     "end": 6.304
+    },
+    {
+     "word": "wheel,",
+     "start": 6.304,
+     "end": 6.624
+    },
+    {
+     "word": "and",
+     "start": 7.104,
+     "end": 7.344
+    },
+    {
+     "word": "brakes",
+     "start": 7.344,
+     "end": 7.604
+    },
+    {
+     "word": "that",
+     "start": 7.604,
+     "end": 7.864
+    },
+    {
+     "word": "it",
+     "start": 7.864,
+     "end": 7.964
+    },
+    {
+     "word": "can",
+     "start": 7.964,
+     "end": 8.084
+    },
+    {
+     "word": "work",
+     "start": 8.084,
+     "end": 8.284
+    },
+    {
+     "word": "by",
+     "start": 8.284,
+     "end": 8.484
+    },
+    {
+     "word": "itself.",
+     "start": 8.484,
+     "end": 8.884
+    },
+    {
+     "word": "So",
+     "start": 9.944,
+     "end": 10.164
+    },
+    {
+     "word": "when",
+     "start": 10.284,
+     "end": 10.424
+    },
+    {
+     "word": "one",
+     "start": 10.424,
+     "end": 10.424
+    },
+    {
+     "word": "wheel",
+     "start": 10.424,
+     "end": 10.664
+    },
+    {
+     "word": "starts",
+     "start": 10.664,
+     "end": 10.944
+    },
+    {
+     "word": "to",
+     "start": 10.944,
+     "end": 11.204
+    },
+    {
+     "word": "spin,",
+     "start": 11.204,
+     "end": 11.484
+    },
+    {
+     "word": "it",
+     "start": 11.884,
+     "end": 12.004
+    },
+    {
+     "word": "brakes",
+     "start": 12.004,
+     "end": 12.264
+    },
+    {
+     "word": "that",
+     "start": 12.264,
+     "end": 12.524
+    },
+    {
+     "word": "wheel,",
+     "start": 12.524,
+     "end": 12.784
+    },
+    {
+     "word": "and",
+     "start": 13.284,
+     "end": 13.424
+    },
+    {
+     "word": "only",
+     "start": 13.424,
+     "end": 13.704
+    },
+    {
+     "word": "that",
+     "start": 13.704,
+     "end": 13.984
+    },
+    {
+     "word": "one.",
+     "start": 13.984,
+     "end": 14.244
+    },
+    {
+     "word": "The",
+     "start": 14.944,
+     "end": 15.164
+    },
+    {
+     "word": "differential",
+     "start": 15.164,
+     "end": 15.504
+    },
+    {
+     "word": "can't",
+     "start": 15.504,
+     "end": 15.984
+    },
+    {
+     "word": "tell",
+     "start": 15.984,
+     "end": 16.124
+    },
+    {
+     "word": "the",
+     "start": 16.124,
+     "end": 16.284
+    },
+    {
+     "word": "difference",
+     "start": 16.284,
+     "end": 16.544
+    },
+    {
+     "word": "between",
+     "start": 16.544,
+     "end": 16.864
+    },
+    {
+     "word": "a",
+     "start": 16.864,
+     "end": 17.004
+    },
+    {
+     "word": "brake",
+     "start": 17.004,
+     "end": 17.244
+    },
+    {
+     "word": "and",
+     "start": 17.244,
+     "end": 17.444
+    },
+    {
+     "word": "a",
+     "start": 17.444,
+     "end": 17.544
+    },
+    {
+     "word": "road.",
+     "start": 17.544,
+     "end": 17.864
+    },
+    {
+     "word": "It",
+     "start": 18.424,
+     "end": 18.664
+    },
+    {
+     "word": "feels",
+     "start": 18.664,
+     "end": 18.904
+    },
+    {
+     "word": "something",
+     "start": 18.904,
+     "end": 19.244
+    },
+    {
+     "word": "pushing",
+     "start": 19.244,
+     "end": 19.524
+    },
+    {
+     "word": "back,",
+     "start": 19.524,
+     "end": 19.904
+    },
+    {
+     "word": "and",
+     "start": 20.264,
+     "end": 20.424
+    },
+    {
+     "word": "it",
+     "start": 20.424,
+     "end": 20.524
+    },
+    {
+     "word": "sends",
+     "start": 20.524,
+     "end": 20.724
+    },
+    {
+     "word": "the",
+     "start": 20.724,
+     "end": 20.904
+    },
+    {
+     "word": "same",
+     "start": 20.904,
+     "end": 21.184
+    },
+    {
+     "word": "amount",
+     "start": 21.184,
+     "end": 21.444
+    },
+    {
+     "word": "to",
+     "start": 21.444,
+     "end": 21.644
+    },
+    {
+     "word": "the",
+     "start": 21.644,
+     "end": 21.744
+    },
+    {
+     "word": "other",
+     "start": 21.744,
+     "end": 21.884
+    },
+    {
+     "word": "side.",
+     "start": 21.884,
+     "end": 22.244
+    },
+    {
+     "word": "It",
+     "start": 23.0,
+     "end": 23.44
+    },
+    {
+     "word": "hardly",
+     "start": 23.44,
+     "end": 23.74
+    },
+    {
+     "word": "costs",
+     "start": 23.74,
+     "end": 24.16
+    },
+    {
+     "word": "anything,",
+     "start": 24.16,
+     "end": 24.6
+    },
+    {
+     "word": "because",
+     "start": 24.86,
+     "end": 25.22
+    },
+    {
+     "word": "all",
+     "start": 25.22,
+     "end": 25.38
+    },
+    {
+     "word": "the",
+     "start": 25.38,
+     "end": 25.48
+    },
+    {
+     "word": "parts",
+     "start": 25.48,
+     "end": 25.68
+    },
+    {
+     "word": "are",
+     "start": 25.68,
+     "end": 25.84
+    },
+    {
+     "word": "there",
+     "start": 25.84,
+     "end": 26.02
+    },
+    {
+     "word": "already.",
+     "start": 26.02,
+     "end": 26.46
+    },
+    {
+     "word": "That's",
+     "start": 27.1,
+     "end": 27.3
+    },
+    {
+     "word": "why",
+     "start": 27.3,
+     "end": 27.44
+    },
+    {
+     "word": "so",
+     "start": 27.44,
+     "end": 27.66
+    },
+    {
+     "word": "many",
+     "start": 27.66,
+     "end": 27.86
+    },
+    {
+     "word": "ordinary",
+     "start": 27.86,
+     "end": 28.32
+    },
+    {
+     "word": "cars",
+     "start": 28.32,
+     "end": 28.66
+    },
+    {
+     "word": "have",
+     "start": 28.66,
+     "end": 29.0
+    },
+    {
+     "word": "it.",
+     "start": 29.0,
+     "end": 29.22
+    },
+    {
+     "word": "But",
+     "start": 29.72,
+     "end": 29.92
+    },
+    {
+     "word": "you're",
+     "start": 29.92,
+     "end": 30.08
+    },
+    {
+     "word": "using",
+     "start": 30.08,
+     "end": 30.32
+    },
+    {
+     "word": "the",
+     "start": 30.32,
+     "end": 30.52
+    },
+    {
+     "word": "engine",
+     "start": 30.52,
+     "end": 30.74
+    },
+    {
+     "word": "to",
+     "start": 30.74,
+     "end": 30.98
+    },
+    {
+     "word": "fight",
+     "start": 30.98,
+     "end": 31.16
+    },
+    {
+     "word": "the",
+     "start": 31.16,
+     "end": 31.32
+    },
+    {
+     "word": "brakes,",
+     "start": 31.32,
+     "end": 31.62
+    },
+    {
+     "word": "so",
+     "start": 31.86,
+     "end": 32.08
+    },
+    {
+     "word": "it",
+     "start": 32.08,
+     "end": 32.22
+    },
+    {
+     "word": "wastes",
+     "start": 32.22,
+     "end": 32.52
+    },
+    {
+     "word": "power,",
+     "start": 32.52,
+     "end": 32.88
+    },
+    {
+     "word": "and",
+     "start": 32.88,
+     "end": 33.32
+    },
+    {
+     "word": "it",
+     "start": 33.32,
+     "end": 33.46
+    },
+    {
+     "word": "gets",
+     "start": 33.46,
+     "end": 33.66
+    },
+    {
+     "word": "hot.",
+     "start": 33.66,
+     "end": 33.98
+    },
+    {
+     "word": "It's",
+     "start": 34.96,
+     "end": 35.18
+    },
+    {
+     "word": "for",
+     "start": 35.18,
+     "end": 35.32
+    },
+    {
+     "word": "getting",
+     "start": 35.32,
+     "end": 35.5
+    },
+    {
+     "word": "you",
+     "start": 35.5,
+     "end": 35.66
+    },
+    {
+     "word": "out",
+     "start": 35.66,
+     "end": 35.8
+    },
+    {
+     "word": "of",
+     "start": 35.8,
+     "end": 35.88
+    },
+    {
+     "word": "a",
+     "start": 35.88,
+     "end": 35.98
+    },
+    {
+     "word": "car",
+     "start": 35.98,
+     "end": 36.2
+    },
+    {
+     "word": "park.",
+     "start": 36.2,
+     "end": 36.48
+    },
+    {
+     "word": "You",
+     "start": 36.96,
+     "end": 37.06
+    },
+    {
+     "word": "wouldn't",
+     "start": 37.06,
+     "end": 37.34
+    },
+    {
+     "word": "cross",
+     "start": 37.34,
+     "end": 37.52
+    },
+    {
+     "word": "a",
+     "start": 37.52,
+     "end": 37.72
+    },
+    {
+     "word": "desert",
+     "start": 37.72,
+     "end": 37.94
+    },
+    {
+     "word": "with",
+     "start": 37.94,
+     "end": 38.2
+    },
+    {
+     "word": "it.",
+     "start": 38.2,
+     "end": 38.4
+    }
+   ]
+  },
+  {
+   "scene": "06-two-more",
+   "file": "06-two-more.flac",
+   "sha256": "a1a7818ad24c1920d7f4e764750e9647e7736d2620101deb9ba94316cf91ab0c",
+   "start": 275.977,
+   "duration": 102.837,
+   "words": [
+    {
+     "word": "Now",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "let's",
+     "start": 0.18,
+     "end": 0.38
+    },
+    {
+     "word": "make",
+     "start": 0.38,
+     "end": 0.5
+    },
+    {
+     "word": "it",
+     "start": 0.5,
+     "end": 0.62
+    },
+    {
+     "word": "harder.",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "word": "Drive",
+     "start": 1.58,
+     "end": 1.62
+    },
+    {
+     "word": "all",
+     "start": 1.62,
+     "end": 1.84
+    },
+    {
+     "word": "four",
+     "start": 1.84,
+     "end": 2.06
+    },
+    {
+     "word": "wheels.",
+     "start": 2.06,
+     "end": 2.38
+    },
+    {
+     "word": "In",
+     "start": 3.286,
+     "end": 3.426
+    },
+    {
+     "word": "a",
+     "start": 3.426,
+     "end": 3.606
+    },
+    {
+     "word": "corner,",
+     "start": 3.606,
+     "end": 3.826
+    },
+    {
+     "word": "it",
+     "start": 4.066,
+     "end": 4.166
+    },
+    {
+     "word": "isn't",
+     "start": 4.166,
+     "end": 4.446
+    },
+    {
+     "word": "only",
+     "start": 4.446,
+     "end": 4.766
+    },
+    {
+     "word": "left",
+     "start": 4.766,
+     "end": 5.106
+    },
+    {
+     "word": "and",
+     "start": 5.106,
+     "end": 5.306
+    },
+    {
+     "word": "right",
+     "start": 5.306,
+     "end": 5.526
+    },
+    {
+     "word": "that",
+     "start": 5.526,
+     "end": 5.746
+    },
+    {
+     "word": "disagree.",
+     "start": 5.746,
+     "end": 6.246
+    },
+    {
+     "word": "The",
+     "start": 6.946,
+     "end": 7.066
+    },
+    {
+     "word": "front",
+     "start": 7.066,
+     "end": 7.286
+    },
+    {
+     "word": "wheels",
+     "start": 7.286,
+     "end": 7.586
+    },
+    {
+     "word": "swing",
+     "start": 7.586,
+     "end": 7.946
+    },
+    {
+     "word": "wider",
+     "start": 7.946,
+     "end": 8.326
+    },
+    {
+     "word": "than",
+     "start": 8.326,
+     "end": 8.586
+    },
+    {
+     "word": "the",
+     "start": 8.586,
+     "end": 8.686
+    },
+    {
+     "word": "back",
+     "start": 8.686,
+     "end": 8.886
+    },
+    {
+     "word": "ones.",
+     "start": 8.886,
+     "end": 9.266
+    },
+    {
+     "word": "Go",
+     "start": 9.906,
+     "end": 10.106
+    },
+    {
+     "word": "round",
+     "start": 10.106,
+     "end": 10.346
+    },
+    {
+     "word": "a",
+     "start": 10.346,
+     "end": 10.506
+    },
+    {
+     "word": "bend",
+     "start": 10.506,
+     "end": 10.706
+    },
+    {
+     "word": "with",
+     "start": 10.706,
+     "end": 10.886
+    },
+    {
+     "word": "a",
+     "start": 10.886,
+     "end": 10.986
+    },
+    {
+     "word": "radius",
+     "start": 10.986,
+     "end": 11.286
+    },
+    {
+     "word": "of",
+     "start": 11.286,
+     "end": 11.506
+    },
+    {
+     "word": "ten",
+     "start": 11.506,
+     "end": 12.036
+    },
+    {
+     "word": "metres,",
+     "start": 12.036,
+     "end": 12.566
+    },
+    {
+     "word": "and",
+     "start": 12.566,
+     "end": 12.786
+    },
+    {
+     "word": "by",
+     "start": 12.786,
+     "end": 12.966
+    },
+    {
+     "word": "a",
+     "start": 12.966,
+     "end": 13.166
+    },
+    {
+     "word": "quarter",
+     "start": 13.166,
+     "end": 13.306
+    },
+    {
+     "word": "of",
+     "start": 13.306,
+     "end": 13.506
+    },
+    {
+     "word": "the",
+     "start": 13.506,
+     "end": 13.606
+    },
+    {
+     "word": "way",
+     "start": 13.606,
+     "end": 13.746
+    },
+    {
+     "word": "round,",
+     "start": 13.746,
+     "end": 14.046
+    },
+    {
+     "word": "the",
+     "start": 14.366,
+     "end": 14.506
+    },
+    {
+     "word": "front",
+     "start": 14.506,
+     "end": 14.626
+    },
+    {
+     "word": "of",
+     "start": 14.626,
+     "end": 14.746
+    },
+    {
+     "word": "our",
+     "start": 14.746,
+     "end": 14.866
+    },
+    {
+     "word": "car",
+     "start": 14.866,
+     "end": 15.026
+    },
+    {
+     "word": "has",
+     "start": 15.026,
+     "end": 15.186
+    },
+    {
+     "word": "gone",
+     "start": 15.186,
+     "end": 15.326
+    },
+    {
+     "word": "about",
+     "start": 15.326,
+     "end": 15.526
+    },
+    {
+     "word": "half",
+     "start": 15.526,
+     "end": 15.906
+    },
+    {
+     "word": "a",
+     "start": 15.906,
+     "end": 16.086
+    },
+    {
+     "word": "metre",
+     "start": 16.086,
+     "end": 16.266
+    },
+    {
+     "word": "further",
+     "start": 16.266,
+     "end": 16.646
+    },
+    {
+     "word": "than",
+     "start": 16.646,
+     "end": 16.946
+    },
+    {
+     "word": "the",
+     "start": 16.946,
+     "end": 17.066
+    },
+    {
+     "word": "back.",
+     "start": 17.066,
+     "end": 17.346
+    },
+    {
+     "word": "And",
+     "start": 17.966,
+     "end": 18.206
+    },
+    {
+     "word": "unlike",
+     "start": 18.206,
+     "end": 18.566
+    },
+    {
+     "word": "left",
+     "start": 18.566,
+     "end": 18.806
+    },
+    {
+     "word": "and",
+     "start": 18.806,
+     "end": 18.966
+    },
+    {
+     "word": "right,",
+     "start": 18.966,
+     "end": 19.186
+    },
+    {
+     "word": "this",
+     "start": 19.486,
+     "end": 19.686
+    },
+    {
+     "word": "one",
+     "start": 19.686,
+     "end": 19.926
+    },
+    {
+     "word": "does",
+     "start": 19.926,
+     "end": 20.286
+    },
+    {
+     "word": "change.",
+     "start": 20.286,
+     "end": 20.686
+    },
+    {
+     "word": "The",
+     "start": 21.477,
+     "end": 21.637
+    },
+    {
+     "word": "tighter",
+     "start": 21.637,
+     "end": 21.877
+    },
+    {
+     "word": "the",
+     "start": 21.877,
+     "end": 22.077
+    },
+    {
+     "word": "bend,",
+     "start": 22.077,
+     "end": 22.377
+    },
+    {
+     "word": "the",
+     "start": 22.637,
+     "end": 22.717
+    },
+    {
+     "word": "bigger",
+     "start": 22.717,
+     "end": 22.897
+    },
+    {
+     "word": "it",
+     "start": 22.897,
+     "end": 23.097
+    },
+    {
+     "word": "gets.",
+     "start": 23.097,
+     "end": 23.417
+    },
+    {
+     "word": "So",
+     "start": 24.097,
+     "end": 24.117
+    },
+    {
+     "word": "front",
+     "start": 24.117,
+     "end": 24.397
+    },
+    {
+     "word": "and",
+     "start": 24.397,
+     "end": 24.617
+    },
+    {
+     "word": "back",
+     "start": 24.617,
+     "end": 24.877
+    },
+    {
+     "word": "need",
+     "start": 24.877,
+     "end": 25.117
+    },
+    {
+     "word": "to",
+     "start": 25.117,
+     "end": 25.217
+    },
+    {
+     "word": "be",
+     "start": 25.217,
+     "end": 25.317
+    },
+    {
+     "word": "able",
+     "start": 25.317,
+     "end": 25.517
+    },
+    {
+     "word": "to",
+     "start": 25.517,
+     "end": 25.777
+    },
+    {
+     "word": "turn",
+     "start": 25.777,
+     "end": 26.017
+    },
+    {
+     "word": "at",
+     "start": 26.017,
+     "end": 26.317
+    },
+    {
+     "word": "different",
+     "start": 26.317,
+     "end": 26.617
+    },
+    {
+     "word": "speeds",
+     "start": 26.617,
+     "end": 27.017
+    },
+    {
+     "word": "too.",
+     "start": 27.017,
+     "end": 27.437
+    },
+    {
+     "word": "A",
+     "start": 28.221,
+     "end": 28.481
+    },
+    {
+     "word": "lot",
+     "start": 28.481,
+     "end": 28.661
+    },
+    {
+     "word": "of",
+     "start": 28.661,
+     "end": 28.801
+    },
+    {
+     "word": "proper",
+     "start": 28.801,
+     "end": 29.121
+    },
+    {
+     "word": "off",
+     "start": 29.121,
+     "end": 29.451
+    },
+    {
+     "word": "roaders",
+     "start": 29.451,
+     "end": 29.781
+    },
+    {
+     "word": "just",
+     "start": 29.781,
+     "end": 30.121
+    },
+    {
+     "word": "don't",
+     "start": 30.121,
+     "end": 30.361
+    },
+    {
+     "word": "let",
+     "start": 30.361,
+     "end": 30.561
+    },
+    {
+     "word": "them.",
+     "start": 30.561,
+     "end": 30.781
+    },
+    {
+     "word": "They",
+     "start": 31.381,
+     "end": 31.521
+    },
+    {
+     "word": "have",
+     "start": 31.521,
+     "end": 31.641
+    },
+    {
+     "word": "a",
+     "start": 31.641,
+     "end": 31.781
+    },
+    {
+     "word": "box",
+     "start": 31.781,
+     "end": 31.981
+    },
+    {
+     "word": "behind",
+     "start": 31.981,
+     "end": 32.281
+    },
+    {
+     "word": "the",
+     "start": 32.281,
+     "end": 32.401
+    },
+    {
+     "word": "gearbox,",
+     "start": 32.401,
+     "end": 32.881
+    },
+    {
+     "word": "called",
+     "start": 32.881,
+     "end": 33.281
+    },
+    {
+     "word": "a",
+     "start": 33.281,
+     "end": 33.561
+    },
+    {
+     "word": "transfer",
+     "start": 33.561,
+     "end": 34.061
+    },
+    {
+     "word": "case,",
+     "start": 34.061,
+     "end": 34.601
+    },
+    {
+     "word": "and",
+     "start": 34.901,
+     "end": 35.141
+    },
+    {
+     "word": "when",
+     "start": 35.141,
+     "end": 35.261
+    },
+    {
+     "word": "you",
+     "start": 35.261,
+     "end": 35.441
+    },
+    {
+     "word": "choose",
+     "start": 35.441,
+     "end": 35.741
+    },
+    {
+     "word": "four",
+     "start": 35.741,
+     "end": 36.011
+    },
+    {
+     "word": "wheel",
+     "start": 36.011,
+     "end": 36.281
+    },
+    {
+     "word": "drive,",
+     "start": 36.281,
+     "end": 36.681
+    },
+    {
+     "word": "it",
+     "start": 37.001,
+     "end": 37.121
+    },
+    {
+     "word": "locks",
+     "start": 37.121,
+     "end": 37.381
+    },
+    {
+     "word": "the",
+     "start": 37.381,
+     "end": 37.621
+    },
+    {
+     "word": "front",
+     "start": 37.621,
+     "end": 37.841
+    },
+    {
+     "word": "and",
+     "start": 37.841,
+     "end": 38.221
+    },
+    {
+     "word": "the",
+     "start": 38.221,
+     "end": 38.341
+    },
+    {
+     "word": "back",
+     "start": 38.341,
+     "end": 38.581
+    },
+    {
+     "word": "together.",
+     "start": 38.581,
+     "end": 38.921
+    },
+    {
+     "word": "On",
+     "start": 39.701,
+     "end": 39.921
+    },
+    {
+     "word": "sand",
+     "start": 39.921,
+     "end": 40.221
+    },
+    {
+     "word": "or",
+     "start": 40.221,
+     "end": 40.401
+    },
+    {
+     "word": "mud,",
+     "start": 40.401,
+     "end": 40.661
+    },
+    {
+     "word": "that's",
+     "start": 40.981,
+     "end": 41.161
+    },
+    {
+     "word": "what",
+     "start": 41.161,
+     "end": 41.261
+    },
+    {
+     "word": "you",
+     "start": 41.261,
+     "end": 41.401
+    },
+    {
+     "word": "want.",
+     "start": 41.401,
+     "end": 41.641
+    },
+    {
+     "word": "On",
+     "start": 42.121,
+     "end": 42.261
+    },
+    {
+     "word": "dry",
+     "start": 42.261,
+     "end": 42.541
+    },
+    {
+     "word": "road,",
+     "start": 42.541,
+     "end": 42.881
+    },
+    {
+     "word": "it's",
+     "start": 43.141,
+     "end": 43.261
+    },
+    {
+     "word": "the",
+     "start": 43.261,
+     "end": 43.401
+    },
+    {
+     "word": "same",
+     "start": 43.401,
+     "end": 43.581
+    },
+    {
+     "word": "old",
+     "start": 43.581,
+     "end": 43.761
+    },
+    {
+     "word": "problem.",
+     "start": 43.761,
+     "end": 44.121
+    },
+    {
+     "word": "The",
+     "start": 44.601,
+     "end": 44.681
+    },
+    {
+     "word": "front",
+     "start": 44.681,
+     "end": 44.941
+    },
+    {
+     "word": "wants",
+     "start": 44.941,
+     "end": 45.301
+    },
+    {
+     "word": "to",
+     "start": 45.301,
+     "end": 45.561
+    },
+    {
+     "word": "go",
+     "start": 45.561,
+     "end": 45.721
+    },
+    {
+     "word": "further,",
+     "start": 45.721,
+     "end": 45.981
+    },
+    {
+     "word": "it",
+     "start": 45.981,
+     "end": 46.221
+    },
+    {
+     "word": "can't,",
+     "start": 46.221,
+     "end": 46.521
+    },
+    {
+     "word": "and",
+     "start": 46.921,
+     "end": 47.041
+    },
+    {
+     "word": "the",
+     "start": 47.041,
+     "end": 47.121
+    },
+    {
+     "word": "whole",
+     "start": 47.121,
+     "end": 47.341
+    },
+    {
+     "word": "system",
+     "start": 47.341,
+     "end": 47.741
+    },
+    {
+     "word": "winds",
+     "start": 47.741,
+     "end": 48.041
+    },
+    {
+     "word": "itself",
+     "start": 48.041,
+     "end": 48.401
+    },
+    {
+     "word": "up.",
+     "start": 48.401,
+     "end": 48.701
+    },
+    {
+     "word": "That's",
+     "start": 49.241,
+     "end": 49.501
+    },
+    {
+     "word": "why",
+     "start": 49.501,
+     "end": 49.641
+    },
+    {
+     "word": "the",
+     "start": 49.641,
+     "end": 49.761
+    },
+    {
+     "word": "handbook",
+     "start": 49.761,
+     "end": 50.101
+    },
+    {
+     "word": "tells",
+     "start": 50.101,
+     "end": 50.421
+    },
+    {
+     "word": "you",
+     "start": 50.421,
+     "end": 50.701
+    },
+    {
+     "word": "to",
+     "start": 50.701,
+     "end": 50.861
+    },
+    {
+     "word": "keep",
+     "start": 50.861,
+     "end": 51.041
+    },
+    {
+     "word": "it",
+     "start": 51.041,
+     "end": 51.161
+    },
+    {
+     "word": "for",
+     "start": 51.161,
+     "end": 51.321
+    },
+    {
+     "word": "loose",
+     "start": 51.321,
+     "end": 51.481
+    },
+    {
+     "word": "ground.",
+     "start": 51.481,
+     "end": 51.821
+    },
+    {
+     "word": "So",
+     "start": 52.597,
+     "end": 52.777
+    },
+    {
+     "word": "here's",
+     "start": 52.777,
+     "end": 53.077
+    },
+    {
+     "word": "what",
+     "start": 53.077,
+     "end": 53.177
+    },
+    {
+     "word": "those",
+     "start": 53.177,
+     "end": 53.357
+    },
+    {
+     "word": "letters",
+     "start": 53.357,
+     "end": 53.577
+    },
+    {
+     "word": "mean.",
+     "start": 53.577,
+     "end": 53.897
+    },
+    {
+     "word": "Two",
+     "start": 53.897,
+     "end": 54.287
+    },
+    {
+     "word": "H",
+     "start": 54.287,
+     "end": 54.677
+    },
+    {
+     "word": "is",
+     "start": 54.677,
+     "end": 54.957
+    },
+    {
+     "word": "two",
+     "start": 54.957,
+     "end": 55.197
+    },
+    {
+     "word": "wheel",
+     "start": 55.197,
+     "end": 55.437
+    },
+    {
+     "word": "drive,",
+     "start": 55.437,
+     "end": 55.817
+    },
+    {
+     "word": "in",
+     "start": 55.817,
+     "end": 56.177
+    },
+    {
+     "word": "high",
+     "start": 56.177,
+     "end": 56.397
+    },
+    {
+     "word": "range.",
+     "start": 56.397,
+     "end": 56.757
+    },
+    {
+     "word": "That's",
+     "start": 57.097,
+     "end": 57.277
+    },
+    {
+     "word": "ordinary",
+     "start": 57.277,
+     "end": 57.657
+    },
+    {
+     "word": "driving.",
+     "start": 57.657,
+     "end": 58.097
+    },
+    {
+     "word": "Four",
+     "start": 58.097,
+     "end": 58.547
+    },
+    {
+     "word": "H",
+     "start": 58.547,
+     "end": 58.997
+    },
+    {
+     "word": "is",
+     "start": 58.997,
+     "end": 59.157
+    },
+    {
+     "word": "all",
+     "start": 59.157,
+     "end": 59.417
+    },
+    {
+     "word": "four",
+     "start": 59.417,
+     "end": 59.677
+    },
+    {
+     "word": "wheels,",
+     "start": 59.677,
+     "end": 60.017
+    },
+    {
+     "word": "locked",
+     "start": 60.017,
+     "end": 60.397
+    },
+    {
+     "word": "front",
+     "start": 60.397,
+     "end": 60.637
+    },
+    {
+     "word": "to",
+     "start": 60.637,
+     "end": 60.777
+    },
+    {
+     "word": "back,",
+     "start": 60.777,
+     "end": 61.157
+    },
+    {
+     "word": "at",
+     "start": 61.157,
+     "end": 61.417
+    },
+    {
+     "word": "normal",
+     "start": 61.417,
+     "end": 61.617
+    },
+    {
+     "word": "speeds.",
+     "start": 61.617,
+     "end": 62.057
+    },
+    {
+     "word": "Snow,",
+     "start": 62.537,
+     "end": 62.857
+    },
+    {
+     "word": "or",
+     "start": 62.857,
+     "end": 63.197
+    },
+    {
+     "word": "gravel.",
+     "start": 63.197,
+     "end": 63.477
+    },
+    {
+     "word": "And",
+     "start": 64.253,
+     "end": 64.453
+    },
+    {
+     "word": "four",
+     "start": 64.453,
+     "end": 64.773
+    },
+    {
+     "word": "L",
+     "start": 64.773,
+     "end": 65.093
+    },
+    {
+     "word": "is",
+     "start": 65.093,
+     "end": 65.413
+    },
+    {
+     "word": "all",
+     "start": 65.413,
+     "end": 65.573
+    },
+    {
+     "word": "four,",
+     "start": 65.573,
+     "end": 65.893
+    },
+    {
+     "word": "in",
+     "start": 65.893,
+     "end": 66.233
+    },
+    {
+     "word": "low",
+     "start": 66.233,
+     "end": 66.393
+    },
+    {
+     "word": "range.",
+     "start": 66.393,
+     "end": 66.733
+    },
+    {
+     "word": "Remember",
+     "start": 67.393,
+     "end": 67.433
+    },
+    {
+     "word": "the",
+     "start": 67.433,
+     "end": 67.613
+    },
+    {
+     "word": "planetary",
+     "start": 67.613,
+     "end": 67.973
+    },
+    {
+     "word": "gears?",
+     "start": 67.973,
+     "end": 68.333
+    },
+    {
+     "word": "There's",
+     "start": 68.833,
+     "end": 69.053
+    },
+    {
+     "word": "often",
+     "start": 69.053,
+     "end": 69.353
+    },
+    {
+     "word": "a",
+     "start": 69.353,
+     "end": 69.513
+    },
+    {
+     "word": "set",
+     "start": 69.513,
+     "end": 69.653
+    },
+    {
+     "word": "in",
+     "start": 69.653,
+     "end": 69.773
+    },
+    {
+     "word": "here.",
+     "start": 69.773,
+     "end": 70.033
+    },
+    {
+     "word": "Hold",
+     "start": 70.793,
+     "end": 70.993
+    },
+    {
+     "word": "the",
+     "start": 70.993,
+     "end": 71.113
+    },
+    {
+     "word": "ring",
+     "start": 71.113,
+     "end": 71.273
+    },
+    {
+     "word": "still,",
+     "start": 71.273,
+     "end": 71.553
+    },
+    {
+     "word": "and",
+     "start": 71.553,
+     "end": 71.773
+    },
+    {
+     "word": "everything",
+     "start": 71.773,
+     "end": 72.013
+    },
+    {
+     "word": "slows",
+     "start": 72.013,
+     "end": 72.213
+    },
+    {
+     "word": "down",
+     "start": 72.213,
+     "end": 72.433
+    },
+    {
+     "word": "again.",
+     "start": 72.433,
+     "end": 72.733
+    },
+    {
+     "word": "On",
+     "start": 73.353,
+     "end": 73.473
+    },
+    {
+     "word": "one",
+     "start": 73.473,
+     "end": 73.733
+    },
+    {
+     "word": "Jeep,",
+     "start": 73.733,
+     "end": 73.953
+    },
+    {
+     "word": "it's",
+     "start": 73.953,
+     "end": 74.193
+    },
+    {
+     "word": "by",
+     "start": 74.193,
+     "end": 74.373
+    },
+    {
+     "word": "two",
+     "start": 74.373,
+     "end": 74.673
+    },
+    {
+     "word": "point",
+     "start": 74.673,
+     "end": 74.973
+    },
+    {
+     "word": "seven",
+     "start": 74.973,
+     "end": 75.273
+    },
+    {
+     "word": "times.",
+     "start": 75.273,
+     "end": 75.593
+    },
+    {
+     "word": "On",
+     "start": 75.993,
+     "end": 76.113
+    },
+    {
+     "word": "the",
+     "start": 76.113,
+     "end": 76.253
+    },
+    {
+     "word": "serious",
+     "start": 76.253,
+     "end": 76.453
+    },
+    {
+     "word": "one,",
+     "start": 76.453,
+     "end": 76.853
+    },
+    {
+     "word": "it's",
+     "start": 77.053,
+     "end": 77.273
+    },
+    {
+     "word": "four.",
+     "start": 77.273,
+     "end": 78.153
+    },
+    {
+     "word": "So",
+     "start": 78.153,
+     "end": 78.433
+    },
+    {
+     "word": "you",
+     "start": 78.433,
+     "end": 78.573
+    },
+    {
+     "word": "can",
+     "start": 78.573,
+     "end": 78.713
+    },
+    {
+     "word": "creep",
+     "start": 78.713,
+     "end": 78.913
+    },
+    {
+     "word": "down",
+     "start": 78.913,
+     "end": 79.113
+    },
+    {
+     "word": "a",
+     "start": 79.113,
+     "end": 79.273
+    },
+    {
+     "word": "rock",
+     "start": 79.273,
+     "end": 79.453
+    },
+    {
+     "word": "face,",
+     "start": 79.453,
+     "end": 79.773
+    },
+    {
+     "word": "at",
+     "start": 79.773,
+     "end": 80.093
+    },
+    {
+     "word": "walking",
+     "start": 80.093,
+     "end": 80.433
+    },
+    {
+     "word": "pace,",
+     "start": 80.433,
+     "end": 80.773
+    },
+    {
+     "word": "with",
+     "start": 80.773,
+     "end": 81.113
+    },
+    {
+     "word": "the",
+     "start": 81.113,
+     "end": 81.273
+    },
+    {
+     "word": "engine",
+     "start": 81.273,
+     "end": 81.553
+    },
+    {
+     "word": "holding",
+     "start": 81.553,
+     "end": 81.853
+    },
+    {
+     "word": "you",
+     "start": 81.853,
+     "end": 82.073
+    },
+    {
+     "word": "back.",
+     "start": 82.073,
+     "end": 82.333
+    },
+    {
+     "word": "You'll",
+     "start": 82.966,
+     "end": 83.426
+    },
+    {
+     "word": "notice",
+     "start": 83.426,
+     "end": 83.666
+    },
+    {
+     "word": "there",
+     "start": 83.666,
+     "end": 83.906
+    },
+    {
+     "word": "usually",
+     "start": 83.906,
+     "end": 84.326
+    },
+    {
+     "word": "isn't",
+     "start": 84.326,
+     "end": 84.726
+    },
+    {
+     "word": "a",
+     "start": 84.726,
+     "end": 84.866
+    },
+    {
+     "word": "two",
+     "start": 84.866,
+     "end": 85.316
+    },
+    {
+     "word": "L.",
+     "start": 85.316,
+     "end": 85.766
+    },
+    {
+     "word": "In",
+     "start": 85.766,
+     "end": 85.886
+    },
+    {
+     "word": "four",
+     "start": 85.886,
+     "end": 86.256
+    },
+    {
+     "word": "L,",
+     "start": 86.256,
+     "end": 86.626
+    },
+    {
+     "word": "all",
+     "start": 86.626,
+     "end": 86.806
+    },
+    {
+     "word": "that",
+     "start": 86.806,
+     "end": 86.986
+    },
+    {
+     "word": "extra",
+     "start": 86.986,
+     "end": 87.366
+    },
+    {
+     "word": "torque",
+     "start": 87.366,
+     "end": 87.726
+    },
+    {
+     "word": "has",
+     "start": 87.726,
+     "end": 88.006
+    },
+    {
+     "word": "two",
+     "start": 88.006,
+     "end": 88.346
+    },
+    {
+     "word": "ways",
+     "start": 88.346,
+     "end": 88.506
+    },
+    {
+     "word": "to",
+     "start": 88.506,
+     "end": 88.706
+    },
+    {
+     "word": "go,",
+     "start": 88.706,
+     "end": 88.946
+    },
+    {
+     "word": "front",
+     "start": 89.166,
+     "end": 89.246
+    },
+    {
+     "word": "and",
+     "start": 89.246,
+     "end": 89.386
+    },
+    {
+     "word": "back.",
+     "start": 89.386,
+     "end": 89.666
+    },
+    {
+     "word": "With",
+     "start": 90.246,
+     "end": 90.366
+    },
+    {
+     "word": "only",
+     "start": 90.366,
+     "end": 90.626
+    },
+    {
+     "word": "the",
+     "start": 90.626,
+     "end": 90.806
+    },
+    {
+     "word": "back",
+     "start": 90.806,
+     "end": 91.046
+    },
+    {
+     "word": "wheels,",
+     "start": 91.046,
+     "end": 91.326
+    },
+    {
+     "word": "one",
+     "start": 91.786,
+     "end": 91.946
+    },
+    {
+     "word": "shaft",
+     "start": 91.946,
+     "end": 92.346
+    },
+    {
+     "word": "would",
+     "start": 92.346,
+     "end": 92.606
+    },
+    {
+     "word": "have",
+     "start": 92.606,
+     "end": 92.786
+    },
+    {
+     "word": "to",
+     "start": 92.786,
+     "end": 92.926
+    },
+    {
+     "word": "take",
+     "start": 92.926,
+     "end": 93.106
+    },
+    {
+     "word": "the",
+     "start": 93.106,
+     "end": 93.266
+    },
+    {
+     "word": "lot.",
+     "start": 93.266,
+     "end": 93.526
+    },
+    {
+     "word": "So",
+     "start": 94.066,
+     "end": 94.326
+    },
+    {
+     "word": "on",
+     "start": 94.446,
+     "end": 94.646
+    },
+    {
+     "word": "some",
+     "start": 94.646,
+     "end": 94.886
+    },
+    {
+     "word": "trucks,",
+     "start": 94.886,
+     "end": 95.206
+    },
+    {
+     "word": "the",
+     "start": 95.426,
+     "end": 95.526
+    },
+    {
+     "word": "lever",
+     "start": 95.526,
+     "end": 95.706
+    },
+    {
+     "word": "simply",
+     "start": 95.706,
+     "end": 96.026
+    },
+    {
+     "word": "won't",
+     "start": 96.026,
+     "end": 96.386
+    },
+    {
+     "word": "go",
+     "start": 96.386,
+     "end": 96.566
+    },
+    {
+     "word": "there",
+     "start": 96.566,
+     "end": 96.846
+    },
+    {
+     "word": "unless",
+     "start": 96.846,
+     "end": 97.106
+    },
+    {
+     "word": "the",
+     "start": 97.106,
+     "end": 97.326
+    },
+    {
+     "word": "front's",
+     "start": 97.326,
+     "end": 97.626
+    },
+    {
+     "word": "joined",
+     "start": 97.626,
+     "end": 97.886
+    },
+    {
+     "word": "in.",
+     "start": 97.886,
+     "end": 98.146
+    },
+    {
+     "word": "And",
+     "start": 98.706,
+     "end": 98.886
+    },
+    {
+     "word": "if",
+     "start": 98.886,
+     "end": 98.986
+    },
+    {
+     "word": "the",
+     "start": 98.986,
+     "end": 99.106
+    },
+    {
+     "word": "ground's",
+     "start": 99.106,
+     "end": 99.466
+    },
+    {
+     "word": "bad",
+     "start": 99.466,
+     "end": 99.686
+    },
+    {
+     "word": "enough",
+     "start": 99.686,
+     "end": 99.886
+    },
+    {
+     "word": "for",
+     "start": 99.886,
+     "end": 100.086
+    },
+    {
+     "word": "low",
+     "start": 100.086,
+     "end": 100.266
+    },
+    {
+     "word": "range,",
+     "start": 100.266,
+     "end": 100.566
+    },
+    {
+     "word": "you'd",
+     "start": 100.926,
+     "end": 101.086
+    },
+    {
+     "word": "want",
+     "start": 101.086,
+     "end": 101.246
+    },
+    {
+     "word": "all",
+     "start": 101.246,
+     "end": 101.526
+    },
+    {
+     "word": "four",
+     "start": 101.526,
+     "end": 101.806
+    },
+    {
+     "word": "wheels",
+     "start": 101.806,
+     "end": 102.126
+    },
+    {
+     "word": "anyway.",
+     "start": 102.126,
+     "end": 102.426
+    }
+   ]
+  },
+  {
+   "scene": "07-badges",
+   "file": "07-badges.flac",
+   "sha256": "d4c12d933b08488d4af53590bfee11f1ea3a6280508249f6f3c138a62ad9f2d5",
+   "start": 379.614,
+   "duration": 59.668,
+   "words": [
+    {
+     "word": "So",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "what",
+     "start": 0.18,
+     "end": 0.36
+    },
+    {
+     "word": "about",
+     "start": 0.36,
+     "end": 0.62
+    },
+    {
+     "word": "cars",
+     "start": 0.62,
+     "end": 0.96
+    },
+    {
+     "word": "that",
+     "start": 0.96,
+     "end": 1.24
+    },
+    {
+     "word": "drive",
+     "start": 1.24,
+     "end": 1.48
+    },
+    {
+     "word": "all",
+     "start": 1.48,
+     "end": 1.74
+    },
+    {
+     "word": "four",
+     "start": 1.74,
+     "end": 1.96
+    },
+    {
+     "word": "wheels",
+     "start": 1.96,
+     "end": 2.16
+    },
+    {
+     "word": "all",
+     "start": 2.16,
+     "end": 2.46
+    },
+    {
+     "word": "the",
+     "start": 2.46,
+     "end": 2.58
+    },
+    {
+     "word": "time,",
+     "start": 2.58,
+     "end": 2.86
+    },
+    {
+     "word": "on",
+     "start": 2.98,
+     "end": 3.18
+    },
+    {
+     "word": "the",
+     "start": 3.18,
+     "end": 3.28
+    },
+    {
+     "word": "road?",
+     "start": 3.28,
+     "end": 3.5
+    },
+    {
+     "word": "This",
+     "start": 4.26,
+     "end": 4.4
+    },
+    {
+     "word": "is",
+     "start": 4.4,
+     "end": 4.58
+    },
+    {
+     "word": "where",
+     "start": 4.58,
+     "end": 4.78
+    },
+    {
+     "word": "the",
+     "start": 4.78,
+     "end": 4.9
+    },
+    {
+     "word": "names",
+     "start": 4.9,
+     "end": 5.06
+    },
+    {
+     "word": "get",
+     "start": 5.06,
+     "end": 5.26
+    },
+    {
+     "word": "messy.",
+     "start": 5.26,
+     "end": 5.56
+    },
+    {
+     "word": "Four",
+     "start": 5.56,
+     "end": 5.93
+    },
+    {
+     "word": "wheel",
+     "start": 5.93,
+     "end": 6.3
+    },
+    {
+     "word": "drive,",
+     "start": 6.3,
+     "end": 6.64
+    },
+    {
+     "word": "all",
+     "start": 6.64,
+     "end": 6.99
+    },
+    {
+     "word": "wheel",
+     "start": 6.99,
+     "end": 7.34
+    },
+    {
+     "word": "drive,",
+     "start": 7.34,
+     "end": 7.72
+    },
+    {
+     "word": "four",
+     "start": 7.72,
+     "end": 8.193
+    },
+    {
+     "word": "by",
+     "start": 8.193,
+     "end": 8.667
+    },
+    {
+     "word": "four.",
+     "start": 8.667,
+     "end": 9.14
+    },
+    {
+     "word": "There's",
+     "start": 9.14,
+     "end": 9.32
+    },
+    {
+     "word": "no",
+     "start": 9.32,
+     "end": 9.44
+    },
+    {
+     "word": "rule",
+     "start": 9.44,
+     "end": 9.68
+    },
+    {
+     "word": "about",
+     "start": 9.68,
+     "end": 9.98
+    },
+    {
+     "word": "who",
+     "start": 9.98,
+     "end": 10.14
+    },
+    {
+     "word": "can",
+     "start": 10.14,
+     "end": 10.26
+    },
+    {
+     "word": "use",
+     "start": 10.26,
+     "end": 10.42
+    },
+    {
+     "word": "which.",
+     "start": 10.42,
+     "end": 10.66
+    },
+    {
+     "word": "So",
+     "start": 11.58,
+     "end": 11.78
+    },
+    {
+     "word": "ignore",
+     "start": 11.78,
+     "end": 12.02
+    },
+    {
+     "word": "the",
+     "start": 12.02,
+     "end": 12.16
+    },
+    {
+     "word": "badge,",
+     "start": 12.16,
+     "end": 12.46
+    },
+    {
+     "word": "and",
+     "start": 12.46,
+     "end": 13.04
+    },
+    {
+     "word": "ask",
+     "start": 13.04,
+     "end": 13.24
+    },
+    {
+     "word": "one",
+     "start": 13.24,
+     "end": 13.46
+    },
+    {
+     "word": "question.",
+     "start": 13.46,
+     "end": 13.76
+    },
+    {
+     "word": "What's",
+     "start": 14.4,
+     "end": 14.7
+    },
+    {
+     "word": "in",
+     "start": 14.7,
+     "end": 14.8
+    },
+    {
+     "word": "the",
+     "start": 14.8,
+     "end": 14.9
+    },
+    {
+     "word": "middle?",
+     "start": 14.9,
+     "end": 15.04
+    },
+    {
+     "word": "It",
+     "start": 15.748,
+     "end": 15.908
+    },
+    {
+     "word": "could",
+     "start": 15.908,
+     "end": 16.068
+    },
+    {
+     "word": "be",
+     "start": 16.068,
+     "end": 16.248
+    },
+    {
+     "word": "a",
+     "start": 16.248,
+     "end": 16.368
+    },
+    {
+     "word": "lock,",
+     "start": 16.368,
+     "end": 16.708
+    },
+    {
+     "word": "like",
+     "start": 16.708,
+     "end": 17.108
+    },
+    {
+     "word": "the",
+     "start": 17.108,
+     "end": 17.268
+    },
+    {
+     "word": "ones",
+     "start": 17.268,
+     "end": 17.468
+    },
+    {
+     "word": "we've",
+     "start": 17.468,
+     "end": 17.728
+    },
+    {
+     "word": "just",
+     "start": 17.728,
+     "end": 17.988
+    },
+    {
+     "word": "seen.",
+     "start": 17.988,
+     "end": 18.408
+    },
+    {
+     "word": "It",
+     "start": 18.928,
+     "end": 19.008
+    },
+    {
+     "word": "could",
+     "start": 19.008,
+     "end": 19.108
+    },
+    {
+     "word": "be",
+     "start": 19.108,
+     "end": 19.248
+    },
+    {
+     "word": "another",
+     "start": 19.248,
+     "end": 19.548
+    },
+    {
+     "word": "differential,",
+     "start": 19.548,
+     "end": 20.088
+    },
+    {
+     "word": "letting",
+     "start": 20.508,
+     "end": 20.688
+    },
+    {
+     "word": "the",
+     "start": 20.688,
+     "end": 20.908
+    },
+    {
+     "word": "front",
+     "start": 20.908,
+     "end": 21.108
+    },
+    {
+     "word": "and",
+     "start": 21.108,
+     "end": 21.288
+    },
+    {
+     "word": "back",
+     "start": 21.288,
+     "end": 21.648
+    },
+    {
+     "word": "disagree,",
+     "start": 21.648,
+     "end": 22.288
+    },
+    {
+     "word": "exactly",
+     "start": 22.588,
+     "end": 23.068
+    },
+    {
+     "word": "like",
+     "start": 23.068,
+     "end": 23.688
+    },
+    {
+     "word": "left",
+     "start": 23.688,
+     "end": 23.908
+    },
+    {
+     "word": "and",
+     "start": 23.908,
+     "end": 24.088
+    },
+    {
+     "word": "right.",
+     "start": 24.088,
+     "end": 24.328
+    },
+    {
+     "word": "Or",
+     "start": 24.868,
+     "end": 25.108
+    },
+    {
+     "word": "it",
+     "start": 25.108,
+     "end": 25.448
+    },
+    {
+     "word": "could",
+     "start": 25.448,
+     "end": 25.588
+    },
+    {
+     "word": "be",
+     "start": 25.588,
+     "end": 25.748
+    },
+    {
+     "word": "a",
+     "start": 25.748,
+     "end": 25.868
+    },
+    {
+     "word": "clutch,",
+     "start": 25.868,
+     "end": 26.268
+    },
+    {
+     "word": "that",
+     "start": 26.268,
+     "end": 26.828
+    },
+    {
+     "word": "only",
+     "start": 26.828,
+     "end": 27.108
+    },
+    {
+     "word": "joins",
+     "start": 27.108,
+     "end": 27.428
+    },
+    {
+     "word": "the",
+     "start": 27.428,
+     "end": 27.628
+    },
+    {
+     "word": "other",
+     "start": 27.628,
+     "end": 27.868
+    },
+    {
+     "word": "two",
+     "start": 27.868,
+     "end": 28.108
+    },
+    {
+     "word": "wheels",
+     "start": 28.108,
+     "end": 28.368
+    },
+    {
+     "word": "in",
+     "start": 28.368,
+     "end": 28.668
+    },
+    {
+     "word": "when",
+     "start": 28.668,
+     "end": 28.868
+    },
+    {
+     "word": "they're",
+     "start": 28.868,
+     "end": 29.028
+    },
+    {
+     "word": "needed.",
+     "start": 29.028,
+     "end": 29.228
+    },
+    {
+     "word": "Audi's",
+     "start": 30.009,
+     "end": 30.849
+    },
+    {
+     "word": "quattro",
+     "start": 30.849,
+     "end": 31.269
+    },
+    {
+     "word": "is",
+     "start": 31.269,
+     "end": 31.529
+    },
+    {
+     "word": "the",
+     "start": 31.529,
+     "end": 31.729
+    },
+    {
+     "word": "perfect",
+     "start": 31.729,
+     "end": 32.109
+    },
+    {
+     "word": "example,",
+     "start": 32.109,
+     "end": 32.649
+    },
+    {
+     "word": "because",
+     "start": 32.649,
+     "end": 32.989
+    },
+    {
+     "word": "it's",
+     "start": 32.989,
+     "end": 33.169
+    },
+    {
+     "word": "been",
+     "start": 33.169,
+     "end": 33.289
+    },
+    {
+     "word": "all",
+     "start": 33.289,
+     "end": 33.449
+    },
+    {
+     "word": "of",
+     "start": 33.449,
+     "end": 33.569
+    },
+    {
+     "word": "them.",
+     "start": 33.569,
+     "end": 33.769
+    },
+    {
+     "word": "The",
+     "start": 34.649,
+     "end": 34.789
+    },
+    {
+     "word": "first",
+     "start": 34.789,
+     "end": 35.009
+    },
+    {
+     "word": "one,",
+     "start": 35.009,
+     "end": 35.289
+    },
+    {
+     "word": "in",
+     "start": 35.329,
+     "end": 35.529
+    },
+    {
+     "word": "nineteen",
+     "start": 35.529,
+     "end": 36.019
+    },
+    {
+     "word": "eighty,",
+     "start": 36.019,
+     "end": 36.509
+    },
+    {
+     "word": "had",
+     "start": 36.509,
+     "end": 36.669
+    },
+    {
+     "word": "a",
+     "start": 36.669,
+     "end": 36.809
+    },
+    {
+     "word": "differential",
+     "start": 36.809,
+     "end": 37.189
+    },
+    {
+     "word": "in",
+     "start": 37.189,
+     "end": 37.529
+    },
+    {
+     "word": "the",
+     "start": 37.529,
+     "end": 37.669
+    },
+    {
+     "word": "middle",
+     "start": 37.669,
+     "end": 37.889
+    },
+    {
+     "word": "that",
+     "start": 37.889,
+     "end": 38.189
+    },
+    {
+     "word": "you",
+     "start": 38.189,
+     "end": 38.369
+    },
+    {
+     "word": "could",
+     "start": 38.369,
+     "end": 38.509
+    },
+    {
+     "word": "lock",
+     "start": 38.509,
+     "end": 38.709
+    },
+    {
+     "word": "by",
+     "start": 38.709,
+     "end": 38.909
+    },
+    {
+     "word": "hand.",
+     "start": 38.909,
+     "end": 39.229
+    },
+    {
+     "word": "In",
+     "start": 39.809,
+     "end": 39.909
+    },
+    {
+     "word": "nineteen",
+     "start": 39.909,
+     "end": 40.336
+    },
+    {
+     "word": "eighty",
+     "start": 40.336,
+     "end": 40.762
+    },
+    {
+     "word": "six,",
+     "start": 40.762,
+     "end": 41.189
+    },
+    {
+     "word": "they",
+     "start": 41.189,
+     "end": 41.329
+    },
+    {
+     "word": "put",
+     "start": 41.329,
+     "end": 41.469
+    },
+    {
+     "word": "a",
+     "start": 41.469,
+     "end": 41.609
+    },
+    {
+     "word": "Torsen",
+     "start": 41.609,
+     "end": 42.029
+    },
+    {
+     "word": "there",
+     "start": 42.029,
+     "end": 42.229
+    },
+    {
+     "word": "instead.",
+     "start": 42.229,
+     "end": 42.649
+    },
+    {
+     "word": "In",
+     "start": 43.749,
+     "end": 43.849
+    },
+    {
+     "word": "nineteen",
+     "start": 43.849,
+     "end": 44.149
+    },
+    {
+     "word": "ninety",
+     "start": 44.149,
+     "end": 44.449
+    },
+    {
+     "word": "eight,",
+     "start": 44.449,
+     "end": 44.749
+    },
+    {
+     "word": "the",
+     "start": 44.749,
+     "end": 44.869
+    },
+    {
+     "word": "smaller",
+     "start": 44.869,
+     "end": 45.129
+    },
+    {
+     "word": "cars",
+     "start": 45.129,
+     "end": 45.429
+    },
+    {
+     "word": "got",
+     "start": 45.429,
+     "end": 45.629
+    },
+    {
+     "word": "a",
+     "start": 45.629,
+     "end": 45.749
+    },
+    {
+     "word": "clutch.",
+     "start": 45.749,
+     "end": 45.949
+    },
+    {
+     "word": "And",
+     "start": 46.569,
+     "end": 46.649
+    },
+    {
+     "word": "in",
+     "start": 46.649,
+     "end": 46.789
+    },
+    {
+     "word": "two",
+     "start": 46.789,
+     "end": 47.044
+    },
+    {
+     "word": "thousand",
+     "start": 47.044,
+     "end": 47.299
+    },
+    {
+     "word": "and",
+     "start": 47.299,
+     "end": 47.554
+    },
+    {
+     "word": "five",
+     "start": 47.554,
+     "end": 47.809
+    },
+    {
+     "word": "came",
+     "start": 47.809,
+     "end": 48.369
+    },
+    {
+     "word": "one",
+     "start": 48.369,
+     "end": 48.649
+    },
+    {
+     "word": "that",
+     "start": 48.649,
+     "end": 48.829
+    },
+    {
+     "word": "normally",
+     "start": 48.829,
+     "end": 49.149
+    },
+    {
+     "word": "sends",
+     "start": 49.149,
+     "end": 49.549
+    },
+    {
+     "word": "sixty",
+     "start": 49.549,
+     "end": 49.899
+    },
+    {
+     "word": "percent",
+     "start": 49.899,
+     "end": 50.249
+    },
+    {
+     "word": "to",
+     "start": 50.249,
+     "end": 50.509
+    },
+    {
+     "word": "the",
+     "start": 50.509,
+     "end": 50.609
+    },
+    {
+     "word": "back.",
+     "start": 50.609,
+     "end": 50.829
+    },
+    {
+     "word": "It's",
+     "start": 51.544,
+     "end": 51.784
+    },
+    {
+     "word": "the",
+     "start": 51.784,
+     "end": 51.944
+    },
+    {
+     "word": "same",
+     "start": 51.944,
+     "end": 52.224
+    },
+    {
+     "word": "badge,",
+     "start": 52.224,
+     "end": 52.664
+    },
+    {
+     "word": "on",
+     "start": 52.664,
+     "end": 53.044
+    },
+    {
+     "word": "completely",
+     "start": 53.044,
+     "end": 53.424
+    },
+    {
+     "word": "different",
+     "start": 53.424,
+     "end": 53.824
+    },
+    {
+     "word": "machines.",
+     "start": 53.824,
+     "end": 54.244
+    },
+    {
+     "word": "So",
+     "start": 55.104,
+     "end": 55.304
+    },
+    {
+     "word": "if",
+     "start": 55.304,
+     "end": 55.404
+    },
+    {
+     "word": "somebody",
+     "start": 55.404,
+     "end": 55.684
+    },
+    {
+     "word": "tells",
+     "start": 55.684,
+     "end": 55.964
+    },
+    {
+     "word": "you",
+     "start": 55.964,
+     "end": 56.144
+    },
+    {
+     "word": "their",
+     "start": 56.144,
+     "end": 56.264
+    },
+    {
+     "word": "car's",
+     "start": 56.264,
+     "end": 56.624
+    },
+    {
+     "word": "got",
+     "start": 56.624,
+     "end": 56.804
+    },
+    {
+     "word": "quattro,",
+     "start": 56.804,
+     "end": 57.304
+    },
+    {
+     "word": "you're",
+     "start": 57.684,
+     "end": 57.804
+    },
+    {
+     "word": "allowed",
+     "start": 57.804,
+     "end": 57.984
+    },
+    {
+     "word": "to",
+     "start": 57.984,
+     "end": 58.184
+    },
+    {
+     "word": "ask,",
+     "start": 58.184,
+     "end": 58.504
+    },
+    {
+     "word": "which",
+     "start": 58.864,
+     "end": 59.104
+    },
+    {
+     "word": "one?",
+     "start": 59.104,
+     "end": 59.384
+    }
+   ]
+  },
+  {
+   "scene": "08-push",
+   "file": "08-push.flac",
+   "sha256": "7c11960f5dc525410394ca308de4f7ff05cdeb62a9b3297b7d2897a646cb4c22",
+   "start": 440.082,
+   "duration": 65.033,
+   "words": [
+    {
+     "word": "There's",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "one",
+     "start": 0.24,
+     "end": 0.5
+    },
+    {
+     "word": "more",
+     "start": 0.5,
+     "end": 0.7
+    },
+    {
+     "word": "step,",
+     "start": 0.7,
+     "end": 1.0
+    },
+    {
+     "word": "and",
+     "start": 1.0,
+     "end": 1.44
+    },
+    {
+     "word": "it",
+     "start": 1.44,
+     "end": 1.58
+    },
+    {
+     "word": "turns",
+     "start": 1.58,
+     "end": 1.94
+    },
+    {
+     "word": "the",
+     "start": 1.94,
+     "end": 2.3
+    },
+    {
+     "word": "whole",
+     "start": 2.3,
+     "end": 2.7
+    },
+    {
+     "word": "problem",
+     "start": 2.7,
+     "end": 3.18
+    },
+    {
+     "word": "round.",
+     "start": 3.18,
+     "end": 3.5
+    },
+    {
+     "word": "Everything",
+     "start": 3.86,
+     "end": 4.08
+    },
+    {
+     "word": "so",
+     "start": 4.08,
+     "end": 4.38
+    },
+    {
+     "word": "far",
+     "start": 4.38,
+     "end": 4.72
+    },
+    {
+     "word": "that",
+     "start": 4.72,
+     "end": 4.9
+    },
+    {
+     "word": "limits",
+     "start": 4.9,
+     "end": 5.18
+    },
+    {
+     "word": "the",
+     "start": 5.18,
+     "end": 5.42
+    },
+    {
+     "word": "slipping",
+     "start": 5.42,
+     "end": 5.8
+    },
+    {
+     "word": "does",
+     "start": 5.8,
+     "end": 6.14
+    },
+    {
+     "word": "the",
+     "start": 6.14,
+     "end": 6.48
+    },
+    {
+     "word": "same",
+     "start": 6.48,
+     "end": 6.7
+    },
+    {
+     "word": "thing.",
+     "start": 6.7,
+     "end": 7.12
+    },
+    {
+     "word": "It",
+     "start": 7.44,
+     "end": 7.54
+    },
+    {
+     "word": "takes",
+     "start": 7.54,
+     "end": 7.78
+    },
+    {
+     "word": "torque",
+     "start": 7.78,
+     "end": 8.08
+    },
+    {
+     "word": "from",
+     "start": 8.08,
+     "end": 8.3
+    },
+    {
+     "word": "the",
+     "start": 8.3,
+     "end": 8.44
+    },
+    {
+     "word": "faster",
+     "start": 8.44,
+     "end": 8.82
+    },
+    {
+     "word": "wheel,",
+     "start": 8.82,
+     "end": 9.12
+    },
+    {
+     "word": "and",
+     "start": 9.12,
+     "end": 9.6
+    },
+    {
+     "word": "gives",
+     "start": 9.6,
+     "end": 9.8
+    },
+    {
+     "word": "it",
+     "start": 9.8,
+     "end": 9.98
+    },
+    {
+     "word": "to",
+     "start": 9.98,
+     "end": 10.12
+    },
+    {
+     "word": "the",
+     "start": 10.12,
+     "end": 10.26
+    },
+    {
+     "word": "slower",
+     "start": 10.26,
+     "end": 10.52
+    },
+    {
+     "word": "one.",
+     "start": 10.52,
+     "end": 10.88
+    },
+    {
+     "word": "In",
+     "start": 11.3,
+     "end": 11.4
+    },
+    {
+     "word": "a",
+     "start": 11.4,
+     "end": 11.6
+    },
+    {
+     "word": "corner,",
+     "start": 11.6,
+     "end": 11.8
+    },
+    {
+     "word": "the",
+     "start": 12.2,
+     "end": 12.3
+    },
+    {
+     "word": "slower",
+     "start": 12.3,
+     "end": 12.7
+    },
+    {
+     "word": "wheel",
+     "start": 12.7,
+     "end": 13.14
+    },
+    {
+     "word": "is",
+     "start": 13.14,
+     "end": 13.48
+    },
+    {
+     "word": "the",
+     "start": 13.48,
+     "end": 13.66
+    },
+    {
+     "word": "one",
+     "start": 13.66,
+     "end": 13.9
+    },
+    {
+     "word": "on",
+     "start": 13.9,
+     "end": 14.18
+    },
+    {
+     "word": "the",
+     "start": 14.18,
+     "end": 14.32
+    },
+    {
+     "word": "inside.",
+     "start": 14.32,
+     "end": 14.76
+    },
+    {
+     "word": "Push",
+     "start": 15.3,
+     "end": 15.46
+    },
+    {
+     "word": "harder",
+     "start": 15.46,
+     "end": 15.72
+    },
+    {
+     "word": "on",
+     "start": 15.72,
+     "end": 15.9
+    },
+    {
+     "word": "that",
+     "start": 15.9,
+     "end": 16.06
+    },
+    {
+     "word": "one,",
+     "start": 16.06,
+     "end": 16.28
+    },
+    {
+     "word": "and",
+     "start": 16.28,
+     "end": 16.8
+    },
+    {
+     "word": "you're",
+     "start": 16.8,
+     "end": 17.06
+    },
+    {
+     "word": "pushing",
+     "start": 17.06,
+     "end": 17.3
+    },
+    {
+     "word": "the",
+     "start": 17.3,
+     "end": 17.52
+    },
+    {
+     "word": "car",
+     "start": 17.52,
+     "end": 17.78
+    },
+    {
+     "word": "out",
+     "start": 17.78,
+     "end": 18.06
+    },
+    {
+     "word": "of",
+     "start": 18.06,
+     "end": 18.18
+    },
+    {
+     "word": "the",
+     "start": 18.18,
+     "end": 18.28
+    },
+    {
+     "word": "bend.",
+     "start": 18.28,
+     "end": 18.52
+    },
+    {
+     "word": "What",
+     "start": 19.28,
+     "end": 19.44
+    },
+    {
+     "word": "you'd",
+     "start": 19.44,
+     "end": 19.66
+    },
+    {
+     "word": "like",
+     "start": 19.66,
+     "end": 19.8
+    },
+    {
+     "word": "is",
+     "start": 19.8,
+     "end": 19.96
+    },
+    {
+     "word": "the",
+     "start": 19.96,
+     "end": 20.1
+    },
+    {
+     "word": "opposite.",
+     "start": 20.1,
+     "end": 20.44
+    },
+    {
+     "word": "Think",
+     "start": 21.08,
+     "end": 21.16
+    },
+    {
+     "word": "of",
+     "start": 21.16,
+     "end": 21.32
+    },
+    {
+     "word": "a",
+     "start": 21.32,
+     "end": 21.46
+    },
+    {
+     "word": "rowing",
+     "start": 21.46,
+     "end": 21.78
+    },
+    {
+     "word": "boat.",
+     "start": 21.78,
+     "end": 22.08
+    },
+    {
+     "word": "Pull",
+     "start": 22.62,
+     "end": 22.84
+    },
+    {
+     "word": "harder",
+     "start": 22.84,
+     "end": 23.14
+    },
+    {
+     "word": "on",
+     "start": 23.14,
+     "end": 23.34
+    },
+    {
+     "word": "one",
+     "start": 23.34,
+     "end": 23.56
+    },
+    {
+     "word": "side,",
+     "start": 23.56,
+     "end": 23.9
+    },
+    {
+     "word": "and",
+     "start": 23.9,
+     "end": 24.32
+    },
+    {
+     "word": "it",
+     "start": 24.32,
+     "end": 24.42
+    },
+    {
+     "word": "turns.",
+     "start": 24.42,
+     "end": 24.72
+    },
+    {
+     "word": "So",
+     "start": 25.4,
+     "end": 25.5
+    },
+    {
+     "word": "push",
+     "start": 25.5,
+     "end": 25.9
+    },
+    {
+     "word": "harder",
+     "start": 25.9,
+     "end": 26.26
+    },
+    {
+     "word": "on",
+     "start": 26.26,
+     "end": 26.46
+    },
+    {
+     "word": "the",
+     "start": 26.46,
+     "end": 26.58
+    },
+    {
+     "word": "outside",
+     "start": 26.58,
+     "end": 26.92
+    },
+    {
+     "word": "wheel,",
+     "start": 26.92,
+     "end": 27.24
+    },
+    {
+     "word": "and",
+     "start": 27.24,
+     "end": 27.66
+    },
+    {
+     "word": "you",
+     "start": 27.66,
+     "end": 27.76
+    },
+    {
+     "word": "can",
+     "start": 27.76,
+     "end": 27.92
+    },
+    {
+     "word": "steer",
+     "start": 27.92,
+     "end": 28.2
+    },
+    {
+     "word": "the",
+     "start": 28.2,
+     "end": 28.38
+    },
+    {
+     "word": "car",
+     "start": 28.38,
+     "end": 28.58
+    },
+    {
+     "word": "with",
+     "start": 28.58,
+     "end": 28.78
+    },
+    {
+     "word": "the",
+     "start": 28.78,
+     "end": 28.92
+    },
+    {
+     "word": "engine.",
+     "start": 28.92,
+     "end": 29.14
+    },
+    {
+     "word": "The",
+     "start": 29.895,
+     "end": 30.055
+    },
+    {
+     "word": "trouble",
+     "start": 30.055,
+     "end": 30.235
+    },
+    {
+     "word": "is,",
+     "start": 30.235,
+     "end": 30.555
+    },
+    {
+     "word": "that",
+     "start": 30.815,
+     "end": 30.995
+    },
+    {
+     "word": "wheel's",
+     "start": 30.995,
+     "end": 31.435
+    },
+    {
+     "word": "already",
+     "start": 31.435,
+     "end": 31.715
+    },
+    {
+     "word": "going",
+     "start": 31.715,
+     "end": 32.075
+    },
+    {
+     "word": "faster,",
+     "start": 32.075,
+     "end": 32.475
+    },
+    {
+     "word": "and",
+     "start": 32.835,
+     "end": 33.175
+    },
+    {
+     "word": "torque",
+     "start": 33.175,
+     "end": 33.455
+    },
+    {
+     "word": "won't",
+     "start": 33.455,
+     "end": 33.815
+    },
+    {
+     "word": "flow",
+     "start": 33.815,
+     "end": 33.975
+    },
+    {
+     "word": "from",
+     "start": 33.975,
+     "end": 34.175
+    },
+    {
+     "word": "a",
+     "start": 34.175,
+     "end": 34.335
+    },
+    {
+     "word": "slower",
+     "start": 34.335,
+     "end": 34.655
+    },
+    {
+     "word": "wheel",
+     "start": 34.655,
+     "end": 35.015
+    },
+    {
+     "word": "to",
+     "start": 35.015,
+     "end": 35.495
+    },
+    {
+     "word": "a",
+     "start": 35.495,
+     "end": 35.655
+    },
+    {
+     "word": "faster",
+     "start": 35.655,
+     "end": 35.935
+    },
+    {
+     "word": "one",
+     "start": 35.935,
+     "end": 36.175
+    },
+    {
+     "word": "by",
+     "start": 36.175,
+     "end": 36.375
+    },
+    {
+     "word": "itself.",
+     "start": 36.375,
+     "end": 36.735
+    },
+    {
+     "word": "So",
+     "start": 37.495,
+     "end": 37.675
+    },
+    {
+     "word": "you",
+     "start": 37.675,
+     "end": 37.795
+    },
+    {
+     "word": "add",
+     "start": 37.795,
+     "end": 37.895
+    },
+    {
+     "word": "another",
+     "start": 37.895,
+     "end": 38.255
+    },
+    {
+     "word": "pair",
+     "start": 38.255,
+     "end": 38.475
+    },
+    {
+     "word": "of",
+     "start": 38.475,
+     "end": 38.635
+    },
+    {
+     "word": "gears",
+     "start": 38.635,
+     "end": 38.835
+    },
+    {
+     "word": "on",
+     "start": 38.835,
+     "end": 39.035
+    },
+    {
+     "word": "each",
+     "start": 39.035,
+     "end": 39.195
+    },
+    {
+     "word": "side,",
+     "start": 39.195,
+     "end": 39.595
+    },
+    {
+     "word": "that",
+     "start": 39.595,
+     "end": 39.975
+    },
+    {
+     "word": "try",
+     "start": 39.975,
+     "end": 40.315
+    },
+    {
+     "word": "to",
+     "start": 40.315,
+     "end": 40.495
+    },
+    {
+     "word": "spin",
+     "start": 40.495,
+     "end": 40.775
+    },
+    {
+     "word": "the",
+     "start": 40.775,
+     "end": 40.935
+    },
+    {
+     "word": "wheel",
+     "start": 40.935,
+     "end": 41.155
+    },
+    {
+     "word": "even",
+     "start": 41.155,
+     "end": 41.495
+    },
+    {
+     "word": "faster",
+     "start": 41.495,
+     "end": 41.875
+    },
+    {
+     "word": "than",
+     "start": 41.875,
+     "end": 42.155
+    },
+    {
+     "word": "it's",
+     "start": 42.155,
+     "end": 42.335
+    },
+    {
+     "word": "going.",
+     "start": 42.335,
+     "end": 42.635
+    },
+    {
+     "word": "Close",
+     "start": 43.595,
+     "end": 43.895
+    },
+    {
+     "word": "a",
+     "start": 43.895,
+     "end": 44.055
+    },
+    {
+     "word": "clutch",
+     "start": 44.055,
+     "end": 44.195
+    },
+    {
+     "word": "on",
+     "start": 44.195,
+     "end": 44.375
+    },
+    {
+     "word": "that",
+     "start": 44.375,
+     "end": 44.515
+    },
+    {
+     "word": "side,",
+     "start": 44.515,
+     "end": 44.775
+    },
+    {
+     "word": "and",
+     "start": 44.775,
+     "end": 44.975
+    },
+    {
+     "word": "it",
+     "start": 44.975,
+     "end": 45.075
+    },
+    {
+     "word": "gets",
+     "start": 45.075,
+     "end": 45.235
+    },
+    {
+     "word": "pulled",
+     "start": 45.235,
+     "end": 45.475
+    },
+    {
+     "word": "along.",
+     "start": 45.475,
+     "end": 45.795
+    },
+    {
+     "word": "It's",
+     "start": 46.335,
+     "end": 46.575
+    },
+    {
+     "word": "called",
+     "start": 46.575,
+     "end": 46.755
+    },
+    {
+     "word": "torque",
+     "start": 46.755,
+     "end": 47.135
+    },
+    {
+     "word": "vectoring.",
+     "start": 47.135,
+     "end": 47.755
+    },
+    {
+     "word": "We've",
+     "start": 48.575,
+     "end": 48.875
+    },
+    {
+     "word": "gone",
+     "start": 48.875,
+     "end": 49.035
+    },
+    {
+     "word": "from",
+     "start": 49.035,
+     "end": 49.235
+    },
+    {
+     "word": "letting",
+     "start": 49.235,
+     "end": 49.395
+    },
+    {
+     "word": "the",
+     "start": 49.395,
+     "end": 49.575
+    },
+    {
+     "word": "wheels",
+     "start": 49.575,
+     "end": 49.815
+    },
+    {
+     "word": "disagree,",
+     "start": 49.815,
+     "end": 50.315
+    },
+    {
+     "word": "to",
+     "start": 50.315,
+     "end": 50.735
+    },
+    {
+     "word": "starting",
+     "start": 50.735,
+     "end": 51.115
+    },
+    {
+     "word": "the",
+     "start": 51.115,
+     "end": 51.295
+    },
+    {
+     "word": "argument",
+     "start": 51.295,
+     "end": 51.655
+    },
+    {
+     "word": "on",
+     "start": 51.655,
+     "end": 51.915
+    },
+    {
+     "word": "purpose.",
+     "start": 51.915,
+     "end": 52.195
+    },
+    {
+     "word": "And",
+     "start": 53.009,
+     "end": 53.169
+    },
+    {
+     "word": "an",
+     "start": 53.169,
+     "end": 53.269
+    },
+    {
+     "word": "electric",
+     "start": 53.269,
+     "end": 53.629
+    },
+    {
+     "word": "car",
+     "start": 53.629,
+     "end": 53.909
+    },
+    {
+     "word": "can",
+     "start": 53.909,
+     "end": 54.109
+    },
+    {
+     "word": "do",
+     "start": 54.109,
+     "end": 54.249
+    },
+    {
+     "word": "it",
+     "start": 54.249,
+     "end": 54.369
+    },
+    {
+     "word": "with",
+     "start": 54.369,
+     "end": 54.509
+    },
+    {
+     "word": "two",
+     "start": 54.509,
+     "end": 54.769
+    },
+    {
+     "word": "motors,",
+     "start": 54.769,
+     "end": 55.149
+    },
+    {
+     "word": "one",
+     "start": 55.549,
+     "end": 55.789
+    },
+    {
+     "word": "for",
+     "start": 55.789,
+     "end": 55.989
+    },
+    {
+     "word": "each",
+     "start": 55.989,
+     "end": 56.209
+    },
+    {
+     "word": "wheel.",
+     "start": 56.209,
+     "end": 56.569
+    },
+    {
+     "word": "There's",
+     "start": 57.169,
+     "end": 57.409
+    },
+    {
+     "word": "no",
+     "start": 57.409,
+     "end": 57.569
+    },
+    {
+     "word": "differential",
+     "start": 57.569,
+     "end": 57.929
+    },
+    {
+     "word": "in",
+     "start": 57.929,
+     "end": 58.209
+    },
+    {
+     "word": "between",
+     "start": 58.209,
+     "end": 58.509
+    },
+    {
+     "word": "them",
+     "start": 58.509,
+     "end": 58.749
+    },
+    {
+     "word": "at",
+     "start": 58.749,
+     "end": 59.029
+    },
+    {
+     "word": "all.",
+     "start": 59.029,
+     "end": 59.349
+    },
+    {
+     "word": "After",
+     "start": 60.009,
+     "end": 60.229
+    },
+    {
+     "word": "a",
+     "start": 60.229,
+     "end": 60.369
+    },
+    {
+     "word": "hundred",
+     "start": 60.369,
+     "end": 60.609
+    },
+    {
+     "word": "years",
+     "start": 60.609,
+     "end": 60.829
+    },
+    {
+     "word": "of",
+     "start": 60.829,
+     "end": 61.029
+    },
+    {
+     "word": "gears,",
+     "start": 61.029,
+     "end": 61.309
+    },
+    {
+     "word": "the",
+     "start": 61.749,
+     "end": 61.909
+    },
+    {
+     "word": "best",
+     "start": 61.909,
+     "end": 62.129
+    },
+    {
+     "word": "answer",
+     "start": 62.129,
+     "end": 62.509
+    },
+    {
+     "word": "might",
+     "start": 62.509,
+     "end": 62.789
+    },
+    {
+     "word": "be",
+     "start": 62.789,
+     "end": 62.989
+    },
+    {
+     "word": "to",
+     "start": 62.989,
+     "end": 63.129
+    },
+    {
+     "word": "give",
+     "start": 63.129,
+     "end": 63.289
+    },
+    {
+     "word": "each",
+     "start": 63.289,
+     "end": 63.609
+    },
+    {
+     "word": "wheel",
+     "start": 63.609,
+     "end": 63.989
+    },
+    {
+     "word": "its",
+     "start": 63.989,
+     "end": 64.289
+    },
+    {
+     "word": "own",
+     "start": 64.289,
+     "end": 64.469
+    },
+    {
+     "word": "engine.",
+     "start": 64.469,
+     "end": 64.749
+    }
+   ]
+  },
+  {
+   "scene": "09-made-of",
+   "file": "09-made-of.flac",
+   "sha256": "f482d929016dc2704fbc180044126dba4cdb3d446518254e1267f06ad444b26e",
+   "start": 505.915,
+   "duration": 49.817,
+   "words": [
+    {
+     "word": "There's",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": "a",
+     "start": 0.52,
+     "end": 0.6
+    },
+    {
+     "word": "reason",
+     "start": 0.6,
+     "end": 0.84
+    },
+    {
+     "word": "your",
+     "start": 0.84,
+     "end": 1.1
+    },
+    {
+     "word": "mechanic",
+     "start": 1.1,
+     "end": 1.44
+    },
+    {
+     "word": "won't",
+     "start": 1.44,
+     "end": 1.78
+    },
+    {
+     "word": "sell",
+     "start": 1.78,
+     "end": 2.06
+    },
+    {
+     "word": "you",
+     "start": 2.06,
+     "end": 2.3
+    },
+    {
+     "word": "just",
+     "start": 2.3,
+     "end": 2.62
+    },
+    {
+     "word": "the",
+     "start": 2.62,
+     "end": 2.86
+    },
+    {
+     "word": "ring",
+     "start": 2.86,
+     "end": 3.04
+    },
+    {
+     "word": "gear,",
+     "start": 3.04,
+     "end": 3.32
+    },
+    {
+     "word": "the",
+     "start": 3.54,
+     "end": 3.68
+    },
+    {
+     "word": "big",
+     "start": 3.68,
+     "end": 3.84
+    },
+    {
+     "word": "one",
+     "start": 3.84,
+     "end": 4.02
+    },
+    {
+     "word": "that",
+     "start": 4.02,
+     "end": 4.16
+    },
+    {
+     "word": "drives",
+     "start": 4.16,
+     "end": 4.44
+    },
+    {
+     "word": "all",
+     "start": 4.44,
+     "end": 4.72
+    },
+    {
+     "word": "of",
+     "start": 4.72,
+     "end": 4.86
+    },
+    {
+     "word": "this.",
+     "start": 4.86,
+     "end": 5.08
+    },
+    {
+     "word": "It's",
+     "start": 5.92,
+     "end": 6.18
+    },
+    {
+     "word": "made",
+     "start": 6.18,
+     "end": 6.34
+    },
+    {
+     "word": "as",
+     "start": 6.34,
+     "end": 6.66
+    },
+    {
+     "word": "a",
+     "start": 6.66,
+     "end": 6.8
+    },
+    {
+     "word": "pair",
+     "start": 6.8,
+     "end": 7.04
+    },
+    {
+     "word": "with",
+     "start": 7.04,
+     "end": 7.3
+    },
+    {
+     "word": "the",
+     "start": 7.3,
+     "end": 7.46
+    },
+    {
+     "word": "pinion,",
+     "start": 7.46,
+     "end": 7.88
+    },
+    {
+     "word": "the",
+     "start": 8.18,
+     "end": 8.38
+    },
+    {
+     "word": "small",
+     "start": 8.38,
+     "end": 8.74
+    },
+    {
+     "word": "gear",
+     "start": 8.74,
+     "end": 9.02
+    },
+    {
+     "word": "that",
+     "start": 9.02,
+     "end": 9.24
+    },
+    {
+     "word": "turns",
+     "start": 9.24,
+     "end": 9.5
+    },
+    {
+     "word": "it.",
+     "start": 9.5,
+     "end": 9.82
+    },
+    {
+     "word": "They're",
+     "start": 10.26,
+     "end": 10.46
+    },
+    {
+     "word": "finished",
+     "start": 10.46,
+     "end": 10.72
+    },
+    {
+     "word": "together,",
+     "start": 10.72,
+     "end": 11.1
+    },
+    {
+     "word": "and",
+     "start": 11.1,
+     "end": 11.7
+    },
+    {
+     "word": "matched,",
+     "start": 11.7,
+     "end": 12.1
+    },
+    {
+     "word": "and",
+     "start": 12.1,
+     "end": 12.54
+    },
+    {
+     "word": "you",
+     "start": 12.54,
+     "end": 12.64
+    },
+    {
+     "word": "don't",
+     "start": 12.64,
+     "end": 12.84
+    },
+    {
+     "word": "split",
+     "start": 12.84,
+     "end": 13.0
+    },
+    {
+     "word": "them",
+     "start": 13.0,
+     "end": 13.14
+    },
+    {
+     "word": "up.",
+     "start": 13.14,
+     "end": 13.38
+    },
+    {
+     "word": "To",
+     "start": 13.9,
+     "end": 14.08
+    },
+    {
+     "word": "set",
+     "start": 14.08,
+     "end": 14.3
+    },
+    {
+     "word": "them",
+     "start": 14.3,
+     "end": 14.46
+    },
+    {
+     "word": "up,",
+     "start": 14.46,
+     "end": 14.74
+    },
+    {
+     "word": "you",
+     "start": 14.92,
+     "end": 15.06
+    },
+    {
+     "word": "paint",
+     "start": 15.06,
+     "end": 15.32
+    },
+    {
+     "word": "the",
+     "start": 15.32,
+     "end": 15.5
+    },
+    {
+     "word": "teeth,",
+     "start": 15.5,
+     "end": 15.78
+    },
+    {
+     "word": "turn",
+     "start": 16.1,
+     "end": 16.3
+    },
+    {
+     "word": "them,",
+     "start": 16.3,
+     "end": 16.52
+    },
+    {
+     "word": "and",
+     "start": 16.52,
+     "end": 16.86
+    },
+    {
+     "word": "look",
+     "start": 16.86,
+     "end": 17.06
+    },
+    {
+     "word": "at",
+     "start": 17.06,
+     "end": 17.18
+    },
+    {
+     "word": "the",
+     "start": 17.18,
+     "end": 17.28
+    },
+    {
+     "word": "mark",
+     "start": 17.28,
+     "end": 17.46
+    },
+    {
+     "word": "they",
+     "start": 17.46,
+     "end": 17.66
+    },
+    {
+     "word": "leave.",
+     "start": 17.66,
+     "end": 18.0
+    },
+    {
+     "word": "If",
+     "start": 18.6,
+     "end": 18.9
+    },
+    {
+     "word": "it's",
+     "start": 18.9,
+     "end": 19.14
+    },
+    {
+     "word": "in",
+     "start": 19.14,
+     "end": 19.24
+    },
+    {
+     "word": "the",
+     "start": 19.24,
+     "end": 19.32
+    },
+    {
+     "word": "wrong",
+     "start": 19.32,
+     "end": 19.48
+    },
+    {
+     "word": "place,",
+     "start": 19.48,
+     "end": 19.82
+    },
+    {
+     "word": "it'll",
+     "start": 20.1,
+     "end": 20.36
+    },
+    {
+     "word": "whine",
+     "start": 20.36,
+     "end": 20.6
+    },
+    {
+     "word": "for",
+     "start": 20.6,
+     "end": 20.84
+    },
+    {
+     "word": "the",
+     "start": 20.84,
+     "end": 20.98
+    },
+    {
+     "word": "rest",
+     "start": 20.98,
+     "end": 21.14
+    },
+    {
+     "word": "of",
+     "start": 21.14,
+     "end": 21.32
+    },
+    {
+     "word": "its",
+     "start": 21.32,
+     "end": 21.46
+    },
+    {
+     "word": "life.",
+     "start": 21.46,
+     "end": 21.7
+    },
+    {
+     "word": "The",
+     "start": 22.504,
+     "end": 22.684
+    },
+    {
+     "word": "spider",
+     "start": 22.684,
+     "end": 23.004
+    },
+    {
+     "word": "gears",
+     "start": 23.004,
+     "end": 23.304
+    },
+    {
+     "word": "look",
+     "start": 23.304,
+     "end": 23.644
+    },
+    {
+     "word": "far",
+     "start": 23.644,
+     "end": 23.984
+    },
+    {
+     "word": "too",
+     "start": 23.984,
+     "end": 24.204
+    },
+    {
+     "word": "small.",
+     "start": 24.204,
+     "end": 24.644
+    },
+    {
+     "word": "They",
+     "start": 25.044,
+     "end": 25.124
+    },
+    {
+     "word": "can",
+     "start": 25.124,
+     "end": 25.264
+    },
+    {
+     "word": "be,",
+     "start": 25.264,
+     "end": 25.524
+    },
+    {
+     "word": "because",
+     "start": 25.524,
+     "end": 25.864
+    },
+    {
+     "word": "most",
+     "start": 25.864,
+     "end": 26.144
+    },
+    {
+     "word": "of",
+     "start": 26.144,
+     "end": 26.324
+    },
+    {
+     "word": "the",
+     "start": 26.324,
+     "end": 26.404
+    },
+    {
+     "word": "time,",
+     "start": 26.404,
+     "end": 26.704
+    },
+    {
+     "word": "they",
+     "start": 26.724,
+     "end": 26.984
+    },
+    {
+     "word": "hardly",
+     "start": 26.984,
+     "end": 27.264
+    },
+    {
+     "word": "turn.",
+     "start": 27.264,
+     "end": 27.664
+    },
+    {
+     "word": "But",
+     "start": 28.284,
+     "end": 28.444
+    },
+    {
+     "word": "sit",
+     "start": 28.444,
+     "end": 28.704
+    },
+    {
+     "word": "there",
+     "start": 28.704,
+     "end": 28.944
+    },
+    {
+     "word": "spinning",
+     "start": 28.944,
+     "end": 29.304
+    },
+    {
+     "word": "one",
+     "start": 29.304,
+     "end": 29.704
+    },
+    {
+     "word": "wheel",
+     "start": 29.704,
+     "end": 29.964
+    },
+    {
+     "word": "in",
+     "start": 29.964,
+     "end": 30.164
+    },
+    {
+     "word": "the",
+     "start": 30.164,
+     "end": 30.264
+    },
+    {
+     "word": "snow,",
+     "start": 30.264,
+     "end": 30.504
+    },
+    {
+     "word": "and",
+     "start": 30.764,
+     "end": 30.884
+    },
+    {
+     "word": "they're",
+     "start": 30.884,
+     "end": 31.064
+    },
+    {
+     "word": "going",
+     "start": 31.064,
+     "end": 31.284
+    },
+    {
+     "word": "flat",
+     "start": 31.284,
+     "end": 31.644
+    },
+    {
+     "word": "out,",
+     "start": 31.644,
+     "end": 31.924
+    },
+    {
+     "word": "on",
+     "start": 31.924,
+     "end": 32.264
+    },
+    {
+     "word": "a",
+     "start": 32.264,
+     "end": 32.404
+    },
+    {
+     "word": "plain",
+     "start": 32.404,
+     "end": 32.624
+    },
+    {
+     "word": "steel",
+     "start": 32.624,
+     "end": 32.944
+    },
+    {
+     "word": "pin,",
+     "start": 32.944,
+     "end": 33.324
+    },
+    {
+     "word": "without",
+     "start": 33.324,
+     "end": 33.864
+    },
+    {
+     "word": "much",
+     "start": 33.864,
+     "end": 34.124
+    },
+    {
+     "word": "oil",
+     "start": 34.124,
+     "end": 34.404
+    },
+    {
+     "word": "getting",
+     "start": 34.404,
+     "end": 34.704
+    },
+    {
+     "word": "to",
+     "start": 34.704,
+     "end": 34.964
+    },
+    {
+     "word": "them.",
+     "start": 34.964,
+     "end": 35.264
+    },
+    {
+     "word": "Do",
+     "start": 35.784,
+     "end": 35.984
+    },
+    {
+     "word": "it",
+     "start": 35.984,
+     "end": 36.104
+    },
+    {
+     "word": "for",
+     "start": 36.104,
+     "end": 36.284
+    },
+    {
+     "word": "long",
+     "start": 36.284,
+     "end": 36.504
+    },
+    {
+     "word": "enough,",
+     "start": 36.504,
+     "end": 36.764
+    },
+    {
+     "word": "and",
+     "start": 37.004,
+     "end": 37.184
+    },
+    {
+     "word": "the",
+     "start": 37.184,
+     "end": 37.304
+    },
+    {
+     "word": "gear",
+     "start": 37.304,
+     "end": 37.504
+    },
+    {
+     "word": "can",
+     "start": 37.504,
+     "end": 37.724
+    },
+    {
+     "word": "weld",
+     "start": 37.724,
+     "end": 38.004
+    },
+    {
+     "word": "itself",
+     "start": 38.004,
+     "end": 38.364
+    },
+    {
+     "word": "to",
+     "start": 38.364,
+     "end": 38.604
+    },
+    {
+     "word": "the",
+     "start": 38.604,
+     "end": 38.704
+    },
+    {
+     "word": "pin.",
+     "start": 38.704,
+     "end": 38.944
+    },
+    {
+     "word": "And",
+     "start": 39.69,
+     "end": 40.07
+    },
+    {
+     "word": "drifters",
+     "start": 40.07,
+     "end": 40.47
+    },
+    {
+     "word": "sometimes",
+     "start": 40.47,
+     "end": 40.95
+    },
+    {
+     "word": "weld",
+     "start": 40.95,
+     "end": 41.27
+    },
+    {
+     "word": "them",
+     "start": 41.27,
+     "end": 41.49
+    },
+    {
+     "word": "together",
+     "start": 41.49,
+     "end": 41.83
+    },
+    {
+     "word": "on",
+     "start": 41.83,
+     "end": 42.11
+    },
+    {
+     "word": "purpose.",
+     "start": 42.11,
+     "end": 42.41
+    },
+    {
+     "word": "It's",
+     "start": 43.17,
+     "end": 43.31
+    },
+    {
+     "word": "the",
+     "start": 43.31,
+     "end": 43.43
+    },
+    {
+     "word": "cheapest",
+     "start": 43.43,
+     "end": 43.81
+    },
+    {
+     "word": "way",
+     "start": 43.81,
+     "end": 44.13
+    },
+    {
+     "word": "there",
+     "start": 44.13,
+     "end": 44.27
+    },
+    {
+     "word": "is",
+     "start": 44.27,
+     "end": 44.43
+    },
+    {
+     "word": "to",
+     "start": 44.43,
+     "end": 44.61
+    },
+    {
+     "word": "lock",
+     "start": 44.61,
+     "end": 44.83
+    },
+    {
+     "word": "a",
+     "start": 44.83,
+     "end": 45.01
+    },
+    {
+     "word": "differential.",
+     "start": 45.01,
+     "end": 45.39
+    },
+    {
+     "word": "It",
+     "start": 46.43,
+     "end": 46.53
+    },
+    {
+     "word": "also",
+     "start": 46.53,
+     "end": 46.75
+    },
+    {
+     "word": "means",
+     "start": 46.75,
+     "end": 47.03
+    },
+    {
+     "word": "that",
+     "start": 47.03,
+     "end": 47.35
+    },
+    {
+     "word": "car",
+     "start": 47.35,
+     "end": 47.51
+    },
+    {
+     "word": "now",
+     "start": 47.51,
+     "end": 47.83
+    },
+    {
+     "word": "argues",
+     "start": 47.83,
+     "end": 48.25
+    },
+    {
+     "word": "with",
+     "start": 48.25,
+     "end": 48.47
+    },
+    {
+     "word": "every",
+     "start": 48.47,
+     "end": 48.73
+    },
+    {
+     "word": "corner",
+     "start": 48.73,
+     "end": 49.01
+    },
+    {
+     "word": "it",
+     "start": 49.01,
+     "end": 49.21
+    },
+    {
+     "word": "meets.",
+     "start": 49.21,
+     "end": 49.45
+    }
+   ]
+  },
+  {
+   "scene": "10-end",
+   "file": "10-end.flac",
+   "sha256": "1161e8fca154be0d31d96e68c40cd083894dcd917941d86dcfadab0f3eeaa3d0",
+   "start": 556.532,
+   "duration": 38.032,
+   "words": [
+    {
+     "word": "So",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "how",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "word": "do",
+     "start": 0.44,
+     "end": 0.56
+    },
+    {
+     "word": "you",
+     "start": 0.56,
+     "end": 0.68
+    },
+    {
+     "word": "stop",
+     "start": 0.68,
+     "end": 0.9
+    },
+    {
+     "word": "one",
+     "start": 0.9,
+     "end": 1.24
+    },
+    {
+     "word": "wheel",
+     "start": 1.24,
+     "end": 1.46
+    },
+    {
+     "word": "spinning?",
+     "start": 1.46,
+     "end": 1.84
+    },
+    {
+     "word": "You",
+     "start": 2.54,
+     "end": 2.62
+    },
+    {
+     "word": "lock",
+     "start": 2.62,
+     "end": 2.84
+    },
+    {
+     "word": "it,",
+     "start": 2.84,
+     "end": 3.12
+    },
+    {
+     "word": "or",
+     "start": 3.44,
+     "end": 3.54
+    },
+    {
+     "word": "you",
+     "start": 3.54,
+     "end": 3.66
+    },
+    {
+     "word": "rub",
+     "start": 3.66,
+     "end": 3.86
+    },
+    {
+     "word": "it,",
+     "start": 3.86,
+     "end": 4.26
+    },
+    {
+     "word": "or",
+     "start": 4.5,
+     "end": 4.6
+    },
+    {
+     "word": "you",
+     "start": 4.6,
+     "end": 4.72
+    },
+    {
+     "word": "brake",
+     "start": 4.72,
+     "end": 4.94
+    },
+    {
+     "word": "it.",
+     "start": 4.94,
+     "end": 5.24
+    },
+    {
+     "word": "And",
+     "start": 5.58,
+     "end": 5.66
+    },
+    {
+     "word": "every",
+     "start": 5.66,
+     "end": 5.88
+    },
+    {
+     "word": "one",
+     "start": 5.88,
+     "end": 6.04
+    },
+    {
+     "word": "of",
+     "start": 6.04,
+     "end": 6.14
+    },
+    {
+     "word": "those",
+     "start": 6.14,
+     "end": 6.36
+    },
+    {
+     "word": "is",
+     "start": 6.36,
+     "end": 6.68
+    },
+    {
+     "word": "somebody",
+     "start": 6.68,
+     "end": 7.16
+    },
+    {
+     "word": "deciding",
+     "start": 7.16,
+     "end": 7.7
+    },
+    {
+     "word": "how",
+     "start": 7.7,
+     "end": 8.06
+    },
+    {
+     "word": "much",
+     "start": 8.06,
+     "end": 8.22
+    },
+    {
+     "word": "disagreement",
+     "start": 8.22,
+     "end": 8.72
+    },
+    {
+     "word": "they",
+     "start": 8.72,
+     "end": 9.12
+    },
+    {
+     "word": "can",
+     "start": 9.12,
+     "end": 9.24
+    },
+    {
+     "word": "live",
+     "start": 9.24,
+     "end": 9.4
+    },
+    {
+     "word": "with.",
+     "start": 9.4,
+     "end": 9.62
+    },
+    {
+     "word": "So",
+     "start": 10.324,
+     "end": 10.604
+    },
+    {
+     "word": "here's",
+     "start": 10.604,
+     "end": 11.064
+    },
+    {
+     "word": "where",
+     "start": 11.064,
+     "end": 11.224
+    },
+    {
+     "word": "we",
+     "start": 11.224,
+     "end": 11.384
+    },
+    {
+     "word": "are.",
+     "start": 11.384,
+     "end": 11.744
+    },
+    {
+     "word": "In",
+     "start": 12.284,
+     "end": 12.384
+    },
+    {
+     "word": "first",
+     "start": 12.384,
+     "end": 12.644
+    },
+    {
+     "word": "gear,",
+     "start": 12.644,
+     "end": 13.064
+    },
+    {
+     "word": "more",
+     "start": 13.264,
+     "end": 13.304
+    },
+    {
+     "word": "than",
+     "start": 13.304,
+     "end": 13.524
+    },
+    {
+     "word": "five",
+     "start": 13.524,
+     "end": 13.934
+    },
+    {
+     "word": "thousand",
+     "start": 13.934,
+     "end": 14.344
+    },
+    {
+     "word": "newton",
+     "start": 14.344,
+     "end": 14.524
+    },
+    {
+     "word": "metres",
+     "start": 14.524,
+     "end": 14.944
+    },
+    {
+     "word": "comes",
+     "start": 14.944,
+     "end": 15.364
+    },
+    {
+     "word": "out",
+     "start": 15.364,
+     "end": 15.584
+    },
+    {
+     "word": "of",
+     "start": 15.584,
+     "end": 15.684
+    },
+    {
+     "word": "the",
+     "start": 15.684,
+     "end": 15.784
+    },
+    {
+     "word": "differential",
+     "start": 15.784,
+     "end": 16.184
+    },
+    {
+     "word": "in",
+     "start": 16.184,
+     "end": 16.444
+    },
+    {
+     "word": "our",
+     "start": 16.444,
+     "end": 16.584
+    },
+    {
+     "word": "car.",
+     "start": 16.584,
+     "end": 16.864
+    },
+    {
+     "word": "In",
+     "start": 17.324,
+     "end": 17.504
+    },
+    {
+     "word": "a",
+     "start": 17.504,
+     "end": 17.624
+    },
+    {
+     "word": "straight",
+     "start": 17.624,
+     "end": 17.864
+    },
+    {
+     "word": "line,",
+     "start": 17.864,
+     "end": 18.224
+    },
+    {
+     "word": "about",
+     "start": 18.544,
+     "end": 18.724
+    },
+    {
+     "word": "two",
+     "start": 18.724,
+     "end": 18.864
+    },
+    {
+     "word": "and",
+     "start": 18.864,
+     "end": 19.004
+    },
+    {
+     "word": "a",
+     "start": 19.004,
+     "end": 19.144
+    },
+    {
+     "word": "half",
+     "start": 19.144,
+     "end": 19.284
+    },
+    {
+     "word": "thousand",
+     "start": 19.284,
+     "end": 19.424
+    },
+    {
+     "word": "goes",
+     "start": 19.424,
+     "end": 20.104
+    },
+    {
+     "word": "to",
+     "start": 20.104,
+     "end": 20.384
+    },
+    {
+     "word": "each",
+     "start": 20.384,
+     "end": 20.544
+    },
+    {
+     "word": "wheel.",
+     "start": 20.544,
+     "end": 20.884
+    },
+    {
+     "word": "That's",
+     "start": 21.404,
+     "end": 21.604
+    },
+    {
+     "word": "the",
+     "start": 21.604,
+     "end": 21.744
+    },
+    {
+     "word": "most",
+     "start": 21.744,
+     "end": 21.924
+    },
+    {
+     "word": "our",
+     "start": 21.924,
+     "end": 22.124
+    },
+    {
+     "word": "engine,",
+     "start": 22.124,
+     "end": 22.384
+    },
+    {
+     "word": "and",
+     "start": 22.384,
+     "end": 22.744
+    },
+    {
+     "word": "all",
+     "start": 22.744,
+     "end": 22.964
+    },
+    {
+     "word": "our",
+     "start": 22.964,
+     "end": 23.124
+    },
+    {
+     "word": "gears,",
+     "start": 23.124,
+     "end": 23.424
+    },
+    {
+     "word": "can",
+     "start": 23.424,
+     "end": 23.924
+    },
+    {
+     "word": "do",
+     "start": 23.924,
+     "end": 24.064
+    },
+    {
+     "word": "on",
+     "start": 24.064,
+     "end": 24.204
+    },
+    {
+     "word": "paper.",
+     "start": 24.204,
+     "end": 24.404
+    },
+    {
+     "word": "And",
+     "start": 25.239,
+     "end": 25.379
+    },
+    {
+     "word": "it",
+     "start": 25.379,
+     "end": 25.479
+    },
+    {
+     "word": "still",
+     "start": 25.479,
+     "end": 25.759
+    },
+    {
+     "word": "hasn't",
+     "start": 25.759,
+     "end": 26.119
+    },
+    {
+     "word": "moved",
+     "start": 26.119,
+     "end": 26.319
+    },
+    {
+     "word": "the",
+     "start": 26.319,
+     "end": 26.499
+    },
+    {
+     "word": "car.",
+     "start": 26.499,
+     "end": 26.779
+    },
+    {
+     "word": "All",
+     "start": 27.599,
+     "end": 27.699
+    },
+    {
+     "word": "we've",
+     "start": 27.699,
+     "end": 27.939
+    },
+    {
+     "word": "done",
+     "start": 27.939,
+     "end": 28.059
+    },
+    {
+     "word": "is",
+     "start": 28.059,
+     "end": 28.239
+    },
+    {
+     "word": "twist",
+     "start": 28.239,
+     "end": 28.419
+    },
+    {
+     "word": "a",
+     "start": 28.419,
+     "end": 28.599
+    },
+    {
+     "word": "wheel.",
+     "start": 28.599,
+     "end": 28.819
+    },
+    {
+     "word": "Something",
+     "start": 29.479,
+     "end": 29.779
+    },
+    {
+     "word": "has",
+     "start": 29.779,
+     "end": 30.119
+    },
+    {
+     "word": "to",
+     "start": 30.119,
+     "end": 30.319
+    },
+    {
+     "word": "turn",
+     "start": 30.319,
+     "end": 30.499
+    },
+    {
+     "word": "that",
+     "start": 30.499,
+     "end": 30.679
+    },
+    {
+     "word": "twist",
+     "start": 30.679,
+     "end": 30.899
+    },
+    {
+     "word": "into",
+     "start": 30.899,
+     "end": 31.139
+    },
+    {
+     "word": "a",
+     "start": 31.139,
+     "end": 31.299
+    },
+    {
+     "word": "push.",
+     "start": 31.299,
+     "end": 31.599
+    },
+    {
+     "word": "And",
+     "start": 31.879,
+     "end": 32.259
+    },
+    {
+     "word": "it",
+     "start": 32.259,
+     "end": 32.359
+    },
+    {
+     "word": "has",
+     "start": 32.359,
+     "end": 32.619
+    },
+    {
+     "word": "to",
+     "start": 32.619,
+     "end": 32.799
+    },
+    {
+     "word": "happen",
+     "start": 32.799,
+     "end": 33.059
+    },
+    {
+     "word": "here,",
+     "start": 33.059,
+     "end": 33.379
+    },
+    {
+     "word": "where",
+     "start": 33.679,
+     "end": 33.919
+    },
+    {
+     "word": "the",
+     "start": 33.919,
+     "end": 34.079
+    },
+    {
+     "word": "rubber",
+     "start": 34.079,
+     "end": 34.339
+    },
+    {
+     "word": "touches",
+     "start": 34.339,
+     "end": 34.739
+    },
+    {
+     "word": "the",
+     "start": 34.739,
+     "end": 34.959
+    },
+    {
+     "word": "road.",
+     "start": 34.959,
+     "end": 35.239
+    },
+    {
+     "word": "In",
+     "start": 35.799,
+     "end": 36.019
+    },
+    {
+     "word": "a",
+     "start": 36.019,
+     "end": 36.139
+    },
+    {
+     "word": "part",
+     "start": 36.139,
+     "end": 36.299
+    },
+    {
+     "word": "of",
+     "start": 36.299,
+     "end": 36.439
+    },
+    {
+     "word": "the",
+     "start": 36.439,
+     "end": 36.519
+    },
+    {
+     "word": "wheel",
+     "start": 36.519,
+     "end": 36.739
+    },
+    {
+     "word": "that",
+     "start": 36.739,
+     "end": 36.959
+    },
+    {
+     "word": "isn't",
+     "start": 36.959,
+     "end": 37.259
+    },
+    {
+     "word": "even",
+     "start": 37.259,
+     "end": 37.439
+    },
+    {
+     "word": "moving.",
+     "start": 37.439,
+     "end": 37.699
+    }
+   ]
+  }
+ ]
+}
