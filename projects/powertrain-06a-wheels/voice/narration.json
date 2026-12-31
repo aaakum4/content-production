@@ -1,0 +1,420 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 501.089,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 35.388,
+   "sha256": "3ebfcfb2441a05ad3753a3578d504a29423ea4cb1a52be8a86c3fa393bf7a881",
+   "take": "9f2f02aecb54ec27d210adc0fbf42b81498d35e2a9e1dd53d6fe72844552aa2b",
+   "paragraphs": [
+    {
+     "text": "This car is doing a hundred kilometres an hour. The top of its tyre is doing two hundred.",
+     "spoken": "This car is doing a hundred kilometres an hour. The top of its tyre is doing two hundred.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.187
+    },
+    {
+     "text": "And the bottom of the tyre, the part that's touching the road, isn't moving at all.",
+     "spoken": "And the bottom of the tyre, the part that's touching the road, isn't moving at all.",
+     "seed": 7,
+     "start": 5.637,
+     "duration": 4.72
+    },
+    {
+     "text": "That's true of every wheel that's rolling properly. Each bit of rubber comes down, sits still on the road for an instant, and gets picked up again.",
+     "spoken": "That's true of every wheel that's rolling properly. Each bit of rubber comes down, sits still on the road for an instant, and gets picked up again.",
+     "seed": 7,
+     "start": 10.806,
+     "duration": 8.471
+    },
+    {
+     "text": "So think about what that means. We've followed the power all the way from a flame, through a clutch, a gearbox, a driveshaft and a differential. And every bit of it ends up pushing on a piece of rubber that's standing still.",
+     "spoken": "So think about what that means. We've followed the power all the way from a flame, through a clutch, a gearbox, a driveshaft and a differential. And every bit of it ends up pushing on a piece of rubber that's standing still.",
+     "seed": 7,
+     "start": 19.728,
+     "duration": 13.247
+    },
+    {
+     "text": "So how does that move a car?",
+     "spoken": "So how does that move a car?",
+     "seed": 7,
+     "start": 33.424,
+     "duration": 1.964
+    }
+   ]
+  },
+  {
+   "scene": "02-push",
+   "file": "02-push.flac",
+   "start": 36.188,
+   "duration": 82.424,
+   "sha256": "6439461a578e924faefab5d686ee245b44fd6e7fd07f4ad575788b3e9f1312cb",
+   "take": "4b2c42890cda189e6622fce8299d063f9e592af5c5424b9ece77b8afd65da5bb",
+   "paragraphs": [
+    {
+     "text": "Here's what we've got. On paper, in first gear, each of our Supra's back wheels is being twisted with about two and a half thousand newton metres. But a twist doesn't take you anywhere.",
+     "spoken": "Here's what we've got. On paper, in first gear, each of our Supra's back wheels is being twisted with about two and a half thousand newton metres. But a twist doesn't take you anywhere.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.884
+    },
+    {
+     "text": "Lift the car off the ground, and you can twist those wheels all day.",
+     "spoken": "Lift the car off the ground, and you can twist those wheels all day.",
+     "seed": 7,
+     "start": 11.334,
+     "duration": 3.782
+    },
+    {
+     "text": "Put it down, and now the wheel has something to push against. The bottom of the tyre pushes the road backwards.",
+     "spoken": "Put it down, and now the wheel has something to push against. The bottom of the tyre pushes the road backwards.",
+     "seed": 7,
+     "start": 15.566,
+     "duration": 6.442
+    },
+    {
+     "text": "And the road pushes back. That's what moves the car. It isn't really the engine that pushes you along. It's the road. All the engine does is give the road a reason.",
+     "spoken": "And the road pushes back. That's what moves the car. It isn't really the engine that pushes you along. It's the road. All the engine does is give the road a reason.",
+     "seed": 7,
+     "start": 22.458,
+     "duration": 9.399
+    },
+    {
+     "text": "You can see it the other way round here. This car's driving flat out on a set of rollers. The tyres are pushing just as they would on a road. But here it's the rollers that move, and the car's strapped down, so it stays exactly where it is.",
+     "spoken": "You can see it the other way round here. This car's driving flat out on a set of rollers. The tyres are pushing just as they would on a road. But here it's the rollers that move, and the car's strapped down, so it stays exactly where it is.",
+     "seed": 7,
+     "start": 32.307,
+     "duration": 13.907
+    },
+    {
+     "text": "How hard is the engine trying to push? It's the same lever as always. Take the twist, and divide it by the distance from the middle of the wheel to the road. For both wheels together, that comes to about sixteen thousand newtons. That's roughly the weight of our whole car. But it's only what the engine's asking for. The road hasn't agreed to it yet.",
+     "spoken": "How hard is the engine trying to push? It's the same lever as always. Take the twist, and divide it by the distance from the middle of the wheel to the road. For both wheels together, that comes to about sixteen thousand newtons. That's roughly the weight of our whole car. But it's only what the engine's asking for. The road hasn't agreed to it yet.",
+     "seed": 7,
+     "start": 46.664,
+     "duration": 20.582
+    },
+    {
+     "text": "And it means the wheel is a gear too. It's the last one in the car. Fit bigger wheels, and the same twist gives you less push, exactly like changing up.",
+     "spoken": "And it means the wheel is a gear too. It's the last one in the car. Fit bigger wheels, and the same twist gives you less push, exactly like changing up.",
+     "seed": 7,
+     "start": 67.696,
+     "duration": 8.805
+    },
+    {
+     "text": "So the engine's asking the road for sixteen thousand newtons. What does it have to ask with?",
+     "spoken": "So the engine's asking the road for sixteen thousand newtons. What does it have to ask with?",
+     "seed": 7,
+     "start": 76.951,
+     "duration": 5.473
+    }
+   ]
+  },
+  {
+   "scene": "03-patch",
+   "file": "03-patch.flac",
+   "start": 119.412,
+   "duration": 69.071,
+   "sha256": "bbad65c2fd22d34baf123c555f83fac4450934184eb4a3ccb7ebe0a928abdf18",
+   "take": "f95f585ca662851a20e56351831323b7c2a537de5fbf4ce67ea9654b254f266e",
+   "paragraphs": [
+    {
+     "text": "This is what your car looks like from underneath the road. Those four patches are the only parts that touch anything.",
+     "spoken": "This is what your car looks like from underneath the road. Those four patches are the only parts that touch anything.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.822
+    },
+    {
+     "text": "Each one's about the size of your hand. That's all there is. When you brake, when you swerve, when you pull out in front of a truck, it's four hands.",
+     "spoken": "Each one's about the size of your hand. That's all there is. When you brake, when you swerve, when you pull out in front of a truck, it's four hands.",
+     "seed": 7,
+     "start": 7.272,
+     "duration": 8.399
+    },
+    {
+     "text": "Put them all together, and for our car, you'd just about cover a sheet of paper.",
+     "spoken": "Put them all together, and for our car, you'd just about cover a sheet of paper.",
+     "seed": 7,
+     "start": 16.121,
+     "duration": 4.543
+    },
+    {
+     "text": "You can work it out, roughly. It's mostly the air that holds the car up. So take the weight, divide it by the pressure in the tyres, and that's how much has to be touching. Let some air out, and the patch gets bigger.",
+     "spoken": "You can work it out, roughly. It's mostly the air that holds the car up. So take the weight, divide it by the pressure in the tyres, and that's how much has to be touching. Let some air out, and the patch gets bigger.",
+     "seed": 7,
+     "start": 21.114,
+     "duration": 12.515
+    },
+    {
+     "text": "That gives you something surprising. A wider tyre, at the same pressure, doesn't put much more rubber on the road. It puts it there in a different shape. The patch gets wider, and shorter.",
+     "spoken": "That gives you something surprising. A wider tyre, at the same pressure, doesn't put much more rubber on the road. It puts it there in a different shape. The patch gets wider, and shorter.",
+     "seed": 7,
+     "start": 34.079,
+     "duration": 10.925
+    },
+    {
+     "text": "And it's worse than it looks. Get in close enough, and even a new road isn't flat. It's a range of tiny mountains, and the rubber's only resting on the tops. Michelin reckons that on a road like that, only five to ten percent of the rubber is really touching anything.",
+     "spoken": "And it's worse than it looks. Get in close enough, and even a new road isn't flat. It's a range of tiny mountains, and the rubber's only resting on the tops. Michelin reckons that on a road like that, only five to ten percent of the rubber is really touching anything.",
+     "seed": 7,
+     "start": 45.454,
+     "duration": 15.482
+    },
+    {
+     "text": "So take that sheet of paper, and throw most of it away. What's left is something like the size of a playing card. For the whole car.",
+     "spoken": "So take that sheet of paper, and throw most of it away. What's left is something like the size of a playing card. For the whole car.",
+     "seed": 7,
+     "start": 61.387,
+     "duration": 7.684
+    }
+   ]
+  },
+  {
+   "scene": "04-rubber",
+   "file": "04-rubber.flac",
+   "start": 189.283,
+   "duration": 75.446,
+   "sha256": "adec2f64675eb57abfcdfd7ed9d0628933b75900d24e59c3329fce21f91cb0fd",
+   "take": "735001dc5a306903b1f3b6985582e051af89f9dfce01ba4ffc0f2c17da7afaa5",
+   "paragraphs": [
+    {
+     "text": "So how does something that small hold on to a car? This is where rubber is very strange stuff.",
+     "spoken": "So how does something that small hold on to a car? This is where rubber is very strange stuff.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.473
+    },
+    {
+     "text": "Watch what happens as it's pulled across a stone. The rubber squashes, and flows round it. But it's slow to spring back. So it's still piled up against the front of the stone, when it hasn't yet closed up behind.",
+     "spoken": "Watch what happens as it's pulled across a stone. The rubber squashes, and flows round it. But it's slow to spring back. So it's still piled up against the front of the stone, when it hasn't yet closed up behind.",
+     "seed": 7,
+     "start": 5.923,
+     "duration": 12.307
+    },
+    {
+     "text": "So it's pushing on one side of the stone, and not on the other. That's grip. The stone's in the way, and the rubber's too slow to get out of it.",
+     "spoken": "So it's pushing on one side of the stone, and not on the other. That's grip. The stone's in the way, and the rubber's too slow to get out of it.",
+     "seed": 7,
+     "start": 18.68,
+     "duration": 8.012
+    },
+    {
+     "text": "Go closer still, and there's a second thing happening. The molecules in the rubber stick to the road. They cling on, stretch, let go, and grab again, over and over. It's tiny. But there are an awful lot of them.",
+     "spoken": "Go closer still, and there's a second thing happening. The molecules in the rubber stick to the road. They cling on, stretch, let go, and grab again, over and over. It's tiny. But there are an awful lot of them.",
+     "seed": 7,
+     "start": 27.143,
+     "duration": 12.099
+    },
+    {
+     "text": "The second one only works if they can actually touch. A thin film of water is enough to spoil it. The first still works in the wet. So when it rains, you haven't lost all your grip. You've lost one of the two kinds.",
+     "spoken": "The second one only works if they can actually touch. A thin film of water is enough to spoil it. The first still works in the wet. So when it rains, you haven't lost all your grip. You've lost one of the two kinds.",
+     "seed": 7,
+     "start": 39.692,
+     "duration": 12.369
+    },
+    {
+     "text": "You can put a number on it. Take the hardest you can push something sideways before it slides, and divide it by how hard it's pressed down. If the two are equal, that's a grip of one.",
+     "spoken": "You can put a number on it. Take the hardest you can push something sideways before it slides, and divide it by how hard it's pressed down. If the two are equal, that's a grip of one.",
+     "seed": 7,
+     "start": 52.511,
+     "duration": 10.503
+    },
+    {
+     "text": "People often think one is the limit. It isn't. There's no law that says it has to stop there. Plenty of things slide well before it, but a good tyre, on a good dry road, gets to about one, and some go past it.",
+     "spoken": "People often think one is the limit. It isn't. There's no law that says it has to stop there. Plenty of things slide well before it, but a good tyre, on a good dry road, gets to about one, and some go past it.",
+     "seed": 7,
+     "start": 63.464,
+     "duration": 11.982
+    }
+   ]
+  },
+  {
+   "scene": "05-last-clutch",
+   "file": "05-last-clutch.flac",
+   "start": 265.529,
+   "duration": 103.243,
+   "sha256": "335d5c8b92578e12af0c452ba089e66a72b71b0be6c426f71796e73b4200cb4a",
+   "take": "3bf1c98b62acd8322ef99a0ff3550113cbae18e7b1165e419cbc99c6620b8c9a",
+   "paragraphs": [
+    {
+     "text": "Now here's the part that ties this whole series together. Let's go in from the side, and slow it right down. Picture the tread as a row of soft bristles, like a brush.",
+     "spoken": "Now here's the part that ties this whole series together. Let's go in from the side, and slow it right down. Picture the tread as a row of soft bristles, like a brush.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.49
+    },
+    {
+     "text": "When the wheel's just rolling, each one comes down, stands still, and lifts off again.",
+     "spoken": "When the wheel's just rolling, each one comes down, stands still, and lifts off again.",
+     "seed": 7,
+     "start": 9.94,
+     "duration": 5.028
+    },
+    {
+     "text": "Now put some power on. A bristle lands, and grips the road. But the wheel's trying to turn, so the top of it gets dragged along while the bottom stays put. It bends. It leans over further and further, until it gets to the back of the patch, and it lets go.",
+     "spoken": "Now put some power on. A bristle lands, and grips the road. But the wheel's trying to turn, so the top of it gets dragged along while the bottom stays put. It bends. It leans over further and further, until it gets to the back of the patch, and it lets go.",
+     "seed": 7,
+     "start": 15.418,
+     "duration": 14.735
+    },
+    {
+     "text": "Every one of them is bending. And that means the wheel has turned a little bit more than the car has moved. It's doing a hundred and five, to go a hundred.",
+     "spoken": "Every one of them is bending. And that means the wheel has turned a little bit more than the car has moved. It's doing a hundred and five, to go a hundred.",
+     "seed": 7,
+     "start": 30.604,
+     "duration": 8.752
+    },
+    {
+     "text": "You've met that word. It's slip. A tyre that's pushing your car is always slipping, just a little. If it didn't, the bristles wouldn't bend, and there wouldn't be any push.",
+     "spoken": "You've met that word. It's slip. A tyre that's pushing your car is always slipping, just a little. If it didn't, the bristles wouldn't bend, and there wouldn't be any push.",
+     "seed": 7,
+     "start": 39.806,
+     "duration": 9.877
+    },
+    {
+     "text": "Push harder, and they bend more, so you get more slip and more push. That goes on for a while.",
+     "spoken": "Push harder, and they bend more, so you get more slip and more push. That goes on for a while.",
+     "seed": 7,
+     "start": 50.133,
+     "duration": 5.309
+    },
+    {
+     "text": "In one American government braking test, on a dry road, the tyre held on best at fifteen percent slip. That's the wheel turning fifteen percent slower than the car, because it was braking. Pulling works the same way, just the other way round. The number changes with the tyre and the road, but there's always a peak.",
+     "spoken": "In one American government braking test, on a dry road, the tyre held on best at fifteen percent slip. That's the wheel turning fifteen percent slower than the car, because it was braking. Pulling works the same way, just the other way round. The number changes with the tyre and the road, but there's always a peak.",
+     "seed": 7,
+     "start": 55.892,
+     "duration": 18.863
+    },
+    {
+     "text": "Go past it, and more and more of the patch is sliding instead of gripping. And then the more it slips, the less it holds.",
+     "spoken": "Go past it, and more and more of the patch is sliding instead of gripping. And then the more it slips, the less it holds.",
+     "seed": 7,
+     "start": 75.205,
+     "duration": 6.912
+    },
+    {
+     "text": "A few episodes ago, we asked how you join something that's spinning to something that's standing still. And the answer was, you let them slip. Well, the road is standing still. It's been standing still this whole time.",
+     "spoken": "A few episodes ago, we asked how you join something that's spinning to something that's standing still. And the answer was, you let them slip. Well, the road is standing still. It's been standing still this whole time.",
+     "seed": 7,
+     "start": 82.567,
+     "duration": 12.869
+    },
+    {
+     "text": "So this is the last clutch in the car. And that's how a car moves. The wheel twists, the rubber bends, and the road pushes back.",
+     "spoken": "So this is the last clutch in the car. And that's how a car moves. The wheel twists, the rubber bends, and the road pushes back.",
+     "seed": 7,
+     "start": 95.887,
+     "duration": 7.356
+    }
+   ]
+  },
+  {
+   "scene": "06-too-much",
+   "file": "06-too-much.flac",
+   "start": 369.572,
+   "duration": 98.804,
+   "sha256": "3274925774ba0887fde911f4ffdbe8be78b059cd582840d44813014c9906d2ed",
+   "take": "38586e198ab1dde87f93f93ea8e8d21e7f770a416e182cd50c1acb6f11898f1f",
+   "paragraphs": [
+    {
+     "text": "Do you remember this? It's from the gearbox. It's how hard the engine can push the car, in each gear, as you go faster. First gear's a big tall hump. It asked for sixteen thousand newtons. Take off a little for what gets lost on the way, and about fifteen thousand would reach the road.",
+     "spoken": "Do you remember this? It's from the gearbox. It's how hard the engine can push the car, in each gear, as you go faster. First gear's a big tall hump. It asked for sixteen thousand newtons. Take off a little for what gets lost on the way, and about fifteen thousand would reach the road.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 16.465
+    },
+    {
+     "text": "Now let's add one more line. This is how much the back tyres can hold. On a good dry road, with a grip of one, it's about nine and a half thousand. That's our estimate, but for a normal tyre it won't be far off.",
+     "spoken": "Now let's add one more line. This is how much the back tyres can hold. On a good dry road, with a grip of one, it's about nine and a half thousand. That's our estimate, but for a normal tyre it won't be far off.",
+     "seed": 7,
+     "start": 16.915,
+     "duration": 11.948
+    },
+    {
+     "text": "First gear goes straight through it. The engine asks for fifteen, and the rubber can only give nine and a half. So nine and a half is what pushes the car. Everything above that line is just smoke.",
+     "spoken": "First gear goes straight through it. The engine asks for fifteen, and the rubber can only give nine and a half. So nine and a half is what pushes the car. Everything above that line is just smoke.",
+     "seed": 7,
+     "start": 29.313,
+     "duration": 11.621
+    },
+    {
+     "text": "So at low speed, it isn't the engine that decides how fast you go. It's the tyres. By our estimate, it's only when you get up to about eighty that the engine's push drops below that line. From there on, it's the engine that's holding you back.",
+     "spoken": "So at low speed, it isn't the engine that decides how fast you go. It's the tyres. By our estimate, it's only when you get up to about eighty that the engine's push drops below that line. From there on, it's the engine that's holding you back.",
+     "seed": 7,
+     "start": 41.385,
+     "duration": 14.133
+    },
+    {
+     "text": "So what happens if you give it more power? People do get a thousand horsepower out of this engine, with stronger parts inside. Let's try it.",
+     "spoken": "So what happens if you give it more power? People do get a thousand horsepower out of this engine, with stronger parts inside. Let's try it.",
+     "seed": 7,
+     "start": 55.968,
+     "duration": 8.317
+    },
+    {
+     "text": "Every one of those humps gets bigger. The line doesn't move at all. All that's happened is that the point where they cross has gone further along. On paper, with a thousand horsepower, you'd be stuck at the limit of your tyres until about two hundred and sixty kilometres an hour.",
+     "spoken": "Every one of those humps gets bigger. The line doesn't move at all. All that's happened is that the point where they cross has gone further along. On paper, with a thousand horsepower, you'd be stuck at the limit of your tyres until about two hundred and sixty kilometres an hour.",
+     "seed": 7,
+     "start": 64.735,
+     "duration": 16.333
+    },
+    {
+     "text": "So off the line, on the same tyres, the thousand horsepower car shouldn't be any quicker than the one it started out as. It's just harder to drive.",
+     "spoken": "So off the line, on the same tyres, the thousand horsepower car shouldn't be any quicker than the one it started out as. It's just harder to drive.",
+     "seed": 7,
+     "start": 81.519,
+     "duration": 8.591
+    },
+    {
+     "text": "That's what all of this comes down to. You can build whatever you like at the front. In the end, you only get to use as much as the rubber can hold.",
+     "spoken": "That's what all of this comes down to. You can build whatever you like at the front. In the end, you only get to use as much as the rubber can hold.",
+     "seed": 7,
+     "start": 90.56,
+     "duration": 8.244
+    }
+   ]
+  },
+  {
+   "scene": "07-end",
+   "file": "07-end.flac",
+   "start": 469.176,
+   "duration": 31.913,
+   "sha256": "623ea8738306f0f11f21f1e8f28e1aea81fa69c621ba34e5fe57e12392993432",
+   "take": "c1d7e9bf5ad31e06d83bb2291661a0736b15deb65feae98a777405b509ecef1c",
+   "paragraphs": [
+    {
+     "text": "So what actually pushes a car? The road does. The engine twists the wheel, the rubber bends, and the road pushes back. The part that isn't moving is the part that moves you.",
+     "spoken": "So what actually pushes a car? The road does. The engine twists the wheel, the rubber bends, and the road pushes back. The part that isn't moving is the part that moves you.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.017
+    },
+    {
+     "text": "And it'll only push as hard as the rubber can hold. It doesn't matter how much you've built behind it.",
+     "spoken": "And it'll only push as hard as the rubber can hold. It doesn't matter how much you've built behind it.",
+     "seed": 7,
+     "start": 10.467,
+     "duration": 5.906
+    },
+    {
+     "text": "So if you want to go faster, you don't start with the engine. You start by lifting that line.",
+     "spoken": "So if you want to go faster, you don't start with the engine. You start by lifting that line.",
+     "seed": 7,
+     "start": 16.824,
+     "duration": 5.335
+    },
+    {
+     "text": "And you can. You can press it down harder, warm it up, and change what it's made of. But every one of those has a price, and one of them can kill you. That's part two.",
+     "spoken": "And you can. You can press it down harder, warm it up, and change what it's made of. But every one of those has a price, and one of them can kill you. That's part two.",
+     "seed": 7,
+     "start": 22.608,
+     "duration": 9.305
+    }
+   ]
+  }
+ ]
+}
