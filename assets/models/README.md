@@ -35,8 +35,9 @@ Made for the gearbox to wheels episodes. Speeds come from the teeth or the geome
 | `joint.js` | `Joint`: a driveshaft with one or two universal joints and the real speed wobble. `BallJoint`: a constant velocity joint with a boot |
 | `diff.js` | Differential with 15 and 47 teeth, plus a lock, plates, Torsen gears and a vectoring gear |
 | `tyre.js` | Tyre and wheel on a glass road: contact patch, water, and layers that peel off |
-| `driveline.js` | Flat drawings (`P2.*`): gears, planetary set, synchroniser, torque converter, tyre bristles, push against speed, car from above |
+| `driveline.js` | Flat drawings (`P2.*`): gears, planetary set, synchroniser, torque converter, tyre bristles, rubber on stones, push against speed, grip against slip, wheel, coupe from the side, car from above and on a bend. Options are in the file's comments |
 
 - In a film shot, use `gearbox`, `joint`, `balljoint`, `diff` or `tyre` with a `view`. `projects/powertrain-03a-gearbox/scenes/04-box.html` is a working example.
 - Shown for clarity, not to scale: the differential's near end is opened up, and the push chart assumes 5% is lost on the way. With the tyres' limit at 9,300 newtons the lines cross at 82 km/h.
+- `live: {f: (model, d) => text, label}` shows a number read from the model. `over: (d, model) => svg` draws on top of a 3D shot.
 - `clip: 'assets/media/file.mp4'` plays footage. The builder cuts it into pictures, so keep files short and at 1080p.

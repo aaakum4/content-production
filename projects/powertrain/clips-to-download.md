@@ -3,7 +3,7 @@
 GitHub only fetches openly licensed photos. Save each file under this name in the project's `media/` folder,
 then add its row from `media-shortlist.csv` to `credits.csv`.
 
-The three clips for `powertrain-03a-gearbox` are optional: its scenes now use drawings in those places.
+**All optional.** Every scene was built with drawings, 3D models or photos already in the repository.
 
 | Project | Save as | Scenes | Licence | Page |
 | --- | --- | --- | --- | --- |
