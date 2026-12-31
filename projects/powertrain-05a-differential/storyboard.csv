@@ -1,0 +1,44 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,4.0,clip,"bend-from-above, two painted lines trail the back wheels",Your back wheels argue
+01-hook,2,13.9,drawing,"from above, lines unroll side by side",2.4 metres further
+01-hook,3,7.6,drawing,"bend tightens and opens, gap fixed",Always 2.4 metres
+01-hook,4,9.3,diff,"closed casing, one shaft in, two out",Same shaft. Different speeds?
+01-hook,5,9.3,diff,a bolt starts to turn by itself,The answer's in here
+02-without,1,6.6,drawing,"solid axle, a wheel at each end",What if you just joined them?
+02-without,2,16.9,drawing,"goes round a bend, orange streaks under the inside tyre",A tyre has to skid
+02-without,3,6.6,drawing,car pushed wide off the line,And it won't turn
+02-without,4,12.6,clip,kart,Lift a wheel
+02-without,5,14.6,photo,"wheelsets, cone shape drawn over",Wheels shaped like cones
+02-without,6,11.6,drawing,axle splits in the middle,Cut it in half
+03-opening,1,8.0,diff,"casing opens, only pinion and ring lit",A small gear and a big one
+03-opening,2,10.3,diff,arrow bends through 90 degrees,Round a corner
+03-opening,3,8.3,photo,"open-diff, two labels",Pinion. Ring gear.
+03-opening,4,20.6,diff,"15 teeth and 47 teeth; 1,634 to 5,120 Nm",15 teeth to 47
+03-opening,5,11.6,diff,"side view: pinion below centre, shaft drops","Lower, and stronger"
+03-opening,6,12.9,drawing,"teeth roll and slide, oil squeezed between",They slide as they roll
+03-opening,7,9.0,diff,"ring turning, nothing attached",What goes in between?
+04-trick,1,9.6,drawing,"broom handle, a rope on each end, pulled from the middle",Pull from the middle
+04-trick,2,13.3,drawing,"one rope slows, stick tilts, hand keeps pace",It just tilts
+04-trick,3,9.9,drawing,stick tilts too far and slips,It runs out
+04-trick,4,10.3,drawing,"stick becomes a star, then a gear; ropes become gears",Never runs out
+04-trick,5,16.6,diff,"parts arrive one at a time, blue on their names",Side gears. Spider gear. Frame.
+04-trick,6,10.3,diff,"straight road, all turning as one lump",Straight: one solid lump
+04-trick,7,13.9,diff,"bend, spider rolls, one side ahead",Corner: it rolls
+04-trick,8,8.0,clip,"around-the-corner-1937, then ours matches it",1937
+05-rule,1,13.9,drawing,"from above, 154, 180 and 167 rpm","Inside 154, outside 180"
+05-rule,2,10.3,chart,154 and 180 slide together at 167,Exactly halfway
+05-rule,3,16.6,diff,"labelled side view on pale, slow","Pinion, ring, frame, spider, side gears"
+05-rule,4,12.9,diff,"straight, bend, straight in 3D",That's a differential
+05-rule,5,8.3,card,road ahead turns white on one side,One catch
+06-catch,1,9.3,drawing,"car from behind, one back wheel on ice, one on dry road",One wheel on ice
+06-catch,2,5.0,car,"ice wheel spins, other still",The good one just sits there
+06-catch,3,11.3,card,"""power goes to the least grip"" crossed out",Not quite
+06-catch,4,16.2,drawing,"stick between a wall and a feather, swings round",You can't pull on the wall
+06-catch,5,10.9,diff,"two arrows, always the same length",Always equal
+06-catch,6,16.9,chart,"40 and 350 available, 40 and 40 used",40 + 40
+06-catch,7,7.6,drawing,"dry wheel still, unused number fades",Given the same as the bad one
+06-catch,8,9.6,chart,power bar all on the spinning side,Turned into noise
+07-end,1,10.6,drawing,the bend and its two lines again,"Hold the middle, and push"
+07-end,2,3.6,drawing,stick tilts smoothly through a corner,"Right, every corner"
+07-end,3,7.6,car,"on ice, one spinning, one still","And stuck, for the same reason"
+07-end,4,10.6,card,row of tools in shadow under the differential,Part two
