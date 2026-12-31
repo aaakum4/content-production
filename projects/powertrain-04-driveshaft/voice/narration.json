@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 822.612,
+ "duration": 822.601,
  "scenes": [
   {
    "scene": "01-hook",
@@ -288,9 +288,9 @@
    "scene": "06-front-wheels",
    "file": "06-front-wheels.flac",
    "start": 351.035,
-   "duration": 108.66,
-   "sha256": "7f48fb2c6cc210a07446674bf4eabfe294954f5d3001386797a3b83df505c7fe",
-   "take": "7d646f03b86705ff008fd02a2000242a98960547eefdb2c0615fca56edc0af9c",
+   "duration": 108.649,
+   "sha256": "44465001aacf1b040bead6c424758d0cb5825253079d49eba55f8e21b591b1d2",
+   "take": "b0e65da46bdd4c8133ffe321b29479eb3f709846d6834c4fdd566d7a2be73a19",
    "paragraphs": [
     {
      "text": "A front wheel goes up and down, like the back ones. But it also steers. So the angle at the wheel is changing all the time, and it can get enormous. On some cars, it's up to about fifty degrees.",
@@ -302,65 +302,64 @@
     {
      "text": "Our trick needs both joints to be bent by the same amount. Here, that's never going to happen. You'd feel it through the steering wheel, every time you turned a corner.",
      "spoken": "Our trick needs both joints to be bent by the same amount. Here, that's never going to happen. You'd feel it through the steering wheel, every time you turned a corner.",
-     "seed": 8,
+     "seed": 9,
      "start": 11.567,
-     "duration": 9.814,
-     "note": "recorded separately through VoiceStudio, then spliced in"
+     "duration": 9.804
     },
     {
      "text": "So we need a joint that doesn't make the mistake in the first place. And there's a beautiful way to do it. Imagine two shafts meeting at an angle, with a mirror standing exactly halfway between them.",
      "spoken": "So we need a joint that doesn't make the mistake in the first place. And there's a beautiful way to do it. Imagine two shafts meeting at an angle, with a mirror standing exactly halfway between them.",
      "seed": 7,
-     "start": 21.831,
+     "start": 21.82,
      "duration": 11.769
     },
     {
      "text": "Each shaft is the reflection of the other. If they only ever touch each other in that mirror, neither one can get ahead. There's no difference between the two sides, so there's no reason for one to go faster.",
      "spoken": "Each shaft is the reflection of the other. If they only ever touch each other in that mirror, neither one can get ahead. There's no difference between the two sides, so there's no reason for one to go faster.",
      "seed": 7,
-     "start": 34.05,
+     "start": 34.039,
      "duration": 12.266
     },
     {
      "text": "Here's that idea, made out of steel. It's called a constant velocity joint. Let's take it apart.",
      "spoken": "Here's that idea, made out of steel. It's called a constant velocity joint. Let's take it apart.",
      "seed": 7,
-     "start": 46.765,
+     "start": 46.755,
      "duration": 5.586
     },
     {
      "text": "On the outside is a cup with curved grooves inside it. In the middle is a smaller piece with matching grooves. In between are the balls, usually six of them. They sit half in one groove and half in the other, and they carry all the force across.",
      "spoken": "On the outside is a cup with curved grooves inside it. In the middle is a smaller piece with matching grooves. In between are the balls, usually six of them. They sit half in one groove and half in the other, and they carry all the force across.",
      "seed": 7,
-     "start": 52.801,
+     "start": 52.791,
      "duration": 14.388
     },
     {
      "text": "And this is the cage. Its job is to hold the balls in that mirror. Bend the joint by forty degrees, and the cage tilts by twenty. It's always exactly halfway, so both sides are always turning at the same speed.",
      "spoken": "And this is the cage. Its job is to hold the balls in that mirror. Bend the joint by forty degrees, and the cage tilts by twenty. It's always exactly halfway, so both sides are always turning at the same speed.",
      "seed": 7,
-     "start": 67.64,
+     "start": 67.629,
      "duration": 12.348
     },
     {
      "text": "Watch the numbers. Bend it as much as you like. Steady in, and steady out.",
      "spoken": "Watch the numbers. Bend it as much as you like. Steady in, and steady out.",
      "seed": 7,
-     "start": 80.438,
+     "start": 80.427,
      "duration": 4.131
     },
     {
      "text": "At the other end of the shaft, by the gearbox, there's usually a second one that's built differently. It can't bend as far, but it can slide in and out. So one end does the steering, and the other does the stretching.",
      "spoken": "At the other end of the shaft, by the gearbox, there's usually a second one that's built differently. It can't bend as far, but it can slide in and out. So one end does the steering, and the other does the stretching.",
      "seed": 7,
-     "start": 85.018,
+     "start": 85.008,
      "duration": 12.58
     },
     {
      "text": "Every time you turn out of a junction in a front wheel drive car, two of these are bent nearly as far as they'll go, with the engine pulling through them. And you don't feel a thing.",
      "spoken": "Every time you turn out of a junction in a front wheel drive car, two of these are bent nearly as far as they'll go, with the engine pulling through them. And you don't feel a thing.",
      "seed": 7,
-     "start": 98.048,
+     "start": 98.037,
      "duration": 10.612
     }
    ]
@@ -368,7 +367,7 @@
   {
    "scene": "07-layouts",
    "file": "07-layouts.flac",
-   "start": 460.495,
+   "start": 460.484,
    "duration": 77.006,
    "sha256": "3548e051250355e210ae8be1f3077f9c8bf56841efbc20ae30b2b6957d24e240",
    "take": "24da26b26b30cf50c06c411cac4ffc4ddec0d08670e760a1367252929cbbc271",
@@ -427,7 +426,7 @@
   {
    "scene": "08-spring",
    "file": "08-spring.flac",
-   "start": 538.301,
+   "start": 538.29,
    "duration": 35.539,
    "sha256": "8fa818a548438ec36db5da8eac5466a772e60d0351f041818344091b03827bff",
    "take": "df548dac0b4d9d310ad08ee04eda194a61edefaf70b322dd9a173193fdbbd0ef",
@@ -458,7 +457,7 @@
   {
    "scene": "09-whirl",
    "file": "09-whirl.flac",
-   "start": 574.64,
+   "start": 574.629,
    "duration": 96.476,
    "sha256": "0660e7b4db6c15d6dec8d12817a5a43b5962c41dbbb015c6d17c72edc29ef0ce",
    "take": "b8958f38bdf3ccc5afdbb8db52596a73f96320e2b214c6ed6cb46abd3929e2e4",
@@ -517,7 +516,7 @@
   {
    "scene": "10-made-of",
    "file": "10-made-of.flac",
-   "start": 671.916,
+   "start": 671.905,
    "duration": 60.207,
    "sha256": "ca98a80f1319eb9605dbb38678335fa4ed286035b53c7a4879233f017b168079",
    "take": "2352db3c82905398b148a0b9ebb8ca2a64d6daea9d411e144ea5f99c6b50f520",
@@ -555,7 +554,7 @@
   {
    "scene": "11-failure",
    "file": "11-failure.flac",
-   "start": 732.923,
+   "start": 732.912,
    "duration": 48.374,
    "sha256": "47dafd8ca574af693f471c4a882af75c9178ef6a7a7710ec60ad4c0975b82798",
    "take": "e61f990af393de25d25660a890ac5ef19f726192af4b95ce7b62be1b5eff8bbb",
@@ -600,7 +599,7 @@
   {
    "scene": "12-end",
    "file": "12-end.flac",
-   "start": 782.097,
+   "start": 782.086,
    "duration": 40.515,
    "sha256": "f6f31b1406e31711590e4bb3c296553639e49ef7ed397bea992383af7cc83c59",
    "take": "252340e4ed42f0d1ae729533a5d80738d52dc4ce6e453f646ca289734da9b46e",
