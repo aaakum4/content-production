@@ -1,0 +1,7057 @@
+{
+ "duration": 468.38,
+ "review": [],
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "sha256": "42c86695c0776a058b47b6f18b5d9fe2981395083c6d27e6f3acd8aeffd7ef9e",
+   "start": 0.0,
+   "duration": 32.017,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": "is",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "word": "the",
+     "start": 0.48,
+     "end": 0.64
+    },
+    {
+     "word": "crash",
+     "start": 0.64,
+     "end": 0.92
+    },
+    {
+     "word": "that",
+     "start": 0.92,
+     "end": 1.18
+    },
+    {
+     "word": "decided",
+     "start": 1.18,
+     "end": 1.72
+    },
+    {
+     "word": "the",
+     "start": 1.72,
+     "end": 2.1
+    },
+    {
+     "word": "2021",
+     "start": 2.1,
+     "end": 2.72
+    },
+    {
+     "word": "world",
+     "start": 2.72,
+     "end": 3.24
+    },
+    {
+     "word": "championship.",
+     "start": 3.24,
+     "end": 3.86
+    },
+    {
+     "word": "And",
+     "start": 4.32,
+     "end": 4.74
+    },
+    {
+     "word": "neither",
+     "start": 4.74,
+     "end": 4.98
+    },
+    {
+     "word": "of",
+     "start": 4.98,
+     "end": 5.2
+    },
+    {
+     "word": "the",
+     "start": 5.2,
+     "end": 5.32
+    },
+    {
+     "word": "men",
+     "start": 5.32,
+     "end": 5.48
+    },
+    {
+     "word": "fighting",
+     "start": 5.48,
+     "end": 5.84
+    },
+    {
+     "word": "for",
+     "start": 5.84,
+     "end": 6.16
+    },
+    {
+     "word": "it",
+     "start": 6.16,
+     "end": 6.32
+    },
+    {
+     "word": "was",
+     "start": 6.32,
+     "end": 6.52
+    },
+    {
+     "word": "involved.",
+     "start": 6.52,
+     "end": 6.94
+    },
+    {
+     "word": "It",
+     "start": 7.782,
+     "end": 7.922
+    },
+    {
+     "word": "was",
+     "start": 7.922,
+     "end": 8.022
+    },
+    {
+     "word": "a",
+     "start": 8.022,
+     "end": 8.182
+    },
+    {
+     "word": "car",
+     "start": 8.182,
+     "end": 8.382
+    },
+    {
+     "word": "in",
+     "start": 8.382,
+     "end": 8.542
+    },
+    {
+     "word": "a",
+     "start": 8.542,
+     "end": 8.662
+    },
+    {
+     "word": "fight",
+     "start": 8.662,
+     "end": 8.862
+    },
+    {
+     "word": "for",
+     "start": 8.862,
+     "end": 9.142
+    },
+    {
+     "word": "fifteenth",
+     "start": 9.142,
+     "end": 9.802
+    },
+    {
+     "word": "place.",
+     "start": 9.802,
+     "end": 10.082
+    },
+    {
+     "word": "Five",
+     "start": 10.762,
+     "end": 10.962
+    },
+    {
+     "word": "laps",
+     "start": 10.962,
+     "end": 11.242
+    },
+    {
+     "word": "from",
+     "start": 11.242,
+     "end": 11.502
+    },
+    {
+     "word": "the",
+     "start": 11.502,
+     "end": 11.662
+    },
+    {
+     "word": "end",
+     "start": 11.662,
+     "end": 11.862
+    },
+    {
+     "word": "of",
+     "start": 11.862,
+     "end": 12.022
+    },
+    {
+     "word": "the",
+     "start": 12.022,
+     "end": 12.122
+    },
+    {
+     "word": "last",
+     "start": 12.122,
+     "end": 12.402
+    },
+    {
+     "word": "race",
+     "start": 12.402,
+     "end": 12.662
+    },
+    {
+     "word": "of",
+     "start": 12.662,
+     "end": 12.822
+    },
+    {
+     "word": "the",
+     "start": 12.822,
+     "end": 12.942
+    },
+    {
+     "word": "year,",
+     "start": 12.942,
+     "end": 13.122
+    },
+    {
+     "word": "he",
+     "start": 13.202,
+     "end": 13.302
+    },
+    {
+     "word": "hit",
+     "start": 13.302,
+     "end": 13.442
+    },
+    {
+     "word": "the",
+     "start": 13.442,
+     "end": 13.582
+    },
+    {
+     "word": "wall.",
+     "start": 13.582,
+     "end": 13.842
+    },
+    {
+     "word": "Until",
+     "start": 14.422,
+     "end": 14.622
+    },
+    {
+     "word": "that",
+     "start": 14.622,
+     "end": 14.842
+    },
+    {
+     "word": "moment,",
+     "start": 14.842,
+     "end": 15.122
+    },
+    {
+     "word": "it",
+     "start": 15.382,
+     "end": 15.462
+    },
+    {
+     "word": "was",
+     "start": 15.462,
+     "end": 15.662
+    },
+    {
+     "word": "over.",
+     "start": 15.662,
+     "end": 15.962
+    },
+    {
+     "word": "Lewis",
+     "start": 16.882,
+     "end": 17.002
+    },
+    {
+     "word": "Hamilton",
+     "start": 17.002,
+     "end": 17.402
+    },
+    {
+     "word": "was",
+     "start": 17.402,
+     "end": 17.662
+    },
+    {
+     "word": "about",
+     "start": 17.662,
+     "end": 17.922
+    },
+    {
+     "word": "to",
+     "start": 17.922,
+     "end": 18.062
+    },
+    {
+     "word": "win",
+     "start": 18.062,
+     "end": 18.222
+    },
+    {
+     "word": "more",
+     "start": 18.222,
+     "end": 18.442
+    },
+    {
+     "word": "championships",
+     "start": 18.442,
+     "end": 18.982
+    },
+    {
+     "word": "than",
+     "start": 18.982,
+     "end": 19.342
+    },
+    {
+     "word": "anyone",
+     "start": 19.342,
+     "end": 19.762
+    },
+    {
+     "word": "in",
+     "start": 19.762,
+     "end": 20.062
+    },
+    {
+     "word": "history.",
+     "start": 20.062,
+     "end": 20.282
+    },
+    {
+     "word": "Minutes",
+     "start": 21.181,
+     "end": 21.381
+    },
+    {
+     "word": "later,",
+     "start": 21.381,
+     "end": 21.761
+    },
+    {
+     "word": "he'd",
+     "start": 21.941,
+     "end": 22.141
+    },
+    {
+     "word": "lost",
+     "start": 22.141,
+     "end": 22.341
+    },
+    {
+     "word": "it.",
+     "start": 22.341,
+     "end": 22.701
+    },
+    {
+     "word": "The",
+     "start": 23.141,
+     "end": 23.221
+    },
+    {
+     "word": "race",
+     "start": 23.221,
+     "end": 23.461
+    },
+    {
+     "word": "director",
+     "start": 23.461,
+     "end": 23.861
+    },
+    {
+     "word": "was",
+     "start": 23.861,
+     "end": 24.121
+    },
+    {
+     "word": "replaced,",
+     "start": 24.121,
+     "end": 24.561
+    },
+    {
+     "word": "and",
+     "start": 25.001,
+     "end": 25.141
+    },
+    {
+     "word": "the",
+     "start": 25.141,
+     "end": 25.241
+    },
+    {
+     "word": "rule",
+     "start": 25.241,
+     "end": 25.421
+    },
+    {
+     "word": "book",
+     "start": 25.421,
+     "end": 25.601
+    },
+    {
+     "word": "was",
+     "start": 25.601,
+     "end": 25.861
+    },
+    {
+     "word": "changed.",
+     "start": 25.861,
+     "end": 26.301
+    },
+    {
+     "word": "To",
+     "start": 26.961,
+     "end": 27.081
+    },
+    {
+     "word": "see",
+     "start": 27.081,
+     "end": 27.261
+    },
+    {
+     "word": "how",
+     "start": 27.261,
+     "end": 27.481
+    },
+    {
+     "word": "one",
+     "start": 27.481,
+     "end": 27.721
+    },
+    {
+     "word": "lap",
+     "start": 27.721,
+     "end": 27.921
+    },
+    {
+     "word": "did",
+     "start": 27.921,
+     "end": 28.141
+    },
+    {
+     "word": "that",
+     "start": 28.141,
+     "end": 28.341
+    },
+    {
+     "word": "much",
+     "start": 28.341,
+     "end": 28.561
+    },
+    {
+     "word": "damage,",
+     "start": 28.561,
+     "end": 28.941
+    },
+    {
+     "word": "you",
+     "start": 29.321,
+     "end": 29.481
+    },
+    {
+     "word": "need",
+     "start": 29.481,
+     "end": 29.721
+    },
+    {
+     "word": "the",
+     "start": 29.721,
+     "end": 29.861
+    },
+    {
+     "word": "nearly",
+     "start": 29.861,
+     "end": 30.101
+    },
+    {
+     "word": "nine",
+     "start": 30.101,
+     "end": 30.461
+    },
+    {
+     "word": "months",
+     "start": 30.461,
+     "end": 30.801
+    },
+    {
+     "word": "that",
+     "start": 30.801,
+     "end": 31.021
+    },
+    {
+     "word": "came",
+     "start": 31.021,
+     "end": 31.221
+    },
+    {
+     "word": "before",
+     "start": 31.221,
+     "end": 31.541
+    },
+    {
+     "word": "it.",
+     "start": 31.541,
+     "end": 31.781
+    }
+   ]
+  },
+  {
+   "scene": "02-the-line",
+   "file": "02-the-line.flac",
+   "sha256": "aa7b192ae78db96052d41fa2e6b459136308f0233d8c2843b31f2759dec34197",
+   "start": 32.817,
+   "duration": 47.133,
+   "words": [
+    {
+     "word": "This",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "line",
+     "start": 0.28,
+     "end": 0.52
+    },
+    {
+     "word": "is",
+     "start": 0.52,
+     "end": 0.68
+    },
+    {
+     "word": "the",
+     "start": 0.68,
+     "end": 0.8
+    },
+    {
+     "word": "whole",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "word": "season.",
+     "start": 0.96,
+     "end": 1.32
+    },
+    {
+     "word": "When",
+     "start": 2.08,
+     "end": 2.2
+    },
+    {
+     "word": "it's",
+     "start": 2.2,
+     "end": 2.34
+    },
+    {
+     "word": "up",
+     "start": 2.34,
+     "end": 2.44
+    },
+    {
+     "word": "here,",
+     "start": 2.44,
+     "end": 2.72
+    },
+    {
+     "word": "Max",
+     "start": 2.98,
+     "end": 3.02
+    },
+    {
+     "word": "Verstappen's",
+     "start": 3.02,
+     "end": 3.7
+    },
+    {
+     "word": "leading.",
+     "start": 3.7,
+     "end": 3.9
+    },
+    {
+     "word": "Down",
+     "start": 4.3,
+     "end": 4.42
+    },
+    {
+     "word": "here,",
+     "start": 4.42,
+     "end": 4.7
+    },
+    {
+     "word": "it's",
+     "start": 5.0,
+     "end": 5.16
+    },
+    {
+     "word": "Hamilton.",
+     "start": 5.16,
+     "end": 5.44
+    },
+    {
+     "word": "Hamilton",
+     "start": 6.294,
+     "end": 6.674
+    },
+    {
+     "word": "had",
+     "start": 6.674,
+     "end": 6.914
+    },
+    {
+     "word": "seven",
+     "start": 6.914,
+     "end": 7.274
+    },
+    {
+     "word": "titles,",
+     "start": 7.274,
+     "end": 7.734
+    },
+    {
+     "word": "level",
+     "start": 8.254,
+     "end": 8.394
+    },
+    {
+     "word": "with",
+     "start": 8.394,
+     "end": 8.674
+    },
+    {
+     "word": "Michael",
+     "start": 8.674,
+     "end": 8.994
+    },
+    {
+     "word": "Schumacher.",
+     "start": 8.994,
+     "end": 9.414
+    },
+    {
+     "word": "One",
+     "start": 9.974,
+     "end": 10.134
+    },
+    {
+     "word": "more,",
+     "start": 10.134,
+     "end": 10.334
+    },
+    {
+     "word": "and",
+     "start": 10.334,
+     "end": 10.574
+    },
+    {
+     "word": "he'd",
+     "start": 10.574,
+     "end": 10.714
+    },
+    {
+     "word": "stand",
+     "start": 10.714,
+     "end": 10.894
+    },
+    {
+     "word": "alone.",
+     "start": 10.894,
+     "end": 11.254
+    },
+    {
+     "word": "Verstappen",
+     "start": 12.114,
+     "end": 12.494
+    },
+    {
+     "word": "was",
+     "start": 12.494,
+     "end": 12.674
+    },
+    {
+     "word": "twenty",
+     "start": 12.674,
+     "end": 13.154
+    },
+    {
+     "word": "three,",
+     "start": 13.154,
+     "end": 13.634
+    },
+    {
+     "word": "he",
+     "start": 13.634,
+     "end": 13.714
+    },
+    {
+     "word": "had",
+     "start": 13.714,
+     "end": 13.934
+    },
+    {
+     "word": "none,",
+     "start": 13.934,
+     "end": 14.174
+    },
+    {
+     "word": "and",
+     "start": 14.514,
+     "end": 14.594
+    },
+    {
+     "word": "he'd",
+     "start": 14.594,
+     "end": 14.734
+    },
+    {
+     "word": "finally",
+     "start": 14.734,
+     "end": 14.934
+    },
+    {
+     "word": "got",
+     "start": 14.934,
+     "end": 15.154
+    },
+    {
+     "word": "a",
+     "start": 15.154,
+     "end": 15.274
+    },
+    {
+     "word": "car",
+     "start": 15.274,
+     "end": 15.494
+    },
+    {
+     "word": "that",
+     "start": 15.494,
+     "end": 15.714
+    },
+    {
+     "word": "could",
+     "start": 15.714,
+     "end": 15.814
+    },
+    {
+     "word": "win.",
+     "start": 15.814,
+     "end": 16.054
+    },
+    {
+     "word": "For",
+     "start": 16.806,
+     "end": 16.986
+    },
+    {
+     "word": "once,",
+     "start": 16.986,
+     "end": 17.286
+    },
+    {
+     "word": "there",
+     "start": 17.566,
+     "end": 17.686
+    },
+    {
+     "word": "was",
+     "start": 17.686,
+     "end": 17.806
+    },
+    {
+     "word": "nothing",
+     "start": 17.806,
+     "end": 18.146
+    },
+    {
+     "word": "between",
+     "start": 18.146,
+     "end": 18.546
+    },
+    {
+     "word": "them.",
+     "start": 18.546,
+     "end": 18.966
+    },
+    {
+     "word": "Hamilton",
+     "start": 19.726,
+     "end": 19.846
+    },
+    {
+     "word": "wins",
+     "start": 19.846,
+     "end": 20.106
+    },
+    {
+     "word": "the",
+     "start": 20.106,
+     "end": 20.286
+    },
+    {
+     "word": "first",
+     "start": 20.286,
+     "end": 20.526
+    },
+    {
+     "word": "race,",
+     "start": 20.526,
+     "end": 20.906
+    },
+    {
+     "word": "Verstappen",
+     "start": 21.266,
+     "end": 21.686
+    },
+    {
+     "word": "wins",
+     "start": 21.686,
+     "end": 21.846
+    },
+    {
+     "word": "the",
+     "start": 21.846,
+     "end": 22.046
+    },
+    {
+     "word": "second,",
+     "start": 22.046,
+     "end": 22.286
+    },
+    {
+     "word": "and",
+     "start": 22.726,
+     "end": 22.946
+    },
+    {
+     "word": "after",
+     "start": 22.946,
+     "end": 23.206
+    },
+    {
+     "word": "five",
+     "start": 23.206,
+     "end": 23.526
+    },
+    {
+     "word": "races",
+     "start": 23.526,
+     "end": 23.926
+    },
+    {
+     "word": "there",
+     "start": 23.926,
+     "end": 24.246
+    },
+    {
+     "word": "are",
+     "start": 24.246,
+     "end": 24.366
+    },
+    {
+     "word": "four",
+     "start": 24.366,
+     "end": 24.686
+    },
+    {
+     "word": "points",
+     "start": 24.686,
+     "end": 25.006
+    },
+    {
+     "word": "in",
+     "start": 25.006,
+     "end": 25.206
+    },
+    {
+     "word": "it.",
+     "start": 25.206,
+     "end": 25.366
+    },
+    {
+     "word": "Then",
+     "start": 26.033,
+     "end": 26.393
+    },
+    {
+     "word": "Azerbaijan.",
+     "start": 26.673,
+     "end": 26.933
+    },
+    {
+     "word": "Verstappen's",
+     "start": 26.933,
+     "end": 28.513
+    },
+    {
+     "word": "leading",
+     "start": 28.513,
+     "end": 28.773
+    },
+    {
+     "word": "comfortably",
+     "start": 28.773,
+     "end": 29.293
+    },
+    {
+     "word": "when",
+     "start": 29.293,
+     "end": 29.553
+    },
+    {
+     "word": "a",
+     "start": 29.553,
+     "end": 29.653
+    },
+    {
+     "word": "tyre",
+     "start": 29.653,
+     "end": 29.913
+    },
+    {
+     "word": "fails",
+     "start": 29.913,
+     "end": 30.333
+    },
+    {
+     "word": "at",
+     "start": 30.333,
+     "end": 30.593
+    },
+    {
+     "word": "full",
+     "start": 30.593,
+     "end": 30.833
+    },
+    {
+     "word": "speed",
+     "start": 30.833,
+     "end": 31.173
+    },
+    {
+     "word": "and",
+     "start": 31.173,
+     "end": 31.373
+    },
+    {
+     "word": "puts",
+     "start": 31.373,
+     "end": 31.533
+    },
+    {
+     "word": "him",
+     "start": 31.533,
+     "end": 31.673
+    },
+    {
+     "word": "in",
+     "start": 31.673,
+     "end": 31.773
+    },
+    {
+     "word": "the",
+     "start": 31.773,
+     "end": 31.833
+    },
+    {
+     "word": "wall.",
+     "start": 31.833,
+     "end": 32.133
+    },
+    {
+     "word": "It's",
+     "start": 32.753,
+     "end": 32.933
+    },
+    {
+     "word": "a",
+     "start": 32.933,
+     "end": 33.033
+    },
+    {
+     "word": "gift",
+     "start": 33.033,
+     "end": 33.173
+    },
+    {
+     "word": "for",
+     "start": 33.173,
+     "end": 33.373
+    },
+    {
+     "word": "Hamilton,",
+     "start": 33.373,
+     "end": 33.673
+    },
+    {
+     "word": "and",
+     "start": 34.153,
+     "end": 34.273
+    },
+    {
+     "word": "at",
+     "start": 34.273,
+     "end": 34.373
+    },
+    {
+     "word": "the",
+     "start": 34.373,
+     "end": 34.513
+    },
+    {
+     "word": "restart",
+     "start": 34.513,
+     "end": 34.973
+    },
+    {
+     "word": "he",
+     "start": 35.333,
+     "end": 35.393
+    },
+    {
+     "word": "makes",
+     "start": 35.393,
+     "end": 35.553
+    },
+    {
+     "word": "a",
+     "start": 35.553,
+     "end": 35.713
+    },
+    {
+     "word": "mistake",
+     "start": 35.713,
+     "end": 35.933
+    },
+    {
+     "word": "of",
+     "start": 35.933,
+     "end": 36.133
+    },
+    {
+     "word": "his",
+     "start": 36.133,
+     "end": 36.253
+    },
+    {
+     "word": "own",
+     "start": 36.253,
+     "end": 36.493
+    },
+    {
+     "word": "and",
+     "start": 36.493,
+     "end": 36.713
+    },
+    {
+     "word": "scores",
+     "start": 36.713,
+     "end": 37.053
+    },
+    {
+     "word": "nothing",
+     "start": 37.053,
+     "end": 37.433
+    },
+    {
+     "word": "either.",
+     "start": 37.433,
+     "end": 37.953
+    },
+    {
+     "word": "Verstappen",
+     "start": 38.801,
+     "end": 39.401
+    },
+    {
+     "word": "shrugs",
+     "start": 39.401,
+     "end": 39.761
+    },
+    {
+     "word": "it",
+     "start": 39.761,
+     "end": 39.841
+    },
+    {
+     "word": "off",
+     "start": 39.841,
+     "end": 40.061
+    },
+    {
+     "word": "and",
+     "start": 40.061,
+     "end": 40.381
+    },
+    {
+     "word": "wins",
+     "start": 40.381,
+     "end": 40.641
+    },
+    {
+     "word": "the",
+     "start": 40.641,
+     "end": 40.881
+    },
+    {
+     "word": "next",
+     "start": 40.881,
+     "end": 41.121
+    },
+    {
+     "word": "three.",
+     "start": 41.121,
+     "end": 41.501
+    },
+    {
+     "word": "He's",
+     "start": 41.921,
+     "end": 42.141
+    },
+    {
+     "word": "thirty",
+     "start": 42.141,
+     "end": 42.331
+    },
+    {
+     "word": "two",
+     "start": 42.331,
+     "end": 42.521
+    },
+    {
+     "word": "points",
+     "start": 42.521,
+     "end": 42.961
+    },
+    {
+     "word": "clear,",
+     "start": 42.961,
+     "end": 43.361
+    },
+    {
+     "word": "more",
+     "start": 43.701,
+     "end": 43.841
+    },
+    {
+     "word": "than",
+     "start": 43.841,
+     "end": 44.021
+    },
+    {
+     "word": "a",
+     "start": 44.021,
+     "end": 44.161
+    },
+    {
+     "word": "whole",
+     "start": 44.161,
+     "end": 44.421
+    },
+    {
+     "word": "race",
+     "start": 44.421,
+     "end": 44.721
+    },
+    {
+     "word": "win,",
+     "start": 44.721,
+     "end": 45.061
+    },
+    {
+     "word": "and",
+     "start": 45.341,
+     "end": 45.561
+    },
+    {
+     "word": "it's",
+     "start": 45.561,
+     "end": 45.781
+    },
+    {
+     "word": "starting",
+     "start": 45.781,
+     "end": 46.061
+    },
+    {
+     "word": "to",
+     "start": 46.061,
+     "end": 46.301
+    },
+    {
+     "word": "look",
+     "start": 46.301,
+     "end": 46.441
+    },
+    {
+     "word": "finished.",
+     "start": 46.441,
+     "end": 46.741
+    }
+   ]
+  },
+  {
+   "scene": "03-contact",
+   "file": "03-contact.flac",
+   "sha256": "97ddf69576e6b00479f62aed26c4f8a58e1e4b52354e131318df48f834f4dcac",
+   "start": 80.75,
+   "duration": 60.998,
+   "words": [
+    {
+     "word": "Silverstone,",
+     "start": 0.0,
+     "end": 0.62
+    },
+    {
+     "word": "first",
+     "start": 0.76,
+     "end": 0.94
+    },
+    {
+     "word": "lap.",
+     "start": 0.94,
+     "end": 1.28
+    },
+    {
+     "word": "They",
+     "start": 1.8,
+     "end": 1.88
+    },
+    {
+     "word": "go",
+     "start": 1.88,
+     "end": 2.06
+    },
+    {
+     "word": "into",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "word": "Copse,",
+     "start": 2.28,
+     "end": 2.96
+    },
+    {
+     "word": "one",
+     "start": 2.96,
+     "end": 3.06
+    },
+    {
+     "word": "of",
+     "start": 3.06,
+     "end": 3.14
+    },
+    {
+     "word": "the",
+     "start": 3.14,
+     "end": 3.26
+    },
+    {
+     "word": "fastest",
+     "start": 3.26,
+     "end": 3.62
+    },
+    {
+     "word": "corners",
+     "start": 3.62,
+     "end": 4.02
+    },
+    {
+     "word": "on",
+     "start": 4.02,
+     "end": 4.28
+    },
+    {
+     "word": "the",
+     "start": 4.28,
+     "end": 4.38
+    },
+    {
+     "word": "calendar,",
+     "start": 4.38,
+     "end": 4.76
+    },
+    {
+     "word": "next",
+     "start": 4.96,
+     "end": 5.22
+    },
+    {
+     "word": "to",
+     "start": 5.22,
+     "end": 5.42
+    },
+    {
+     "word": "each",
+     "start": 5.42,
+     "end": 5.56
+    },
+    {
+     "word": "other.",
+     "start": 5.56,
+     "end": 5.84
+    },
+    {
+     "word": "Neither",
+     "start": 6.32,
+     "end": 6.42
+    },
+    {
+     "word": "one",
+     "start": 6.42,
+     "end": 6.72
+    },
+    {
+     "word": "backs",
+     "start": 6.72,
+     "end": 7.0
+    },
+    {
+     "word": "out.",
+     "start": 7.0,
+     "end": 7.34
+    },
+    {
+     "word": "They",
+     "start": 8.055,
+     "end": 8.235
+    },
+    {
+     "word": "touch,",
+     "start": 8.235,
+     "end": 8.495
+    },
+    {
+     "word": "and",
+     "start": 8.915,
+     "end": 8.995
+    },
+    {
+     "word": "Verstappen",
+     "start": 8.995,
+     "end": 9.455
+    },
+    {
+     "word": "hits",
+     "start": 9.455,
+     "end": 9.615
+    },
+    {
+     "word": "the",
+     "start": 9.615,
+     "end": 9.815
+    },
+    {
+     "word": "barrier",
+     "start": 9.815,
+     "end": 10.155
+    },
+    {
+     "word": "at",
+     "start": 10.155,
+     "end": 10.355
+    },
+    {
+     "word": "fifty",
+     "start": 10.355,
+     "end": 10.935
+    },
+    {
+     "word": "one",
+     "start": 10.935,
+     "end": 11.515
+    },
+    {
+     "word": "g.",
+     "start": 11.515,
+     "end": 12.095
+    },
+    {
+     "word": "For",
+     "start": 12.095,
+     "end": 12.255
+    },
+    {
+     "word": "an",
+     "start": 12.255,
+     "end": 12.375
+    },
+    {
+     "word": "instant,",
+     "start": 12.375,
+     "end": 12.775
+    },
+    {
+     "word": "his",
+     "start": 13.095,
+     "end": 13.295
+    },
+    {
+     "word": "body",
+     "start": 13.295,
+     "end": 13.535
+    },
+    {
+     "word": "weighs",
+     "start": 13.535,
+     "end": 13.795
+    },
+    {
+     "word": "more",
+     "start": 13.795,
+     "end": 14.295
+    },
+    {
+     "word": "than",
+     "start": 14.295,
+     "end": 14.495
+    },
+    {
+     "word": "fifty",
+     "start": 14.495,
+     "end": 14.735
+    },
+    {
+     "word": "times",
+     "start": 14.735,
+     "end": 15.055
+    },
+    {
+     "word": "what",
+     "start": 15.055,
+     "end": 15.255
+    },
+    {
+     "word": "it",
+     "start": 15.255,
+     "end": 15.395
+    },
+    {
+     "word": "should.",
+     "start": 15.395,
+     "end": 15.655
+    },
+    {
+     "word": "He",
+     "start": 16.215,
+     "end": 16.415
+    },
+    {
+     "word": "walks",
+     "start": 16.415,
+     "end": 16.695
+    },
+    {
+     "word": "away,",
+     "start": 16.695,
+     "end": 17.055
+    },
+    {
+     "word": "but",
+     "start": 17.155,
+     "end": 17.255
+    },
+    {
+     "word": "he",
+     "start": 17.255,
+     "end": 17.355
+    },
+    {
+     "word": "spends",
+     "start": 17.355,
+     "end": 17.575
+    },
+    {
+     "word": "the",
+     "start": 17.575,
+     "end": 17.815
+    },
+    {
+     "word": "evening",
+     "start": 17.815,
+     "end": 18.095
+    },
+    {
+     "word": "in",
+     "start": 18.095,
+     "end": 18.295
+    },
+    {
+     "word": "hospital",
+     "start": 18.295,
+     "end": 18.715
+    },
+    {
+     "word": "being",
+     "start": 18.715,
+     "end": 19.015
+    },
+    {
+     "word": "checked.",
+     "start": 19.015,
+     "end": 19.375
+    },
+    {
+     "word": "The",
+     "start": 20.125,
+     "end": 20.305
+    },
+    {
+     "word": "stewards",
+     "start": 20.305,
+     "end": 20.605
+    },
+    {
+     "word": "put",
+     "start": 20.605,
+     "end": 20.925
+    },
+    {
+     "word": "most",
+     "start": 20.925,
+     "end": 21.305
+    },
+    {
+     "word": "of",
+     "start": 21.305,
+     "end": 21.485
+    },
+    {
+     "word": "the",
+     "start": 21.485,
+     "end": 21.585
+    },
+    {
+     "word": "blame",
+     "start": 21.585,
+     "end": 21.785
+    },
+    {
+     "word": "on",
+     "start": 21.785,
+     "end": 22.005
+    },
+    {
+     "word": "Hamilton,",
+     "start": 22.005,
+     "end": 22.365
+    },
+    {
+     "word": "because",
+     "start": 22.365,
+     "end": 22.885
+    },
+    {
+     "word": "there",
+     "start": 22.885,
+     "end": 23.085
+    },
+    {
+     "word": "was",
+     "start": 23.085,
+     "end": 23.225
+    },
+    {
+     "word": "room",
+     "start": 23.225,
+     "end": 23.465
+    },
+    {
+     "word": "on",
+     "start": 23.465,
+     "end": 23.645
+    },
+    {
+     "word": "the",
+     "start": 23.645,
+     "end": 23.745
+    },
+    {
+     "word": "inside",
+     "start": 23.745,
+     "end": 24.145
+    },
+    {
+     "word": "that",
+     "start": 24.145,
+     "end": 24.365
+    },
+    {
+     "word": "he",
+     "start": 24.365,
+     "end": 24.465
+    },
+    {
+     "word": "hadn't",
+     "start": 24.465,
+     "end": 24.765
+    },
+    {
+     "word": "used.",
+     "start": 24.765,
+     "end": 25.145
+    },
+    {
+     "word": "Most,",
+     "start": 25.665,
+     "end": 25.905
+    },
+    {
+     "word": "but",
+     "start": 26.325,
+     "end": 26.445
+    },
+    {
+     "word": "not",
+     "start": 26.445,
+     "end": 26.625
+    },
+    {
+     "word": "all.",
+     "start": 26.625,
+     "end": 26.945
+    },
+    {
+     "word": "He",
+     "start": 27.545,
+     "end": 27.685
+    },
+    {
+     "word": "gets",
+     "start": 27.685,
+     "end": 27.845
+    },
+    {
+     "word": "a",
+     "start": 27.845,
+     "end": 28.005
+    },
+    {
+     "word": "ten",
+     "start": 28.005,
+     "end": 28.165
+    },
+    {
+     "word": "second",
+     "start": 28.165,
+     "end": 28.365
+    },
+    {
+     "word": "penalty,",
+     "start": 28.365,
+     "end": 28.805
+    },
+    {
+     "word": "and",
+     "start": 28.805,
+     "end": 29.125
+    },
+    {
+     "word": "wins",
+     "start": 29.125,
+     "end": 29.345
+    },
+    {
+     "word": "the",
+     "start": 29.345,
+     "end": 29.525
+    },
+    {
+     "word": "race",
+     "start": 29.525,
+     "end": 29.785
+    },
+    {
+     "word": "anyway.",
+     "start": 29.785,
+     "end": 30.145
+    },
+    {
+     "word": "Red",
+     "start": 31.045,
+     "end": 31.245
+    },
+    {
+     "word": "Bull",
+     "start": 31.245,
+     "end": 31.445
+    },
+    {
+     "word": "are",
+     "start": 31.445,
+     "end": 31.685
+    },
+    {
+     "word": "furious.",
+     "start": 31.685,
+     "end": 32.065
+    },
+    {
+     "word": "In",
+     "start": 32.485,
+     "end": 32.585
+    },
+    {
+     "word": "one",
+     "start": 32.585,
+     "end": 32.765
+    },
+    {
+     "word": "afternoon,",
+     "start": 32.765,
+     "end": 33.165
+    },
+    {
+     "word": "thirty",
+     "start": 33.165,
+     "end": 33.415
+    },
+    {
+     "word": "three",
+     "start": 33.415,
+     "end": 33.665
+    },
+    {
+     "word": "points",
+     "start": 33.665,
+     "end": 34.045
+    },
+    {
+     "word": "becomes",
+     "start": 34.045,
+     "end": 34.445
+    },
+    {
+     "word": "eight.",
+     "start": 34.445,
+     "end": 34.845
+    },
+    {
+     "word": "At",
+     "start": 35.606,
+     "end": 35.766
+    },
+    {
+     "word": "the",
+     "start": 35.766,
+     "end": 35.866
+    },
+    {
+     "word": "next",
+     "start": 35.866,
+     "end": 36.046
+    },
+    {
+     "word": "race,",
+     "start": 36.046,
+     "end": 36.406
+    },
+    {
+     "word": "Hamilton's",
+     "start": 36.846,
+     "end": 37.186
+    },
+    {
+     "word": "teammate",
+     "start": 37.186,
+     "end": 37.466
+    },
+    {
+     "word": "brakes",
+     "start": 37.466,
+     "end": 37.846
+    },
+    {
+     "word": "too",
+     "start": 37.846,
+     "end": 38.126
+    },
+    {
+     "word": "late,",
+     "start": 38.126,
+     "end": 38.386
+    },
+    {
+     "word": "causes",
+     "start": 38.586,
+     "end": 38.766
+    },
+    {
+     "word": "a",
+     "start": 38.766,
+     "end": 38.966
+    },
+    {
+     "word": "pile-up,",
+     "start": 38.966,
+     "end": 39.866
+    },
+    {
+     "word": "and",
+     "start": 39.866,
+     "end": 39.906
+    },
+    {
+     "word": "Verstappen",
+     "start": 39.906,
+     "end": 40.446
+    },
+    {
+     "word": "limps",
+     "start": 40.446,
+     "end": 40.686
+    },
+    {
+     "word": "home",
+     "start": 40.686,
+     "end": 40.846
+    },
+    {
+     "word": "in",
+     "start": 40.846,
+     "end": 40.986
+    },
+    {
+     "word": "a",
+     "start": 40.986,
+     "end": 41.126
+    },
+    {
+     "word": "damaged",
+     "start": 41.126,
+     "end": 41.426
+    },
+    {
+     "word": "car.",
+     "start": 41.426,
+     "end": 42.066
+    },
+    {
+     "word": "Now",
+     "start": 42.646,
+     "end": 42.826
+    },
+    {
+     "word": "Hamilton's",
+     "start": 42.826,
+     "end": 43.346
+    },
+    {
+     "word": "ahead.",
+     "start": 43.346,
+     "end": 43.566
+    },
+    {
+     "word": "Nobody",
+     "start": 44.226,
+     "end": 44.426
+    },
+    {
+     "word": "at",
+     "start": 44.426,
+     "end": 44.646
+    },
+    {
+     "word": "Red",
+     "start": 44.646,
+     "end": 44.846
+    },
+    {
+     "word": "Bull",
+     "start": 44.846,
+     "end": 44.986
+    },
+    {
+     "word": "is",
+     "start": 44.986,
+     "end": 45.166
+    },
+    {
+     "word": "feeling",
+     "start": 45.166,
+     "end": 45.426
+    },
+    {
+     "word": "charitable.",
+     "start": 45.426,
+     "end": 45.766
+    },
+    {
+     "word": "In",
+     "start": 46.632,
+     "end": 46.852
+    },
+    {
+     "word": "September,",
+     "start": 46.852,
+     "end": 47.192
+    },
+    {
+     "word": "in",
+     "start": 47.432,
+     "end": 47.552
+    },
+    {
+     "word": "Italy,",
+     "start": 47.552,
+     "end": 47.872
+    },
+    {
+     "word": "they",
+     "start": 48.132,
+     "end": 48.212
+    },
+    {
+     "word": "do",
+     "start": 48.212,
+     "end": 48.432
+    },
+    {
+     "word": "it",
+     "start": 48.432,
+     "end": 48.552
+    },
+    {
+     "word": "again.",
+     "start": 48.552,
+     "end": 48.892
+    },
+    {
+     "word": "Verstappen",
+     "start": 49.332,
+     "end": 49.612
+    },
+    {
+     "word": "goes",
+     "start": 49.612,
+     "end": 49.772
+    },
+    {
+     "word": "for",
+     "start": 49.772,
+     "end": 49.972
+    },
+    {
+     "word": "a",
+     "start": 49.972,
+     "end": 50.072
+    },
+    {
+     "word": "gap",
+     "start": 50.072,
+     "end": 50.252
+    },
+    {
+     "word": "too",
+     "start": 50.252,
+     "end": 50.512
+    },
+    {
+     "word": "late,",
+     "start": 50.512,
+     "end": 50.792
+    },
+    {
+     "word": "and",
+     "start": 51.092,
+     "end": 51.212
+    },
+    {
+     "word": "his",
+     "start": 51.212,
+     "end": 51.332
+    },
+    {
+     "word": "car",
+     "start": 51.332,
+     "end": 51.612
+    },
+    {
+     "word": "ends",
+     "start": 51.612,
+     "end": 51.872
+    },
+    {
+     "word": "up",
+     "start": 51.872,
+     "end": 52.072
+    },
+    {
+     "word": "on",
+     "start": 52.072,
+     "end": 52.292
+    },
+    {
+     "word": "top",
+     "start": 52.292,
+     "end": 52.532
+    },
+    {
+     "word": "of",
+     "start": 52.532,
+     "end": 52.732
+    },
+    {
+     "word": "Hamilton's.",
+     "start": 52.732,
+     "end": 53.372
+    },
+    {
+     "word": "What",
+     "start": 53.572,
+     "end": 53.732
+    },
+    {
+     "word": "keeps",
+     "start": 53.732,
+     "end": 53.992
+    },
+    {
+     "word": "the",
+     "start": 53.992,
+     "end": 54.192
+    },
+    {
+     "word": "wheel",
+     "start": 54.192,
+     "end": 54.372
+    },
+    {
+     "word": "off",
+     "start": 54.372,
+     "end": 54.672
+    },
+    {
+     "word": "Hamilton's",
+     "start": 54.672,
+     "end": 55.312
+    },
+    {
+     "word": "head",
+     "start": 55.312,
+     "end": 55.452
+    },
+    {
+     "word": "is",
+     "start": 55.452,
+     "end": 55.792
+    },
+    {
+     "word": "a",
+     "start": 55.792,
+     "end": 55.952
+    },
+    {
+     "word": "titanium",
+     "start": 55.952,
+     "end": 56.352
+    },
+    {
+     "word": "hoop",
+     "start": 56.352,
+     "end": 56.792
+    },
+    {
+     "word": "called",
+     "start": 56.792,
+     "end": 57.152
+    },
+    {
+     "word": "the",
+     "start": 57.152,
+     "end": 57.412
+    },
+    {
+     "word": "halo.",
+     "start": 57.412,
+     "end": 57.752
+    },
+    {
+     "word": "This",
+     "start": 58.252,
+     "end": 58.432
+    },
+    {
+     "word": "time,",
+     "start": 58.432,
+     "end": 58.712
+    },
+    {
+     "word": "the",
+     "start": 58.892,
+     "end": 58.912
+    },
+    {
+     "word": "stewards",
+     "start": 58.912,
+     "end": 59.312
+    },
+    {
+     "word": "mostly",
+     "start": 59.312,
+     "end": 59.912
+    },
+    {
+     "word": "blame",
+     "start": 59.912,
+     "end": 60.232
+    },
+    {
+     "word": "Verstappen.",
+     "start": 60.232,
+     "end": 60.792
+    }
+   ]
+  },
+  {
+   "scene": "04-comeback",
+   "file": "04-comeback.flac",
+   "sha256": "d56563a153bc27b58fa4b7c026840bfd224527b10b494ce51e91875e06a0c7dd",
+   "start": 142.548,
+   "duration": 65.551,
+   "words": [
+    {
+     "word": "By",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "Mexico,",
+     "start": 0.16,
+     "end": 0.62
+    },
+    {
+     "word": "Verstappen's",
+     "start": 1.16,
+     "end": 1.7
+    },
+    {
+     "word": "nineteen",
+     "start": 1.7,
+     "end": 2.02
+    },
+    {
+     "word": "points",
+     "start": 2.02,
+     "end": 2.34
+    },
+    {
+     "word": "ahead",
+     "start": 2.34,
+     "end": 2.64
+    },
+    {
+     "word": "with",
+     "start": 2.64,
+     "end": 2.84
+    },
+    {
+     "word": "four",
+     "start": 2.84,
+     "end": 3.12
+    },
+    {
+     "word": "races",
+     "start": 3.12,
+     "end": 3.44
+    },
+    {
+     "word": "to",
+     "start": 3.44,
+     "end": 3.62
+    },
+    {
+     "word": "go.",
+     "start": 3.62,
+     "end": 3.9
+    },
+    {
+     "word": "Hamilton",
+     "start": 4.66,
+     "end": 4.84
+    },
+    {
+     "word": "has",
+     "start": 4.84,
+     "end": 5.1
+    },
+    {
+     "word": "to",
+     "start": 5.1,
+     "end": 5.28
+    },
+    {
+     "word": "win",
+     "start": 5.28,
+     "end": 5.44
+    },
+    {
+     "word": "nearly",
+     "start": 5.44,
+     "end": 5.68
+    },
+    {
+     "word": "everything.",
+     "start": 5.68,
+     "end": 6.2
+    },
+    {
+     "word": "And",
+     "start": 6.66,
+     "end": 6.72
+    },
+    {
+     "word": "in",
+     "start": 6.72,
+     "end": 6.82
+    },
+    {
+     "word": "Brazil,",
+     "start": 6.82,
+     "end": 7.18
+    },
+    {
+     "word": "it",
+     "start": 7.52,
+     "end": 7.64
+    },
+    {
+     "word": "goes",
+     "start": 7.64,
+     "end": 7.8
+    },
+    {
+     "word": "wrong",
+     "start": 7.8,
+     "end": 8.1
+    },
+    {
+     "word": "before",
+     "start": 8.1,
+     "end": 8.46
+    },
+    {
+     "word": "he's",
+     "start": 8.46,
+     "end": 8.66
+    },
+    {
+     "word": "started.",
+     "start": 8.66,
+     "end": 8.94
+    },
+    {
+     "word": "On",
+     "start": 9.729,
+     "end": 10.089
+    },
+    {
+     "word": "the",
+     "start": 10.089,
+     "end": 10.209
+    },
+    {
+     "word": "back",
+     "start": 10.209,
+     "end": 10.409
+    },
+    {
+     "word": "of",
+     "start": 10.409,
+     "end": 10.549
+    },
+    {
+     "word": "the",
+     "start": 10.549,
+     "end": 10.649
+    },
+    {
+     "word": "car",
+     "start": 10.649,
+     "end": 10.849
+    },
+    {
+     "word": "there's",
+     "start": 10.949,
+     "end": 11.089
+    },
+    {
+     "word": "a",
+     "start": 11.089,
+     "end": 11.229
+    },
+    {
+     "word": "flap",
+     "start": 11.229,
+     "end": 11.429
+    },
+    {
+     "word": "that",
+     "start": 11.429,
+     "end": 11.589
+    },
+    {
+     "word": "opens",
+     "start": 11.589,
+     "end": 11.829
+    },
+    {
+     "word": "on",
+     "start": 11.829,
+     "end": 12.009
+    },
+    {
+     "word": "the",
+     "start": 12.009,
+     "end": 12.229
+    },
+    {
+     "word": "straights,",
+     "start": 12.229,
+     "end": 12.629
+    },
+    {
+     "word": "so",
+     "start": 12.729,
+     "end": 12.889
+    },
+    {
+     "word": "the",
+     "start": 12.889,
+     "end": 13.009
+    },
+    {
+     "word": "air",
+     "start": 13.009,
+     "end": 13.209
+    },
+    {
+     "word": "slips",
+     "start": 13.209,
+     "end": 13.669
+    },
+    {
+     "word": "through",
+     "start": 13.669,
+     "end": 14.049
+    },
+    {
+     "word": "instead",
+     "start": 14.049,
+     "end": 14.469
+    },
+    {
+     "word": "of",
+     "start": 14.469,
+     "end": 14.609
+    },
+    {
+     "word": "dragging.",
+     "start": 14.609,
+     "end": 14.949
+    },
+    {
+     "word": "The",
+     "start": 15.889,
+     "end": 16.029
+    },
+    {
+     "word": "slot",
+     "start": 16.029,
+     "end": 16.369
+    },
+    {
+     "word": "can't",
+     "start": 16.369,
+     "end": 16.829
+    },
+    {
+     "word": "be",
+     "start": 16.829,
+     "end": 16.949
+    },
+    {
+     "word": "wider",
+     "start": 16.949,
+     "end": 17.249
+    },
+    {
+     "word": "than",
+     "start": 17.249,
+     "end": 17.489
+    },
+    {
+     "word": "eighty",
+     "start": 17.489,
+     "end": 17.929
+    },
+    {
+     "word": "five",
+     "start": 17.929,
+     "end": 18.369
+    },
+    {
+     "word": "millimetres,",
+     "start": 18.369,
+     "end": 18.809
+    },
+    {
+     "word": "and",
+     "start": 18.809,
+     "end": 19.049
+    },
+    {
+     "word": "the",
+     "start": 19.049,
+     "end": 19.169
+    },
+    {
+     "word": "officials",
+     "start": 19.169,
+     "end": 19.529
+    },
+    {
+     "word": "check",
+     "start": 19.529,
+     "end": 19.929
+    },
+    {
+     "word": "it",
+     "start": 19.929,
+     "end": 20.129
+    },
+    {
+     "word": "by",
+     "start": 20.129,
+     "end": 20.289
+    },
+    {
+     "word": "pushing",
+     "start": 20.289,
+     "end": 20.689
+    },
+    {
+     "word": "a",
+     "start": 20.689,
+     "end": 20.969
+    },
+    {
+     "word": "gauge",
+     "start": 20.969,
+     "end": 21.189
+    },
+    {
+     "word": "into",
+     "start": 21.189,
+     "end": 21.489
+    },
+    {
+     "word": "it,",
+     "start": 21.489,
+     "end": 21.769
+    },
+    {
+     "word": "like",
+     "start": 21.909,
+     "end": 22.049
+    },
+    {
+     "word": "testing",
+     "start": 22.049,
+     "end": 22.409
+    },
+    {
+     "word": "a",
+     "start": 22.409,
+     "end": 22.609
+    },
+    {
+     "word": "gap",
+     "start": 22.609,
+     "end": 22.869
+    },
+    {
+     "word": "under",
+     "start": 22.869,
+     "end": 23.309
+    },
+    {
+     "word": "a",
+     "start": 23.309,
+     "end": 23.649
+    },
+    {
+     "word": "door.",
+     "start": 23.649,
+     "end": 23.909
+    },
+    {
+     "word": "In",
+     "start": 24.409,
+     "end": 24.549
+    },
+    {
+     "word": "the",
+     "start": 24.549,
+     "end": 24.669
+    },
+    {
+     "word": "middle,",
+     "start": 24.669,
+     "end": 24.889
+    },
+    {
+     "word": "the",
+     "start": 25.129,
+     "end": 25.269
+    },
+    {
+     "word": "gauge",
+     "start": 25.269,
+     "end": 25.569
+    },
+    {
+     "word": "stops.",
+     "start": 25.569,
+     "end": 25.969
+    },
+    {
+     "word": "At",
+     "start": 26.489,
+     "end": 26.629
+    },
+    {
+     "word": "the",
+     "start": 26.629,
+     "end": 26.749
+    },
+    {
+     "word": "outer",
+     "start": 26.749,
+     "end": 26.929
+    },
+    {
+     "word": "edge,",
+     "start": 26.929,
+     "end": 27.289
+    },
+    {
+     "word": "it",
+     "start": 27.429,
+     "end": 27.589
+    },
+    {
+     "word": "goes",
+     "start": 27.589,
+     "end": 27.749
+    },
+    {
+     "word": "through.",
+     "start": 27.749,
+     "end": 28.109
+    },
+    {
+     "word": "Mercedes",
+     "start": 28.818,
+     "end": 29.258
+    },
+    {
+     "word": "said",
+     "start": 29.258,
+     "end": 29.658
+    },
+    {
+     "word": "it",
+     "start": 29.658,
+     "end": 29.778
+    },
+    {
+     "word": "was",
+     "start": 29.778,
+     "end": 29.898
+    },
+    {
+     "word": "over",
+     "start": 29.898,
+     "end": 30.178
+    },
+    {
+     "word": "by",
+     "start": 30.178,
+     "end": 30.438
+    },
+    {
+     "word": "a",
+     "start": 30.438,
+     "end": 30.598
+    },
+    {
+     "word": "fifth",
+     "start": 30.598,
+     "end": 30.918
+    },
+    {
+     "word": "of",
+     "start": 30.918,
+     "end": 31.278
+    },
+    {
+     "word": "a",
+     "start": 31.278,
+     "end": 31.338
+    },
+    {
+     "word": "millimetre.",
+     "start": 31.338,
+     "end": 32.418
+    },
+    {
+     "word": "That's",
+     "start": 32.418,
+     "end": 32.618
+    },
+    {
+     "word": "about",
+     "start": 32.618,
+     "end": 32.758
+    },
+    {
+     "word": "two",
+     "start": 32.758,
+     "end": 33.038
+    },
+    {
+     "word": "sheets",
+     "start": 33.038,
+     "end": 33.238
+    },
+    {
+     "word": "of",
+     "start": 33.238,
+     "end": 33.398
+    },
+    {
+     "word": "paper.",
+     "start": 33.398,
+     "end": 33.678
+    },
+    {
+     "word": "The",
+     "start": 34.518,
+     "end": 34.618
+    },
+    {
+     "word": "stewards",
+     "start": 34.618,
+     "end": 35.058
+    },
+    {
+     "word": "accepted",
+     "start": 35.058,
+     "end": 35.558
+    },
+    {
+     "word": "that",
+     "start": 35.558,
+     "end": 35.818
+    },
+    {
+     "word": "something",
+     "start": 35.818,
+     "end": 36.098
+    },
+    {
+     "word": "had",
+     "start": 36.098,
+     "end": 36.338
+    },
+    {
+     "word": "gone",
+     "start": 36.338,
+     "end": 36.538
+    },
+    {
+     "word": "wrong",
+     "start": 36.538,
+     "end": 36.818
+    },
+    {
+     "word": "with",
+     "start": 36.818,
+     "end": 36.958
+    },
+    {
+     "word": "the",
+     "start": 36.958,
+     "end": 37.098
+    },
+    {
+     "word": "part,",
+     "start": 37.098,
+     "end": 37.338
+    },
+    {
+     "word": "and",
+     "start": 37.338,
+     "end": 37.818
+    },
+    {
+     "word": "that",
+     "start": 37.818,
+     "end": 37.938
+    },
+    {
+     "word": "nobody",
+     "start": 37.938,
+     "end": 38.258
+    },
+    {
+     "word": "was",
+     "start": 38.258,
+     "end": 38.538
+    },
+    {
+     "word": "cheating.",
+     "start": 38.538,
+     "end": 38.818
+    },
+    {
+     "word": "But",
+     "start": 39.718,
+     "end": 39.938
+    },
+    {
+     "word": "a",
+     "start": 39.938,
+     "end": 40.078
+    },
+    {
+     "word": "limit's",
+     "start": 40.078,
+     "end": 40.478
+    },
+    {
+     "word": "a",
+     "start": 40.478,
+     "end": 40.538
+    },
+    {
+     "word": "limit.",
+     "start": 40.538,
+     "end": 40.798
+    },
+    {
+     "word": "Hamilton's",
+     "start": 41.378,
+     "end": 41.818
+    },
+    {
+     "word": "fastest",
+     "start": 41.818,
+     "end": 42.178
+    },
+    {
+     "word": "in",
+     "start": 42.178,
+     "end": 42.378
+    },
+    {
+     "word": "qualifying,",
+     "start": 42.378,
+     "end": 42.878
+    },
+    {
+     "word": "and",
+     "start": 43.418,
+     "end": 43.538
+    },
+    {
+     "word": "he's",
+     "start": 43.538,
+     "end": 43.798
+    },
+    {
+     "word": "sent",
+     "start": 43.798,
+     "end": 43.958
+    },
+    {
+     "word": "to",
+     "start": 43.958,
+     "end": 44.118
+    },
+    {
+     "word": "the",
+     "start": 44.118,
+     "end": 44.218
+    },
+    {
+     "word": "back.",
+     "start": 44.218,
+     "end": 44.478
+    },
+    {
+     "word": "In",
+     "start": 45.249,
+     "end": 45.429
+    },
+    {
+     "word": "Saturday's",
+     "start": 45.429,
+     "end": 45.829
+    },
+    {
+     "word": "short",
+     "start": 45.829,
+     "end": 45.969
+    },
+    {
+     "word": "race,",
+     "start": 45.969,
+     "end": 46.269
+    },
+    {
+     "word": "he",
+     "start": 46.489,
+     "end": 46.509
+    },
+    {
+     "word": "goes",
+     "start": 46.509,
+     "end": 46.729
+    },
+    {
+     "word": "from",
+     "start": 46.729,
+     "end": 47.069
+    },
+    {
+     "word": "last",
+     "start": 47.069,
+     "end": 47.389
+    },
+    {
+     "word": "to",
+     "start": 47.389,
+     "end": 47.709
+    },
+    {
+     "word": "fifth.",
+     "start": 47.709,
+     "end": 47.909
+    },
+    {
+     "word": "Then",
+     "start": 48.509,
+     "end": 48.669
+    },
+    {
+     "word": "an",
+     "start": 48.669,
+     "end": 48.809
+    },
+    {
+     "word": "engine",
+     "start": 48.809,
+     "end": 49.069
+    },
+    {
+     "word": "penalty",
+     "start": 49.069,
+     "end": 49.509
+    },
+    {
+     "word": "drops",
+     "start": 49.509,
+     "end": 49.829
+    },
+    {
+     "word": "him",
+     "start": 49.829,
+     "end": 50.049
+    },
+    {
+     "word": "to",
+     "start": 50.049,
+     "end": 50.229
+    },
+    {
+     "word": "tenth",
+     "start": 50.229,
+     "end": 50.429
+    },
+    {
+     "word": "for",
+     "start": 50.429,
+     "end": 50.649
+    },
+    {
+     "word": "Sunday.",
+     "start": 50.649,
+     "end": 50.969
+    },
+    {
+     "word": "And",
+     "start": 51.269,
+     "end": 51.649
+    },
+    {
+     "word": "he",
+     "start": 51.649,
+     "end": 51.949
+    },
+    {
+     "word": "wins",
+     "start": 51.949,
+     "end": 52.129
+    },
+    {
+     "word": "it.",
+     "start": 52.129,
+     "end": 52.429
+    },
+    {
+     "word": "On",
+     "start": 52.849,
+     "end": 52.949
+    },
+    {
+     "word": "the",
+     "start": 52.949,
+     "end": 53.089
+    },
+    {
+     "word": "way,",
+     "start": 53.089,
+     "end": 53.289
+    },
+    {
+     "word": "Verstappen",
+     "start": 53.449,
+     "end": 53.929
+    },
+    {
+     "word": "defends",
+     "start": 53.929,
+     "end": 54.229
+    },
+    {
+     "word": "so",
+     "start": 54.229,
+     "end": 54.629
+    },
+    {
+     "word": "hard",
+     "start": 54.629,
+     "end": 54.969
+    },
+    {
+     "word": "that",
+     "start": 54.969,
+     "end": 55.209
+    },
+    {
+     "word": "they",
+     "start": 55.209,
+     "end": 55.349
+    },
+    {
+     "word": "both",
+     "start": 55.349,
+     "end": 55.669
+    },
+    {
+     "word": "end",
+     "start": 55.669,
+     "end": 55.929
+    },
+    {
+     "word": "up",
+     "start": 55.929,
+     "end": 56.109
+    },
+    {
+     "word": "off",
+     "start": 56.109,
+     "end": 56.249
+    },
+    {
+     "word": "the",
+     "start": 56.249,
+     "end": 56.389
+    },
+    {
+     "word": "track,",
+     "start": 56.389,
+     "end": 56.669
+    },
+    {
+     "word": "and",
+     "start": 56.989,
+     "end": 57.109
+    },
+    {
+     "word": "the",
+     "start": 57.109,
+     "end": 57.189
+    },
+    {
+     "word": "stewards",
+     "start": 57.189,
+     "end": 57.449
+    },
+    {
+     "word": "let",
+     "start": 57.449,
+     "end": 57.729
+    },
+    {
+     "word": "it",
+     "start": 57.729,
+     "end": 57.849
+    },
+    {
+     "word": "go.",
+     "start": 57.849,
+     "end": 58.089
+    },
+    {
+     "word": "Remember",
+     "start": 58.782,
+     "end": 59.062
+    },
+    {
+     "word": "that,",
+     "start": 59.062,
+     "end": 59.362
+    },
+    {
+     "word": "because",
+     "start": 59.582,
+     "end": 59.942
+    },
+    {
+     "word": "it's",
+     "start": 59.942,
+     "end": 60.242
+    },
+    {
+     "word": "about",
+     "start": 60.242,
+     "end": 60.402
+    },
+    {
+     "word": "to",
+     "start": 60.402,
+     "end": 60.562
+    },
+    {
+     "word": "matter.",
+     "start": 60.562,
+     "end": 60.882
+    },
+    {
+     "word": "Hamilton",
+     "start": 61.442,
+     "end": 61.522
+    },
+    {
+     "word": "wins",
+     "start": 61.522,
+     "end": 61.802
+    },
+    {
+     "word": "again",
+     "start": 61.802,
+     "end": 62.142
+    },
+    {
+     "word": "in",
+     "start": 62.142,
+     "end": 62.402
+    },
+    {
+     "word": "Qatar.",
+     "start": 62.402,
+     "end": 62.702
+    },
+    {
+     "word": "It's",
+     "start": 63.182,
+     "end": 63.342
+    },
+    {
+     "word": "eight",
+     "start": 63.342,
+     "end": 63.502
+    },
+    {
+     "word": "points,",
+     "start": 63.502,
+     "end": 63.902
+    },
+    {
+     "word": "with",
+     "start": 64.282,
+     "end": 64.402
+    },
+    {
+     "word": "two",
+     "start": 64.402,
+     "end": 64.642
+    },
+    {
+     "word": "races",
+     "start": 64.642,
+     "end": 64.962
+    },
+    {
+     "word": "left.",
+     "start": 64.962,
+     "end": 65.282
+    }
+   ]
+  },
+  {
+   "scene": "05-jeddah",
+   "file": "05-jeddah.flac",
+   "sha256": "9a6f5da5ef39664b280e3ae6471cc3a337fef321f88825e1e909861a1f3bf298",
+   "start": 208.899,
+   "duration": 57.507,
+   "words": [
+    {
+     "word": "Saudi",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "word": "Arabia.",
+     "start": 0.38,
+     "end": 0.86
+    },
+    {
+     "word": "Verstappen",
+     "start": 1.44,
+     "end": 1.96
+    },
+    {
+     "word": "runs",
+     "start": 1.96,
+     "end": 2.26
+    },
+    {
+     "word": "off",
+     "start": 2.26,
+     "end": 2.52
+    },
+    {
+     "word": "the",
+     "start": 2.52,
+     "end": 2.66
+    },
+    {
+     "word": "track",
+     "start": 2.66,
+     "end": 2.88
+    },
+    {
+     "word": "again",
+     "start": 2.88,
+     "end": 3.18
+    },
+    {
+     "word": "while",
+     "start": 3.18,
+     "end": 3.4
+    },
+    {
+     "word": "he's",
+     "start": 3.4,
+     "end": 3.58
+    },
+    {
+     "word": "defending,",
+     "start": 3.58,
+     "end": 3.94
+    },
+    {
+     "word": "and",
+     "start": 4.32,
+     "end": 4.44
+    },
+    {
+     "word": "this",
+     "start": 4.44,
+     "end": 4.6
+    },
+    {
+     "word": "time",
+     "start": 4.6,
+     "end": 4.9
+    },
+    {
+     "word": "he's",
+     "start": 4.98,
+     "end": 5.24
+    },
+    {
+     "word": "told",
+     "start": 5.24,
+     "end": 5.5
+    },
+    {
+     "word": "to",
+     "start": 5.5,
+     "end": 5.8
+    },
+    {
+     "word": "give",
+     "start": 5.8,
+     "end": 5.92
+    },
+    {
+     "word": "the",
+     "start": 5.92,
+     "end": 6.06
+    },
+    {
+     "word": "place",
+     "start": 6.06,
+     "end": 6.26
+    },
+    {
+     "word": "back.",
+     "start": 6.26,
+     "end": 6.62
+    },
+    {
+     "word": "But",
+     "start": 7.64,
+     "end": 7.78
+    },
+    {
+     "word": "there's",
+     "start": 7.78,
+     "end": 8.0
+    },
+    {
+     "word": "a",
+     "start": 8.0,
+     "end": 8.14
+    },
+    {
+     "word": "line",
+     "start": 8.14,
+     "end": 8.32
+    },
+    {
+     "word": "across",
+     "start": 8.32,
+     "end": 8.64
+    },
+    {
+     "word": "the",
+     "start": 8.64,
+     "end": 8.88
+    },
+    {
+     "word": "track,",
+     "start": 8.88,
+     "end": 9.14
+    },
+    {
+     "word": "just",
+     "start": 9.14,
+     "end": 9.4
+    },
+    {
+     "word": "before",
+     "start": 9.4,
+     "end": 9.74
+    },
+    {
+     "word": "the",
+     "start": 9.74,
+     "end": 9.88
+    },
+    {
+     "word": "last",
+     "start": 9.88,
+     "end": 10.16
+    },
+    {
+     "word": "corner,",
+     "start": 10.16,
+     "end": 10.48
+    },
+    {
+     "word": "and",
+     "start": 10.92,
+     "end": 11.14
+    },
+    {
+     "word": "whoever",
+     "start": 11.14,
+     "end": 11.38
+    },
+    {
+     "word": "crosses",
+     "start": 11.38,
+     "end": 11.88
+    },
+    {
+     "word": "it",
+     "start": 11.88,
+     "end": 12.12
+    },
+    {
+     "word": "second",
+     "start": 12.12,
+     "end": 12.42
+    },
+    {
+     "word": "gets",
+     "start": 12.42,
+     "end": 12.66
+    },
+    {
+     "word": "to",
+     "start": 12.66,
+     "end": 12.84
+    },
+    {
+     "word": "open",
+     "start": 12.84,
+     "end": 13.0
+    },
+    {
+     "word": "that",
+     "start": 13.0,
+     "end": 13.2
+    },
+    {
+     "word": "flap",
+     "start": 13.2,
+     "end": 13.46
+    },
+    {
+     "word": "on",
+     "start": 13.46,
+     "end": 13.64
+    },
+    {
+     "word": "the",
+     "start": 13.64,
+     "end": 13.74
+    },
+    {
+     "word": "next",
+     "start": 13.74,
+     "end": 13.92
+    },
+    {
+     "word": "straight.",
+     "start": 13.92,
+     "end": 14.24
+    },
+    {
+     "word": "So",
+     "start": 15.3,
+     "end": 15.48
+    },
+    {
+     "word": "going",
+     "start": 15.48,
+     "end": 15.8
+    },
+    {
+     "word": "first",
+     "start": 15.8,
+     "end": 16.12
+    },
+    {
+     "word": "is",
+     "start": 16.12,
+     "end": 16.42
+    },
+    {
+     "word": "nearly",
+     "start": 16.42,
+     "end": 16.66
+    },
+    {
+     "word": "as",
+     "start": 16.66,
+     "end": 16.92
+    },
+    {
+     "word": "bad",
+     "start": 16.92,
+     "end": 17.12
+    },
+    {
+     "word": "as",
+     "start": 17.12,
+     "end": 17.3
+    },
+    {
+     "word": "being",
+     "start": 17.3,
+     "end": 17.44
+    },
+    {
+     "word": "passed.",
+     "start": 17.44,
+     "end": 17.86
+    },
+    {
+     "word": "Verstappen",
+     "start": 18.636,
+     "end": 19.216
+    },
+    {
+     "word": "slows",
+     "start": 19.216,
+     "end": 19.496
+    },
+    {
+     "word": "down",
+     "start": 19.496,
+     "end": 19.896
+    },
+    {
+     "word": "to",
+     "start": 19.896,
+     "end": 20.096
+    },
+    {
+     "word": "let",
+     "start": 20.096,
+     "end": 20.236
+    },
+    {
+     "word": "Hamilton",
+     "start": 20.236,
+     "end": 20.656
+    },
+    {
+     "word": "through",
+     "start": 20.656,
+     "end": 21.096
+    },
+    {
+     "word": "before",
+     "start": 21.096,
+     "end": 21.416
+    },
+    {
+     "word": "the",
+     "start": 21.416,
+     "end": 21.596
+    },
+    {
+     "word": "line.",
+     "start": 21.596,
+     "end": 21.916
+    },
+    {
+     "word": "Hamilton",
+     "start": 23.076,
+     "end": 23.256
+    },
+    {
+     "word": "says",
+     "start": 23.256,
+     "end": 23.636
+    },
+    {
+     "word": "nobody",
+     "start": 23.636,
+     "end": 24.016
+    },
+    {
+     "word": "had",
+     "start": 24.016,
+     "end": 24.356
+    },
+    {
+     "word": "told",
+     "start": 24.356,
+     "end": 24.556
+    },
+    {
+     "word": "him",
+     "start": 24.556,
+     "end": 24.736
+    },
+    {
+     "word": "what",
+     "start": 24.736,
+     "end": 24.836
+    },
+    {
+     "word": "was",
+     "start": 24.836,
+     "end": 24.976
+    },
+    {
+     "word": "going",
+     "start": 24.976,
+     "end": 25.216
+    },
+    {
+     "word": "on,",
+     "start": 25.216,
+     "end": 25.616
+    },
+    {
+     "word": "but",
+     "start": 25.796,
+     "end": 25.996
+    },
+    {
+     "word": "he",
+     "start": 25.996,
+     "end": 26.136
+    },
+    {
+     "word": "doesn't",
+     "start": 26.136,
+     "end": 26.416
+    },
+    {
+     "word": "want",
+     "start": 26.416,
+     "end": 26.556
+    },
+    {
+     "word": "to",
+     "start": 26.556,
+     "end": 26.656
+    },
+    {
+     "word": "go",
+     "start": 26.656,
+     "end": 26.776
+    },
+    {
+     "word": "first",
+     "start": 26.776,
+     "end": 27.096
+    },
+    {
+     "word": "either.",
+     "start": 27.096,
+     "end": 27.456
+    },
+    {
+     "word": "So",
+     "start": 28.456,
+     "end": 28.616
+    },
+    {
+     "word": "you've",
+     "start": 28.616,
+     "end": 28.756
+    },
+    {
+     "word": "got",
+     "start": 28.756,
+     "end": 28.876
+    },
+    {
+     "word": "two",
+     "start": 28.876,
+     "end": 29.116
+    },
+    {
+     "word": "men",
+     "start": 29.116,
+     "end": 29.396
+    },
+    {
+     "word": "fighting",
+     "start": 29.396,
+     "end": 29.776
+    },
+    {
+     "word": "for",
+     "start": 29.776,
+     "end": 30.076
+    },
+    {
+     "word": "a",
+     "start": 30.076,
+     "end": 30.216
+    },
+    {
+     "word": "world",
+     "start": 30.216,
+     "end": 30.436
+    },
+    {
+     "word": "championship,",
+     "start": 30.436,
+     "end": 31.096
+    },
+    {
+     "word": "at",
+     "start": 31.536,
+     "end": 31.636
+    },
+    {
+     "word": "one",
+     "start": 31.636,
+     "end": 31.836
+    },
+    {
+     "word": "of",
+     "start": 31.836,
+     "end": 31.936
+    },
+    {
+     "word": "the",
+     "start": 31.936,
+     "end": 32.056
+    },
+    {
+     "word": "fastest",
+     "start": 32.056,
+     "end": 32.456
+    },
+    {
+     "word": "tracks",
+     "start": 32.456,
+     "end": 32.816
+    },
+    {
+     "word": "in",
+     "start": 32.816,
+     "end": 33.016
+    },
+    {
+     "word": "the",
+     "start": 33.016,
+     "end": 33.096
+    },
+    {
+     "word": "world,",
+     "start": 33.096,
+     "end": 33.416
+    },
+    {
+     "word": "both",
+     "start": 33.856,
+     "end": 33.976
+    },
+    {
+     "word": "trying",
+     "start": 33.976,
+     "end": 34.256
+    },
+    {
+     "word": "to",
+     "start": 34.256,
+     "end": 34.376
+    },
+    {
+     "word": "go",
+     "start": 34.376,
+     "end": 34.496
+    },
+    {
+     "word": "slower",
+     "start": 34.496,
+     "end": 34.856
+    },
+    {
+     "word": "than",
+     "start": 34.856,
+     "end": 35.096
+    },
+    {
+     "word": "the",
+     "start": 35.096,
+     "end": 35.216
+    },
+    {
+     "word": "other.",
+     "start": 35.216,
+     "end": 35.396
+    },
+    {
+     "word": "Then",
+     "start": 36.135,
+     "end": 36.415
+    },
+    {
+     "word": "Verstappen",
+     "start": 36.415,
+     "end": 36.895
+    },
+    {
+     "word": "brakes",
+     "start": 36.895,
+     "end": 37.155
+    },
+    {
+     "word": "hard,",
+     "start": 37.155,
+     "end": 37.535
+    },
+    {
+     "word": "and",
+     "start": 38.015,
+     "end": 38.115
+    },
+    {
+     "word": "Hamilton",
+     "start": 38.115,
+     "end": 38.455
+    },
+    {
+     "word": "drives",
+     "start": 38.455,
+     "end": 38.815
+    },
+    {
+     "word": "into",
+     "start": 38.815,
+     "end": 39.115
+    },
+    {
+     "word": "the",
+     "start": 39.115,
+     "end": 39.255
+    },
+    {
+     "word": "back",
+     "start": 39.255,
+     "end": 39.455
+    },
+    {
+     "word": "of",
+     "start": 39.455,
+     "end": 39.615
+    },
+    {
+     "word": "him.",
+     "start": 39.615,
+     "end": 39.775
+    },
+    {
+     "word": "The",
+     "start": 40.455,
+     "end": 40.575
+    },
+    {
+     "word": "stewards",
+     "start": 40.575,
+     "end": 40.815
+    },
+    {
+     "word": "say",
+     "start": 40.815,
+     "end": 41.255
+    },
+    {
+     "word": "Hamilton",
+     "start": 41.255,
+     "end": 41.675
+    },
+    {
+     "word": "could",
+     "start": 41.675,
+     "end": 41.955
+    },
+    {
+     "word": "have",
+     "start": 41.955,
+     "end": 42.055
+    },
+    {
+     "word": "gone",
+     "start": 42.055,
+     "end": 42.255
+    },
+    {
+     "word": "past",
+     "start": 42.255,
+     "end": 42.535
+    },
+    {
+     "word": "earlier.",
+     "start": 42.535,
+     "end": 42.975
+    },
+    {
+     "word": "But",
+     "start": 43.755,
+     "end": 43.935
+    },
+    {
+     "word": "they",
+     "start": 43.935,
+     "end": 44.115
+    },
+    {
+     "word": "decide",
+     "start": 44.115,
+     "end": 44.555
+    },
+    {
+     "word": "the",
+     "start": 44.555,
+     "end": 44.815
+    },
+    {
+     "word": "sudden",
+     "start": 44.815,
+     "end": 45.075
+    },
+    {
+     "word": "braking",
+     "start": 45.075,
+     "end": 45.455
+    },
+    {
+     "word": "was",
+     "start": 45.455,
+     "end": 45.875
+    },
+    {
+     "word": "the",
+     "start": 45.875,
+     "end": 46.035
+    },
+    {
+     "word": "main",
+     "start": 46.035,
+     "end": 46.195
+    },
+    {
+     "word": "cause,",
+     "start": 46.195,
+     "end": 46.515
+    },
+    {
+     "word": "and",
+     "start": 47.175,
+     "end": 47.295
+    },
+    {
+     "word": "that's",
+     "start": 47.295,
+     "end": 47.515
+    },
+    {
+     "word": "another",
+     "start": 47.515,
+     "end": 47.755
+    },
+    {
+     "word": "penalty",
+     "start": 47.755,
+     "end": 48.175
+    },
+    {
+     "word": "for",
+     "start": 48.175,
+     "end": 48.575
+    },
+    {
+     "word": "Verstappen.",
+     "start": 48.575,
+     "end": 49.095
+    },
+    {
+     "word": "Hamilton",
+     "start": 49.74,
+     "end": 50.1
+    },
+    {
+     "word": "wins",
+     "start": 50.1,
+     "end": 50.44
+    },
+    {
+     "word": "with",
+     "start": 50.44,
+     "end": 50.76
+    },
+    {
+     "word": "a",
+     "start": 50.76,
+     "end": 50.9
+    },
+    {
+     "word": "broken",
+     "start": 50.9,
+     "end": 51.2
+    },
+    {
+     "word": "front",
+     "start": 51.2,
+     "end": 51.54
+    },
+    {
+     "word": "wing.",
+     "start": 51.54,
+     "end": 51.9
+    },
+    {
+     "word": "And",
+     "start": 52.18,
+     "end": 52.44
+    },
+    {
+     "word": "after",
+     "start": 52.44,
+     "end": 52.66
+    },
+    {
+     "word": "twenty",
+     "start": 52.66,
+     "end": 52.86
+    },
+    {
+     "word": "one",
+     "start": 52.86,
+     "end": 53.06
+    },
+    {
+     "word": "races,",
+     "start": 53.06,
+     "end": 53.56
+    },
+    {
+     "word": "they've",
+     "start": 53.56,
+     "end": 53.84
+    },
+    {
+     "word": "each",
+     "start": 53.84,
+     "end": 54.0
+    },
+    {
+     "word": "got",
+     "start": 54.0,
+     "end": 54.24
+    },
+    {
+     "word": "three",
+     "start": 54.24,
+     "end": 54.558
+    },
+    {
+     "word": "hundred",
+     "start": 54.558,
+     "end": 54.875
+    },
+    {
+     "word": "and",
+     "start": 54.875,
+     "end": 55.192
+    },
+    {
+     "word": "sixty",
+     "start": 55.192,
+     "end": 55.51
+    },
+    {
+     "word": "nine",
+     "start": 55.51,
+     "end": 55.828
+    },
+    {
+     "word": "and",
+     "start": 55.828,
+     "end": 56.145
+    },
+    {
+     "word": "a",
+     "start": 56.145,
+     "end": 56.463
+    },
+    {
+     "word": "half",
+     "start": 56.463,
+     "end": 56.78
+    },
+    {
+     "word": "points.",
+     "start": 56.78,
+     "end": 57.08
+    }
+   ]
+  },
+  {
+   "scene": "06-the-trap",
+   "file": "06-the-trap.flac",
+   "sha256": "78d9a56e3807bb77e9dfebbc38273b8227b2d3f744d697bc7c11a818739f8b10",
+   "start": 267.206,
+   "duration": 54.446,
+   "words": [
+    {
+     "word": "Abu",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "Dhabi.",
+     "start": 0.26,
+     "end": 0.56
+    },
+    {
+     "word": "Whoever",
+     "start": 0.94,
+     "end": 1.14
+    },
+    {
+     "word": "finishes",
+     "start": 1.14,
+     "end": 1.56
+    },
+    {
+     "word": "ahead",
+     "start": 1.56,
+     "end": 1.94
+    },
+    {
+     "word": "is",
+     "start": 1.94,
+     "end": 2.32
+    },
+    {
+     "word": "champion.",
+     "start": 2.32,
+     "end": 2.8
+    },
+    {
+     "word": "And",
+     "start": 3.36,
+     "end": 3.4
+    },
+    {
+     "word": "if",
+     "start": 3.4,
+     "end": 3.52
+    },
+    {
+     "word": "neither",
+     "start": 3.52,
+     "end": 3.72
+    },
+    {
+     "word": "of",
+     "start": 3.72,
+     "end": 3.92
+    },
+    {
+     "word": "them",
+     "start": 3.92,
+     "end": 4.06
+    },
+    {
+     "word": "scores,",
+     "start": 4.06,
+     "end": 4.46
+    },
+    {
+     "word": "Verstappen",
+     "start": 4.84,
+     "end": 5.24
+    },
+    {
+     "word": "takes",
+     "start": 5.24,
+     "end": 5.48
+    },
+    {
+     "word": "it,",
+     "start": 5.48,
+     "end": 5.76
+    },
+    {
+     "word": "because",
+     "start": 5.76,
+     "end": 6.28
+    },
+    {
+     "word": "he's",
+     "start": 6.28,
+     "end": 6.54
+    },
+    {
+     "word": "won",
+     "start": 6.54,
+     "end": 6.7
+    },
+    {
+     "word": "more",
+     "start": 6.7,
+     "end": 6.9
+    },
+    {
+     "word": "races.",
+     "start": 6.9,
+     "end": 7.2
+    },
+    {
+     "word": "Hamilton",
+     "start": 8.074,
+     "end": 8.394
+    },
+    {
+     "word": "takes",
+     "start": 8.394,
+     "end": 8.714
+    },
+    {
+     "word": "the",
+     "start": 8.714,
+     "end": 8.914
+    },
+    {
+     "word": "lead",
+     "start": 8.914,
+     "end": 9.094
+    },
+    {
+     "word": "off",
+     "start": 9.094,
+     "end": 9.314
+    },
+    {
+     "word": "the",
+     "start": 9.314,
+     "end": 9.474
+    },
+    {
+     "word": "line.",
+     "start": 9.474,
+     "end": 9.794
+    },
+    {
+     "word": "Verstappen",
+     "start": 10.514,
+     "end": 10.874
+    },
+    {
+     "word": "dives",
+     "start": 10.874,
+     "end": 11.114
+    },
+    {
+     "word": "at",
+     "start": 11.114,
+     "end": 11.334
+    },
+    {
+     "word": "him",
+     "start": 11.334,
+     "end": 11.434
+    },
+    {
+     "word": "on",
+     "start": 11.434,
+     "end": 11.534
+    },
+    {
+     "word": "the",
+     "start": 11.534,
+     "end": 11.654
+    },
+    {
+     "word": "first",
+     "start": 11.654,
+     "end": 11.834
+    },
+    {
+     "word": "lap,",
+     "start": 11.834,
+     "end": 12.114
+    },
+    {
+     "word": "Hamilton",
+     "start": 12.494,
+     "end": 12.714
+    },
+    {
+     "word": "cuts",
+     "start": 12.714,
+     "end": 12.974
+    },
+    {
+     "word": "the",
+     "start": 12.974,
+     "end": 13.174
+    },
+    {
+     "word": "corner",
+     "start": 13.174,
+     "end": 13.394
+    },
+    {
+     "word": "and",
+     "start": 13.394,
+     "end": 13.694
+    },
+    {
+     "word": "stays",
+     "start": 13.694,
+     "end": 14.154
+    },
+    {
+     "word": "ahead,",
+     "start": 14.154,
+     "end": 14.634
+    },
+    {
+     "word": "and",
+     "start": 14.634,
+     "end": 14.914
+    },
+    {
+     "word": "race",
+     "start": 14.914,
+     "end": 15.054
+    },
+    {
+     "word": "control",
+     "start": 15.054,
+     "end": 15.394
+    },
+    {
+     "word": "decides",
+     "start": 15.394,
+     "end": 15.814
+    },
+    {
+     "word": "he's",
+     "start": 15.814,
+     "end": 16.174
+    },
+    {
+     "word": "given",
+     "start": 16.174,
+     "end": 16.354
+    },
+    {
+     "word": "back",
+     "start": 16.354,
+     "end": 16.674
+    },
+    {
+     "word": "anything",
+     "start": 16.674,
+     "end": 17.114
+    },
+    {
+     "word": "he",
+     "start": 17.114,
+     "end": 17.494
+    },
+    {
+     "word": "gained.",
+     "start": 17.494,
+     "end": 17.834
+    },
+    {
+     "word": "After",
+     "start": 18.634,
+     "end": 18.794
+    },
+    {
+     "word": "that,",
+     "start": 18.794,
+     "end": 19.074
+    },
+    {
+     "word": "he's",
+     "start": 19.174,
+     "end": 19.354
+    },
+    {
+     "word": "simply",
+     "start": 19.354,
+     "end": 19.614
+    },
+    {
+     "word": "quicker.",
+     "start": 19.614,
+     "end": 19.934
+    },
+    {
+     "word": "With",
+     "start": 20.694,
+     "end": 20.874
+    },
+    {
+     "word": "six",
+     "start": 20.874,
+     "end": 21.154
+    },
+    {
+     "word": "laps",
+     "start": 21.154,
+     "end": 21.394
+    },
+    {
+     "word": "left,",
+     "start": 21.394,
+     "end": 21.734
+    },
+    {
+     "word": "he's",
+     "start": 22.034,
+     "end": 22.194
+    },
+    {
+     "word": "eleven",
+     "start": 22.194,
+     "end": 22.454
+    },
+    {
+     "word": "seconds",
+     "start": 22.454,
+     "end": 22.854
+    },
+    {
+     "word": "clear.",
+     "start": 22.854,
+     "end": 23.114
+    },
+    {
+     "word": "And",
+     "start": 23.872,
+     "end": 24.092
+    },
+    {
+     "word": "Nicholas",
+     "start": 24.092,
+     "end": 24.472
+    },
+    {
+     "word": "Latifi",
+     "start": 24.472,
+     "end": 24.952
+    },
+    {
+     "word": "hits",
+     "start": 24.952,
+     "end": 25.252
+    },
+    {
+     "word": "the",
+     "start": 25.252,
+     "end": 25.452
+    },
+    {
+     "word": "wall.",
+     "start": 25.452,
+     "end": 25.732
+    },
+    {
+     "word": "Out",
+     "start": 26.252,
+     "end": 26.352
+    },
+    {
+     "word": "comes",
+     "start": 26.352,
+     "end": 26.592
+    },
+    {
+     "word": "the",
+     "start": 26.592,
+     "end": 26.812
+    },
+    {
+     "word": "safety",
+     "start": 26.812,
+     "end": 27.032
+    },
+    {
+     "word": "car,",
+     "start": 27.032,
+     "end": 27.432
+    },
+    {
+     "word": "everyone",
+     "start": 27.752,
+     "end": 27.932
+    },
+    {
+     "word": "has",
+     "start": 27.932,
+     "end": 28.172
+    },
+    {
+     "word": "to",
+     "start": 28.172,
+     "end": 28.372
+    },
+    {
+     "word": "slow",
+     "start": 28.372,
+     "end": 28.612
+    },
+    {
+     "word": "down",
+     "start": 28.612,
+     "end": 28.912
+    },
+    {
+     "word": "and",
+     "start": 28.912,
+     "end": 29.092
+    },
+    {
+     "word": "queue",
+     "start": 29.092,
+     "end": 29.332
+    },
+    {
+     "word": "up",
+     "start": 29.332,
+     "end": 29.512
+    },
+    {
+     "word": "behind",
+     "start": 29.512,
+     "end": 29.812
+    },
+    {
+     "word": "it,",
+     "start": 29.812,
+     "end": 30.052
+    },
+    {
+     "word": "and",
+     "start": 30.332,
+     "end": 30.372
+    },
+    {
+     "word": "Hamilton's",
+     "start": 30.372,
+     "end": 30.992
+    },
+    {
+     "word": "lead",
+     "start": 30.992,
+     "end": 31.112
+    },
+    {
+     "word": "is",
+     "start": 31.112,
+     "end": 31.392
+    },
+    {
+     "word": "gone.",
+     "start": 31.392,
+     "end": 31.652
+    },
+    {
+     "word": "Now",
+     "start": 32.482,
+     "end": 32.662
+    },
+    {
+     "word": "look",
+     "start": 32.662,
+     "end": 32.802
+    },
+    {
+     "word": "at",
+     "start": 32.802,
+     "end": 32.942
+    },
+    {
+     "word": "the",
+     "start": 32.942,
+     "end": 33.062
+    },
+    {
+     "word": "trap",
+     "start": 33.062,
+     "end": 33.322
+    },
+    {
+     "word": "he's",
+     "start": 33.322,
+     "end": 33.562
+    },
+    {
+     "word": "in.",
+     "start": 33.562,
+     "end": 33.782
+    },
+    {
+     "word": "If",
+     "start": 34.322,
+     "end": 34.342
+    },
+    {
+     "word": "he",
+     "start": 34.342,
+     "end": 34.442
+    },
+    {
+     "word": "stops",
+     "start": 34.442,
+     "end": 34.642
+    },
+    {
+     "word": "for",
+     "start": 34.642,
+     "end": 34.822
+    },
+    {
+     "word": "new",
+     "start": 34.822,
+     "end": 35.272
+    },
+    {
+     "word": "tyres,",
+     "start": 35.272,
+     "end": 35.722
+    },
+    {
+     "word": "Verstappen",
+     "start": 35.722,
+     "end": 36.062
+    },
+    {
+     "word": "stays",
+     "start": 36.062,
+     "end": 36.502
+    },
+    {
+     "word": "out",
+     "start": 36.502,
+     "end": 36.862
+    },
+    {
+     "word": "and",
+     "start": 36.862,
+     "end": 37.062
+    },
+    {
+     "word": "takes",
+     "start": 37.062,
+     "end": 37.242
+    },
+    {
+     "word": "the",
+     "start": 37.242,
+     "end": 37.462
+    },
+    {
+     "word": "lead,",
+     "start": 37.462,
+     "end": 37.742
+    },
+    {
+     "word": "and",
+     "start": 38.062,
+     "end": 38.142
+    },
+    {
+     "word": "the",
+     "start": 38.142,
+     "end": 38.202
+    },
+    {
+     "word": "race",
+     "start": 38.202,
+     "end": 38.362
+    },
+    {
+     "word": "might",
+     "start": 38.362,
+     "end": 38.562
+    },
+    {
+     "word": "never",
+     "start": 38.562,
+     "end": 38.862
+    },
+    {
+     "word": "restart.",
+     "start": 38.862,
+     "end": 39.322
+    },
+    {
+     "word": "If",
+     "start": 40.262,
+     "end": 40.402
+    },
+    {
+     "word": "he",
+     "start": 40.402,
+     "end": 40.542
+    },
+    {
+     "word": "stays",
+     "start": 40.542,
+     "end": 40.782
+    },
+    {
+     "word": "out,",
+     "start": 40.782,
+     "end": 41.082
+    },
+    {
+     "word": "Verstappen",
+     "start": 41.262,
+     "end": 41.622
+    },
+    {
+     "word": "stops",
+     "start": 41.622,
+     "end": 41.962
+    },
+    {
+     "word": "instead.",
+     "start": 41.962,
+     "end": 42.462
+    },
+    {
+     "word": "Whatever",
+     "start": 43.222,
+     "end": 43.442
+    },
+    {
+     "word": "Hamilton",
+     "start": 43.442,
+     "end": 43.862
+    },
+    {
+     "word": "does,",
+     "start": 43.862,
+     "end": 44.242
+    },
+    {
+     "word": "Verstappen",
+     "start": 44.542,
+     "end": 44.902
+    },
+    {
+     "word": "can",
+     "start": 44.902,
+     "end": 45.022
+    },
+    {
+     "word": "do",
+     "start": 45.022,
+     "end": 45.162
+    },
+    {
+     "word": "the",
+     "start": 45.162,
+     "end": 45.282
+    },
+    {
+     "word": "opposite.",
+     "start": 45.282,
+     "end": 45.542
+    },
+    {
+     "word": "Hamilton",
+     "start": 46.387,
+     "end": 46.827
+    },
+    {
+     "word": "stays",
+     "start": 46.827,
+     "end": 47.187
+    },
+    {
+     "word": "out,",
+     "start": 47.187,
+     "end": 47.527
+    },
+    {
+     "word": "on",
+     "start": 47.527,
+     "end": 47.827
+    },
+    {
+     "word": "tyres",
+     "start": 47.827,
+     "end": 48.187
+    },
+    {
+     "word": "that",
+     "start": 48.187,
+     "end": 48.447
+    },
+    {
+     "word": "have",
+     "start": 48.447,
+     "end": 48.547
+    },
+    {
+     "word": "already",
+     "start": 48.547,
+     "end": 48.987
+    },
+    {
+     "word": "done",
+     "start": 48.987,
+     "end": 49.267
+    },
+    {
+     "word": "about",
+     "start": 49.267,
+     "end": 49.507
+    },
+    {
+     "word": "forty",
+     "start": 49.507,
+     "end": 49.847
+    },
+    {
+     "word": "laps.",
+     "start": 49.847,
+     "end": 50.247
+    },
+    {
+     "word": "Verstappen",
+     "start": 50.747,
+     "end": 51.207
+    },
+    {
+     "word": "gets",
+     "start": 51.207,
+     "end": 51.387
+    },
+    {
+     "word": "a",
+     "start": 51.387,
+     "end": 51.587
+    },
+    {
+     "word": "brand",
+     "start": 51.587,
+     "end": 51.867
+    },
+    {
+     "word": "new",
+     "start": 51.867,
+     "end": 52.127
+    },
+    {
+     "word": "set",
+     "start": 52.127,
+     "end": 52.507
+    },
+    {
+     "word": "of",
+     "start": 52.507,
+     "end": 52.727
+    },
+    {
+     "word": "the",
+     "start": 52.727,
+     "end": 52.847
+    },
+    {
+     "word": "softest",
+     "start": 52.847,
+     "end": 53.427
+    },
+    {
+     "word": "ones",
+     "start": 53.427,
+     "end": 53.587
+    },
+    {
+     "word": "they've",
+     "start": 53.587,
+     "end": 53.927
+    },
+    {
+     "word": "got.",
+     "start": 53.927,
+     "end": 54.167
+    }
+   ]
+  },
+  {
+   "scene": "07-five-cars",
+   "file": "07-five-cars.flac",
+   "sha256": "d94605e2763a1fd4caae763e2e4d2820e8db353197c8f5e749f15ebcac419afb",
+   "start": 322.452,
+   "duration": 53.375,
+   "words": [
+    {
+     "word": "There's",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": "still",
+     "start": 0.3,
+     "end": 0.46
+    },
+    {
+     "word": "something",
+     "start": 0.46,
+     "end": 0.86
+    },
+    {
+     "word": "between",
+     "start": 0.86,
+     "end": 1.24
+    },
+    {
+     "word": "them.",
+     "start": 1.24,
+     "end": 1.68
+    },
+    {
+     "word": "Eight",
+     "start": 2.18,
+     "end": 2.3
+    },
+    {
+     "word": "slower",
+     "start": 2.3,
+     "end": 2.78
+    },
+    {
+     "word": "cars,",
+     "start": 2.78,
+     "end": 3.22
+    },
+    {
+     "word": "all",
+     "start": 3.52,
+     "end": 3.56
+    },
+    {
+     "word": "a",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "word": "lap",
+     "start": 3.68,
+     "end": 3.88
+    },
+    {
+     "word": "behind,",
+     "start": 3.88,
+     "end": 4.3
+    },
+    {
+     "word": "are",
+     "start": 4.54,
+     "end": 4.64
+    },
+    {
+     "word": "mixed",
+     "start": 4.64,
+     "end": 4.92
+    },
+    {
+     "word": "up",
+     "start": 4.92,
+     "end": 5.12
+    },
+    {
+     "word": "in",
+     "start": 5.12,
+     "end": 5.26
+    },
+    {
+     "word": "the",
+     "start": 5.26,
+     "end": 5.38
+    },
+    {
+     "word": "queue.",
+     "start": 5.38,
+     "end": 5.66
+    },
+    {
+     "word": "Five",
+     "start": 6.46,
+     "end": 6.6
+    },
+    {
+     "word": "of",
+     "start": 6.6,
+     "end": 6.74
+    },
+    {
+     "word": "them",
+     "start": 6.74,
+     "end": 6.94
+    },
+    {
+     "word": "are",
+     "start": 6.94,
+     "end": 7.18
+    },
+    {
+     "word": "sitting",
+     "start": 7.18,
+     "end": 7.44
+    },
+    {
+     "word": "between",
+     "start": 7.44,
+     "end": 7.82
+    },
+    {
+     "word": "first",
+     "start": 7.82,
+     "end": 8.26
+    },
+    {
+     "word": "and",
+     "start": 8.26,
+     "end": 8.6
+    },
+    {
+     "word": "second.",
+     "start": 8.6,
+     "end": 8.88
+    },
+    {
+     "word": "Normally,",
+     "start": 9.563,
+     "end": 10.243
+    },
+    {
+     "word": "slower",
+     "start": 10.503,
+     "end": 10.823
+    },
+    {
+     "word": "cars",
+     "start": 10.823,
+     "end": 11.163
+    },
+    {
+     "word": "are",
+     "start": 11.163,
+     "end": 11.323
+    },
+    {
+     "word": "waved",
+     "start": 11.323,
+     "end": 11.543
+    },
+    {
+     "word": "past",
+     "start": 11.543,
+     "end": 11.903
+    },
+    {
+     "word": "so",
+     "start": 11.903,
+     "end": 12.183
+    },
+    {
+     "word": "they're",
+     "start": 12.183,
+     "end": 12.323
+    },
+    {
+     "word": "out",
+     "start": 12.323,
+     "end": 12.443
+    },
+    {
+     "word": "of",
+     "start": 12.443,
+     "end": 12.543
+    },
+    {
+     "word": "the",
+     "start": 12.543,
+     "end": 12.643
+    },
+    {
+     "word": "way.",
+     "start": 12.643,
+     "end": 12.903
+    },
+    {
+     "word": "Then",
+     "start": 13.423,
+     "end": 13.563
+    },
+    {
+     "word": "the",
+     "start": 13.563,
+     "end": 13.743
+    },
+    {
+     "word": "safety",
+     "start": 13.743,
+     "end": 14.063
+    },
+    {
+     "word": "car",
+     "start": 14.063,
+     "end": 14.423
+    },
+    {
+     "word": "stays",
+     "start": 14.423,
+     "end": 14.643
+    },
+    {
+     "word": "out",
+     "start": 14.643,
+     "end": 14.843
+    },
+    {
+     "word": "for",
+     "start": 14.843,
+     "end": 15.023
+    },
+    {
+     "word": "one",
+     "start": 15.023,
+     "end": 15.243
+    },
+    {
+     "word": "more",
+     "start": 15.243,
+     "end": 15.443
+    },
+    {
+     "word": "lap,",
+     "start": 15.443,
+     "end": 15.743
+    },
+    {
+     "word": "and",
+     "start": 15.743,
+     "end": 16.303
+    },
+    {
+     "word": "comes",
+     "start": 16.303,
+     "end": 16.523
+    },
+    {
+     "word": "in.",
+     "start": 16.523,
+     "end": 16.863
+    },
+    {
+     "word": "But",
+     "start": 17.303,
+     "end": 17.443
+    },
+    {
+     "word": "by",
+     "start": 17.443,
+     "end": 17.543
+    },
+    {
+     "word": "the",
+     "start": 17.543,
+     "end": 17.663
+    },
+    {
+     "word": "time",
+     "start": 17.663,
+     "end": 17.823
+    },
+    {
+     "word": "the",
+     "start": 17.823,
+     "end": 17.983
+    },
+    {
+     "word": "wreck's",
+     "start": 17.983,
+     "end": 18.203
+    },
+    {
+     "word": "cleared,",
+     "start": 18.203,
+     "end": 18.483
+    },
+    {
+     "word": "there",
+     "start": 18.943,
+     "end": 19.043
+    },
+    {
+     "word": "isn't",
+     "start": 19.043,
+     "end": 19.443
+    },
+    {
+     "word": "one",
+     "start": 19.443,
+     "end": 19.703
+    },
+    {
+     "word": "more",
+     "start": 19.703,
+     "end": 19.923
+    },
+    {
+     "word": "lap",
+     "start": 19.923,
+     "end": 20.143
+    },
+    {
+     "word": "to",
+     "start": 20.143,
+     "end": 20.323
+    },
+    {
+     "word": "spare.",
+     "start": 20.323,
+     "end": 20.643
+    },
+    {
+     "word": "Do",
+     "start": 21.383,
+     "end": 21.543
+    },
+    {
+     "word": "it",
+     "start": 21.543,
+     "end": 21.663
+    },
+    {
+     "word": "that",
+     "start": 21.663,
+     "end": 21.803
+    },
+    {
+     "word": "way,",
+     "start": 21.803,
+     "end": 22.043
+    },
+    {
+     "word": "and",
+     "start": 22.283,
+     "end": 22.483
+    },
+    {
+     "word": "the",
+     "start": 22.483,
+     "end": 22.603
+    },
+    {
+     "word": "race",
+     "start": 22.603,
+     "end": 22.803
+    },
+    {
+     "word": "finishes",
+     "start": 22.803,
+     "end": 23.263
+    },
+    {
+     "word": "behind",
+     "start": 23.263,
+     "end": 23.663
+    },
+    {
+     "word": "the",
+     "start": 23.663,
+     "end": 23.843
+    },
+    {
+     "word": "safety",
+     "start": 23.843,
+     "end": 24.083
+    },
+    {
+     "word": "car,",
+     "start": 24.083,
+     "end": 24.483
+    },
+    {
+     "word": "and",
+     "start": 24.483,
+     "end": 24.903
+    },
+    {
+     "word": "Hamilton's",
+     "start": 24.903,
+     "end": 25.503
+    },
+    {
+     "word": "champion.",
+     "start": 25.503,
+     "end": 25.743
+    },
+    {
+     "word": "First,",
+     "start": 26.611,
+     "end": 26.971
+    },
+    {
+     "word": "race",
+     "start": 27.311,
+     "end": 27.411
+    },
+    {
+     "word": "control",
+     "start": 27.411,
+     "end": 27.731
+    },
+    {
+     "word": "says",
+     "start": 27.731,
+     "end": 28.011
+    },
+    {
+     "word": "the",
+     "start": 28.011,
+     "end": 28.191
+    },
+    {
+     "word": "slower",
+     "start": 28.191,
+     "end": 28.431
+    },
+    {
+     "word": "cars",
+     "start": 28.431,
+     "end": 28.811
+    },
+    {
+     "word": "have",
+     "start": 28.811,
+     "end": 29.091
+    },
+    {
+     "word": "to",
+     "start": 29.091,
+     "end": 29.251
+    },
+    {
+     "word": "stay",
+     "start": 29.251,
+     "end": 29.471
+    },
+    {
+     "word": "put.",
+     "start": 29.471,
+     "end": 29.711
+    },
+    {
+     "word": "That",
+     "start": 30.351,
+     "end": 30.591
+    },
+    {
+     "word": "gets",
+     "start": 30.591,
+     "end": 30.791
+    },
+    {
+     "word": "the",
+     "start": 30.791,
+     "end": 30.931
+    },
+    {
+     "word": "race",
+     "start": 30.931,
+     "end": 31.091
+    },
+    {
+     "word": "going",
+     "start": 31.091,
+     "end": 31.351
+    },
+    {
+     "word": "again,",
+     "start": 31.351,
+     "end": 31.731
+    },
+    {
+     "word": "but",
+     "start": 31.991,
+     "end": 32.231
+    },
+    {
+     "word": "Verstappen",
+     "start": 32.231,
+     "end": 32.931
+    },
+    {
+     "word": "would",
+     "start": 32.931,
+     "end": 33.051
+    },
+    {
+     "word": "have",
+     "start": 33.051,
+     "end": 33.231
+    },
+    {
+     "word": "to",
+     "start": 33.231,
+     "end": 33.391
+    },
+    {
+     "word": "fight",
+     "start": 33.391,
+     "end": 33.591
+    },
+    {
+     "word": "past",
+     "start": 33.591,
+     "end": 33.931
+    },
+    {
+     "word": "all",
+     "start": 33.931,
+     "end": 34.451
+    },
+    {
+     "word": "five.",
+     "start": 34.451,
+     "end": 34.791
+    },
+    {
+     "word": "Then,",
+     "start": 35.424,
+     "end": 35.744
+    },
+    {
+     "word": "on",
+     "start": 35.784,
+     "end": 36.004
+    },
+    {
+     "word": "the",
+     "start": 36.004,
+     "end": 36.144
+    },
+    {
+     "word": "second",
+     "start": 36.144,
+     "end": 36.444
+    },
+    {
+     "word": "last",
+     "start": 36.444,
+     "end": 36.744
+    },
+    {
+     "word": "lap,",
+     "start": 36.744,
+     "end": 37.044
+    },
+    {
+     "word": "it",
+     "start": 37.344,
+     "end": 37.424
+    },
+    {
+     "word": "changes.",
+     "start": 37.424,
+     "end": 37.824
+    },
+    {
+     "word": "Five",
+     "start": 38.524,
+     "end": 38.784
+    },
+    {
+     "word": "cars",
+     "start": 38.784,
+     "end": 39.064
+    },
+    {
+     "word": "are",
+     "start": 39.064,
+     "end": 39.244
+    },
+    {
+     "word": "told",
+     "start": 39.244,
+     "end": 39.404
+    },
+    {
+     "word": "to",
+     "start": 39.404,
+     "end": 39.564
+    },
+    {
+     "word": "go.",
+     "start": 39.564,
+     "end": 39.764
+    },
+    {
+     "word": "The",
+     "start": 40.004,
+     "end": 40.184
+    },
+    {
+     "word": "five",
+     "start": 40.184,
+     "end": 40.404
+    },
+    {
+     "word": "between",
+     "start": 40.404,
+     "end": 40.704
+    },
+    {
+     "word": "Hamilton",
+     "start": 40.704,
+     "end": 41.044
+    },
+    {
+     "word": "and",
+     "start": 41.044,
+     "end": 41.464
+    },
+    {
+     "word": "Verstappen.",
+     "start": 41.464,
+     "end": 42.084
+    },
+    {
+     "word": "The",
+     "start": 42.504,
+     "end": 42.664
+    },
+    {
+     "word": "other",
+     "start": 42.664,
+     "end": 42.804
+    },
+    {
+     "word": "three",
+     "start": 42.804,
+     "end": 43.084
+    },
+    {
+     "word": "are",
+     "start": 43.084,
+     "end": 43.244
+    },
+    {
+     "word": "left",
+     "start": 43.244,
+     "end": 43.444
+    },
+    {
+     "word": "where",
+     "start": 43.444,
+     "end": 43.664
+    },
+    {
+     "word": "they",
+     "start": 43.664,
+     "end": 43.804
+    },
+    {
+     "word": "are.",
+     "start": 43.804,
+     "end": 44.044
+    },
+    {
+     "word": "And",
+     "start": 44.726,
+     "end": 45.026
+    },
+    {
+     "word": "the",
+     "start": 45.026,
+     "end": 45.146
+    },
+    {
+     "word": "safety",
+     "start": 45.146,
+     "end": 45.386
+    },
+    {
+     "word": "car",
+     "start": 45.386,
+     "end": 45.706
+    },
+    {
+     "word": "comes",
+     "start": 45.706,
+     "end": 45.966
+    },
+    {
+     "word": "in",
+     "start": 45.966,
+     "end": 46.226
+    },
+    {
+     "word": "straight",
+     "start": 46.226,
+     "end": 46.606
+    },
+    {
+     "word": "away,",
+     "start": 46.606,
+     "end": 46.926
+    },
+    {
+     "word": "without",
+     "start": 46.926,
+     "end": 47.286
+    },
+    {
+     "word": "the",
+     "start": 47.286,
+     "end": 47.466
+    },
+    {
+     "word": "extra",
+     "start": 47.466,
+     "end": 47.806
+    },
+    {
+     "word": "lap.",
+     "start": 47.806,
+     "end": 48.086
+    },
+    {
+     "word": "That",
+     "start": 48.526,
+     "end": 48.686
+    },
+    {
+     "word": "leaves",
+     "start": 48.686,
+     "end": 48.926
+    },
+    {
+     "word": "one",
+     "start": 48.926,
+     "end": 49.186
+    },
+    {
+     "word": "lap",
+     "start": 49.186,
+     "end": 49.406
+    },
+    {
+     "word": "of",
+     "start": 49.406,
+     "end": 49.566
+    },
+    {
+     "word": "racing,",
+     "start": 49.566,
+     "end": 49.926
+    },
+    {
+     "word": "with",
+     "start": 49.926,
+     "end": 50.326
+    },
+    {
+     "word": "old",
+     "start": 50.326,
+     "end": 50.566
+    },
+    {
+     "word": "tyres",
+     "start": 50.566,
+     "end": 50.946
+    },
+    {
+     "word": "in",
+     "start": 50.946,
+     "end": 51.166
+    },
+    {
+     "word": "front",
+     "start": 51.166,
+     "end": 51.426
+    },
+    {
+     "word": "and",
+     "start": 51.426,
+     "end": 51.746
+    },
+    {
+     "word": "new",
+     "start": 51.746,
+     "end": 51.946
+    },
+    {
+     "word": "tyres",
+     "start": 51.946,
+     "end": 52.386
+    },
+    {
+     "word": "right",
+     "start": 52.386,
+     "end": 52.686
+    },
+    {
+     "word": "behind.",
+     "start": 52.686,
+     "end": 53.046
+    }
+   ]
+  },
+  {
+   "scene": "08-last-lap",
+   "file": "08-last-lap.flac",
+   "sha256": "61094fd9059c44e3fe2f43ab46cb189fa832301a20f36d45d59dbfac66518bbf",
+   "start": 376.627,
+   "duration": 19.851,
+   "words": [
+    {
+     "word": "They",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": "go.",
+     "start": 0.26,
+     "end": 0.62
+    },
+    {
+     "word": "Verstappen",
+     "start": 1.36,
+     "end": 1.78
+    },
+    {
+     "word": "waits",
+     "start": 1.78,
+     "end": 1.98
+    },
+    {
+     "word": "through",
+     "start": 1.98,
+     "end": 2.24
+    },
+    {
+     "word": "the",
+     "start": 2.24,
+     "end": 2.36
+    },
+    {
+     "word": "first",
+     "start": 2.36,
+     "end": 2.48
+    },
+    {
+     "word": "few",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "word": "corners,",
+     "start": 2.72,
+     "end": 3.02
+    },
+    {
+     "word": "and",
+     "start": 3.02,
+     "end": 3.3
+    },
+    {
+     "word": "then,",
+     "start": 3.3,
+     "end": 3.6
+    },
+    {
+     "word": "at",
+     "start": 3.7,
+     "end": 3.9
+    },
+    {
+     "word": "turn",
+     "start": 3.9,
+     "end": 4.06
+    },
+    {
+     "word": "five,",
+     "start": 4.06,
+     "end": 4.4
+    },
+    {
+     "word": "he",
+     "start": 4.64,
+     "end": 4.72
+    },
+    {
+     "word": "goes",
+     "start": 4.72,
+     "end": 4.88
+    },
+    {
+     "word": "for",
+     "start": 4.88,
+     "end": 5.1
+    },
+    {
+     "word": "the",
+     "start": 5.1,
+     "end": 5.22
+    },
+    {
+     "word": "inside,",
+     "start": 5.22,
+     "end": 5.58
+    },
+    {
+     "word": "and",
+     "start": 5.58,
+     "end": 6.12
+    },
+    {
+     "word": "he's",
+     "start": 6.12,
+     "end": 6.38
+    },
+    {
+     "word": "through.",
+     "start": 6.38,
+     "end": 6.64
+    },
+    {
+     "word": "Hamilton",
+     "start": 7.423,
+     "end": 7.883
+    },
+    {
+     "word": "isn't",
+     "start": 7.883,
+     "end": 8.343
+    },
+    {
+     "word": "finished.",
+     "start": 8.343,
+     "end": 8.703
+    },
+    {
+     "word": "He",
+     "start": 9.323,
+     "end": 9.383
+    },
+    {
+     "word": "gets",
+     "start": 9.383,
+     "end": 9.543
+    },
+    {
+     "word": "a",
+     "start": 9.543,
+     "end": 9.703
+    },
+    {
+     "word": "run",
+     "start": 9.703,
+     "end": 9.903
+    },
+    {
+     "word": "at",
+     "start": 9.903,
+     "end": 10.023
+    },
+    {
+     "word": "him",
+     "start": 10.023,
+     "end": 10.183
+    },
+    {
+     "word": "down",
+     "start": 10.183,
+     "end": 10.363
+    },
+    {
+     "word": "the",
+     "start": 10.363,
+     "end": 10.483
+    },
+    {
+     "word": "back",
+     "start": 10.483,
+     "end": 10.683
+    },
+    {
+     "word": "straight,",
+     "start": 10.683,
+     "end": 11.043
+    },
+    {
+     "word": "and",
+     "start": 11.043,
+     "end": 11.403
+    },
+    {
+     "word": "they",
+     "start": 11.403,
+     "end": 11.543
+    },
+    {
+     "word": "nearly",
+     "start": 11.543,
+     "end": 11.823
+    },
+    {
+     "word": "touch",
+     "start": 11.823,
+     "end": 12.143
+    },
+    {
+     "word": "going",
+     "start": 12.143,
+     "end": 12.483
+    },
+    {
+     "word": "into",
+     "start": 12.483,
+     "end": 12.803
+    },
+    {
+     "word": "turn",
+     "start": 12.803,
+     "end": 13.103
+    },
+    {
+     "word": "nine.",
+     "start": 13.103,
+     "end": 13.523
+    },
+    {
+     "word": "But",
+     "start": 13.523,
+     "end": 14.243
+    },
+    {
+     "word": "he",
+     "start": 14.243,
+     "end": 14.423
+    },
+    {
+     "word": "can't",
+     "start": 14.423,
+     "end": 14.823
+    },
+    {
+     "word": "make",
+     "start": 14.823,
+     "end": 14.943
+    },
+    {
+     "word": "it",
+     "start": 14.943,
+     "end": 15.103
+    },
+    {
+     "word": "stick.",
+     "start": 15.103,
+     "end": 15.363
+    },
+    {
+     "word": "Two",
+     "start": 16.126,
+     "end": 16.386
+    },
+    {
+     "word": "seconds",
+     "start": 16.386,
+     "end": 16.826
+    },
+    {
+     "word": "apart",
+     "start": 16.826,
+     "end": 17.186
+    },
+    {
+     "word": "at",
+     "start": 17.186,
+     "end": 17.386
+    },
+    {
+     "word": "the",
+     "start": 17.386,
+     "end": 17.506
+    },
+    {
+     "word": "flag,",
+     "start": 17.506,
+     "end": 17.846
+    },
+    {
+     "word": "Max",
+     "start": 18.326,
+     "end": 18.406
+    },
+    {
+     "word": "Verstappen's",
+     "start": 18.406,
+     "end": 19.006
+    },
+    {
+     "word": "world",
+     "start": 19.006,
+     "end": 19.166
+    },
+    {
+     "word": "champion.",
+     "start": 19.166,
+     "end": 19.566
+    }
+   ]
+  },
+  {
+   "scene": "09-verdict",
+   "file": "09-verdict.flac",
+   "sha256": "d80c1b691d6ae1ab8316840f1b5d3e065589cd1e57ce1721dc74c9af65f9ce42",
+   "start": 397.278,
+   "duration": 71.102,
+   "words": [
+    {
+     "word": "Mercedes",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": "protested",
+     "start": 0.4,
+     "end": 0.9
+    },
+    {
+     "word": "that",
+     "start": 0.9,
+     "end": 1.26
+    },
+    {
+     "word": "night,",
+     "start": 1.26,
+     "end": 1.56
+    },
+    {
+     "word": "and",
+     "start": 1.56,
+     "end": 2.22
+    },
+    {
+     "word": "lost.",
+     "start": 2.22,
+     "end": 2.48
+    },
+    {
+     "word": "The",
+     "start": 3.14,
+     "end": 3.2
+    },
+    {
+     "word": "stewards",
+     "start": 3.2,
+     "end": 3.48
+    },
+    {
+     "word": "pointed",
+     "start": 3.48,
+     "end": 3.8
+    },
+    {
+     "word": "to",
+     "start": 3.8,
+     "end": 4.02
+    },
+    {
+     "word": "another",
+     "start": 4.02,
+     "end": 4.24
+    },
+    {
+     "word": "rule,",
+     "start": 4.24,
+     "end": 4.66
+    },
+    {
+     "word": "which",
+     "start": 5.0,
+     "end": 5.06
+    },
+    {
+     "word": "gives",
+     "start": 5.06,
+     "end": 5.32
+    },
+    {
+     "word": "the",
+     "start": 5.32,
+     "end": 5.5
+    },
+    {
+     "word": "race",
+     "start": 5.5,
+     "end": 5.5
+    },
+    {
+     "word": "director",
+     "start": 5.5,
+     "end": 5.92
+    },
+    {
+     "word": "control",
+     "start": 5.92,
+     "end": 6.38
+    },
+    {
+     "word": "of",
+     "start": 6.38,
+     "end": 6.62
+    },
+    {
+     "word": "the",
+     "start": 6.62,
+     "end": 6.72
+    },
+    {
+     "word": "safety",
+     "start": 6.72,
+     "end": 6.98
+    },
+    {
+     "word": "car.",
+     "start": 6.98,
+     "end": 7.36
+    },
+    {
+     "word": "Once",
+     "start": 7.92,
+     "end": 8.02
+    },
+    {
+     "word": "he's",
+     "start": 8.02,
+     "end": 8.14
+    },
+    {
+     "word": "said",
+     "start": 8.14,
+     "end": 8.38
+    },
+    {
+     "word": "it's",
+     "start": 8.38,
+     "end": 8.52
+    },
+    {
+     "word": "coming",
+     "start": 8.52,
+     "end": 8.68
+    },
+    {
+     "word": "in,",
+     "start": 8.68,
+     "end": 8.98
+    },
+    {
+     "word": "they",
+     "start": 9.34,
+     "end": 9.42
+    },
+    {
+     "word": "decided,",
+     "start": 9.42,
+     "end": 9.88
+    },
+    {
+     "word": "it",
+     "start": 9.88,
+     "end": 10.52
+    },
+    {
+     "word": "comes",
+     "start": 10.52,
+     "end": 10.72
+    },
+    {
+     "word": "in.",
+     "start": 10.72,
+     "end": 11.04
+    },
+    {
+     "word": "Three",
+     "start": 11.767,
+     "end": 12.067
+    },
+    {
+     "word": "months",
+     "start": 12.067,
+     "end": 12.267
+    },
+    {
+     "word": "later,",
+     "start": 12.267,
+     "end": 12.687
+    },
+    {
+     "word": "the",
+     "start": 12.987,
+     "end": 13.087
+    },
+    {
+     "word": "sport's",
+     "start": 13.087,
+     "end": 13.347
+    },
+    {
+     "word": "own",
+     "start": 13.487,
+     "end": 13.607
+    },
+    {
+     "word": "report",
+     "start": 13.607,
+     "end": 13.887
+    },
+    {
+     "word": "was",
+     "start": 13.887,
+     "end": 14.107
+    },
+    {
+     "word": "less",
+     "start": 14.107,
+     "end": 14.327
+    },
+    {
+     "word": "comfortable.",
+     "start": 14.327,
+     "end": 14.847
+    },
+    {
+     "word": "It",
+     "start": 15.567,
+     "end": 15.687
+    },
+    {
+     "word": "said",
+     "start": 15.687,
+     "end": 15.867
+    },
+    {
+     "word": "that",
+     "start": 15.867,
+     "end": 16.007
+    },
+    {
+     "word": "leaving",
+     "start": 16.007,
+     "end": 16.267
+    },
+    {
+     "word": "three",
+     "start": 16.267,
+     "end": 16.667
+    },
+    {
+     "word": "cars",
+     "start": 16.667,
+     "end": 16.987
+    },
+    {
+     "word": "behind",
+     "start": 16.987,
+     "end": 17.427
+    },
+    {
+     "word": "was",
+     "start": 17.427,
+     "end": 17.727
+    },
+    {
+     "word": "human",
+     "start": 17.727,
+     "end": 18.207
+    },
+    {
+     "word": "error.",
+     "start": 18.207,
+     "end": 18.607
+    },
+    {
+     "word": "It",
+     "start": 19.267,
+     "end": 19.407
+    },
+    {
+     "word": "said",
+     "start": 19.407,
+     "end": 19.647
+    },
+    {
+     "word": "the",
+     "start": 19.647,
+     "end": 19.807
+    },
+    {
+     "word": "rules",
+     "start": 19.807,
+     "end": 20.067
+    },
+    {
+     "word": "could",
+     "start": 20.067,
+     "end": 20.307
+    },
+    {
+     "word": "be",
+     "start": 20.307,
+     "end": 20.467
+    },
+    {
+     "word": "read",
+     "start": 20.467,
+     "end": 20.707
+    },
+    {
+     "word": "more",
+     "start": 20.707,
+     "end": 21.067
+    },
+    {
+     "word": "than",
+     "start": 21.067,
+     "end": 21.267
+    },
+    {
+     "word": "one",
+     "start": 21.267,
+     "end": 21.447
+    },
+    {
+     "word": "way.",
+     "start": 21.447,
+     "end": 21.767
+    },
+    {
+     "word": "It",
+     "start": 22.247,
+     "end": 22.367
+    },
+    {
+     "word": "also",
+     "start": 22.367,
+     "end": 22.647
+    },
+    {
+     "word": "said",
+     "start": 22.647,
+     "end": 22.927
+    },
+    {
+     "word": "the",
+     "start": 22.927,
+     "end": 23.107
+    },
+    {
+     "word": "race",
+     "start": 23.107,
+     "end": 23.307
+    },
+    {
+     "word": "director,",
+     "start": 23.307,
+     "end": 23.787
+    },
+    {
+     "word": "Michael",
+     "start": 24.107,
+     "end": 24.307
+    },
+    {
+     "word": "Masi,",
+     "start": 24.307,
+     "end": 25.267
+    },
+    {
+     "word": "had",
+     "start": 25.267,
+     "end": 25.347
+    },
+    {
+     "word": "acted",
+     "start": 25.347,
+     "end": 25.687
+    },
+    {
+     "word": "in",
+     "start": 25.687,
+     "end": 25.887
+    },
+    {
+     "word": "good",
+     "start": 25.887,
+     "end": 26.047
+    },
+    {
+     "word": "faith,",
+     "start": 26.047,
+     "end": 26.447
+    },
+    {
+     "word": "under",
+     "start": 26.447,
+     "end": 26.827
+    },
+    {
+     "word": "enormous",
+     "start": 26.827,
+     "end": 27.287
+    },
+    {
+     "word": "pressure,",
+     "start": 27.287,
+     "end": 27.827
+    },
+    {
+     "word": "and",
+     "start": 27.827,
+     "end": 28.287
+    },
+    {
+     "word": "that",
+     "start": 28.287,
+     "end": 28.387
+    },
+    {
+     "word": "the",
+     "start": 28.387,
+     "end": 28.507
+    },
+    {
+     "word": "result",
+     "start": 28.507,
+     "end": 28.787
+    },
+    {
+     "word": "would",
+     "start": 28.787,
+     "end": 28.987
+    },
+    {
+     "word": "stand.",
+     "start": 28.987,
+     "end": 29.367
+    },
+    {
+     "word": "There's",
+     "start": 30.174,
+     "end": 30.374
+    },
+    {
+     "word": "some",
+     "start": 30.374,
+     "end": 30.494
+    },
+    {
+     "word": "context",
+     "start": 30.494,
+     "end": 30.974
+    },
+    {
+     "word": "he",
+     "start": 30.974,
+     "end": 31.194
+    },
+    {
+     "word": "deserves.",
+     "start": 31.194,
+     "end": 31.514
+    },
+    {
+     "word": "The",
+     "start": 32.254,
+     "end": 32.334
+    },
+    {
+     "word": "teams",
+     "start": 32.334,
+     "end": 32.594
+    },
+    {
+     "word": "had",
+     "start": 32.594,
+     "end": 32.814
+    },
+    {
+     "word": "told",
+     "start": 32.814,
+     "end": 33.034
+    },
+    {
+     "word": "him,",
+     "start": 33.034,
+     "end": 33.274
+    },
+    {
+     "word": "long",
+     "start": 33.274,
+     "end": 33.514
+    },
+    {
+     "word": "before",
+     "start": 33.514,
+     "end": 33.814
+    },
+    {
+     "word": "that",
+     "start": 33.814,
+     "end": 34.014
+    },
+    {
+     "word": "night,",
+     "start": 34.014,
+     "end": 34.294
+    },
+    {
+     "word": "that",
+     "start": 34.294,
+     "end": 34.694
+    },
+    {
+     "word": "they",
+     "start": 34.694,
+     "end": 34.834
+    },
+    {
+     "word": "didn't",
+     "start": 34.834,
+     "end": 35.114
+    },
+    {
+     "word": "want",
+     "start": 35.114,
+     "end": 35.274
+    },
+    {
+     "word": "races",
+     "start": 35.274,
+     "end": 35.614
+    },
+    {
+     "word": "ending",
+     "start": 35.614,
+     "end": 36.014
+    },
+    {
+     "word": "behind",
+     "start": 36.014,
+     "end": 36.374
+    },
+    {
+     "word": "a",
+     "start": 36.374,
+     "end": 36.554
+    },
+    {
+     "word": "safety",
+     "start": 36.554,
+     "end": 36.814
+    },
+    {
+     "word": "car.",
+     "start": 36.814,
+     "end": 37.274
+    },
+    {
+     "word": "And",
+     "start": 37.814,
+     "end": 37.874
+    },
+    {
+     "word": "two",
+     "start": 37.874,
+     "end": 38.074
+    },
+    {
+     "word": "team",
+     "start": 38.074,
+     "end": 38.354
+    },
+    {
+     "word": "bosses",
+     "start": 38.354,
+     "end": 38.734
+    },
+    {
+     "word": "were",
+     "start": 38.734,
+     "end": 39.374
+    },
+    {
+     "word": "in",
+     "start": 39.374,
+     "end": 39.554
+    },
+    {
+     "word": "his",
+     "start": 39.554,
+     "end": 39.694
+    },
+    {
+     "word": "ear",
+     "start": 39.694,
+     "end": 39.994
+    },
+    {
+     "word": "while",
+     "start": 39.994,
+     "end": 40.254
+    },
+    {
+     "word": "he",
+     "start": 40.254,
+     "end": 40.394
+    },
+    {
+     "word": "was",
+     "start": 40.394,
+     "end": 40.494
+    },
+    {
+     "word": "trying",
+     "start": 40.494,
+     "end": 40.754
+    },
+    {
+     "word": "to",
+     "start": 40.754,
+     "end": 40.894
+    },
+    {
+     "word": "decide.",
+     "start": 40.894,
+     "end": 41.234
+    },
+    {
+     "word": "None",
+     "start": 42.007,
+     "end": 42.247
+    },
+    {
+     "word": "of",
+     "start": 42.247,
+     "end": 42.387
+    },
+    {
+     "word": "it",
+     "start": 42.387,
+     "end": 42.467
+    },
+    {
+     "word": "was",
+     "start": 42.467,
+     "end": 42.647
+    },
+    {
+     "word": "Verstappen's",
+     "start": 42.647,
+     "end": 43.267
+    },
+    {
+     "word": "doing.",
+     "start": 43.267,
+     "end": 43.487
+    },
+    {
+     "word": "He",
+     "start": 44.067,
+     "end": 44.187
+    },
+    {
+     "word": "was",
+     "start": 44.187,
+     "end": 44.327
+    },
+    {
+     "word": "given",
+     "start": 44.327,
+     "end": 44.487
+    },
+    {
+     "word": "one",
+     "start": 44.487,
+     "end": 44.807
+    },
+    {
+     "word": "lap,",
+     "start": 44.807,
+     "end": 45.087
+    },
+    {
+     "word": "and",
+     "start": 45.087,
+     "end": 45.487
+    },
+    {
+     "word": "he",
+     "start": 45.487,
+     "end": 45.627
+    },
+    {
+     "word": "took",
+     "start": 45.627,
+     "end": 45.847
+    },
+    {
+     "word": "it.",
+     "start": 45.847,
+     "end": 46.187
+    },
+    {
+     "word": "But",
+     "start": 46.767,
+     "end": 46.887
+    },
+    {
+     "word": "Hamilton",
+     "start": 46.887,
+     "end": 47.267
+    },
+    {
+     "word": "had",
+     "start": 47.267,
+     "end": 47.587
+    },
+    {
+     "word": "done",
+     "start": 47.587,
+     "end": 47.747
+    },
+    {
+     "word": "enough",
+     "start": 47.747,
+     "end": 48.007
+    },
+    {
+     "word": "as",
+     "start": 48.007,
+     "end": 48.187
+    },
+    {
+     "word": "well.",
+     "start": 48.187,
+     "end": 48.487
+    },
+    {
+     "word": "He",
+     "start": 48.987,
+     "end": 49.067
+    },
+    {
+     "word": "was",
+     "start": 49.067,
+     "end": 49.207
+    },
+    {
+     "word": "five",
+     "start": 49.207,
+     "end": 49.547
+    },
+    {
+     "word": "laps",
+     "start": 49.547,
+     "end": 49.867
+    },
+    {
+     "word": "from",
+     "start": 49.867,
+     "end": 50.067
+    },
+    {
+     "word": "the",
+     "start": 50.067,
+     "end": 50.207
+    },
+    {
+     "word": "title",
+     "start": 50.207,
+     "end": 50.507
+    },
+    {
+     "word": "when",
+     "start": 50.507,
+     "end": 50.787
+    },
+    {
+     "word": "it",
+     "start": 50.787,
+     "end": 50.867
+    },
+    {
+     "word": "was",
+     "start": 50.867,
+     "end": 50.967
+    },
+    {
+     "word": "taken",
+     "start": 50.967,
+     "end": 51.167
+    },
+    {
+     "word": "out",
+     "start": 51.167,
+     "end": 51.367
+    },
+    {
+     "word": "of",
+     "start": 51.367,
+     "end": 51.447
+    },
+    {
+     "word": "his",
+     "start": 51.447,
+     "end": 51.547
+    },
+    {
+     "word": "hands.",
+     "start": 51.547,
+     "end": 51.887
+    },
+    {
+     "word": "Now",
+     "start": 52.655,
+     "end": 52.915
+    },
+    {
+     "word": "a",
+     "start": 52.915,
+     "end": 53.075
+    },
+    {
+     "word": "computer",
+     "start": 53.075,
+     "end": 53.415
+    },
+    {
+     "word": "lists",
+     "start": 53.415,
+     "end": 53.755
+    },
+    {
+     "word": "the",
+     "start": 53.755,
+     "end": 54.015
+    },
+    {
+     "word": "cars",
+     "start": 54.015,
+     "end": 54.195
+    },
+    {
+     "word": "that",
+     "start": 54.195,
+     "end": 54.395
+    },
+    {
+     "word": "have",
+     "start": 54.395,
+     "end": 54.555
+    },
+    {
+     "word": "to",
+     "start": 54.555,
+     "end": 54.695
+    },
+    {
+     "word": "go,",
+     "start": 54.695,
+     "end": 54.955
+    },
+    {
+     "word": "and",
+     "start": 55.155,
+     "end": 55.295
+    },
+    {
+     "word": "one",
+     "start": 55.295,
+     "end": 55.535
+    },
+    {
+     "word": "word",
+     "start": 55.535,
+     "end": 55.735
+    },
+    {
+     "word": "in",
+     "start": 55.735,
+     "end": 55.875
+    },
+    {
+     "word": "the",
+     "start": 55.875,
+     "end": 55.975
+    },
+    {
+     "word": "rules",
+     "start": 55.975,
+     "end": 56.335
+    },
+    {
+     "word": "has",
+     "start": 56.335,
+     "end": 56.715
+    },
+    {
+     "word": "changed.",
+     "start": 56.715,
+     "end": 57.135
+    },
+    {
+     "word": "It",
+     "start": 57.675,
+     "end": 57.835
+    },
+    {
+     "word": "used",
+     "start": 57.835,
+     "end": 58.015
+    },
+    {
+     "word": "to",
+     "start": 58.015,
+     "end": 58.175
+    },
+    {
+     "word": "say",
+     "start": 58.175,
+     "end": 58.335
+    },
+    {
+     "word": "any",
+     "start": 58.335,
+     "end": 58.495
+    },
+    {
+     "word": "lapped",
+     "start": 58.495,
+     "end": 58.735
+    },
+    {
+     "word": "cars.",
+     "start": 58.735,
+     "end": 59.095
+    },
+    {
+     "word": "Now",
+     "start": 59.595,
+     "end": 59.715
+    },
+    {
+     "word": "it",
+     "start": 59.715,
+     "end": 59.835
+    },
+    {
+     "word": "says",
+     "start": 59.835,
+     "end": 60.035
+    },
+    {
+     "word": "all",
+     "start": 60.035,
+     "end": 60.275
+    },
+    {
+     "word": "of",
+     "start": 60.275,
+     "end": 60.395
+    },
+    {
+     "word": "them.",
+     "start": 60.395,
+     "end": 60.555
+    },
+    {
+     "word": "After",
+     "start": 61.249,
+     "end": 61.549
+    },
+    {
+     "word": "twenty",
+     "start": 61.549,
+     "end": 61.789
+    },
+    {
+     "word": "one",
+     "start": 61.789,
+     "end": 62.029
+    },
+    {
+     "word": "races,",
+     "start": 62.029,
+     "end": 62.489
+    },
+    {
+     "word": "two",
+     "start": 62.829,
+     "end": 62.929
+    },
+    {
+     "word": "of",
+     "start": 62.929,
+     "end": 63.089
+    },
+    {
+     "word": "the",
+     "start": 63.089,
+     "end": 63.189
+    },
+    {
+     "word": "best",
+     "start": 63.189,
+     "end": 63.549
+    },
+    {
+     "word": "drivers",
+     "start": 63.549,
+     "end": 64.049
+    },
+    {
+     "word": "there",
+     "start": 64.049,
+     "end": 64.289
+    },
+    {
+     "word": "have",
+     "start": 64.289,
+     "end": 64.469
+    },
+    {
+     "word": "ever",
+     "start": 64.469,
+     "end": 64.869
+    },
+    {
+     "word": "been",
+     "start": 64.869,
+     "end": 65.249
+    },
+    {
+     "word": "couldn't",
+     "start": 65.249,
+     "end": 65.609
+    },
+    {
+     "word": "be",
+     "start": 65.609,
+     "end": 65.729
+    },
+    {
+     "word": "separated",
+     "start": 65.729,
+     "end": 66.069
+    },
+    {
+     "word": "by",
+     "start": 66.069,
+     "end": 66.289
+    },
+    {
+     "word": "half",
+     "start": 66.289,
+     "end": 66.469
+    },
+    {
+     "word": "a",
+     "start": 66.469,
+     "end": 66.609
+    },
+    {
+     "word": "point.",
+     "start": 66.609,
+     "end": 66.829
+    },
+    {
+     "word": "In",
+     "start": 67.289,
+     "end": 67.449
+    },
+    {
+     "word": "the",
+     "start": 67.449,
+     "end": 67.629
+    },
+    {
+     "word": "end,",
+     "start": 67.629,
+     "end": 68.069
+    },
+    {
+     "word": "it",
+     "start": 68.389,
+     "end": 68.569
+    },
+    {
+     "word": "came",
+     "start": 68.569,
+     "end": 68.769
+    },
+    {
+     "word": "down",
+     "start": 68.769,
+     "end": 69.029
+    },
+    {
+     "word": "to",
+     "start": 69.029,
+     "end": 69.209
+    },
+    {
+     "word": "a",
+     "start": 69.209,
+     "end": 69.329
+    },
+    {
+     "word": "car",
+     "start": 69.329,
+     "end": 69.549
+    },
+    {
+     "word": "that",
+     "start": 69.549,
+     "end": 69.749
+    },
+    {
+     "word": "was",
+     "start": 69.749,
+     "end": 69.869
+    },
+    {
+     "word": "running",
+     "start": 69.869,
+     "end": 70.149
+    },
+    {
+     "word": "fifteenth.",
+     "start": 70.149,
+     "end": 71.102
+    }
+   ]
+  }
+ ]
+}
