@@ -1,0 +1,378 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 441.146,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 41.66,
+   "sha256": "e1d56c27864c5c1b0ac23f38f9466ade6c02aaa61200f2b7a6e56c87d437c7d8",
+   "take": "bfbb6c085772b16ec227ca102cfb4867ecdf5983d0bcd919928d66095b7fc1f8",
+   "paragraphs": [
+    {
+     "text": "Every time you turn a corner, your back wheels have an argument.",
+     "spoken": "Every time you turn a corner, your back wheels have an argument.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.528
+    },
+    {
+     "text": "The one on the outside has further to go. In this car, for any ninety degree corner, it's two point four metres further. It doesn't matter if it's a tight driveway or a long sweeping bend. It's always two point four metres.",
+     "spoken": "The one on the outside has further to go. In this car, for any ninety degree corner, it's two point four metres further. It doesn't matter if it's a tight driveway or a long sweeping bend. It's always two point four metres.",
+     "seed": 7,
+     "start": 3.978,
+     "duration": 13.108
+    },
+    {
+     "text": "So the outside wheel has to turn faster than the inside one. Every corner, every day, for the whole life of the car.",
+     "spoken": "So the outside wheel has to turn faster than the inside one. Every corner, every day, for the whole life of the car.",
+     "seed": 7,
+     "start": 17.537,
+     "duration": 6.667
+    },
+    {
+     "text": "But both of them are driven by the same engine, through the same shaft. If they're joined to the same thing, how can they turn at different speeds?",
+     "spoken": "But both of them are driven by the same engine, through the same shaft. If they're joined to the same thing, how can they turn at different speeds?",
+     "seed": 7,
+     "start": 24.653,
+     "duration": 8.572
+    },
+    {
+     "text": "The answer's in here. It's one of the cleverest things in the whole car, and it's so good at its job that it can leave you completely stuck.",
+     "spoken": "The answer's in here. It's one of the cleverest things in the whole car, and it's so good at its job that it can leave you completely stuck.",
+     "seed": 7,
+     "start": 33.675,
+     "duration": 7.985
+    }
+   ]
+  },
+  {
+   "scene": "02-without",
+   "file": "02-without.flac",
+   "start": 42.46,
+   "duration": 61.173,
+   "sha256": "73be9da263b0ba98b7c882bf18b8fd3de8baa237c9a08153c2e27d6037a1a6b8",
+   "take": "0126ae27b4fdcb20229ebe959f98c9a33ab3ce2b8a62d77d4c6855e7d5a72bc6",
+   "paragraphs": [
+    {
+     "text": "What if you didn't bother? Just put one solid axle across the car, and fix a wheel to each end.",
+     "spoken": "What if you didn't bother? Just put one solid axle across the car, and fix a wheel to each end.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.378
+    },
+    {
+     "text": "In a straight line, it's perfect. But now turn. Both wheels have to do the same number of turns, and one of them needs to go further. So a tyre has to skid. The axle winds itself up, the tyre lets go, and it does it again, all the way round.",
+     "spoken": "In a straight line, it's perfect. But now turn. Both wheels have to do the same number of turns, and one of them needs to go further. So a tyre has to skid. The axle winds itself up, the tyre lets go, and it does it again, all the way round.",
+     "seed": 7,
+     "start": 5.828,
+     "duration": 13.742
+    },
+    {
+     "text": "It also fights the steering. Two wheels locked together want to go straight on, and they'll push the car wide.",
+     "spoken": "It also fights the steering. Two wheels locked together want to go straight on, and they'll push the car wide.",
+     "seed": 7,
+     "start": 20.02,
+     "duration": 6.431
+    },
+    {
+     "text": "Go-karts really are built like this. They get away with it because turning the steering, and the bend in the frame, lift the inside back wheel off the ground. A wheel in the air can't argue with anyone.",
+     "spoken": "Go-karts really are built like this. They get away with it because turning the steering, and the bend in the frame, lift the inside back wheel off the ground. A wheel in the air can't argue with anyone.",
+     "seed": 7,
+     "start": 26.901,
+     "duration": 11.875
+    },
+    {
+     "text": "Trains do it as well. Their wheels are shaped like cones, so when the axle slides sideways in a bend, one side rolls on a bigger part of the wheel than the other. It's a lovely answer, if you happen to be on rails.",
+     "spoken": "Trains do it as well. Their wheels are shaped like cones, so when the axle slides sideways in a bend, one side rolls on a bigger part of the wheel than the other. It's a lovely answer, if you happen to be on rails.",
+     "seed": 7,
+     "start": 39.226,
+     "duration": 12.381
+    },
+    {
+     "text": "But a car needs both wheels on the ground, and it needs to turn anywhere it likes. So we have to cut the axle in half, and then find a way to drive both halves.",
+     "spoken": "But a car needs both wheels on the ground, and it needs to turn anywhere it likes. So we have to cut the axle in half, and then find a way to drive both halves.",
+     "seed": 7,
+     "start": 52.057,
+     "duration": 9.116
+    }
+   ]
+  },
+  {
+   "scene": "03-opening",
+   "file": "03-opening.flac",
+   "start": 104.433,
+   "duration": 74.936,
+   "sha256": "89538c041731139df3f3cb9d4718ff4066e05cabc422647ed84861eb60036782",
+   "take": "1414cef513a74e46ffa5df1eeab83c954c4a3a302ff4feb4723be244c306873d",
+   "paragraphs": [
+    {
+     "text": "So let's open it up. And the first thing you see isn't the clever part. It's a small gear, meeting a very big one.",
+     "spoken": "So let's open it up. And the first thing you see isn't the clever part. It's a small gear, meeting a very big one.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.328
+    },
+    {
+     "text": "The first job is simple. The shaft runs along the car, but the wheels need to be turned from the side. So these two gears turn the power round a corner.",
+     "spoken": "The first job is simple. The shaft runs along the car, but the wheels need to be turned from the side. So these two gears turn the power round a corner.",
+     "seed": 7,
+     "start": 6.778,
+     "duration": 8.742
+    },
+    {
+     "text": "This is a real one. The small gear on the end of the driveshaft is called the pinion. The big one is the ring gear.",
+     "spoken": "This is a real one. The small gear on the end of the driveshaft is called the pinion. The big one is the ring gear.",
+     "seed": 7,
+     "start": 15.97,
+     "duration": 6.657
+    },
+    {
+     "text": "And look at the difference in size. It's the same trade as the gearbox, one more time. In our Supra, the pinion has fifteen teeth, and the ring has forty seven. So the pinion turns just over three times for every turn of the ring. So in first gear, on paper, our sixteen hundred newton metres turns into more than five thousand.",
+     "spoken": "And look at the difference in size. It's the same trade as the gearbox, one more time. In our Supra, the pinion has fifteen teeth, and the ring has forty seven. So the pinion turns just over three times for every turn of the ring. So in first gear, on paper, our sixteen hundred newton metres turns into more than five thousand.",
+     "seed": 7,
+     "start": 23.077,
+     "duration": 19.331
+    },
+    {
+     "text": "You might notice that the pinion doesn't point at the middle of the ring. It sits lower. That lets the driveshaft run lower down in the car, and it makes the teeth bigger and stronger.",
+     "spoken": "You might notice that the pinion doesn't point at the middle of the ring. It sits lower. That lets the driveshaft run lower down in the car, and it makes the teeth bigger and stronger.",
+     "seed": 7,
+     "start": 42.859,
+     "duration": 10.836
+    },
+    {
+     "text": "But it also means the teeth don't only roll. They slide across each other, under a huge load. Ordinary oil would be scraped off. So axles need a special one, with chemicals in it that cling to the metal.",
+     "spoken": "But it also means the teeth don't only roll. They slide across each other, under a huge load. Ordinary oil would be scraped off. So axles need a special one, with chemicals in it that cling to the metal.",
+     "seed": 7,
+     "start": 54.145,
+     "duration": 11.893
+    },
+    {
+     "text": "So now we've got a big ring, turning with five thousand newton metres behind it. And we've got two wheels that can't agree. What goes in between?",
+     "spoken": "So now we've got a big ring, turning with five thousand newton metres behind it. And we've got two wheels that can't agree. What goes in between?",
+     "seed": 7,
+     "start": 66.487,
+     "duration": 8.449
+    }
+   ]
+  },
+  {
+   "scene": "04-trick",
+   "file": "04-trick.flac",
+   "start": 180.169,
+   "duration": 84.254,
+   "sha256": "210fd436327cc587ad0b76c89eb123818eaff639700ee1d48d8c4f25139ee7ce",
+   "take": "b4045ce28b6c881eaa9405379714e553075595bea1a3549a486f0c677049446e",
+   "paragraphs": [
+    {
+     "text": "Forget the gears for a second. Picture a broom handle, with a rope tied to each end. Hold it in the middle, and pull. Both ropes come with you.",
+     "spoken": "Forget the gears for a second. Picture a broom handle, with a rope tied to each end. Hold it in the middle, and pull. Both ropes come with you.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.16
+    },
+    {
+     "text": "Now say one rope moves slower. The stick just tilts. The other end gets further ahead, and your hand carries on at the same speed, in the middle. You're still pulling both. You just don't mind which one's in front.",
+     "spoken": "Now say one rope moves slower. The stick just tilts. The other end gets further ahead, and your hand carries on at the same speed, in the middle. You're still pulling both. You just don't mind which one's in front.",
+     "seed": 7,
+     "start": 8.61,
+     "duration": 12.369
+    },
+    {
+     "text": "It works for about half a metre. Then the stick's pointing the wrong way, and it's all over. It's the same problem we had with the lever. It runs out.",
+     "spoken": "It works for about half a metre. Then the stick's pointing the wrong way, and it's all over. It's the same problem we had with the lever. It runs out.",
+     "seed": 7,
+     "start": 21.43,
+     "duration": 8.446
+    },
+    {
+     "text": "So we do the same thing to it. Add more sticks, in a circle, until you've got a gear. And turn the ropes into gears as well, one on each side.",
+     "spoken": "So we do the same thing to it. Add more sticks, in a circle, until you've got a gear. And turn the ropes into gears as well, one on each side.",
+     "seed": 7,
+     "start": 30.325,
+     "duration": 8.05
+    },
+    {
+     "text": "Now put it in the car. Each side gear is fixed to one of the wheels. The little one in between is called a spider gear, and it's held by a frame. And that frame is bolted to the big ring. That's your hand, holding the middle of the stick.",
+     "spoken": "Now put it in the car. Each side gear is fixed to one of the wheels. The little one in between is called a spider gear, and it's held by a frame. And that frame is bolted to the big ring. That's your hand, holding the middle of the stick.",
+     "seed": 7,
+     "start": 38.825,
+     "duration": 13.704
+    },
+    {
+     "text": "In a straight line, watch the spider gear. It isn't spinning. It's being carried round, and it pushes on both side gears equally. The whole thing turns as one solid lump.",
+     "spoken": "In a straight line, watch the spider gear. It isn't spinning. It's being carried round, and it pushes on both side gears equally. The whole thing turns as one solid lump.",
+     "seed": 7,
+     "start": 52.979,
+     "duration": 9.863
+    },
+    {
+     "text": "Now turn the corner. The inside wheel slows down. And the spider gear just starts to roll. It walks along the slow side, and pushes the fast side ahead. That's all it is. It's a stick that never runs out of tilt.",
+     "spoken": "Now turn the corner. The inside wheel slows down. And the spider gear just starts to roll. It walks along the slow side, and pushes the fast side ahead. That's all it is. It's a stick that never runs out of tilt.",
+     "seed": 7,
+     "start": 63.291,
+     "duration": 12.316
+    },
+    {
+     "text": "People have been explaining it this way for a very long time. This film's from nineteen thirty seven, and nobody's really improved on it.",
+     "spoken": "People have been explaining it this way for a very long time. This film's from nineteen thirty seven, and nobody's really improved on it.",
+     "seed": 7,
+     "start": 76.057,
+     "duration": 8.197
+    }
+   ]
+  },
+  {
+   "scene": "05-rule",
+   "file": "05-rule.flac",
+   "start": 265.223,
+   "duration": 59.856,
+   "sha256": "e8db4af2bff511ce55469a4da2f939453a2710468257fd395578d5ad437e9e76",
+   "take": "4450eb6366df4cd35375e6baeb4db0e89827dd2733139a623e4fa2a5437d7c87",
+   "paragraphs": [
+    {
+     "text": "There's a rule hiding in here, and it's a tidy one. Go round a small roundabout at twenty kilometres an hour. The inside wheel is doing a hundred and fifty four turns a minute. The outside one's doing a hundred and eighty.",
+     "spoken": "There's a rule hiding in here, and it's a tidy one. Go round a small roundabout at twenty kilometres an hour. The inside wheel is doing a hundred and fifty four turns a minute. The outside one's doing a hundred and eighty.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.98
+    },
+    {
+     "text": "The ring is doing a hundred and sixty seven. That's exactly halfway. Whatever one wheel loses, the other one gains. Nobody works it out. It's just how the gears fit together.",
+     "spoken": "The ring is doing a hundred and sixty seven. That's exactly halfway. Whatever one wheel loses, the other one gains. Nobody works it out. It's just how the gears fit together.",
+     "seed": 7,
+     "start": 13.43,
+     "duration": 10.292
+    },
+    {
+     "text": "Let's stop there and look at it from the side. Here's the pinion, bringing the power in. The ring gear, which trades speed for torque. The frame, bolted to the ring. The spider gears, carried round inside it. The side gears. And the side shafts, going out to the wheels.",
+     "spoken": "Let's stop there and look at it from the side. Here's the pinion, bringing the power in. The ring gear, which trades speed for torque. The frame, bolted to the ring. The spider gears, carried round inside it. The side gears. And the side shafts, going out to the wheels.",
+     "seed": 7,
+     "start": 24.172,
+     "duration": 15.814
+    },
+    {
+     "text": "It's called a differential, because it lets there be a difference. In a straight line, it does nothing at all. In a corner, it rolls. If you stopped here, you'd know what it's for, and how it does it.",
+     "spoken": "It's called a differential, because it lets there be a difference. In a straight line, it does nothing at all. In a corner, it rolls. If you stopped here, you'd know what it's for, and how it does it.",
+     "seed": 7,
+     "start": 40.435,
+     "duration": 11.427
+    },
+    {
+     "text": "But there's something about that stick that we haven't talked about. And one day, it's going to leave you by the side of the road.",
+     "spoken": "But there's something about that stick that we haven't talked about. And one day, it's going to leave you by the side of the road.",
+     "seed": 7,
+     "start": 52.313,
+     "duration": 7.543
+    }
+   ]
+  },
+  {
+   "scene": "06-catch",
+   "file": "06-catch.flac",
+   "start": 325.879,
+   "duration": 81.433,
+   "sha256": "ce43ef26a7cb68aec314da4410bdd384d47c2a12dbd33a052e366ad2c184d446",
+   "take": "996f14271fc270da718d419b3ac9bf9f958d19e3eaaccbfc5a5fb139db03b1cb",
+   "paragraphs": [
+    {
+     "text": "You've parked with one back wheel on ice. The other's on perfectly good, dry road. That should be easy. You've got a whole wheel with plenty of grip.",
+     "spoken": "You've parked with one back wheel on ice. The other's on perfectly good, dry road. That should be easy. You've got a whole wheel with plenty of grip.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.604
+    },
+    {
+     "text": "And yet the wheel on the ice spins, and the good one just sits there.",
+     "spoken": "And yet the wheel on the ice spins, and the good one just sits there.",
+     "seed": 7,
+     "start": 9.054,
+     "duration": 3.894
+    },
+    {
+     "text": "You'll often hear that the differential sends all the power to the wheel with the least grip. As if it had picked the wrong one. That isn't what's happening. It's something stranger than that.",
+     "spoken": "You'll often hear that the differential sends all the power to the wheel with the least grip. As if it had picked the wrong one. That isn't what's happening. It's something stranger than that.",
+     "seed": 7,
+     "start": 13.397,
+     "duration": 11.296
+    },
+    {
+     "text": "Go back to the stick. Tie one rope to a wall, and the other to a feather. Now pull. The stick swings straight round, and all you do is move the feather. You can't pull hard on the wall, because there's nothing on the other end to pull against.",
+     "spoken": "Go back to the stick. Tie one rope to a wall, and the other to a feather. Now pull. The stick swings straight round, and all you do is move the feather. You can't pull hard on the wall, because there's nothing on the other end to pull against.",
+     "seed": 7,
+     "start": 25.144,
+     "duration": 13.924
+    },
+    {
+     "text": "That's the catch. This stick always pulls both ends equally hard. Always. So if one wheel can only take a little push, the other one gets exactly the same little push. No more.",
+     "spoken": "That's the catch. This stick always pulls both ends equally hard. Always. So if one wheel can only take a little push, the other one gets exactly the same little push. No more.",
+     "seed": 7,
+     "start": 39.518,
+     "duration": 10.428
+    },
+    {
+     "text": "Put some numbers on it. The wheel on the ice can push with about the weight of forty kilos before it slips. The one on the dry road could manage about three hundred and fifty. You'd hope for nearly four hundred between them. What you actually get is forty, and forty.",
+     "spoken": "Put some numbers on it. The wheel on the ice can push with about the weight of forty kilos before it slips. The one on the dry road could manage about three hundred and fifty. You'd hope for nearly four hundred between them. What you actually get is forty, and forty.",
+     "seed": 7,
+     "start": 50.395,
+     "duration": 15.557
+    },
+    {
+     "text": "The good wheel isn't being ignored. It's being given the same as the bad one. And it isn't enough to move a car.",
+     "spoken": "The good wheel isn't being ignored. It's being given the same as the bad one. And it isn't enough to move a car.",
+     "seed": 7,
+     "start": 66.402,
+     "duration": 6.211
+    },
+    {
+     "text": "So where does all the power go? Power is torque and speed together, and only one wheel is moving. So that one gets it, and turns it into noise.",
+     "spoken": "So where does all the power go? Power is torque and speed together, and only one wheel is moving. So that one gets it, and turns it into noise.",
+     "seed": 7,
+     "start": 73.063,
+     "duration": 8.37
+    }
+   ]
+  },
+  {
+   "scene": "07-end",
+   "file": "07-end.flac",
+   "start": 408.112,
+   "duration": 33.034,
+   "sha256": "c500b55a8f03a73f698ec5965b42043680db69cc2737008b335659b7c01f66be",
+   "take": "e751769b15070823850e49cfa654d9489b5c78a44941b158a96ea41ffae84445",
+   "paragraphs": [
+    {
+     "text": "So how can one shaft drive two wheels that never agree? You don't make them agree. You hold them both in the middle, push, and let them work it out between themselves.",
+     "spoken": "So how can one shaft drive two wheels that never agree? You don't make them agree. You hold them both in the middle, push, and let them work it out between themselves.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.826
+    },
+    {
+     "text": "In every corner you've ever driven, that's been the right answer.",
+     "spoken": "In every corner you've ever driven, that's been the right answer.",
+     "seed": 7,
+     "start": 10.276,
+     "duration": 3.822
+    },
+    {
+     "text": "And here, it's the reason you're not going anywhere. The same thing that lets you turn is the thing that's got you stuck.",
+     "spoken": "And here, it's the reason you're not going anywhere. The same thing that lets you turn is the thing that's got you stuck.",
+     "seed": 7,
+     "start": 14.548,
+     "duration": 7.035
+    },
+    {
+     "text": "We built something that lets the wheels disagree. Now we've got to stop them disagreeing quite so much. For about a hundred years, engineers have been arguing about how. That's part two.",
+     "spoken": "We built something that lets the wheels disagree. Now we've got to stop them disagreeing quite so much. For about a hundred years, engineers have been arguing about how. That's part two.",
+     "seed": 7,
+     "start": 22.033,
+     "duration": 11.001
+    }
+   ]
+  }
+ ]
+}
