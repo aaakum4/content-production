@@ -1,0 +1,638 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 821.924,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 33.096,
+   "sha256": "6295156fc2ea93aee5fe1048ac3806a3543923ffb6bd2c435577443dea12e1dc",
+   "take": "d27355389094e3c11d4fa7bb0df9b72241513914367ec5fb325a95a9b86fc134",
+   "paragraphs": [
+    {
+     "text": "Turn this shaft at a perfectly steady speed. A thousand revs a minute, and never any more or less.",
+     "spoken": "Turn this shaft at a perfectly steady speed. A thousand revs a minute, and never any more or less.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.656
+    },
+    {
+     "text": "Now look at the one it's driving. It's speeding up, and slowing down. It does it twice in every single turn.",
+     "spoken": "Now look at the one it's driving. It's speeding up, and slowing down. It does it twice in every single turn.",
+     "seed": 7,
+     "start": 6.106,
+     "duration": 6.147
+    },
+    {
+     "text": "Nothing's slipping. Nothing's broken. That's simply what happens when a spinning shaft goes round a corner.",
+     "spoken": "Nothing's slipping. Nothing's broken. That's simply what happens when a spinning shaft goes round a corner.",
+     "seed": 7,
+     "start": 12.703,
+     "duration": 6.303
+    },
+    {
+     "text": "And in a car, it has to go round corners. The engine's in one place, the wheels are in another, and the wheels never stop moving. So how do you carry all that torque to something that won't sit still, without shaking the car to pieces?",
+     "spoken": "And in a car, it has to go round corners. The engine's in one place, the wheels are in another, and the wheels never stop moving. So how do you carry all that torque to something that won't sit still, without shaking the car to pieces?",
+     "seed": 7,
+     "start": 19.456,
+     "duration": 13.64
+    }
+   ]
+  },
+  {
+   "scene": "02-gap",
+   "file": "02-gap.flac",
+   "start": 33.896,
+   "duration": 84.923,
+   "sha256": "7badc9504312e802d1372d051a90252593ab94d6d82750aac96cf20eeef0fab3",
+   "take": "3a90b5f55a458c85dbe25c04e218cda88c46d9eae69f21eebf469f01e0b3fa30",
+   "paragraphs": [
+    {
+     "text": "This is where the last episode stopped. The gearbox has taken what the engine makes, and turned it into something strong enough to move a car. In our Supra, in first gear, that's more than sixteen hundred newton metres on paper. And it's coming out here.",
+     "spoken": "This is where the last episode stopped. The gearbox has taken what the engine makes, and turned it into something strong enough to move a car. In our Supra, in first gear, that's more than sixteen hundred newton metres on paper. And it's coming out here.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.949
+    },
+    {
+     "text": "It's needed over there. So let's do the obvious thing, and join them with a steel bar.",
+     "spoken": "It's needed over there. So let's do the obvious thing, and join them with a steel bar.",
+     "seed": 7,
+     "start": 15.399,
+     "duration": 4.837
+    },
+    {
+     "text": "It works beautifully, until you meet a bump. The wheel goes up, and the bar can't bend, so something has to break.",
+     "spoken": "It works beautifully, until you meet a bump. The wheel goes up, and the bar can't bend, so something has to break.",
+     "seed": 7,
+     "start": 20.686,
+     "duration": 6.5
+    },
+    {
+     "text": "And it's worse than that. When one end goes up, the distance between the two ends changes as well. So the bar doesn't only need to bend. It needs to get longer and shorter.",
+     "spoken": "And it's worse than that. When one end goes up, the distance between the two ends changes as well. So the bar doesn't only need to bend. It needs to get longer and shorter.",
+     "seed": 7,
+     "start": 27.636,
+     "duration": 9.844
+    },
+    {
+     "text": "How much it has to move depends on the car. In a lot of utes and trucks, the whole back axle is one solid piece. It rides up and down with the wheels, so the long shaft has to swing up and down with it.",
+     "spoken": "How much it has to move depends on the car. In a lot of utes and trucks, the whole back axle is one solid piece. It rides up and down with the wheels, so the long shaft has to swing up and down with it.",
+     "seed": 7,
+     "start": 37.93,
+     "duration": 11.593
+    },
+    {
+     "text": "In our car, it's different. That lump in the middle, between the back wheels, is held to the body, on rubber mounts. We'll open it up in the next episode. So the long shaft barely has to bend at all. It's these two short ones, going out to the wheels, that do all the moving.",
+     "spoken": "In our car, it's different. That lump in the middle, between the back wheels, is held to the body, on rubber mounts. We'll open it up in the next episode. So the long shaft barely has to bend at all. It's these two short ones, going out to the wheels, that do all the moving.",
+     "seed": 7,
+     "start": 49.973,
+     "duration": 15.874
+    },
+    {
+     "text": "We'll call the long one the driveshaft, and the short ones the side shafts. You'll hear other names for them. Prop shaft, half shaft, axle. They all mean one of these two.",
+     "spoken": "We'll call the long one the driveshaft, and the short ones the side shafts. You'll hear other names for them. Prop shaft, half shaft, axle. They all mean one of these two.",
+     "seed": 7,
+     "start": 66.297,
+     "duration": 9.823
+    },
+    {
+     "text": "So whatever we build has three jobs. It can't twist. It has to bend. And it has to change length. All while spinning thousands of times a minute.",
+     "spoken": "So whatever we build has three jobs. It can't twist. It has to bend. And it has to change length. All while spinning thousands of times a minute.",
+     "seed": 7,
+     "start": 76.569,
+     "duration": 8.354
+    }
+   ]
+  },
+  {
+   "scene": "03-tube",
+   "file": "03-tube.flac",
+   "start": 119.619,
+   "duration": 71.74,
+   "sha256": "1ed2586a5524ca8b5896b54b2c2140f07edb052bf54b5977084dc674ef70cdd6",
+   "take": "16e29dab1d1b2986318a9ec9778578792140ef04e421e47e2f7ec2db9ae8f53b",
+   "paragraphs": [
+    {
+     "text": "Let's start with the shaft itself. Cut one open, and there's nothing in it. You're trusting your car to an empty tube. That sounds like somebody saving money.",
+     "spoken": "Let's start with the shaft itself. Cut one open, and there's nothing in it. You're trusting your car to an empty tube. That sounds like somebody saving money.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.236
+    },
+    {
+     "text": "But watch what happens when you twist a solid bar. The outside has to move the furthest, so it does nearly all the work. The very middle hardly moves at all. It's just along for the ride.",
+     "spoken": "But watch what happens when you twist a solid bar. The outside has to move the furthest, so it does nearly all the work. The very middle hardly moves at all. It's just along for the ride.",
+     "seed": 7,
+     "start": 9.686,
+     "duration": 10.803
+    },
+    {
+     "text": "So take the metal out of the middle, where it's lazy, and put it round the outside, where it's useful. The weight's the same, but the shape is wider.",
+     "spoken": "So take the metal out of the middle, where it's lazy, and put it round the outside, where it's useful. The weight's the same, but the shape is wider.",
+     "seed": 7,
+     "start": 20.939,
+     "duration": 8.554
+    },
+    {
+     "text": "It makes a huge difference. Take a steel tube, seventy five millimetres across, with walls two millimetres thick. Now take a solid bar of the same steel, the same length, and the same weight. It'd only be as thick as your thumb. For those two, the tube's about eighteen times harder to twist, and it can carry nearly six times the torque before it bends for good.",
+     "spoken": "It makes a huge difference. Take a steel tube, seventy five millimetres across, with walls two millimetres thick. Now take a solid bar of the same steel, the same length, and the same weight. It'd only be as thick as your thumb. For those two, the tube's about eighteen times harder to twist, and it can carry nearly six times the torque before it bends for good.",
+     "seed": 7,
+     "start": 29.943,
+     "duration": 21.452
+    },
+    {
+     "text": "Changing length turns out to be the easy part. You cut long grooves into the end of one piece, and matching grooves into the other. They can slide in and out as much as they like, but one can't turn without the other. They're called splines.",
+     "spoken": "Changing length turns out to be the easy part. You cut long grooves into the end of one piece, and matching grooves into the other. They can slide in and out as much as they like, but one can't turn without the other. They're called splines.",
+     "seed": 7,
+     "start": 51.846,
+     "duration": 14.015
+    },
+    {
+     "text": "So we've got a shaft that can carry the torque, and change its length. But it still can't bend.",
+     "spoken": "So we've got a shaft that can carry the torque, and change its length. But it still can't bend.",
+     "seed": 7,
+     "start": 66.31,
+     "duration": 5.43
+    }
+   ]
+  },
+  {
+   "scene": "04-simple-joint",
+   "file": "04-simple-joint.flac",
+   "start": 192.159,
+   "duration": 83.069,
+   "sha256": "1f2408d1fd0eae90845737cb96fb554fcc15f588607bbfd1ee04027523ba7cad",
+   "take": "dd2c86eeb58adec392f83fb167056959be8287340d168a8b27fcf298b3771cdb",
+   "paragraphs": [
+    {
+     "text": "This is the oldest answer, and it's still the most common. Two forks, and a cross in between. It's called a universal joint.",
+     "spoken": "This is the oldest answer, and it's still the most common. Two forks, and a cross in between. It's called a universal joint.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.253
+    },
+    {
+     "text": "Each fork can rock on its own pair of arms. One goes up and down. The other goes side to side. Put them together, and it can bend any way it likes, and still drive.",
+     "spoken": "Each fork can rock on its own pair of arms. One goes up and down. The other goes side to side. Put them together, and it can bend any way it likes, and still drive.",
+     "seed": 7,
+     "start": 7.703,
+     "duration": 9.443
+    },
+    {
+     "text": "But we've already seen what's wrong with it. Steady in, unsteady out. So where does that come from?",
+     "spoken": "But we've already seen what's wrong with it. Steady in, unsteady out. So where does that come from?",
+     "seed": 7,
+     "start": 17.596,
+     "duration": 5.497
+    },
+    {
+     "text": "Watch the tips of the forks. As the first one turns, its tips draw a circle. The second one's tips draw a circle too, but it's tilted, because the shaft is tilted.",
+     "spoken": "Watch the tips of the forks. As the first one turns, its tips draw a circle. The second one's tips draw a circle too, but it's tilted, because the shaft is tilted.",
+     "seed": 7,
+     "start": 23.542,
+     "duration": 9.282
+    },
+    {
+     "text": "Now the cross has to be on both circles at the same time. As it goes round, it has to lean one way, and then the other. For part of the turn, that lean pushes the second shaft on ahead. Then it holds it back.",
+     "spoken": "Now the cross has to be on both circles at the same time. As it goes round, it has to lean one way, and then the other. For part of the turn, that lean pushes the second shaft on ahead. Then it holds it back.",
+     "seed": 7,
+     "start": 33.275,
+     "duration": 11.961
+    },
+    {
+     "text": "If that's hard to picture, take a plate, tilt it away from you, and look at it. It looks like an oval. Now imagine a dot going round the edge at a steady speed. From where you are, it seems to rush across the flat parts, and dawdle round the ends. The shaft really does that.",
+     "spoken": "If that's hard to picture, take a plate, tilt it away from you, and look at it. It looks like an oval. Now imagine a dot going round the edge at a steady speed. From where you are, it seems to rush across the flat parts, and dawdle round the ends. The shaft really does that.",
+     "seed": 7,
+     "start": 45.686,
+     "duration": 15.825
+    },
+    {
+     "text": "How bad it gets depends only on the angle. At ten degrees, the gap between fastest and slowest is about three percent. At twenty, it's twelve. At thirty, it's nearly thirty percent.",
+     "spoken": "How bad it gets depends only on the angle. At ten degrees, the gap between fastest and slowest is about three percent. At twenty, it's twelve. At thirty, it's nearly thirty percent.",
+     "seed": 7,
+     "start": 61.961,
+     "duration": 10.577
+    },
+    {
+     "text": "And there's a heavy car on the end of that. So all that speeding up and slowing down turns into shaking, twice in every turn. Drive like that, and you'd feel it in your teeth.",
+     "spoken": "And there's a heavy car on the end of that. So all that speeding up and slowing down turns into shaking, twice in every turn. Drive like that, and you'd feel it in your teeth.",
+     "seed": 7,
+     "start": 72.988,
+     "duration": 10.081
+    }
+   ]
+  },
+  {
+   "scene": "05-cancelling",
+   "file": "05-cancelling.flac",
+   "start": 276.028,
+   "duration": 74.207,
+   "sha256": "c01629ebb0268457203cb4291c53d2bd93f500c1e6d5e0af5e31a3bc13a3fa57",
+   "take": "264be9eda4bf46826e3ebd732ef49d12fb54c15f5dbc838a27eb4f29c976932f",
+   "paragraphs": [
+    {
+     "text": "So why doesn't your car do that? Because somebody noticed that the same mistake, made twice, can fix itself.",
+     "spoken": "So why doesn't your car do that? Because somebody noticed that the same mistake, made twice, can fix itself.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.255
+    },
+    {
+     "text": "Put another joint at the far end, bent by the same amount. The first one makes the shaft speed up, just as the second one slows it down. The two cancel. What goes in steady comes out steady.",
+     "spoken": "Put another joint at the far end, bent by the same amount. The first one makes the shaft speed up, just as the second one slows it down. The two cancel. What goes in steady comes out steady.",
+     "seed": 7,
+     "start": 6.705,
+     "duration": 11.019
+    },
+    {
+     "text": "But look at the middle line. The shaft in between never runs smoothly. As long as those joints are bent, it's speeding up and slowing down. It just keeps it to itself.",
+     "spoken": "But look at the middle line. The shaft in between never runs smoothly. As long as those joints are bent, it's speeding up and slowing down. It just keeps it to itself.",
+     "seed": 7,
+     "start": 18.174,
+     "duration": 9.837
+    },
+    {
+     "text": "It only works if the two joints are lined up. Turn one of them a quarter of the way round, and the mistakes don't cancel. They add up. That's why a mechanic will paint a mark on a driveshaft before taking it apart.",
+     "spoken": "It only works if the two joints are lined up. Turn one of them a quarter of the way round, and the mistakes don't cancel. They add up. That's why a mechanic will paint a mark on a driveshaft before taking it apart.",
+     "seed": 7,
+     "start": 28.461,
+     "duration": 12.436
+    },
+    {
+     "text": "Let's stop there and look at the whole thing from the side. On the left, the back of the gearbox. The splines, which let it change length. The first joint, which bends. The tube, which carries the twist. The second joint, which cleans up after the first. And on the right, the way in to the back axle.",
+     "spoken": "Let's stop there and look at the whole thing from the side. On the left, the back of the gearbox. The splines, which let it change length. The first joint, which bends. The tube, which carries the twist. The second joint, which cleans up after the first. And on the right, the way in to the back axle.",
+     "seed": 7,
+     "start": 41.347,
+     "duration": 17.191
+    },
+    {
+     "text": "That's a driveshaft. The tube carries the torque, the splines let it stretch, and two joints let it bend, and hide each other's mistakes. If all your car did was drive the back wheels in a straight line, we'd be finished.",
+     "spoken": "That's a driveshaft. The tube carries the torque, the splines let it stretch, and two joints let it bend, and hide each other's mistakes. If all your car did was drive the back wheels in a straight line, we'd be finished.",
+     "seed": 7,
+     "start": 58.988,
+     "duration": 12.787
+    },
+    {
+     "text": "But now try driving the front ones.",
+     "spoken": "But now try driving the front ones.",
+     "seed": 7,
+     "start": 72.225,
+     "duration": 1.982
+    }
+   ]
+  },
+  {
+   "scene": "06-front-wheels",
+   "file": "06-front-wheels.flac",
+   "start": 351.035,
+   "duration": 107.972,
+   "sha256": "52e469c8cd659978ac6c96ef838335dd68ab04b322ea0180ab67175641779509",
+   "take": "b848eb18f623f2430b88a65497ac7d0a4f51a6bd80c36814a603e82d0212da5d",
+   "paragraphs": [
+    {
+     "text": "A front wheel goes up and down, like the back ones. But it also steers. So the angle at the wheel is changing all the time, and it can get enormous. On some cars, it's up to about fifty degrees.",
+     "spoken": "A front wheel goes up and down, like the back ones. But it also steers. So the angle at the wheel is changing all the time, and it can get enormous. On some cars, it's up to about fifty degrees.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.117
+    },
+    {
+     "text": "Our trick needs both joints to be bent by the same amount. Here, that's never going to happen. You'd feel it through the steering wheel, every time you turned a corner.",
+     "spoken": "Our trick needs both joints to be bent by the same amount. Here, that's never going to happen. You'd feel it through the steering wheel, every time you turned a corner.",
+     "seed": 7,
+     "start": 11.567,
+     "duration": 9.126
+    },
+    {
+     "text": "So we need a joint that doesn't make the mistake in the first place. And there's a beautiful way to do it. Imagine two shafts meeting at an angle, with a mirror standing exactly halfway between them.",
+     "spoken": "So we need a joint that doesn't make the mistake in the first place. And there's a beautiful way to do it. Imagine two shafts meeting at an angle, with a mirror standing exactly halfway between them.",
+     "seed": 7,
+     "start": 21.143,
+     "duration": 11.769
+    },
+    {
+     "text": "Each shaft is the reflection of the other. If they only ever touch each other in that mirror, neither one can get ahead. There's no difference between the two sides, so there's no reason for one to go faster.",
+     "spoken": "Each shaft is the reflection of the other. If they only ever touch each other in that mirror, neither one can get ahead. There's no difference between the two sides, so there's no reason for one to go faster.",
+     "seed": 7,
+     "start": 33.362,
+     "duration": 12.266
+    },
+    {
+     "text": "Here's that idea, made out of steel. It's called a constant velocity joint. Let's take it apart.",
+     "spoken": "Here's that idea, made out of steel. It's called a constant velocity joint. Let's take it apart.",
+     "seed": 7,
+     "start": 46.077,
+     "duration": 5.586
+    },
+    {
+     "text": "On the outside is a cup with curved grooves inside it. In the middle is a smaller piece with matching grooves. In between are the balls, usually six of them. They sit half in one groove and half in the other, and they carry all the force across.",
+     "spoken": "On the outside is a cup with curved grooves inside it. In the middle is a smaller piece with matching grooves. In between are the balls, usually six of them. They sit half in one groove and half in the other, and they carry all the force across.",
+     "seed": 7,
+     "start": 52.113,
+     "duration": 14.388
+    },
+    {
+     "text": "And this is the cage. Its job is to hold the balls in that mirror. Bend the joint by forty degrees, and the cage tilts by twenty. It's always exactly halfway, so both sides are always turning at the same speed.",
+     "spoken": "And this is the cage. Its job is to hold the balls in that mirror. Bend the joint by forty degrees, and the cage tilts by twenty. It's always exactly halfway, so both sides are always turning at the same speed.",
+     "seed": 7,
+     "start": 66.952,
+     "duration": 12.348
+    },
+    {
+     "text": "Watch the numbers. Bend it as much as you like. Steady in, and steady out.",
+     "spoken": "Watch the numbers. Bend it as much as you like. Steady in, and steady out.",
+     "seed": 7,
+     "start": 79.75,
+     "duration": 4.131
+    },
+    {
+     "text": "At the other end of the shaft, by the gearbox, there's usually a second one that's built differently. It can't bend as far, but it can slide in and out. So one end does the steering, and the other does the stretching.",
+     "spoken": "At the other end of the shaft, by the gearbox, there's usually a second one that's built differently. It can't bend as far, but it can slide in and out. So one end does the steering, and the other does the stretching.",
+     "seed": 7,
+     "start": 84.33,
+     "duration": 12.58
+    },
+    {
+     "text": "Every time you turn out of a junction in a front wheel drive car, two of these are bent nearly as far as they'll go, with the engine pulling through them. And you don't feel a thing.",
+     "spoken": "Every time you turn out of a junction in a front wheel drive car, two of these are bent nearly as far as they'll go, with the engine pulling through them. And you don't feel a thing.",
+     "seed": 7,
+     "start": 97.36,
+     "duration": 10.612
+    }
+   ]
+  },
+  {
+   "scene": "07-layouts",
+   "file": "07-layouts.flac",
+   "start": 459.807,
+   "duration": 77.006,
+   "sha256": "3548e051250355e210ae8be1f3077f9c8bf56841efbc20ae30b2b6957d24e240",
+   "take": "24da26b26b30cf50c06c411cac4ffc4ddec0d08670e760a1367252929cbbc271",
+   "paragraphs": [
+    {
+     "text": "Now we've got every piece we need. So where do you put them? This is where cars start to look very different underneath.",
+     "spoken": "Now we've got every piece we need. So where do you put them? This is where cars start to look very different underneath.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.135
+    },
+    {
+     "text": "Most small cars turn the engine sideways, and drive the front wheels. There's no long driveshaft at all. The gearbox sits right next to the wheels, and two side shafts do the lot. It's light, it's cheap, and there's more room for people.",
+     "spoken": "Most small cars turn the engine sideways, and drive the front wheels. There's no long driveshaft at all. The gearbox sits right next to the wheels, and two side shafts do the lot. It's light, it's cheap, and there's more room for people.",
+     "seed": 7,
+     "start": 7.585,
+     "duration": 13.831
+    },
+    {
+     "text": "The price is that the front tyres have to steer the car and pull it along. And the gearbox usually isn't in the middle, so one side shaft is longer. Under hard acceleration, that can help tug the steering to one side.",
+     "spoken": "The price is that the front tyres have to steer the car and pull it along. And the gearbox usually isn't in the middle, so one side shaft is longer. Under hard acceleration, that can help tug the steering to one side.",
+     "seed": 7,
+     "start": 21.866,
+     "duration": 12.658
+    },
+    {
+     "text": "Our Supra sends it to the back instead. Now the front tyres only have to steer. But you need the long shaft, and a tunnel down the middle of the car to put it in, and all of that is weight.",
+     "spoken": "Our Supra sends it to the back instead. Now the front tyres only have to steer. But you need the long shaft, and a tunnel down the middle of the car to put it in, and all of that is weight.",
+     "seed": 7,
+     "start": 34.974,
+     "duration": 10.82
+    },
+    {
+     "text": "Some sports cars go further, and put the gearbox at the back as well, to spread out the weight. Then the driveshaft comes before the gearbox, so it's spinning at the speed of the engine.",
+     "spoken": "Some sports cars go further, and put the gearbox at the back as well, to spread out the weight. Then the driveshaft comes before the gearbox, so it's spinning at the speed of the engine.",
+     "seed": 7,
+     "start": 46.244,
+     "duration": 10.933
+    },
+    {
+     "text": "Or you do both. This is a Toyota GR Yaris, with its body taken off. You can see the entire line in one go. The engine and gearbox at the front, side shafts to the front wheels, and a long shaft running all the way to the back.",
+     "spoken": "Or you do both. This is a Toyota jee are Yarris, with its body taken off. You can see the entire line in one go. The engine and gearbox at the front, side shafts to the front wheels, and a long shaft running all the way to the back.",
+     "seed": 7,
+     "start": 57.627,
+     "duration": 13.376
+    },
+    {
+     "text": "None of these is the right answer. You're always choosing between space, and weight, and grip.",
+     "spoken": "None of these is the right answer. You're always choosing between space, and weight, and grip.",
+     "seed": 7,
+     "start": 71.453,
+     "duration": 5.553
+    }
+   ]
+  },
+  {
+   "scene": "08-spring",
+   "file": "08-spring.flac",
+   "start": 537.613,
+   "duration": 35.539,
+   "sha256": "8fa818a548438ec36db5da8eac5466a772e60d0351f041818344091b03827bff",
+   "take": "df548dac0b4d9d310ad08ee04eda194a61edefaf70b322dd9a173193fdbbd0ef",
+   "paragraphs": [
+    {
+     "text": "Earlier, I said that the shaft can't twist. That wasn't quite true. Everything twists, if you pull hard enough.",
+     "spoken": "Earlier, I said that the shaft can't twist. That wasn't quite true. Everything twists, if you pull hard enough.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.383
+    },
+    {
+     "text": "Take one of our Supra's side shafts. It's about as thick as your thumb, and half a metre long. Give it as much as the back tyre can hold, and one end turns about eight degrees further than the other. It's a spring. When you lift off, it unwinds.",
+     "spoken": "Take one of our Supra's side shafts. It's about as thick as your thumb, and half a metre long. Give it as much as the back tyre can hold, and one end turns about eight degrees further than the other. It's a spring. When you lift off, it unwinds.",
+     "seed": 7,
+     "start": 6.833,
+     "duration": 14.186
+    },
+    {
+     "text": "Most of the time, that's helpful. It softens the blow. But if the tyre slips, the shaft unwinds, and then the tyre grabs, and it winds up again. If that starts to repeat, the whole back of the car hops up and down. That's how you break a shaft.",
+     "spoken": "Most of the time, that's helpful. It softens the blow. But if the tyre slips, the shaft unwinds, and then the tyre grabs, and it winds up again. If that starts to repeat, the whole back of the car hops up and down. That's how you break a shaft.",
+     "seed": 7,
+     "start": 21.469,
+     "duration": 14.07
+    }
+   ]
+  },
+  {
+   "scene": "09-whirl",
+   "file": "09-whirl.flac",
+   "start": 573.952,
+   "duration": 96.476,
+   "sha256": "0660e7b4db6c15d6dec8d12817a5a43b5962c41dbbb015c6d17c72edc29ef0ce",
+   "take": "b8958f38bdf3ccc5afdbb8db52596a73f96320e2b214c6ed6cb46abd3929e2e4",
+   "paragraphs": [
+    {
+     "text": "There's something else that can break one, and it doesn't need any torque at all. It only needs speed. Think of a skipping rope. Turn it slowly and it hangs there. Turn it faster, and it swings out into a big curve.",
+     "spoken": "There's something else that can break one, and it doesn't need any torque at all. It only needs speed. Think of a skipping rope. Turn it slowly and it hangs there. Turn it faster, and it swings out into a big curve.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.405
+    },
+    {
+     "text": "A steel tube will do that too. No tube is perfectly straight, or perfectly balanced. Spin it fast enough, and it starts to bow out. That makes it less balanced, so it bows out more. Every shaft has a speed where this runs away, and you must never reach it.",
+     "spoken": "A steel tube will do that too. No tube is perfectly straight, or perfectly balanced. Spin it fast enough, and it starts to bow out. That makes it less balanced, so it bows out more. Every shaft has a speed where this runs away, and you must never reach it.",
+     "seed": 7,
+     "start": 12.855,
+     "duration": 14.986
+    },
+    {
+     "text": "For a steel tube about a metre and a quarter long, that's around six thousand revs a minute. And when our Supra's flat out, at two hundred and fifty, its driveshaft is doing about six and a half thousand.",
+     "spoken": "For a steel tube about a metre and a quarter long, that's around six thousand revs a minute. And when our Supra's flat out, at two hundred and fifty, its driveshaft is doing about six and a half thousand.",
+     "seed": 7,
+     "start": 28.291,
+     "duration": 11.93
+    },
+    {
+     "text": "So how does it get away with it? It has two short shafts instead of one long one, with a bearing holding the middle. Length matters more than anything here. Make a shaft half as long, and it can go four times as fast before it whirls.",
+     "spoken": "So how does it get away with it? It has two short shafts instead of one long one, with a bearing holding the middle. Length matters more than anything here. Make a shaft half as long, and it can go four times as fast before it whirls.",
+     "seed": 7,
+     "start": 40.671,
+     "duration": 13.541
+    },
+    {
+     "text": "Or you use something stiffer that weighs less. That's where carbon fibre comes in. It costs a lot more, but you can often go back to one piece.",
+     "spoken": "Or you use something stiffer that weighs less. That's where carbon fibre comes in. It costs a lot more, but you can often go back to one piece.",
+     "seed": 7,
+     "start": 54.662,
+     "duration": 8.417
+    },
+    {
+     "text": "Our car has one more trick. The first two joints are universal joints. But the last one, at the back, is a thick ring of rubber. It bends a little, and it soaks up the shaking. And Toyota lined the whole thing up to run almost dead straight, because a joint that hardly bends hardly shakes.",
+     "spoken": "Our car has one more trick. The first two joints are universal joints. But the last one, at the back, is a thick ring of rubber. It bends a little, and it soaks up the shaking. And Toyota lined the whole thing up to run almost dead straight, because a joint that hardly bends hardly shakes.",
+     "seed": 7,
+     "start": 63.529,
+     "duration": 17.087
+    },
+    {
+     "text": "And next time you're under a car, look for one of these. It's a little square of steel, stuck to the tube for no obvious reason. Somebody spun that shaft on a machine, found the heavy side, and put a weight on the other one. It's exactly what they do to your wheels.",
+     "spoken": "And next time you're under a car, look for one of these. It's a little square of steel, stuck to the tube for no obvious reason. Somebody spun that shaft on a machine, found the heavy side, and put a weight on the other one. It's exactly what they do to your wheels.",
+     "seed": 7,
+     "start": 81.066,
+     "duration": 15.41
+    }
+   ]
+  },
+  {
+   "scene": "10-made-of",
+   "file": "10-made-of.flac",
+   "start": 671.228,
+   "duration": 60.207,
+   "sha256": "ca98a80f1319eb9605dbb38678335fa4ed286035b53c7a4879233f017b168079",
+   "take": "2352db3c82905398b148a0b9ebb8ca2a64d6daea9d411e144ea5f99c6b50f520",
+   "paragraphs": [
+    {
+     "text": "Making one is simpler than you'd think. The tube often starts as a flat strip of steel, rolled round until its edges meet, and welded. The forks on the end are forged, like our crankshaft, because they get the worst of it. Then they're welded on, and the whole thing's balanced.",
+     "spoken": "Making one is simpler than you'd think. The tube often starts as a flat strip of steel, rolled round until its edges meet, and welded. The forks on the end are forged, like our crankshaft, because they get the worst of it. Then they're welded on, and the whole thing's balanced.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 16.392
+    },
+    {
+     "text": "Side shafts are usually solid. They're too thin to be worth making hollow, and they've got more to carry. So they get the same treatment as the gear teeth. Hard on the outside, tough in the middle. Here, they heat just the skin with a coil, and cool it before the heat can sink in.",
+     "spoken": "Side shafts are usually solid. They're too thin to be worth making hollow, and they've got more to carry. So they get the same treatment as the gear teeth. Hard on the outside, tough in the middle. Here, they heat just the skin with a coil, and cool it before the heat can sink in.",
+     "seed": 7,
+     "start": 16.842,
+     "duration": 16.458
+    },
+    {
+     "text": "In the ball joint, everything's hard, because the whole load goes through six tiny spots where a ball touches a groove. What keeps it alive is the grease. There's no pump, and no oil change. It gets one squirt at the factory, and that has to last for years.",
+     "spoken": "In the ball joint, everything's hard, because the whole load goes through six tiny spots where a ball touches a groove. What keeps it alive is the grease. There's no pump, and no oil change. It gets one squirt at the factory, and that has to last for years.",
+     "seed": 7,
+     "start": 33.75,
+     "duration": 15.0
+    },
+    {
+     "text": "And carbon ones are wound, like thread on a reel. The machine lays the fibres at a slant, because that's the direction a twist pulls in. This one's making something else, but it's the same idea.",
+     "spoken": "And carbon ones are wound, like thread on a reel. The machine lays the fibres at a slant, because that's the direction a twist pulls in. This one's making something else, but it's the same idea.",
+     "seed": 7,
+     "start": 49.2,
+     "duration": 11.007
+    }
+   ]
+  },
+  {
+   "scene": "11-failure",
+   "file": "11-failure.flac",
+   "start": 732.235,
+   "duration": 48.374,
+   "sha256": "47dafd8ca574af693f471c4a882af75c9178ef6a7a7710ec60ad4c0975b82798",
+   "take": "e61f990af393de25d25660a890ac5ef19f726192af4b95ce7b62be1b5eff8bbb",
+   "paragraphs": [
+    {
+     "text": "So what goes wrong? For the side shafts, it's nearly always this. It's a rubber boot, and it costs almost nothing. Its job is to keep the grease in, and the dirt out.",
+     "spoken": "So what goes wrong? For the side shafts, it's nearly always this. It's a rubber boot, and it costs almost nothing. Its job is to keep the grease in, and the dirt out.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.495
+    },
+    {
+     "text": "When it splits, the grease gets flung out, and grit gets in. Now you've got sandpaper where the grease used to be.",
+     "spoken": "When it splits, the grease gets flung out, and grit gets in. Now you've got sandpaper where the grease used to be.",
+     "seed": 7,
+     "start": 9.945,
+     "duration": 6.456
+    },
+    {
+     "text": "Then you'll hear this. A clicking noise, on full lock, as you pull away. That's the balls, rattling in grooves that don't fit any more.",
+     "spoken": "Then you'll hear this. A clicking noise, on full lock, as you pull away. That's the balls, rattling in grooves that don't fit any more.",
+     "seed": 7,
+     "start": 16.851,
+     "duration": 7.937
+    },
+    {
+     "text": "If you get a clunk when you go from reverse to drive, that's often a universal joint with some slack in it. And if there's a shake that gets worse the faster you go, the shaft may have lost its balance.",
+     "spoken": "If you get a clunk when you go from reverse to drive, that's often a universal joint with some slack in it. And if there's a shake that gets worse the faster you go, the shaft may have lost its balance.",
+     "seed": 7,
+     "start": 25.238,
+     "duration": 11.665
+    },
+    {
+     "text": "A joint that's strong enough to launch a car, killed by a split in a bit of rubber. It's the same story as the engine. The big parts are fine. It's the small, cheap ones you have to look after.",
+     "spoken": "A joint that's strong enough to launch a car, killed by a split in a bit of rubber. It's the same story as the engine. The big parts are fine. It's the small, cheap ones you have to look after.",
+     "seed": 7,
+     "start": 37.353,
+     "duration": 11.021
+    }
+   ]
+  },
+  {
+   "scene": "12-end",
+   "file": "12-end.flac",
+   "start": 781.409,
+   "duration": 40.515,
+   "sha256": "f6f31b1406e31711590e4bb3c296553639e49ef7ed397bea992383af7cc83c59",
+   "take": "252340e4ed42f0d1ae729533a5d80738d52dc4ce6e453f646ca289734da9b46e",
+   "paragraphs": [
+    {
+     "text": "So how do you drive a wheel that won't stay still? You make a shaft that refuses to twist, and lets everything else go.",
+     "spoken": "So how do you drive a wheel that won't stay still? You make a shaft that refuses to twist, and lets everything else go.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.846
+    },
+    {
+     "text": "And look at the number. Sixteen hundred newton metres went in, and near enough the same comes out. It doesn't add anything, and it doesn't take anything away. That's the best thing you can say about a driveshaft. If it's doing its job, you'd never know it was there.",
+     "spoken": "And look at the number. Sixteen hundred newton metres went in, and near enough the same comes out. It doesn't add anything, and it doesn't take anything away. That's the best thing you can say about a driveshaft. If it's doing its job, you'd never know it was there.",
+     "seed": 7,
+     "start": 7.296,
+     "duration": 15.331
+    },
+    {
+     "text": "But we've walked past something. Twice. That lump of metal, between the back wheels. One shaft goes in, and two come out.",
+     "spoken": "But we've walked past something. Twice. That lump of metal, between the back wheels. One shaft goes in, and two come out.",
+     "seed": 7,
+     "start": 23.077,
+     "duration": 6.901
+    },
+    {
+     "text": "And the car's just started to turn a corner. The outside wheel has further to go than the inside one. They're both connected to the same shaft. So one of them has to be wrong.",
+     "spoken": "And the car's just started to turn a corner. The outside wheel has further to go than the inside one. They're both connected to the same shaft. So one of them has to be wrong.",
+     "seed": 7,
+     "start": 30.427,
+     "duration": 10.088
+    }
+   ]
+  }
+ ]
+}
