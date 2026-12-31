@@ -116,6 +116,25 @@ jobs:
       - name: Install tools
         run: npm ci
 
+      # Needed before the scene is prepared, because footage is cut into pictures there.
+      # Ubuntu's download servers can be very slow, so FFmpeg's packages are kept between runs.
+      - name: Get FFmpeg packages
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/ffmpeg-packages
+          key: ffmpeg-numpy-ubuntu-24.04
+
+      - name: Install FFmpeg
+        run: |
+          if ! sudo dpkg --install ~/ffmpeg-packages/*.deb; then
+            mkdir -p ~/ffmpeg-packages/partial
+            sudo apt-get update
+            sudo apt-get install --yes --no-install-recommends --fix-broken \
+              -o Dir::Cache::archives="$HOME/ffmpeg-packages" ffmpeg python3-numpy
+            sudo rm -rf ~/ffmpeg-packages/lock ~/ffmpeg-packages/partial
+          fi
+          command -v ffmpeg
+
       - name: Prepare scene
         id: prepare
         run: |
@@ -128,26 +147,6 @@ jobs:
         with:
           path: build/${{ matrix.item.project }}/${{ matrix.item.scene }}.${{ matrix.item.part }}.mp4
           key: scene-${{ steps.prepare.outputs.key }}-${{ matrix.item.part }}
-
-      # Ubuntu's download servers can be very slow, so FFmpeg's packages are kept between runs.
-      - name: Get FFmpeg packages
-        if: steps.cache.outputs.cache-hit != 'true'
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/ffmpeg-packages
-          key: ffmpeg-numpy-ubuntu-24.04
-
-      - name: Install FFmpeg
-        if: steps.cache.outputs.cache-hit != 'true'
-        run: |
-          if ! sudo dpkg --install ~/ffmpeg-packages/*.deb; then
-            mkdir -p ~/ffmpeg-packages/partial
-            sudo apt-get update
-            sudo apt-get install --yes --no-install-recommends --fix-broken \
-              -o Dir::Cache::archives="$HOME/ffmpeg-packages" ffmpeg python3-numpy
-            sudo rm -rf ~/ffmpeg-packages/lock ~/ffmpeg-packages/partial
-          fi
-          command -v ffmpeg
 
       - name: Render
         if: steps.cache.outputs.cache-hit != 'true'
