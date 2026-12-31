@@ -1,0 +1,11 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["In first gear more", 3500], ["about two and a", 4000], ["And it still hasn't", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -11}, {"sound": "bite", "at": "You lock it or"}, {"sound": "slip", "from": "or you rub it", "to": "or you brake it", "gain": -9}, {"sound": "whoosh", "at": "And it has to", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/car.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/diff.js"></script><script src="assets/models/tyre.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+Film([["So how do you stop", 1], ["So here's where we are", 1], ["And it still hasn't moved", 1]], [
+{diff: {}, view: 'heart', spin: 40, hide: 'case', go: {'You lock it or': {add: 'collar', look: 'collar', lock: 1, dur: .5}, 'or you rub it': {drop: 'collar', add: 'plates', look: 'plates', dur: .5}, 'or you brake it': {drop: 'plates', look: '', dur: .5}}, title: 'Lock it. Rub it. Brake it.', titleAt: 'You lock it or', say: [{t: 'How much can you live with?', at: 'And every one of'}]},
+{draw: d => { const a = d.k('more than five thousand', .6), b = d.k('about two and a', .8), x = 1130, y = 500; return D.path(`M${x},120 V${y}`, '#c58f3f', 40) + D.path(`M${x},${y} H${x - 420 * b} M${x},${y} H${x + 420 * b}`, '#ff7a00', 30) + D.circ(x, y, 90, '#59636c') + D.circ(x, y, 40, '#98a3ac') + [-1, 1].map(s => D.box(x + s * 500 - 60, y - 170, 120, 340, '#39434c', {r: 34}) + D.text('2,560 Nm', x + s * 500, y + 260, {c: '#ff9d00', s: 74, w: 780, o: b})).join('') + D.text('5,120 Nm', x + 70, 230, {a: 'start', c: d.ink, s: 92, w: 780, o: a}); }, title: 'First gear, on paper', say: [{t: 'Half to each wheel', at: 'In a straight line'}]},
+{tyre: {}, view: 'home', spin: 0, title: 'It still hasn’t moved', go: {'Something has to turn': {view: 'contact', dur: 5}}, say: [{t: 'Twist into push', at: 'Something has to turn'}, {t: 'A part that isn’t moving', at: "that isn't even moving"}]}
+]);
+</script>

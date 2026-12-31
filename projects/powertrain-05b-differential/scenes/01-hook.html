@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 5200], ["The other one's on", 5600], ["There's more than enough", 900], ["In part one we", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -7}, {"sound": "slip", "from": 0, "to": 3, "gain": -8}, {"sound": "slip", "from": "a tyre would have", "to": "So how do you", "gain": -7}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/diff.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+Film([["One wheel's spinning like mad", 1], ["There's more than enough grip", 1], ["In part one we asked", 1], ["But it always pushes both", 1], ["You could join the two", 1]], [
+{draw: d => P2.ice({show: 0, ink: d.ink, spinL: d.t * 14, cL: '#a8560e', cR: d.on("The other one's on") ? '#1b4dff' : ''}), title: 'All that grip', titleAt: 'with all the grip', say: [{t: 'Doing nothing', at: "and it isn't doing"}]},
+{draw: d => P2.ice({ink: d.ink, spinL: d.T * 14, cR: '#1b4dff', have: [40, 350], used: [40, 40]}), title: 'It can’t get at it', titleAt: "The car just can't"},
+{diff: {}, view: 'gears', spin: 46, hide: 'case', go: {'So a small gear': {look: 'spider', roll: -150, dur: 8}, 'held in a frame': {look: 'spider frame'}, "That's the differential": {look: ''}}, say: [{t: 'Part one, quickly', to: 'In a corner the'}, {t: 'Outside goes further', at: 'In a corner the'}, {t: 'So one gets ahead', at: 'lets one get ahead'}]},
+{draw: d => P2.ice({ink: d.ink, spinL: d.t * 6, have: [40 * d.k('can only push with', .6), 350 * d.k('when it could have', .6)], used: [40 * d.k('can only push with', .8), 40 * d.k('the one on the dry', .8)]}), title: 'Always equal', small: 'Example grip, shown as a weight'},
+{draw: d => { const b = d.since('But then a tyre'), k = d.k('But then a tyre', .4); return `<g opacity="${1 - k}">` + P2.ice({show: 0, ink: d.ink, solid: 1, spinL: d.t * 2, spinR: d.t * 2}) + '</g>' + `<g opacity="${k}">` + P2.bend(clamp01(b / 7 + .02), {s: 1.05, cx: 640, cy: 1130, R: 700, in: '#ff7a00', out: '#98a3ac', roadColour: '#28313a', skid: Math.sin(b * 9) > -.3 ? 1 : 0, car: {wheel: '#c5ced6', blue: 'side'}}) + '</g>'; }, title: 'Join them solidly?', say: [{t: 'Then a tyre skids', at: 'But then a tyre'}, {t: 'How do you get both?', at: 'So how do you'}]}
+]);
+</script>
