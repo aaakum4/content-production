@@ -40,8 +40,14 @@ Photo credits
 
 CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
+#engine #cars #engineering
+
+**Tags** (paste into the Tags box, not the description)
+
+how an engine works, car engine explained, engine parts explained, four stroke engine, 2JZ, Toyota 2JZ, engine animation, 3D engine, crankshaft, pistons, camshaft, engine cooling, engine oil, how does a car engine work, internal combustion engine, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
+
 **Settings**
-- Thumbnail: `thumbnail.jpg`
+- Thumbnail: [01a-engine-1of4-building-a-car-engine.jpg](../powertrain/thumbnails/01a-engine-1of4-building-a-car-engine.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No

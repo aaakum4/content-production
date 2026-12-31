@@ -31,8 +31,14 @@ Photo credits
 
 CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
+#2JZ #engine #cars
+
+**Tags** (paste into the Tags box, not the description)
+
+what kills an engine, engine failure, blown head gasket, rod knock, thrown rod, timing belt snapped, 2JZ, why the 2JZ is so strong, Toyota Supra, forged vs cast pistons, iron vs aluminium block, closed deck block, LS V8, Honda S2000 F20C, engine explained, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
+
 **Settings**
-- Thumbnail: `thumbnail.jpg`
+- Thumbnail: [01d-engine-4of4-what-kills-an-engine.jpg](../powertrain/thumbnails/01d-engine-4of4-what-kills-an-engine.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No
