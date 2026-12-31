@@ -1,0 +1,12 @@
+scene,claim,source_url,checked
+02,The Supra shaft is two-piece with a centre bearing and a flexible coupling,https://toyota.epc-data.com/supra/jza80/94002/chassis/3701/37511A/ ; https://www.supraforums.com/threads/original-2-piece-drive-shaft-center-bearing-block-replacement.1132174/,search extracts: parts catalogue and an owner agree; which end the coupling is on is unknown
+04,"One universal joint varies output speed by 3.1, 12.4 and 28.9% peak to peak at 10, 20 and 30 degrees",https://www.firgelliauto.com/blogs/mechanisms/universal-joint-spatial,calculated; formula matches the reference extract; add a textbook
+05,Two joints cancel only with equal angles and correct phase,https://static.nhtsa.gov/odi/tsbs/2017/MC-10119574-9999.pdf ; https://www.firgelliauto.com/blogs/mechanisms/angular-shaft-coupling,two search extracts agree
+06,Ball joint cage holds the balls in the plane that halves the angle,https://patentimages.storage.googleapis.com/b4/cc/43/5e69fa14817d06/US7462107.pdf ; https://www.firgelliauto.com/blogs/mechanisms/rzeppa-cv-joint,two search extracts agree
+06,Common wheel-side joint reaches 47 degrees; front axles can need up to 52,https://www.gknautomotive.com/en/Aftermarket/our-products/cv-joints/,page summary read
+09,50 in x 3 in mild steel tube has a critical speed of 6050 rpm,https://www.dragzine.com/tech-stories/selecting-the-optimum-driveshaft-for-your-application-and-budget,page summary read; trade source
+09,Critical speed falls with the square of length,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6336986,search extract; full patent text could not be read
+09,A one-piece 4 in aluminium shaft sold for this Supra lists a critical speed of 150 mph,https://ccmotorsports.net/driveshaft-shop-dss-4-inch-aluminum-driveshaft-for-supra-mkiv/,search extract only; listing is for the automatic with the six-speed differential
+09,Supra shaft turns about 6500 rpm at 250 km/h,Calculated from 3.133 and 0.318 m,calculation
+08,"28 mm x 0.6 m steel shaft twists about 11 degrees at 1,523 Nm",Calculated,"calculation; example size, not the Supra part"
+03,"75 x 2 mm steel tube vs 24.2 mm solid bar, same steel, length and weight: 18.3 times stiffer in torsion, 5.9 times the elastic torque",Calculated: (75^4-71^4)/24.17^4 and that divided by 75/24.17,"recalculated independently; torsion only, ignores welds and wall buckling; example size"

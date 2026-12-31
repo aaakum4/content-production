@@ -1,0 +1,7 @@
+scene,claim,source_url,checked
+01,Outer rear wheel travels 2.39 m further in any 90 degree corner,Calculated: 1.524 m track x pi / 2,calculation; track from a listing
+06,An open differential is limited to about twice the weaker wheel,https://h-body.org/dave/'77%20Hatchback/Vega/Rear%20End/Traction_Control_Article.pdf,page summary read; IMechE 1988 paper
+02,Kart steering geometry and frame flex lift the inside rear wheel,https://flowracers.com/blog/go-kart-differential/ ; https://www.scribd.com/document/421605482/WHEEL-ALLIGNMENTS,"search extracts agree on the lift; one puts caster first, one the flex, so the script names both"
+03,Offset pinion can be larger and stronger; teeth slide and need special oil,https://www.techbriefs.com/component/content/article/40392-hypoid-gears-a-long-way-from-truck-axles-to-motion-control ; https://taylorandfrancis.com/knowledge/Engineering_and_technology/Mechanical_engineering/Hypoid,two search extracts agree
+05,"10 m bend at 20 km/h: wheels 154 and 180 rpm, ring 167",Calculated,calculation
+06,"Ice 40 kg, dry 350 kg; open 80, Torsen at 4:1 200, locked 390",Calculated,"illustration; grip values assumed, rounded; Torsen ratio is an example"

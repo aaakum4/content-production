@@ -1,0 +1,10 @@
+scene,claim,source_url,checked
+03,US Supra Turbo ratios 3.827 2.360 1.685 1.312 1.000 0.793,https://www.turbosupras.com/pages/en/pages/specifications/JZA80/jza80.htm ; https://jza80.de/transmission ; https://tavea.de/en/engine-encyclopedia/gearboxes/getrag-v160,several listings agree in search extracts; no Toyota or Getrag document found
+03,US six-speed final drive 3.133,https://www.supraforums.com/threads/jza80-differential-info.608545/page-3 ; https://www.grannasracing.com/blog/technical-2/toyota-supra-mkiv-jza80-differential-info-12,search extracts from owners and a specialist
+03,Speeds at 6800 rpm: 68 110 154 198 260 km/h,Calculated from ratios and an unloaded 255/40R17 tyre radius of 0.318 m,calculation
+04,Fifth is direct drive in the V160; layshaft carries no load,https://www.supraforums.com/threads/tranny-gurus-chime-in-getrag-v160-troubleshooting.345923/,search extract; one owner source plus the 1.000 ratio
+06,Cone matches speed; blocker ring stops the teeth meeting early,https://research.chalmers.se/publication/506190/file/506190_Fulltext.pdf ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9933022,two search extracts agree
+06,V160 uses more than one friction cone in its low gears,https://www.celicasupra.com/threads/getrag-6-speed-tranny-specifications.64227/ ; https://www.supraforums.com/threads/getrag-blocker-rings-synchros.251455/,"sources disagree: triple in 1 and 2 with double in 3 and 4, or three rings in all four"
+07,"Dog boxes drop the friction cone for fewer, larger teeth; gears may be straight or helical",https://hpacademy.com/blog/tech-nugget-how-a-dog-engagement-gearbox-works ; https://www.carthrottle.com/news/dog-ring-gearbox-explained,two search extracts agree
+08,Third to second at 6800 rpm gives 9524 rpm and 1.96 times the rod pull,Calculated: 6800 x 2.360 / 1.685; pull rises with the square,calculation
+07,"Slow, gentle shifts make dog teeth skip and wear; firm, quick ones engage",https://www.hpacademy.com/forum/off-topic-discussion/show/dog-box-driving-on-the-street/ ; https://www.cycleworld.com/service-359/,two search extracts agree
