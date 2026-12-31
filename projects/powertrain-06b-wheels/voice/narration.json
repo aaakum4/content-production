@@ -1,0 +1,433 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 532.792,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 44.642,
+   "sha256": "c60e9e46fd429bb9639c596285be221136b0913c5f55f376fe8b973311007620",
+   "take": "14cf0b7d236a2159c3c3c1a25b9c19014a88a9f8bc6f15da37fabbaa62bb1495",
+   "paragraphs": [
+    {
+     "text": "Here are two cars at a red light. One's got three hundred and twenty horsepower, and the other's got a thousand. They're on the same tyres.",
+     "spoken": "Here are two cars at a red light. One's got three hundred and twenty horsepower, and the other's got a thousand. They're on the same tyres.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.134
+    },
+    {
+     "text": "For the first few seconds, there's hardly anything in it. All that extra power, and it's going up in smoke.",
+     "spoken": "For the first few seconds, there's hardly anything in it. All that extra power, and it's going up in smoke.",
+     "seed": 7,
+     "start": 8.584,
+     "duration": 6.159
+    },
+    {
+     "text": "What's holding it back is this. Two patches of rubber, each about the size of your hand.",
+     "spoken": "What's holding it back is this. Two patches of rubber, each about the size of your hand.",
+     "seed": 7,
+     "start": 15.193,
+     "duration": 5.03
+    },
+    {
+     "text": "In part one, we asked what actually pushes a car. If you missed it, here's all you need. The tyre pushes the road, and the road pushes back. To do that, the rubber has to bend, so a tyre that's working is always slipping, just a little. Slip a bit more, and you get more push, up to a peak. Go past it, and the tyre lets go.",
+     "spoken": "In part one, we asked what actually pushes a car. If you missed it, here's all you need. The tyre pushes the road, and the road pushes back. To do that, the rubber has to bend, so a tyre that's working is always slipping, just a little. Slip a bit more, and you get more push, up to a peak. Go past it, and the tyre lets go.",
+     "seed": 7,
+     "start": 20.673,
+     "duration": 18.483
+    },
+    {
+     "text": "So how do you get more out of something that small? And what do you have to give up for it?",
+     "spoken": "So how do you get more out of something that small? And what do you have to give up for it?",
+     "seed": 7,
+     "start": 39.606,
+     "duration": 5.036
+    }
+   ]
+  },
+  {
+   "scene": "02-weight",
+   "file": "02-weight.flac",
+   "start": 45.442,
+   "duration": 80.141,
+   "sha256": "9325f203716f623a49cff753568a722d590124e38c344c94d9dc5981d864d9db",
+   "take": "65dba8da62553963bfd249e3325d8770beb739205a1e9c50461b463da61b99b8",
+   "paragraphs": [
+    {
+     "text": "The simplest way is to press down harder. And when a car accelerates, it does some of that for you. The push is down at the road, but the weight of the car is up here. So it tips back, and leans on its back wheels.",
+     "spoken": "The simplest way is to press down harder. And when a car accelerates, it does some of that for you. The push is down at the road, but the weight of the car is up here. So it tips back, and leans on its back wheels.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.377
+    },
+    {
+     "text": "Nothing in the car has actually moved. But in our Supra, on the hardest launch those tyres can manage, the back wheels end up carrying something like a hundred and ninety kilos more, and the front ones that much less. It's as if two people had climbed out of the front seats, and into the boot.",
+     "spoken": "Nothing in the car has actually moved. But in our Supra, on the hardest launch those tyres can manage, the back wheels end up carrying something like a hundred and ninety kilos more, and the front ones that much less. It's as if two people had climbed out of the front seats, and into the boot.",
+     "seed": 7,
+     "start": 12.827,
+     "duration": 17.421
+    },
+    {
+     "text": "Since the back wheels are the ones doing the driving, that's a gift. The harder it pulls, the more they can hold, until the tyres let go.",
+     "spoken": "Since the back wheels are the ones doing the driving, that's a gift. The harder it pulls, the more they can hold, until the tyres let go.",
+     "seed": 7,
+     "start": 30.698,
+     "duration": 7.938
+    },
+    {
+     "text": "Now drive the front wheels instead. It's the opposite. The harder you accelerate, the more weight leaves the wheels you're using. That's one reason you don't see many really powerful cars that only drive the front.",
+     "spoken": "Now drive the front wheels instead. It's the opposite. The harder you accelerate, the more weight leaves the wheels you're using. That's one reason you don't see many really powerful cars that only drive the front.",
+     "seed": 7,
+     "start": 39.086,
+     "duration": 12.812
+    },
+    {
+     "text": "Now drive all four. If the push is shared out to match the weight, you use every bit of it. On the same tyres, and a dry road, four of them could hold about seventy percent more than the back two. Our engine couldn't even fill that, in first gear.",
+     "spoken": "Now drive all four. If the push is shared out to match the weight, you use every bit of it. On the same tyres, and a dry road, four of them could hold about seventy percent more than the back two. Our engine couldn't even fill that, in first gear.",
+     "seed": 7,
+     "start": 52.348,
+     "duration": 14.318
+    },
+    {
+     "text": "But it only helps while the tyres are the limit. That's pulling away, or on a wet road, or on snow. Once you're going fast enough on a dry road, the engine's the limit again, and all those extra shafts are mostly extra weight.",
+     "spoken": "But it only helps while the tyres are the limit. That's pulling away, or on a wet road, or on snow. Once you're going fast enough on a dry road, the engine's the limit again, and all those extra shafts are mostly extra weight.",
+     "seed": 7,
+     "start": 67.116,
+     "duration": 13.025
+    }
+   ]
+  },
+  {
+   "scene": "03-lets-go",
+   "file": "03-lets-go.flac",
+   "start": 126.383,
+   "duration": 55.573,
+   "sha256": "84ac95a6ee471f3227d36121b3c5117da132e8e0134f9e348733c0fbd0ea19be",
+   "take": "32e22f5124309ea5b8793060a25962be8cdb88bdd38e9ecbaa4eb5adba4e8659",
+   "paragraphs": [
+    {
+     "text": "So what does it feel like, when you go over the edge? It's sudden, because it feeds itself. The tyre slips past its peak, so it grips less. Because it grips less, the wheel spins up faster. So it slips more.",
+     "spoken": "So what does it feel like, when you go over the edge? It's sudden, because it feeds itself. The tyre slips past its peak, so it grips less. Because it grips less, the wheel spins up faster. So it slips more.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.975
+    },
+    {
+     "text": "The only way back is to ask for less. That's what traction control does. It watches for one wheel getting ahead of the others, and it cuts the power, or it grabs that brake, until the dot's back on the right side of the hill.",
+     "spoken": "The only way back is to ask for less. That's what traction control does. It watches for one wheel getting ahead of the others, and it cuts the power, or it grabs that brake, until the dot's back on the right side of the hill.",
+     "seed": 7,
+     "start": 12.425,
+     "duration": 13.029
+    },
+    {
+     "text": "And it isn't only about going forwards. Your tyre's only got so much grip to spend, and it has to share it out. Use it all to speed up, and there's nothing left for turning. That's why the back of a powerful car steps out if you're greedy in a corner.",
+     "spoken": "And it isn't only about going forwards. Your tyre's only got so much grip to spend, and it has to share it out. Use it all to speed up, and there's nothing left for turning. That's why the back of a powerful car steps out if you're greedy in a corner.",
+     "seed": 7,
+     "start": 25.904,
+     "duration": 14.475
+    },
+    {
+     "text": "Dragsters are what you get if you only care about one thing. Their back tyres are huge, and they're soft, with hardly any air in them. When the power hits, the sidewalls wrinkle up like a sock. It softens the blow, and it lays down a much longer patch.",
+     "spoken": "Dragsters are what you get if you only care about one thing. Their back tyres are huge, and they're soft, with hardly any air in them. When the power hits, the sidewalls wrinkle up like a sock. It softens the blow, and it lays down a much longer patch.",
+     "seed": 7,
+     "start": 40.83,
+     "duration": 14.743
+    }
+   ]
+  },
+  {
+   "scene": "04-heat",
+   "file": "04-heat.flac",
+   "start": 182.756,
+   "duration": 45.35,
+   "sha256": "208303e17aaabe19b2a08cc1e4b078af4bec8297a368b8f0a4fa7f55fbeb80e9",
+   "take": "33f0acbb779b16158f3d24c9fbca6344ffb2652030756988762ef30600a17f0e",
+   "paragraphs": [
+    {
+     "text": "They're also spinning those tyres on purpose before they go. It looks like showing off. Some of it is. But it's also because rubber cares about temperature more than almost anything else in the car.",
+     "spoken": "They're also spinning those tyres on purpose before they go. It looks like showing off. Some of it is. But it's also because rubber cares about temperature more than almost anything else in the car.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.706
+    },
+    {
+     "text": "When it's cold, it's stiff. It can't flow down into the road, so it just sits on top. Warm it up, and it goes soft, and gets into every gap.",
+     "spoken": "When it's cold, it's stiff. It can't flow down into the road, so it just sits on top. Warm it up, and it goes soft, and gets into every gap.",
+     "seed": 7,
+     "start": 12.156,
+     "duration": 7.918
+    },
+    {
+     "text": "Heat it too much, though, and it can't hold itself together. It smears, and tears, and comes off in lumps. Lock a wheel under braking, and that little patch can hit two hundred degrees.",
+     "spoken": "Heat it too much, though, and it can't hold itself together. It smears, and tears, and comes off in lumps. Lock a wheel under braking, and that little patch can hit two hundred degrees.",
+     "seed": 7,
+     "start": 20.524,
+     "duration": 10.848
+    },
+    {
+     "text": "So every tyre has a window where it works best. A race team spends the whole weekend trying to stay in it. A road tyre has to work on a frosty morning and on a hot afternoon, so its window's much wider, and it's never as good as either.",
+     "spoken": "So every tyre has a window where it works best. A race team spends the whole weekend trying to stay in it. A road tyre has to work on a frosty morning and on a hot afternoon, so its window's much wider, and it's never as good as either.",
+     "seed": 7,
+     "start": 31.822,
+     "duration": 13.528
+    }
+   ]
+  },
+  {
+   "scene": "05-rolling",
+   "file": "05-rolling.flac",
+   "start": 228.906,
+   "duration": 59.21,
+   "sha256": "b4682f1c405b507fad11ae25d5719b238bcd65ff7569cf9c64cbb7e7d6fa3e0a",
+   "take": "7573a0cb6765ec717f8b4485f429e8e0917bf759e302fa71bedf802c45ba97f7",
+   "paragraphs": [
+    {
+     "text": "There's a price for all this, and you pay it even when you're just cruising. Look at one piece of the tyre as it goes round. It comes to the bottom, it's squashed flat, and it springs back.",
+     "spoken": "There's a price for all this, and you pay it even when you're just cruising. Look at one piece of the tyre as it goes round. It comes to the bottom, it's squashed flat, and it springs back.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.827
+    },
+    {
+     "text": "At motorway speed, that's about fifteen times a second. And remember, this is rubber. It's slow to spring back. So you never get back quite as much as you put in. The rest stays behind as heat.",
+     "spoken": "At motorway speed, that's about fifteen times a second. And remember, this is rubber. It's slow to spring back. So you never get back quite as much as you put in. The rest stays behind as heat.",
+     "seed": 7,
+     "start": 11.277,
+     "duration": 11.269
+    },
+    {
+     "text": "That slowness is what gives you grip. It's exactly the same thing. So a tyre that holds on well tends to waste more fuel, and one that saves fuel tends to let go sooner. Tyre companies spend fortunes trying to cheat that.",
+     "spoken": "That slowness is what gives you grip. It's exactly the same thing. So a tyre that holds on well tends to waste more fuel, and one that saves fuel tends to let go sooner. Tyre companies spend fortunes trying to cheat that.",
+     "seed": 7,
+     "start": 22.996,
+     "duration": 12.94
+    },
+    {
+     "text": "You can make it a lot worse for free. If your tyres are soft, they flatten more. So they get hotter, and they waste more. In the end, they can come apart.",
+     "spoken": "You can make it a lot worse for free. If your tyres are soft, they flatten more. So they get hotter, and they waste more. In the end, they can come apart.",
+     "seed": 7,
+     "start": 36.386,
+     "duration": 8.792
+    },
+    {
+     "text": "It adds up. The American government reckons that in a normal petrol car, in mixed driving, only about a fifth to a quarter of the energy in your fuel ever gets to the wheels. And more than a quarter of that goes on bending the tyres.",
+     "spoken": "It adds up. The American government reckons that in a normal petrol car, in mixed driving, only about a fifth to a quarter of the energy in your fuel ever gets to the wheels. And more than a quarter of that goes on bending the tyres.",
+     "seed": 7,
+     "start": 45.628,
+     "duration": 13.582
+    }
+   ]
+  },
+  {
+   "scene": "06-water",
+   "file": "06-water.flac",
+   "start": 288.916,
+   "duration": 81.341,
+   "sha256": "8140288a7d5058a62fb855f2e9b72ae27e5df8f58230fdecfdea251e2cbf5d5d",
+   "take": "f1d9923c35b03edcf901186fd51eed266b911a9911b150b248d6cd6ee6b8af46",
+   "paragraphs": [
+    {
+     "text": "So if grip is all about rubber touching the road, why do we cut most of it away? On a dry road, the grooves don't help at all. That's why racing tyres are smooth.",
+     "spoken": "So if grip is all about rubber touching the road, why do we cut most of it away? On a dry road, the grooves don't help at all. That's why racing tyres are smooth.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.223
+    },
+    {
+     "text": "They're for this. Water can't be squashed. If it's in the way, it has to go somewhere, and it's got a few thousandths of a second to do it. So the grooves are drains.",
+     "spoken": "They're for this. Water can't be squashed. If it's in the way, it has to go somewhere, and it's got a few thousandths of a second to do it. So the grooves are drains.",
+     "seed": 7,
+     "start": 9.672,
+     "duration": 9.354
+    },
+    {
+     "text": "Go faster, and there's less time. At some point the water can't get out of the way quickly enough. It builds up in front, and pushes in underneath, like a wedge. And the tyre lifts off the road.",
+     "spoken": "Go faster, and there's less time. At some point the water can't get out of the way quickly enough. It builds up in front, and pushes in underneath, like a wedge. And the tyre lifts off the road.",
+     "seed": 7,
+     "start": 19.477,
+     "duration": 11.212
+    },
+    {
+     "text": "That should remind you of the crankshaft, floating on its oil. They're cousins, but they're not quite the same. Oil holds the shaft up because it's thick, and it gets dragged into a narrow gap. Deep water lifts the tyre mostly because it's heavy, and it can't be shoved aside in time. In there, a layer of fluid is what saves you. Out here, it's what gets you killed.",
+     "spoken": "That should remind you of the crankshaft, floating on its oil. They're cousins, but they're not quite the same. Oil holds the shaft up because it's thick, and it gets dragged into a narrow gap. Deep water lifts the tyre mostly because it's heavy, and it can't be shoved aside in time. In there, a layer of fluid is what saves you. Out here, it's what gets you killed.",
+     "seed": 7,
+     "start": 31.139,
+     "duration": 21.466
+    },
+    {
+     "text": "It's called aquaplaning. There's no push, no brakes and no steering, because there's nothing touching. In deep water, with no tread at all, Michelin puts it at around seventy kilometres an hour. Let half the air out, and it's fifty. Good, deep tread buys you more than that, and that's all the grooves are for.",
+     "spoken": "It's called aquaplaning. There's no push, no brakes and no steering, because there's nothing touching. In deep water, with no tread at all, Michelin puts it at around seventy kilometres an hour. Let half the air out, and it's fifty. Good, deep tread buys you more than that, and that's all the grooves are for.",
+     "seed": 7,
+     "start": 53.055,
+     "duration": 17.904
+    },
+    {
+     "text": "Snow's a different problem again. A winter tyre is made of rubber that stays soft in the cold, and it's full of tiny cuts, so there are hundreds of little edges to dig in.",
+     "spoken": "Snow's a different problem again. A winter tyre is made of rubber that stays soft in the cold, and it's full of tiny cuts, so there are hundreds of little edges to dig in.",
+     "seed": 7,
+     "start": 71.409,
+     "duration": 9.932
+    }
+   ]
+  },
+  {
+   "scene": "07-inside",
+   "file": "07-inside.flac",
+   "start": 371.057,
+   "duration": 77.076,
+   "sha256": "1d88fc2349b851e03383fc4d40a8e1ef0522f13f823444326eb035c87dfd81e4",
+   "take": "f3016911f99edf701a90739c1dd6d75a92745c526551094bbb0000a55ba20964",
+   "paragraphs": [
+    {
+     "text": "So far, I've been calling it rubber. But if you made a tyre from nothing but rubber, and pumped it up, it'd swell like a balloon.",
+     "spoken": "So far, I've been calling it rubber. But if you made a tyre from nothing but rubber, and pumped it up, it'd swell like a balloon.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.373
+    },
+    {
+     "text": "So there are cords running through it, from one side to the other, and they do the real work. Then under the tread there are belts of steel wire, to keep it flat. And round each inside edge is a hoop of steel, called the bead, that holds on to the wheel.",
+     "spoken": "So there are cords running through it, from one side to the other, and they do the real work. Then under the tread there are belts of steel wire, to keep it flat. And round each inside edge is a hoop of steel, called the bead, that holds on to the wheel.",
+     "seed": 7,
+     "start": 7.823,
+     "duration": 14.813
+    },
+    {
+     "text": "And here's a lovely thing. Your car doesn't really sit on its tyres. It hangs in them. The air pulls the cords tight, and the wheel hangs from them, a bit like a bike hangs from its spokes.",
+     "spoken": "And here's a lovely thing. Your car doesn't really sit on its tyres. It hangs in them. The air pulls the cords tight, and the wheel hangs from them, a bit like a bike hangs from its spokes.",
+     "seed": 7,
+     "start": 23.087,
+     "duration": 10.962
+    },
+    {
+     "text": "Even the colour's doing a job. Natural rubber's pale. It's black because it's full of soot, called carbon black. It makes the rubber far tougher. Without it, your tyres would wear away in no time.",
+     "spoken": "Even the colour's doing a job. Natural rubber's pale. It's black because it's full of soot, called carbon black. It makes the rubber far tougher. Without it, your tyres would wear away in no time.",
+     "seed": 7,
+     "start": 34.499,
+     "duration": 11.335
+    },
+    {
+     "text": "They're built by hand or by machine, in layers, and at that point they're soft, and sticky, and completely smooth. Then they go into a hot mould. It presses the tread in, and the heat links all the rubber together. It goes in like chewing gum, and it comes out as a tyre. You can't ever turn it back.",
+     "spoken": "They're built by hand or by machine, in layers, and at that point they're soft, and sticky, and completely smooth. Then they go into a hot mould. It presses the tread in, and the heat links all the rubber together. It goes in like chewing gum, and it comes out as a tyre. You can't ever turn it back.",
+     "seed": 7,
+     "start": 46.284,
+     "duration": 17.456
+    },
+    {
+     "text": "One last thing. What joins the tyre to the wheel? There aren't any bolts. There's no glue. It's only gripping the rim, squeezed on by the air. Everything we've built goes through one more bit of friction that nobody ever mentions.",
+     "spoken": "One last thing. What joins the tyre to the wheel? There aren't any bolts. There's no glue. It's only gripping the rim, squeezed on by the air. Everything we've built goes through one more bit of friction that nobody ever mentions.",
+     "seed": 7,
+     "start": 64.19,
+     "duration": 12.886
+    }
+   ]
+  },
+  {
+   "scene": "08-whole-line",
+   "file": "08-whole-line.flac",
+   "start": 448.933,
+   "duration": 34.815,
+   "sha256": "2f76ae0df2a8c9b2020822fd7658c0ba96ea7dc521bdbf00afef4d0454fd01cb",
+   "take": "5d69c5d85e53b0f6985d1a46696ffbeb4568933187f8052b566f07dfd533c4cb",
+   "paragraphs": [
+    {
+     "text": "So let's follow it, one last time. All the way through.",
+     "spoken": "So let's follow it, one last time. All the way through.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.135
+    },
+    {
+     "text": "It starts with a flame. It pushes on a piston, and a crankshaft turns that push into spin.",
+     "spoken": "It starts with a flame. It pushes on a piston, and a crankshaft turns that push into spin.",
+     "seed": 7,
+     "start": 3.584,
+     "duration": 5.336
+    },
+    {
+     "text": "A clutch lets it slip, until the engine and the car agree.",
+     "spoken": "A clutch lets it slip, until the engine and the car agree.",
+     "seed": 7,
+     "start": 9.37,
+     "duration": 3.153
+    },
+    {
+     "text": "A gearbox trades its speed for torque.",
+     "spoken": "A gearbox trades its speed for torque.",
+     "seed": 7,
+     "start": 12.974,
+     "duration": 2.323
+    },
+    {
+     "text": "A driveshaft carries it to the back, round corners, and over bumps.",
+     "spoken": "A driveshaft carries it to the back, round corners, and over bumps.",
+     "seed": 7,
+     "start": 15.747,
+     "duration": 3.921
+    },
+    {
+     "text": "A differential shares it between two wheels that never agree.",
+     "spoken": "A differential shares it between two wheels that never agree.",
+     "seed": 7,
+     "start": 20.118,
+     "duration": 3.464
+    },
+    {
+     "text": "And in the end, it all arrives here. On two patches of rubber, each about the size of your hand. They ask the road for a push. And the road gives back only as much as that rubber can hold.",
+     "spoken": "And in the end, it all arrives here. On two patches of rubber, each about the size of your hand. They ask the road for a push. And the road gives back only as much as that rubber can hold.",
+     "seed": 7,
+     "start": 24.032,
+     "duration": 10.783
+    }
+   ]
+  },
+  {
+   "scene": "09-end",
+   "file": "09-end.flac",
+   "start": 484.548,
+   "duration": 48.244,
+   "sha256": "7c36b86325e60bcf585b4d8e259f976c8c2504fe8a34c12cf30889deafea137b",
+   "take": "3c62a09dfee4d74758a513e9e394624ddff647d6420498ef02ca7f4d7726a95a",
+   "paragraphs": [
+    {
+     "text": "When we started, there were four things trying to kill our engine. Heat, pressure, speed, and friction. And friction was the one that never gave up. Every single part since then has had to deal with it. We've floated things on oil, and rolled them on bearings, and packed them in grease, just to get away from it.",
+     "spoken": "When we started, there were four things trying to kill our engine. Heat, pressure, speed, and friction. And friction was the one that never gave up. Every single part since then has had to deal with it. We've floated things on oil, and rolled them on bearings, and packed them in grease, just to get away from it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 18.304
+    },
+    {
+     "text": "And then, at the very end, right where it matters, we take the oil away. Because out here, friction is the only thing that moves the car.",
+     "spoken": "And then, at the very end, right where it matters, we take the oil away. Because out here, friction is the only thing that moves the car.",
+     "seed": 7,
+     "start": 18.754,
+     "duration": 8.024
+    },
+    {
+     "text": "At one end, there's an engine that can't stop. At the other, there's a road that never moves. And everything in between is there to bring those two together, gently enough that nobody gets hurt.",
+     "spoken": "At one end, there's an engine that can't stop. At the other, there's a road that never moves. And everything in between is there to bring those two together, gently enough that nobody gets hurt.",
+     "seed": 7,
+     "start": 27.228,
+     "duration": 11.354
+    },
+    {
+     "text": "You'll be sitting at a red light tomorrow, and you won't think about any of this. That's sort of the point.",
+     "spoken": "You'll be sitting at a red light tomorrow, and you won't think about any of this. That's sort of the point.",
+     "seed": 7,
+     "start": 39.032,
+     "duration": 6.123
+    },
+    {
+     "text": "But it'll all be there. Four hands, holding on.",
+     "spoken": "But it'll all be there. Four hands, holding on.",
+     "seed": 7,
+     "start": 45.605,
+     "duration": 2.639
+    }
+   ]
+  }
+ ]
+}
