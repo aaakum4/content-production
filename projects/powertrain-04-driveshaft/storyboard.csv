@@ -17,7 +17,7 @@ scene,take,seconds,look,setup,on_screen
 03-tube,4,22.2,drawing,"bar winds up, tube barely moves; size labels",18 times stiffer
 03-tube,5,15.2,joint,splined end slides in and out while turning,Splines
 03-tube,6,6.3,joint,"one end tilts, stops",Still can't bend
-04-simple-joint,1,7.6,photo,"joint-drawing, dissolves into 3D",A universal joint
+04-simple-joint,1,7.6,joint,"appears as an old ink drawing, then becomes solid",A universal joint
 04-simple-joint,2,11.6,joint,"one fork rocks, then the other, then both turning",Two forks and a cross
 04-simple-joint,3,6.0,chart,"steady line in, wavy line out",Where does that come from?
 04-simple-joint,4,10.6,joint,"camera locked to the cross, two circles drawn, one tilted","Two circles, one tilted"

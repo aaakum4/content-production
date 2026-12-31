@@ -33,10 +33,10 @@ scene,take,seconds,look,setup,on_screen
 05-material,2,15.6,drawing,"two curved teeth roll, speed line flat",The curve keeps it steady
 05-material,3,24.2,drawing,"straight teeth clap, slanted teeth share",Slanted is quieter
 05-material,4,15.9,drawing,"hard tooth chips, soft tooth flattens","Hard, or tough?"
-05-material,5,9.9,photo,gear-hobbing,Cut while it's soft
+05-material,5,9.9,drawing,spinning cutter rolls teeth into a soft blank,Cut while it's soft
 05-material,6,11.9,drawing,"furnace, carbon dots soak in about 1 mm","Carbon, one millimetre deep"
 05-material,7,14.3,drawing,"tooth cut open: dark skin, light core","Hard skin, tough heart"
-05-material,8,10.3,photo,helical,"Ground, then peened"
+05-material,8,10.3,drawing,"grinding wheel runs along a tooth, then steel shot; a crack stops","Ground, then peened"
 06-dying,1,17.2,synchro,"worn cone slips, teeth clash",Crunch in one gear? That ring.
 06-dying,2,11.6,photo,pitted-tooth,A pit
 06-dying,3,2.7,photo,broken-teeth,And then this
