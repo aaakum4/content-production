@@ -1,0 +1,48 @@
+name: Fetch clips
+
+# Cuts the pieces listed in a project's clips.csv out of public domain films on archive.org.
+on:
+  push:
+    branches: [main]
+    paths:
+      - projects/*/clips.csv
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-clips
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  clips:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+
+      - name: Fetch
+        run: |
+          for list in projects/*/clips.csv; do
+            python3 tools/media/clips.py "$(dirname "$list")"
+          done
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/*/media
+          git diff --cached --quiet && exit 0
+          git commit -m "Save clips"
+          git pull --rebase origin main
+          git push origin HEAD:main
