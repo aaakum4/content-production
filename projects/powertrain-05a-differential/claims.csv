@@ -5,3 +5,5 @@ scene,claim,source_url,checked
 03,Offset pinion can be larger and stronger; teeth slide and need special oil,https://www.techbriefs.com/component/content/article/40392-hypoid-gears-a-long-way-from-truck-axles-to-motion-control ; https://taylorandfrancis.com/knowledge/Engineering_and_technology/Mechanical_engineering/Hypoid,two search extracts agree
 05,"10 m bend at 20 km/h: wheels 154 and 180 rpm, ring 167",Calculated,calculation
 06,"Ice 40 kg, dry 350 kg; open 80, Torsen at 4:1 200, locked 390",Calculated,"illustration; grip values assumed, rounded; Torsen ratio is an example"
+03,"Pinion 15 teeth, ring gear 47 teeth, ratio 3.133; ring 220 mm",https://mkiv.com/specifications/ncf/ncf93/ncf156.jpg,"Toyota, 1993 Supra New Car Features page 156 read"
+01,"Rear track 1,525 mm, wheelbase 2,550 mm",https://mkiv.com/specifications/ncf/ncf93/ncf256.jpg,"Toyota, 1993 Supra New Car Features page 256 read"

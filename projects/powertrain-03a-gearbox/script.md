@@ -138,6 +138,9 @@ So who matches the speeds? This ring does. It's called a synchroniser, and its j
 > Macro cutaway: the inside of the ring is a cone, sliding onto a cone on the gear
 And you already know how it works. Look at the inside. It's a cone, and there's a matching cone on the side of the gear. Push them together, and they rub. The fast one drags on the slow one, until they're going the same speed. It's a clutch. It's a tiny clutch, the size of a bracelet, and there's one waiting beside every gear.
 
+> The ring multiplies: three thin cones nest inside each other for first and second, two for third and fourth, one for the rest
+In our car, some gears get more help. First and second have three cones each, stacked inside one another. Third and fourth have two. The bigger the jump in speed, the more rubbing it takes to close the gap.
+
 > Slow motion: the sleeve pushes the ring. The ring twists slightly and its teeth block the way
 Now watch the teeth on the outside of the ring. While the speeds are different, the rubbing twists it slightly out of line, and it stands in the way. You can push all you like, and the sleeve won't get past.
 

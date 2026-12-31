@@ -46,7 +46,7 @@ The first job is simple. The shaft runs along the car, but the wheels need to be
 This is a real one. The small gear on the end of the driveshaft is called the pinion. The big one is the ring gear.
 
 > Running total: 1,634 Nm climbs to 5,120 Nm, before losses. Speed falls to under a third
-And look at the difference in size. It's the same trade as the gearbox, one more time. In our Supra, the pinion turns just over three times for every turn of the ring. So in first gear, on paper, our sixteen hundred newton metres turns into more than five thousand.
+And look at the difference in size. It's the same trade as the gearbox, one more time. In our Supra, the pinion has fifteen teeth, and the ring has forty seven. So the pinion turns just over three times for every turn of the ring. So in first gear, on paper, our sixteen hundred newton metres turns into more than five thousand.
 
 > Side view: the pinion sits below the middle of the ring. The driveshaft drops, and the floor of the car drops with it
 You might notice that the pinion doesn't point at the middle of the ring. It sits lower. That lets the driveshaft run lower down in the car, and it makes the teeth bigger and stronger.

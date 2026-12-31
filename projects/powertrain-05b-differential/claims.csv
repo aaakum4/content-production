@@ -1,7 +1,6 @@
 scene,claim,source_url,checked
 03,Limited-slip clutches pass torque from the faster side to the slower,https://core.ac.uk/download/288386262.pdf ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6491126,search extracts agree
 04,Torsen designs pass about 2.5 to 6 times the weaker side or more,https://h-body.org/dave/'77%20Hatchback/Vega/Rear%20End/Traction_Control_Article.pdf,page summary read; written by the maker
-04,"JZA80 factory Torsen was the first type, T-1",https://www.supraforums.com/threads/torsen-diff.1125877/ ; https://www.supraforums.com/threads/jza80-differential-info.608545/page-2,two owner posts in search extracts; ratio still unknown
 06,Low range is 2.72:1 on many Jeeps and 4:1 on the Rubicon,https://www.jeep.com/la/en/capability/4x4.html ; https://jeep.ca/en/articles/jeeps-rock-trac4x4-system-a-well-kept-secret,search extracts from Jeep
 06,"Some transfer cases block low range unless the front axle is engaged, to protect the rear drive",https://www.tpub.com/basae/135.htm,page summary read; US training manual
 07,Quattro: 1980 lockable centre; 1986 Torsen; 1998 plate clutch; 2005 self-locking 40:60; 2010 crown gear,https://audi-mediacenter.com/en/audi-quattro-the-evolution-of-a-successful-technology-2791/the-quattro-technologies-from-audi-2841,page summary read; from Audi
@@ -9,3 +8,4 @@ scene,claim,source_url,checked
 02; 04,"Ice 40 kg, dry 350 kg; open 80, Torsen at 4:1 200, locked 390",Calculated,"illustration; grip values assumed, rounded; Torsen ratio is an example"
 09,Long one-wheel spin can throw off the oil and weld a spider gear to its pin,https://randysworldwide.com/help/faq/differential-my-cross-pin-shaft-is-scored-and-the-spider-gears-wore-into-it-what-happened ; https://constructiondumptrucks.tpub.com/TM-5-3805-254-14P-2/TM-5-3805-254-14P-200070.html,two search extracts agree
 06,Front axle path is 0.50 m longer than the rear per 90 degrees at 10 m radius; 0.96 m at 5 m; 0.34 m at 15 m,Calculated: (sqrt(R^2 + 2.55^2) - R) x pi/2,"recalculated; radius at centre of rear axle, low speed, no tyre slip; wheelbase from listings"
+04,"Torque sensing (Torsen) differential standard on the Turbo, replacing the plate type of the model before; six gears; torque ratio not given",https://mkiv.com/specifications/ncf/ncf93/ncf156.jpg ; https://mkiv.com/specifications/ncf/ncf93/ncf158.jpg ; http://www.mkiv.com/specifications/98_brochure/index.html,"Toyota, 1993 Supra New Car Features pages 156 and 158 and Toyota's 1998 US brochure read; four times stays an example"

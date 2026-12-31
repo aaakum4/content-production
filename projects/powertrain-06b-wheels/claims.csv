@@ -8,3 +8,4 @@ scene,claim,source_url,checked
 02,"First gear asks 16.1 kN, about 15.1 after 6% loss; rear tyres hold about 9.6; all four 16.4; front 7.3",Calculated,"estimate: 1670 kg, 47% rear, 0.5 m centre of gravity height, 2.55 m wheelbase, grip 1.0; at grip 0.9 to 1.1 rear is 8.4 to 10.8 kN"
 02,About 190 kg moves to the rear axle at the rear-tyre limit,Calculated: 9.6 kN x 0.5 / 2.55 / 9.81,estimate; 168 to 216 kg for centre of gravity heights of 0.45 to 0.55 m
 02,Four driven wheels hold about 70% more than the rear two,Calculated: 16.4 / 9.6,"best case: ideal torque split, same weight, dry road; first gear can supply only about 58% more"
+02,"Weight 53% front, 47% rear; 3,445 lb without the removable roof panel",http://www.mkiv.com/specifications/98_brochure/index.html,text of Toyota's 1998 US brochure read; the 1993 book gives about 54/46

@@ -29,8 +29,8 @@ And it's worse than that. When one end goes up, the distance between the two end
 > Question on screen: What is actually moving? Split screen, side view: a ute and our Supra, both going over the same bump
 How much it has to move depends on the car. In a lot of utes and trucks, the whole back axle is one solid piece. It rides up and down with the wheels, so the long shaft has to swing up and down with it.
 
-> Supra: a lump of metal bolted to the body. The long shaft hardly moves. Two short shafts, one to each wheel, swing up and down
-In our car, it's different. That lump in the middle, between the back wheels, is bolted to the body. We'll open it up in the next episode. So the long shaft barely has to bend at all. It's these two short ones, going out to the wheels, that do all the moving.
+> Supra: a lump of metal held to the body on rubber mounts. The long shaft hardly moves. Two short shafts, one to each wheel, swing up and down
+In our car, it's different. That lump in the middle, between the back wheels, is held to the body, on rubber mounts. We'll open it up in the next episode. So the long shaft barely has to bend at all. It's these two short ones, going out to the wheels, that do all the moving.
 
 > Names appear: driveshaft, side shafts
 We'll call the long one the driveshaft, and the short ones the side shafts. You'll hear other names for them. Prop shaft, half shaft, axle. They all mean one of these two.
@@ -161,8 +161,8 @@ None of these is the right answer. You're always choosing between space, and wei
 > Question: Does it really not twist? A white line painted along a side shaft. The engine pulls. The line curls into a spiral. Label: exaggerated
 Earlier, I said that the shaft can't twist. That wasn't quite true. Everything twists, if you pull hard enough.
 
-> Live number: 11 degrees. A ruler shows a 28 mm bar, 60 cm long
-Take a solid steel side shaft, about as thick as your thumb and as long as your arm. Give it as much as the back tyres can hold, and one end turns about eleven degrees further than the other. It's a spring. When you lift off, it unwinds.
+> Live number: 8 degrees. Labels: 29 mm thick, 52 cm long. Small label: estimate, at the limit of the tyre
+Take one of our Supra's side shafts. It's about as thick as your thumb, and half a metre long. Give it as much as the back tyre can hold, and one end turns about eight degrees further than the other. It's a spring. When you lift off, it unwinds.
 
 > Clip: an old drag car launching, its back end jumping
 Most of the time, that's helpful. It softens the blow. But if the tyre slips, the shaft unwinds, and then the tyre grabs, and it winds up again. If that starts to repeat, the whole back of the car hops up and down. That's how you break a shaft.
@@ -182,6 +182,9 @@ So how does it get away with it? It has two short shafts instead of one long one
 
 > A black carbon tube takes its place, one piece
 Or you use something stiffer that weighs less. That's where carbon fibre comes in. It costs a lot more, but you can often go back to one piece.
+
+> Our Supra's shaft from the side. Three joints light up in turn. The last is a thick ring of rubber, bolted between two flanges
+Our car has one more trick. The first two joints are universal joints. But the last one, at the back, is a thick ring of rubber. It bends a little, and it soaks up the shaking. And Toyota lined the whole thing up to run almost dead straight, because a joint that hardly bends hardly shakes.
 
 > Close up: a small square of steel welded to a driveshaft. It turns blue
 And next time you're under a car, look for one of these. It's a little square of steel, stuck to the tube for no obvious reason. Somebody spun that shaft on a machine, found the heavy side, and put a weight on the other one. It's exactly what they do to your wheels.

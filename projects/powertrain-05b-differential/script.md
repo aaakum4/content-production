@@ -47,10 +47,10 @@ This is what's called a limited slip differential. It works well, but it's a clu
 
 ## 04-sense
 > 3D: our Supra from below. The differential glows. Question: What does our car use?
-Our Supra does something cleverer. There are no plates in it, and nothing to switch on. It's all gears.
+Our Supra does something cleverer. The model before it used plates. For this one, Toyota got rid of them. There's nothing to squeeze, and nothing to switch on. It's all gears.
 
 > 3D: a separate cutaway. Slanted gears in pairs, meshed around each side gear. Slow orbit. Label: Torsen
-It's called a Torsen, which is short for torque sensing. Instead of spider gears, it's got these pairs of slanted ones.
+It's called a Torsen, which is short for torque sensing. Instead of spider gears, it's got six slanted ones, working in pairs.
 
 > Arrows: as the gears are loaded, they shove themselves sideways into the casing. Orange where they press
 Remember what slanted teeth do? They try to push themselves along. In a gearbox, that's a nuisance. In here, it's the whole idea. Put torque through these gears, and they shove themselves hard against the case, and rub. The more torque there is, the more they rub.
