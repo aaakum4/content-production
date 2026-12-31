@@ -1,0 +1,378 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 499.424,
+ "scenes": [
+  {
+   "scene": "02-how-engines-die",
+   "file": "02-how-engines-die.flac",
+   "start": 0,
+   "duration": 90.491,
+   "sha256": "9d44d271df5344f424c282e4e05fb80c9ba6c8621a859afb9144e81cb64060c2",
+   "take": "d61fa86e15f82f16e181ea76b8a0d3206612f179732bcdbf80ef10e39340becf",
+   "paragraphs": [
+    {
+     "text": "So, back to our engine. We know how to feed it. Now, what gives up first? It depends on which enemy gets through.",
+     "spoken": "So, back to our engine. We know how to feed it. Now, what gives up first? It depends on which enemy gets through.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.444
+    },
+    {
+     "text": "Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for thick white smoke that doesn't go away, or oil that's turned milky. That's coolant, somewhere it shouldn't be.",
+     "spoken": "Heat is the common one. A hose splits, or the pump fails, and the coolant's gone. Aluminium swells more than iron, so the head warps, and the gasket can't hold it. Look for thick white smoke that doesn't go away, or oil that's turned milky. That's coolant, somewhere it shouldn't be.",
+     "seed": 7,
+     "start": 6.894,
+     "duration": 16.601
+    },
+    {
+     "text": "Friction is the quick one. The oil gets low, or old, and a bearing runs dry. You'd hear a deep, heavy knocking that speeds up with the engine. That's a rod with room to rattle. By then, it's nearly over.",
+     "spoken": "Friction is the quick one. The oil gets low, or old, and a bearing runs dry. You'd hear a deep, heavy knocking that speeds up with the engine. That's a rod with room to rattle. By then, it's nearly over.",
+     "seed": 7,
+     "start": 23.945,
+     "duration": 11.652
+    },
+    {
+     "text": "Then there's timing. The belt snaps, and in a lot of engines the pistons hit the valves. There's often no warning at all, which is why you change it by the book.",
+     "spoken": "Then there's timing. The belt snaps, and in a lot of engines the pistons hit the valves. There's often no warning at all, which is why you change it by the book.",
+     "seed": 7,
+     "start": 36.048,
+     "duration": 9.199
+    },
+    {
+     "text": "A valve that can't close properly can't cool, so its edge burns away. You'd feel it as a stumble, one cylinder that's stopped pulling its weight.",
+     "spoken": "A valve that can't close properly can't cool, so its edge burns away. You'd feel it as a stumble, one cylinder that's stopped pulling its weight.",
+     "seed": 7,
+     "start": 45.697,
+     "duration": 8.565
+    },
+    {
+     "text": "Pressure is what gets tuned engines. Too much boost, or bad fuel, and it knocks. The narrow strip between the piston rings breaks. Now it blows blue smoke, because it's burning its own oil.",
+     "spoken": "Pressure is what gets tuned engines. Too much boost, or bad fuel, and it knocks. The narrow strip between the piston rings breaks. Now it blows blue smoke, because it's burning its own oil.",
+     "seed": 7,
+     "start": 54.712,
+     "duration": 11.031
+    },
+    {
+     "text": "And speed is the spectacular one. Someone grabs second gear instead of fourth. The wheels force the engine way past its red line. A rod stretches, snaps, and goes out through the side of the block. That's what people mean by throwing a rod.",
+     "spoken": "And speed is the spectacular one. Someone grabs second gear instead of fourth. The wheels force the engine way past its red line. A rod stretches, snaps, and goes out through the side of the block. That's what people mean by throwing a rod.",
+     "seed": 7,
+     "start": 66.193,
+     "duration": 14.197
+    },
+    {
+     "text": "Notice something, though. Most of these start with something cheap. Oil. Coolant. A belt. A lot of engines don't die from being pushed. They die from being forgotten.",
+     "spoken": "Notice something, though. Most of these start with something cheap. Oil. Coolant. A belt. A lot of engines don't die from being pushed. They die from being forgotten.",
+     "seed": 7,
+     "start": 80.84,
+     "duration": 9.651
+    }
+   ]
+  },
+  {
+   "scene": "03-materials",
+   "file": "03-materials.flac",
+   "start": 91.291,
+   "duration": 63.979,
+   "sha256": "2d72b6f5ec424987b4404e49bf88320fb12a0b5ed02dde8225e908bbc05d92da",
+   "take": "bea1a6f815d8fd491b1b136e2c010b0f9f39e9055fa382a650de7f4b3813181d",
+   "paragraphs": [
+    {
+     "text": "But say you do want to push one. What should it be made of? There are really two choices for the block. Iron, or aluminium.",
+     "spoken": "But say you do want to push one. What should it be made of? There are really two choices for the block. Iron, or aluminium.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.094
+    },
+    {
+     "text": "Aluminium is about a third of the weight, for the same size. The finished block has to be thicker, so you don't save all of that, but it still comes out around forty percent lighter. And most of that comes off the nose of the car, so it turns better.",
+     "spoken": "Aluminium is about a third of the weight, for the same size. The finished block has to be thicker, so you don't save all of that, but it still comes out around forty percent lighter. And most of that comes off the nose of the car, so it turns better.",
+     "seed": 7,
+     "start": 7.544,
+     "duration": 14.336
+    },
+    {
+     "text": "It also carries heat away about three times faster. So it's lighter, and it runs cooler. It sounds like it's already won.",
+     "spoken": "It also carries heat away about three times faster. So it's lighter, and it runs cooler. It sounds like it's already won.",
+     "seed": 7,
+     "start": 22.329,
+     "duration": 6.818
+    },
+    {
+     "text": "But push on both of them, and aluminium bends more. And it gets softer as it heats up. Iron is stubborn. Under huge pressure, it keeps its shape.",
+     "spoken": "But push on both of them, and aluminium bends more. And it gets softer as it heats up. Iron is stubborn. Under huge pressure, it keeps its shape.",
+     "seed": 7,
+     "start": 29.597,
+     "duration": 8.498
+    },
+    {
+     "text": "There's another catch. A piston ring would chew up most bare aluminium. So nearly every aluminium block has something harder on the inside of its cylinders. Often it's a thin iron sleeve. On some newer ones, it's a layer of metal, melted and sprayed onto the wall.",
+     "spoken": "There's another catch. A piston ring would chew up most bare aluminium. So nearly every aluminium block has something harder on the inside of its cylinders. Often it's a thin iron sleeve. On some newer ones, it's a layer of metal, melted and sprayed onto the wall.",
+     "seed": 7,
+     "start": 38.545,
+     "duration": 15.604
+    },
+    {
+     "text": "So for a car you drive to work, aluminium makes sense. But if you want to triple the power and hope it stays in one piece, a heavy lump of iron is a very good friend.",
+     "spoken": "So for a car you drive to work, aluminium makes sense. But if you want to triple the power and hope it stays in one piece, a heavy lump of iron is a very good friend.",
+     "seed": 7,
+     "start": 54.599,
+     "duration": 9.38
+    }
+   ]
+  },
+  {
+   "scene": "04-the-deck",
+   "file": "04-the-deck.flac",
+   "start": 156.07,
+   "duration": 64.254,
+   "sha256": "c1e1f18ef9c9d4bd79a1a388578a64e999cf071166762307ccc297d1752567cc",
+   "take": "1309894888dcd51d3efbd8ac636c48d2d697731587d30c20a4c5cc0240e9e7e8",
+   "paragraphs": [
+    {
+     "text": "Now look straight down, at the top of the block, with the head off. This flat surface is called the deck. And this one detail tells you a lot about what an engine can take.",
+     "spoken": "Now look straight down, at the top of the block, with the head off. This flat surface is called the deck. And this one detail tells you a lot about what an engine can take.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.875
+    },
+    {
+     "text": "This one is an open deck. The cylinders stand up by themselves, with water all the way round them, like posts in a moat. It's easy to make, and it cools really well, right where it's hottest.",
+     "spoken": "This one is an open deck. The cylinders stand up by themselves, with water all the way round them, like posts in a moat. It's easy to make, and it cools really well, right where it's hottest.",
+     "seed": 7,
+     "start": 10.325,
+     "duration": 10.947
+    },
+    {
+     "text": "But nothing is holding the top of the posts. Fire the cylinder hard enough, and the tube moves. Only by a tiny amount, but the head gasket is sitting right on top of it. It gets rubbed, and worked, until it leaks.",
+     "spoken": "But nothing is holding the top of the posts. Fire the cylinder hard enough, and the tube moves. Only by a tiny amount, but the head gasket is sitting right on top of it. It gets rubbed, and worked, until it leaks.",
+     "seed": 7,
+     "start": 21.722,
+     "duration": 12.382
+    },
+    {
+     "text": "This is a closed deck. The top is one solid plate, with small holes for water. Every cylinder is held by its neighbours, and by the outside of the block. It fires, and nothing moves.",
+     "spoken": "This is a closed deck. The top is one solid plate, with small holes for water. Every cylinder is held by its neighbours, and by the outside of the block. It fires, and nothing moves.",
+     "seed": 7,
+     "start": 34.554,
+     "duration": 10.586
+    },
+    {
+     "text": "It's harder to cast, because the sand shapes for the water are trapped inside. And it's harder to cool near the top. So there's a middle option as well, called semi closed, with a few bridges between the cylinders.",
+     "spoken": "It's harder to cast, because the sand shapes for the water are trapped inside. And it's harder to cool near the top. So there's a middle option as well, called semi closed, with a few bridges between the cylinders.",
+     "seed": 7,
+     "start": 45.591,
+     "duration": 12.475
+    },
+    {
+     "text": "And our engine? Closed. Iron, and closed. You're starting to see where its reputation comes from.",
+     "spoken": "And our engine? Closed. Iron, and closed. You're starting to see where its reputation comes from.",
+     "seed": 7,
+     "start": 58.515,
+     "duration": 5.739
+    }
+   ]
+  },
+  {
+   "scene": "05-forged-or-cast",
+   "file": "05-forged-or-cast.flac",
+   "start": 221.124,
+   "duration": 81.036,
+   "sha256": "200d1ec14c897c9573b9ae3f00e70dca6ac04d5248ea65ff3fdcc5513646d037",
+   "take": "d385b537e3458ccbe2e2765edb46cbf71e53089f7f940884144d3fbb847bfa75",
+   "paragraphs": [
+    {
+     "text": "But an engine is a chain. It's only as strong as the weakest thing in it. A block that can take a thousand horsepower doesn't help if the pistons can't.",
+     "spoken": "But an engine is a chain. It's only as strong as the weakest thing in it. A block that can take a thousand horsepower doesn't help if the pistons can't.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.751
+    },
+    {
+     "text": "There are two ways to make a piston. You can cast it, by pouring liquid aluminium into a mould. Or you can forge it, by squeezing a hot solid lump into shape. We saw the same thing with the crankshaft.",
+     "spoken": "There are two ways to make a piston. You can cast it, by pouring liquid aluminium into a mould. Or you can forge it, by squeezing a hot solid lump into shape. We saw the same thing with the crankshaft.",
+     "seed": 7,
+     "start": 9.201,
+     "duration": 11.747
+    },
+    {
+     "text": "Squeezing packs the metal together and lines up its grain. So a forged piston is tougher. When an engine knocks, a cast piston tends to crack. A forged one can take more before it gives up. It isn't immortal, though. Knock hard enough for long enough, and it'll break too.",
+     "spoken": "Squeezing packs the metal together and lines up its grain. So a forged piston is tougher. When an engine knocks, a cast piston tends to crack. A forged one can take more before it gives up. It isn't immortal, though. Knock hard enough for long enough, and it'll break too.",
+     "seed": 7,
+     "start": 21.398,
+     "duration": 16.044
+    },
+    {
+     "text": "So why not forge everything? It costs more. And the aluminium used for many forged pistons swells more as it heats up, so it has to start out looser. On a cold morning, you can hear them rattle until they warm up. For most cars, a cast piston is quieter, cheaper, and completely fine.",
+     "spoken": "So why not forge everything? It costs more. And the aluminium used for many forged pistons swells more as it heats up, so it has to start out looser. On a cold morning, you can hear them rattle until they warm up. For most cars, a cast piston is quieter, cheaper, and completely fine.",
+     "seed": 7,
+     "start": 37.892,
+     "duration": 16.734
+    },
+    {
+     "text": "Now, here's a myth. Go looking for the 2JZ, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast. They're good ones, with a lot of silicon in them to make them hard. But they're cast.",
+     "spoken": "Now, here's a myth. Go looking for the two jay zed, and you'll read that everything inside it is forged. The crankshaft is. The connecting rods are. But the pistons that came in it from the factory are cast. They're good ones, with a lot of silicon in them to make them hard. But they're cast.",
+     "seed": 7,
+     "start": 55.076,
+     "duration": 17.113
+    },
+    {
+     "text": "And that fits what people find when they push it. The block and the crankshaft shrug. It's the pistons, and the bolts in the rods, that go first.",
+     "spoken": "And that fits what people find when they push it. The block and the crankshaft shrug. It's the pistons, and the bolts in the rods, that go first.",
+     "seed": 7,
+     "start": 72.639,
+     "duration": 8.397
+    }
+   ]
+  },
+  {
+   "scene": "06-the-legend",
+   "file": "06-the-legend.flac",
+   "start": 302.96,
+   "duration": 92.664,
+   "sha256": "4a7c399aa915014b9cf3490ae9a74e6b358d206b82591fc19d2715b2cdad5a25",
+   "take": "efdbcae7df3d18005eee729777964b1c875f7e06061793d608871f2a6b518574",
+   "paragraphs": [
+    {
+     "text": "So let's put it all together. What makes this engine a legend?",
+     "spoken": "So let's put it all together. What makes this engine a legend?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.606
+    },
+    {
+     "text": "A thick iron block, that doesn't bend. A closed deck, that holds every cylinder still. Seven bearings holding a forged crankshaft. Six cylinders in a line, so it hardly shakes. Oil jets cooling every piston. And a low squeeze that leaves room for boost.",
+     "spoken": "A thick iron block, that doesn't bend. A closed deck, that holds every cylinder still. Seven bearings holding a forged crankshaft. Six cylinders in a line, so it hardly shakes. Oil jets cooling every piston. And a low squeeze that leaves room for boost.",
+     "seed": 7,
+     "start": 4.056,
+     "duration": 15.115
+    },
+    {
+     "text": "Look at that list. It's pressure, speed, friction and heat. There's no single magic part. Nobody left a weak link somewhere obvious.",
+     "spoken": "Look at that list. It's pressure, speed, friction and heat. There's no single magic part. Nobody left a weak link somewhere obvious.",
+     "seed": 7,
+     "start": 19.621,
+     "duration": 7.654
+    },
+    {
+     "text": "And then there's a funny bit of history. Back then, Japanese carmakers had an unofficial agreement not to advertise more than two hundred and eighty horsepower. So that's what the brochure said in Japan. The version sold in America was rated at three hundred and twenty.",
+     "spoken": "And then there's a funny bit of history. Back then, Japanese carmakers had an unofficial agreement not to advertise more than two hundred and eighty horsepower. So that's what the brochure said in Japan. The version sold in America was rated at three hundred and twenty.",
+     "seed": 7,
+     "start": 27.725,
+     "duration": 16.341
+    },
+    {
+     "text": "How much can it really take on standard parts? You'll hear all sorts. Careful builders say five or six hundred horsepower if you want it to last. Plenty of people have gone to seven hundred, and got away with it for a while. If you want a thousand, and you want it to last, the pistons and rods have to change.",
+     "spoken": "How much can it really take on standard parts? You'll hear all sorts. Careful builders say five or six hundred horsepower if you want it to last. Plenty of people have gone to seven hundred, and got away with it for a while. If you want a thousand, and you want it to last, the pistons and rods have to change.",
+     "seed": 7,
+     "start": 44.516,
+     "duration": 18.191
+    },
+    {
+     "text": "And you'll hear that Toyota secretly designed it to handle double. There's no official Toyota figure that says so. What we can say is that they built it with a lot of room to spare.",
+     "spoken": "And you'll hear that Toyota secretly designed it to handle double. There's no official Toyota figure that says so. What we can say is that they built it with a lot of room to spare.",
+     "seed": 7,
+     "start": 63.157,
+     "duration": 10.604
+    },
+    {
+     "text": "So why doesn't anyone build one like this now? Because all that iron is heavy, and all that length is hard to fit in a car. Room to spare is weight you carry every day, and fuel you burn every day. A modern engine is designed to be strong enough. This one was built as if somebody forgot to ask how strong that was.",
+     "spoken": "So why doesn't anyone build one like this now? Because all that iron is heavy, and all that length is hard to fit in a car. Room to spare is weight you carry every day, and fuel you burn every day. A modern engine is designed to be strong enough. This one was built as if somebody forgot to ask how strong that was.",
+     "seed": 7,
+     "start": 74.211,
+     "duration": 18.453
+    }
+   ]
+  },
+  {
+   "scene": "07-other-legends",
+   "file": "07-other-legends.flac",
+   "start": 396.424,
+   "duration": 54.449,
+   "sha256": "113f3c74337330f7ce9f900f296b7a627d5c676706bffa8bc0361ac87ddf7e58",
+   "take": "3be07cc26cce7d9d95bebb23fb6f61d9ec27abc5ca22d4042b3d5e0985ff6db7",
+   "paragraphs": [
+    {
+     "text": "It isn't the only legend, though. And the others got there in completely different ways.",
+     "spoken": "It isn't the only legend, though. And the others got there in completely different ways.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.019
+    },
+    {
+     "text": "Take that Honda again. It's a two litre with no turbo, and it became famous for speed. At nine thousand revs, its pistons average about ninety kilometres an hour. And that's the average, including every single stop.",
+     "spoken": "Take that Honda again. It's a two litre with no turbo, and it became famous for speed. At nine thousand revs, its pistons average about ninety kilometres an hour. And that's the average, including every single stop.",
+     "seed": 7,
+     "start": 5.468,
+     "duration": 12.778
+    },
+    {
+     "text": "Or take General Motors' LS V8. On paper, it's old fashioned. It has one camshaft, buried in the middle of the block, pushing the valves with long rods. But that means there's no tall stack of camshafts on top. So you get a big engine in a small package.",
+     "spoken": "Or take General Motors' ell ess vee eight. On paper, it's old fashioned. It has one camshaft, buried in the middle of the block, pushing the valves with long rods. But that means there's no tall stack of camshafts on top. So you get a big engine in a small package.",
+     "seed": 7,
+     "start": 18.697,
+     "duration": 15.37
+    },
+    {
+     "text": "Most of the ones in sports cars have an aluminium block, so they're light as well. They're simple, there are loads of them, and people have put them in just about everything with wheels.",
+     "spoken": "Most of the ones in sports cars have an aluminium block, so they're light as well. They're simple, there are loads of them, and people have put them in just about everything with wheels.",
+     "seed": 7,
+     "start": 34.517,
+     "duration": 11.031
+    },
+    {
+     "text": "One is loved for strength. One for speed. One for being simple. None of them is the best engine. Each one is just very clear about what it was for.",
+     "spoken": "One is loved for strength. One for speed. One for being simple. None of them is the best engine. Each one is just very clear about what it was for.",
+     "seed": 7,
+     "start": 45.998,
+     "duration": 8.451
+    }
+   ]
+  },
+  {
+   "scene": "08-end",
+   "file": "08-end.flac",
+   "start": 451.673,
+   "duration": 47.751,
+   "sha256": "7369ec5daafc82529b222c2775ae4b0251f0e87e39aedcc1990841f235361eed",
+   "take": "c6cda4bfbff23809df64e4652871b6af2c1928f6c7f2948ba015dcc9c405b40a",
+   "paragraphs": [
+    {
+     "text": "So, back to where we started. How does a lump of metal survive thousands of explosions a minute?",
+     "spoken": "So, back to where we started. How does a lump of metal survive thousands of explosions a minute?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.625
+    },
+    {
+     "text": "First, they aren't explosions, as long as it's healthy. The heat is carried off before the metal can melt. The force is passed along until it reaches something that won't bend. And everything that moves is kept apart by oil.",
+     "spoken": "First, they aren't explosions, as long as it's healthy. The heat is carried off before the metal can melt. The force is passed along until it reaches something that won't bend. And everything that moves is kept apart by oil.",
+     "seed": 7,
+     "start": 6.075,
+     "duration": 13.145
+    },
+    {
+     "text": "And the great ones have something extra. Room to spare. So when somebody asks for more than they should, there's a bit left.",
+     "spoken": "And the great ones have something extra. Room to spare. So when somebody asks for more than they should, there's a bit left.",
+     "seed": 7,
+     "start": 19.67,
+     "duration": 7.315
+    },
+    {
+     "text": "But look at what we've made. An engine has to keep spinning. If it stops, it dies, and it can't start again by itself.",
+     "spoken": "But look at what we've made. An engine has to keep spinning. If it stops, it dies, and it can't start again by itself.",
+     "seed": 7,
+     "start": 27.435,
+     "duration": 6.596
+    },
+    {
+     "text": "And the car it's sitting in has to stop at every red light. So you've got one thing that can't stop, joined to another thing that must. Something has to sit in between them, and take the argument. That's the clutch, and it's next.",
+     "spoken": "And the car it's sitting in has to stop at every red light. So you've got one thing that can't stop, joined to another thing that must. Something has to sit in between them, and take the argument. That's the clutch, and it's next.",
+     "seed": 7,
+     "start": 34.481,
+     "duration": 13.27
+    }
+   ]
+  }
+ ]
+}

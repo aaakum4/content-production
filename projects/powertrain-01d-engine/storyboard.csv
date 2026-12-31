@@ -1,0 +1,44 @@
+scene,take,seconds,look,setup,on_screen
+02-how-engines-die,1,8.1,engine,longblock v=home cut=1 fire=1 warm=0,What fails first?
+02-how-engines-die,2,17.4,drawing,"head bows, gasket opens","Heat: white smoke, milky oil"
+02-how-engines-die,3,13.7,drawing,bearing smears and turns,Friction: a deep knock
+02-how-engines-die,4,11.1,cylinder,t=700 night size=230 y=-215,Timing: they meet
+02-how-engines-die,5,9.1,cylinder,t=560 night glow=1 size=200 y=-250,A burnt valve
+02-how-engines-die,6,11.7,drawing,strip between two rings breaks,Pressure: blue smoke
+02-how-engines-die,7,15.0,engine,rotating v=home look=rods size=4.4 ty=1,Speed: a thrown rod
+02-how-engines-die,8,9.7,card,"six failures, two words: oil, coolant",Most start with something cheap
+03-materials,1,8.7,engine,block v=home day,Iron or aluminium?
+03-materials,2,17.0,chart,scales: aluminium block about 40 percent lighter,About 40 percent lighter
+03-materials,3,7.7,chart,heat spreads three times faster,Three times the heat flow
+03-materials,4,9.7,drawing,both squeezed: aluminium bends more,Iron keeps its shape
+03-materials,5,16.0,drawing,"ring tears the wall, then an iron sleeve slides in",It needs a harder lining
+03-materials,6,12.4,photo,engine-19,Two different jobs
+04-the-deck,1,12.1,engine,block v=top,The deck
+04-the-deck,2,12.7,drawing,top view: six tubes in a moat of water,Open deck
+04-the-deck,3,14.4,drawing,"tube sways, gasket smears",Nothing holds the top
+04-the-deck,4,12.1,engine,block v=top look=deck label=none,Closed deck
+04-the-deck,5,13.4,drawing,sand shapes trapped inside,"Harder to cast, harder to cool"
+04-the-deck,6,5.8,engine,block v=home look=deck size=5 ty=1.8,"The 2JZ: iron, and closed"
+05-forged-or-cast,1,10.4,drawing,"chain pulled tight, one odd link",The weakest link
+05-forged-or-cast,2,13.7,drawing,"pouring a piston, pressing a piston",Cast or forged
+05-forged-or-cast,3,17.0,drawing,"random grain, flowing grain",Forged: tougher
+05-forged-or-cast,4,18.4,cylinder,bare t=60 day size=260 y=-150,Forged pistons rattle when cold
+05-forged-or-cast,5,18.4,engine,rotating v=home look=pistons size=5.6 ty=.9,"The myth: ""all forged"""
+05-forged-or-cast,6,9.7,engine,rotating v=home look=pistons warm=0 size=4.6 ty=1.2,Pistons and rod bolts go first
+06-the-legend,1,4.4,engine,full v=home size=6.6,What makes a legend?
+06-the-legend,2,15.0,engine,longblock v=home cut=1 look=block+bearings+crank,Reason by reason
+06-the-legend,3,7.7,card,"markers, all calm",No weak link
+06-the-legend,4,15.7,photo,toyota-supra-09,280 on paper. 320 in America
+06-the-legend,5,20.7,chart,"gauge: 500 to 700, fading out",How much can it take?
+06-the-legend,6,12.1,card,headlines blur past: no official figure,Nobody at Toyota said double
+06-the-legend,7,21.7,chart,length and weight arrows beside a modern engine,Strength you carry every day
+07-other-legends,1,5.4,card,three shapes in shadow,Other legends
+07-other-legends,2,12.7,photo,honda-s2000-07,Speed: 90 km/h on average
+07-other-legends,3,16.7,photo,engine-01,Simplicity: one camshaft
+07-other-legends,4,11.7,drawing,the V8 drops into one car outline after another,It fits almost anything
+07-other-legends,5,10.4,card,"strength, speed, simplicity",Clear about what they were for
+08-end,1,6.4,cylinder,t=372 size=300 y=-190 night,How does it survive?
+08-end,2,13.7,card,"four lines, four markers",It burns. Heat leaves. Force passes on. Oil floats it.
+08-end,3,8.1,engine,longblock v=home cut=1 fire=1 warm=1 water=1,Room to spare
+08-end,4,8.4,car,"engine running, wheels still",It cannot stop
+08-end,5,15.0,clutch,"flywheel spins, shaft stands still",Next: the clutch

@@ -1,0 +1,10 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["becomes seven hundred", 5200], ["You get more air", 5200], ["is a story for", 900], ["But everything so far", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -5}, {"sound": "whoosh", "at": "Open a few other"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/machines.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["So that's how three hundred", 1], ["But everything so far has", 1]], [
+{engine: 'full', view: 'home', spin: 260, warm: .3, count: {from: 320, to: 700, at: 'becomes seven hundred', label: 'horsepower', dur: 1.3}, go: {'becomes seven hundred': {warm: 1, size: 7, dur: 1.5}}, say: [{t: 'Why does it survive?', s: 'Part 4', at: 'Why this engine', style: 'top:290px'}]},
+{draw: d => { const v = d.k('engines folded in half', .5), n = d.k('engines with no spark', .5), r = d.k('and one with no', .5), a = d.t * 3; const t = (s, x, o) => D.text(s, x, 900, {c: d.ink, s: 44, w: 650, o}); return `<g opacity="${1 - v}">` + [0, 1, 2, 3, 4, 5].map(i => M2.bank(460 + i * 200, 720, 0, a + [0, 2.09, 4.19, 4.19, 2.09, 0][i], '#c3cbd1', 0, .8)).join('') + '</g>' + `<g opacity="${v}">` + M2.bank(330, 720, -32, a, '#9db8ff', 0, .8) + M2.bank(330, 720, 32, a + 1.05, '#c3cbd1', 0, .8) + '</g>' + t('Folded in half', 330, v) + `<g opacity="${n}">` + D.bore(960, 280, 300, 480, .3 + .25 * (1 - Math.cos(a)), {gas: '#8fb0ff'}) + '</g>' + t('No spark plugs', 960, n) + `<g opacity="${r}" transform="translate(${1590 - 1240 * .56} ${520 - 540 * .56}) scale(.56)">` + M2.rotary(1240, 540, 46, d.t * 2.2, {}) + '</g>' + t('No pistons', 1590, r); }, title: 'One kind of engine', titleAt: 'But everything so far', say: [{t: 'One kind of engine', at: 'But everything so far'}, {t: 'Next: every other kind', at: 'That\'s part three'}]}
+]);
+</script>

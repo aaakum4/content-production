@@ -27,7 +27,7 @@ It has one job. Take the energy locked inside fuel, and turn it into something t
 That's harder than it sounds. Burn fuel in the open, and all you get is warmth. But burn it inside a sealed box, and the hot gas has nowhere to go, so it pushes. If one wall of the box can move, the gas will move it.
 
 > The empty block again, with its name: Toyota 2JZ, 3.0 litres
-An engine is that box, with a wall that moves. The one we're building is a Toyota 2JZ. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part two, you'll know if it deserves it.
+An engine is that box, with a wall that moves. The one we're building is a Toyota 2JZ. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part four, you'll know if it deserves it.
 
 ## 03-one-cylinder
 > 3D: five cylinders fade out, one stays. The piston drops in and turns blue
@@ -280,7 +280,7 @@ It comes in through the air filter, because grit would sand those cylinder walls
 Let's go back to that flap. When you press the pedal in a petrol car, you might think you're adding fuel. You're opening that flap. You're letting it breathe, and the engine works out how much fuel to add to match.
 
 > Flap nearly shut: the pistons strain against a vacuum
-It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part two you'll meet an engine that doesn't have one.
+It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part three you'll meet an engine that doesn't have one.
 
 ## 13-fuel
 > Question: How do you mix fuel into air? A puddle of petrol. It doesn't burn, the vapour above it does

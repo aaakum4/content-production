@@ -1,0 +1,35 @@
+scene,take,seconds,look,setup,on_screen
+02-shapes,1,12.1,layout,"six in a row split, tilt and lie flat",Why so many shapes?
+02-shapes,2,8.7,car,a straight six does not fit sideways,It is long
+02-shapes,3,18.0,layout,V6,"V6: short, but shakier"
+02-shapes,4,25.0,layout,"V8, cross-plane, firing by side",V8: the burble
+02-shapes,5,12.1,layout,"V8, flat-plane, swapping sides",Flat-plane: the scream
+02-shapes,6,20.3,layout,"flat, two pistons punching apart",Flat: low and balanced
+02-shapes,7,15.7,layout,four in a line,"Four: short, cheap, simple"
+02-shapes,8,12.7,layout,all running side by side,No best shape
+03-diesel,1,14.4,photo,diesel-07,What if there were no spark?
+03-diesel,2,21.7,cylinder,t=340 day diesel=1 size=260 y=-205,"About 16 to 1, up to 20 to 1"
+03-diesel,3,10.7,cylinder,t=360 day diesel=1 injector=1 size=300 y=-220,"More fuel, not more air"
+03-diesel,4,9.7,drawing,"two pipes: one nearly shut, one open",No straw
+03-diesel,5,18.7,drawing,diesel and petrol pistons side by side,Everything is thicker
+03-diesel,6,13.0,cylinder,t=340 night diesel=1 size=220 y=-210 look=plug,Glow plug
+04-rotary,1,11.1,cylinder,bare t=718 night,What if nothing had to stop?
+04-rotary,2,12.1,rotary,triangle rolls in its chamber,The Wankel rotary
+04-rotary,3,18.7,rotary,follow one side through four steps,Same four steps
+04-rotary,4,7.4,rotary,"three sides, three steps at once",Three pushes a turn
+04-rotary,5,20.3,rotary,"counters: rotor 1, shaft 3",The shaft turns three times
+04-rotary,6,12.7,photo,rotary-08,Two main moving parts
+04-rotary,7,11.7,rotary,heat leaks from the long flat fire,Thirsty
+04-rotary,8,21.0,rotary,tip seal against the wall,The weak spot: the tips
+04-rotary,9,6.1,rotary,"spins, then fades",Caught by friction instead
+05-hybrids,1,11.7,chart,gauge swings in stop and start traffic,Engines hate this
+05-hybrids,2,9.1,car,a motor joins the engine,Each covers the other
+05-hybrids,3,18.0,cylinder,t=215 day late=1 size=320,"A small squeeze, a full push"
+05-hybrids,4,17.7,chart,"power down, efficiency up, motor fills the gap","About 41 percent, at its best"
+05-hybrids,5,8.4,chart,needle held in the sweet spot,Kept near its sweet spot
+05-hybrids,6,15.4,car,brakes: energy runs back to the battery,Energy comes back
+06-history,1,12.1,drawing,"Lenoir's engine, drawn: flat, open flywheel",1860: 4 percent
+06-history,2,12.7,drawing,"Otto's engine, drawn: the four strokes appear",1876: heading for 15 percent
+06-history,3,13.0,photo,car-factory-10,Today: about 35 percent at best
+06-history,4,19.3,photo,f1-cars-04,"Formula One: 29, 44, 50"
+06-history,5,11.1,card,"50 percent, split in half",The other half is still heat

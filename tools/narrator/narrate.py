@@ -9,7 +9,8 @@ Run on the computer where VoiceStudio is open. Needs only Python 3.9 or newer.
 Reads   PROJECT/script.md, PROJECT/pronunciation.csv (optional)
 Writes  PROJECT/voice/<scene>.flac and PROJECT/voice/narration.json
 
-Finished paragraphs are cached, so editing one paragraph re-voices only that one.
+Finished paragraphs are cached, so editing one paragraph re-voices only that one, and
+moving a scene to another project re-voices nothing.
 Commit and push the voice folder afterwards. GitHub then checks the words and works
 out their timings (see check_words.py).
 """
@@ -100,6 +101,9 @@ def voice_paragraph(spoken, seed, voice, cache):
     recipe = [spoken, seed] + [voice[k] for k in ("engine", "profile_id", "language", "speed", "steps")]
     path = cache / (hashlib.sha256(json.dumps(recipe).encode()).hexdigest()[:16] + ".wav")
     if path.exists():
+        return path, False
+    for twin in sorted(cache.parents[2].glob(f"*/voice/parts/{path.name}")):  # a scene moved between videos
+        shutil.copy(twin, path)
         return path, False
     audio = call("/v1/audio/speech", json.dumps({
         "model": voice["engine"],

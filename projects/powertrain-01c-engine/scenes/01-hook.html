@@ -1,0 +1,11 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["Let's start with", 0], ["we've been building", 1000], ["end", 900]]}, "sounds": [{"sound": "clunk", "at": "This engine has no"}, {"sound": "clunk", "at": "This one has no"}, {"sound": "clunk", "at": "And this one sits"}, {"sound": "engine", "curve": "engine", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/machines.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["This engine has no pistons", 1], ["They all do the same", 1], ["Let's start with the one", 1]], [
+{draw: d => { const n = d.k('This one has no', .4), f = d.k('And this one sits', .4), a = d.t * 3; const t = (s, x, o) => D.text(s, x, 900, {c: d.ink, s: 46, w: 650, o}); return `<g transform="translate(${330 - 1240 * .56} ${540 - 540 * .56}) scale(.56)">` + M2.rotary(1240, 540, 46, d.t * 2.2, {}) + '</g>' + t('No pistons', 330, 1) + `<g opacity="${n}">` + D.bore(890, 300, 300, 480, .3 + .25 * (1 - Math.cos(a)), {gas: '#ff9d00'}) + '</g>' + t('No spark plugs', 890, n) + `<g opacity="${f}">` + M2.bank(1490, 560, -90, a, '#9db8ff', 0, .72) + M2.bank(1490, 560, 90, a + Math.PI, '#c3cbd1', 0, .72) + '</g>' + t('Lying flat', 1490, f); }},
+{draw: d => { const q = d.k('So why can\'t anyone', .5), n = ['Heat', 'Pressure', 'Speed', 'Friction'], w = ['Heat pressure', 'pressure speed', 'speed and friction', 'friction']; let s = ''; for (let i = 0; i < 4; i++) { const k = d.k(w[i], .4), x = 330 + i * 420; s += D.dial(x, 580, 160, clamp01(.1 + k * (.62 + .08 * Math.sin(d.t * (3 + i)))), n[i], d.ink, .8); } return s; }, say: [{t: 'They all do the same job'}, {t: 'The same four enemies', at: 'And they all fight'}, {t: 'So why so many shapes?', at: 'So why can\'t'}]},
+{engine: 'full', view: 'home', spin: 140, title: 'Toyota 2JZ', small: 'A straight six', titleAt: 'It\'s a Toyota'}
+]);
+</script>

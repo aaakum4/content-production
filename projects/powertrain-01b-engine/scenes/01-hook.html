@@ -3,10 +3,10 @@
 </script>
 <script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
 <script>
-Film([["This engine left the factory", 1], ["Try that with most engines", 1], ["So what's the difference To", 1], ["In part one we asked", 1]], [
+Film([["This engine left the factory", 1], ["Try that with most engines", 1], ["So where does all that", 1], ["In part one we asked", 1]], [
 {engine: 'full', view: 'home', spin: 260, warm: .3, count: {from: 320, to: 700, at: 'seven hundred out', label: 'horsepower', dur: 1.5}, go: {'seven hundred out': {warm: 1, size: 6.8, dur: 1.5}}, say: [{t: 'Without changing a part inside', at: 'without opening it up', style: 'top:290px'}]},
 {cylinder: {turn: 350, rate: 60, size: 200, y: -205}, title: 'Try that with most engines', go: {'sweeping up': {knock: 1, heatflow: 1, dur: .2}}},
-{draw: d => { const n = ['heat', 'Heat', 'pressure', 'Pressure', 'speed', 'Speed', 'friction', 'Friction']; let s = D.text('We push until something breaks', 960, 250, {c: d.ink, s: 72, w: 750}); for (let i = 0; i < 4; i++) { const v = clamp01(.2 + d.t * .11 + .1 * Math.sin(d.t * (3 + i))), x = 330 + i * 420; s += D.dial(x, 560, 160, v, n[i * 2 + 1], d.ink, .8); } return s; }},
+{draw: d => { const a = d.k('more and more air', 2.4), r = d.k('until something pushes', .5), x = 760, y = 220, w = 440, h = 640, j = r * 7 * Math.sin(d.t * 40); let s = D.bore(x + j, y, w, h, .62, {gas: blend('#c9d8ff', '#ff7a00', r)}); const n = Math.round(8 + 90 * a); for (let i = 0; i < n; i++) s += D.circ(x + j - 190 + (i * 97 + d.t * 60) % 380, y + 40 + (i * 61 + d.t * 45) % 300, 9, r > .5 ? '#ffe08a' : '#1b4dff'); return s + D.dial(1440, 540, 210, clamp01(.08 + .86 * a + .04 * r * Math.sin(d.t * 30)), 'Pressure', d.ink, .8); }, title: 'More and more air', titleAt: 'We\'re going to push'},
 {engine: 'longblock', view: 'side', cut: 1, water: 1, fire: 1, spin: 130, day: 1, say: [{t: '1. In'}, {t: '2. Squeeze', at: 'squeezes it'}, {t: '3. Burn', at: 'burns it'}, {t: '4. Turn a shaft', at: 'to turn a shaft'}]}
 ]);
 </script>

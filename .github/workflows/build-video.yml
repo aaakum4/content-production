@@ -75,6 +75,13 @@ jobs:
             python3 tools/video/build.py plan "$project" --quality "$QUALITY" \
               | jq -c --arg project "$project" '.[] | . + {project: $project}' >> scenes.txt
           done < projects.txt
+          # GitHub allows 256 jobs in a run. Build the first project alone if they do not all fit.
+          if [ "$(wc -l < scenes.txt)" -gt 256 ]; then
+            echo "::warning::Too many scenes for one run. Start these by hand: $(tail -n +2 projects.txt | tr '\n' ' ')"
+            sed -i '2,$d' projects.txt
+            jq -c --arg project "$(cat projects.txt)" 'select(.project == $project)' scenes.txt > first.txt
+            mv first.txt scenes.txt
+          fi
           {
             echo "commit=$(git rev-parse HEAD)"
             echo "projects=$(jq -Rsc 'split("\n") | map(select(. != ""))' projects.txt)"

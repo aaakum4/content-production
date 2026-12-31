@@ -1,0 +1,10 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["Next we go back", 900], ["what gives up", 4200], ["end", 1200]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/engine.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["So which one is best", 1], ["But they all hold a", 1]], [
+{draw: d => { const n = [['V', 'Short', 'The V is'], ['Flat', 'Sits low', 'The flat one'], ['Diesel', 'Squeezes harder', 'The diesel'], ['Rotary', 'Tiny', 'The rotary'], ['Hybrid', 'Has a helper', 'And the hybrid']]; let s = ''; n.forEach(([t, u, w], i) => { const k = d.k(w, .5), x = 280 + i * 340; s += D.box(x - 155, 400, 310, 300, blend('#22303f', FOCUS, k), {r: 24}) + D.text(t, x, 540, {c: '#fff', s: 58, w: 750}) + D.text(u, x, 624, {c: '#fff', s: 38, o: k}); }); return s; }, say: [{t: 'So which one is best?'}, {t: 'Good at something, bad at something', at: 'Every one of them'}]},
+{engine: 'longblock', view: 'home', cut: 1, fire: 1, water: 1, spin: 240, say: [{t: 'They can all break', at: 'so they can all'}, {t: 'Next: what gives up first?', at: 'and find out'}], go: {'Next we go back': {size: 6.8, dur: 3}}}
+]);
+</script>
