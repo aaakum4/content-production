@@ -1,0 +1,12 @@
+<script type="application/json" id="sound">
+{"curves": {}, "sounds": [{"sound": "whoosh", "at": "Now look at the", "gain": -6}, {"sound": "clunk", "at": "never stop moving", "gain": -4}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/car.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/joint.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+Film([["Turn this shaft at a", 1], ["Now look at the one", 1], ["Nothing's slipping", 1], ["And in a car it", 1]], [
+{joint: {a1: 20, two: 0}, view: 'macro', look: 'input', spin: 70, live: {f: () => '1,000', label: 'revs a minute, going in'}, say: [{t: 'Perfectly steady', at: 'and never any more', style: 'top:800px'}]},
+{joint: {size: 5.8, tx: -1.1, ty: -.55, a1: 20, two: 0}, view: 'home', look: 'tube', spin: 70, live: {f: m => Math.round(m.speeds()[1] * 1000).toLocaleString('en'), label: 'revs a minute, coming out'}, say: [{t: 'Not steady', at: "It's speeding up", style: 'top:800px'}]},
+{joint: {size: 5.8, tx: -1.1, ty: -.55, a1: 20, two: 0}, view: 'home', spin: 70, title: 'Twice in every turn', over: (d, m) => { const q = d.T * 70 * Math.PI / 180, r = 20 * Math.PI / 180, a = Math.atan2(Math.sin(q), Math.cos(q)), b = Math.atan2(Math.sin(q), Math.cos(q) * Math.cos(r)), x = 320, y = 760, R = 170, p = (v, k) => `${x + k * Math.sin(v)},${y - k * Math.cos(v)}`, amp = b + 8 * (Math.atan2(Math.sin(b - a), Math.cos(b - a))); return D.circ(x, y, R, 'none', {line: '#59636c', lw: 6}) + D.path(`M${x},${y} L${p(a, R)}`, '#f4f7f9', 12) + D.path(`M${x},${y} L${p(amp, R)}`, '#5b8dff', 12) + D.circ(x, y, 14, '#f4f7f9') + D.text('In', x - 60, y + R + 60, {c: d.ink, s: 38}) + D.text('Out', x + 60, y + R + 60, {c: '#7fa2ff', s: 38}) + D.text('Difference exaggerated', x, y + R + 108, {c: d.ink, s: 30, o: .7}); }},
+{car: {az: -.75, el: .17, size: 4.6, lamp: 0}, go: {"The engine's in one": {engine: 1}, 'the wheels are in': {engine: 0, wheels: 1}, 'So how do you': {wheels: 0, shaft: 1, size: 3.8, tx: .5, dur: 2}}, say: [{t: 'One stays put', at: "The engine's in one"}, {t: 'One never does', at: 'the wheels never stop'}, {t: 'So what joins them?', at: 'So how do you'}]}
+], {speed: () => 45});
+</script>

@@ -1,0 +1,18 @@
+<script type="application/json" id="sound">
+{"curves": {}, "sounds": [{"sound": "bite", "at": "Put another joint at"}, {"sound": "slip", "from": "They add up", "to": "a mechanic will paint", "gain": -8}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/joint.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+// three speed lines under the shaft: in, the tube, out. mis 0 cancels, 1 adds up
+const lines = (d, o = {}) => { const {mis = 0, blue = 0, show = [1, 1, 1], b = 20} = o, x = 620, w = 1150, q = u => u * 12 - d.T * 2.4, amp = 330; return [['In', () => 0, '#c5ced6'], ['Between', u => P2.wobble(b, q(u)) - 1, blue ? '#5b8dff' : '#c5ced6'], ['Out', u => { const v = P2.wobble(b, q(u)); return mis * (v * v - 1); }, '#ff9d00']].map(([n, f, c], i) => `<g opacity="${show[i]}">` + P2.trace(x, 740 + i * 115, w, amp, 1, f, c, 9) + D.text(n, x - 36, 754 + i * 115, {a: 'end', c, s: 42}) + '</g>').join(''); };
+const HIGH = {size: 10, ty: -2.1};
+Film([["So why doesn't your car", 1], ["Put another joint at the", 1], ["But look at the middle", 1], ["It only works if the", 1], ["Let's stop there and look", 1], ["That's a driveshaft The tube", 1], ["But now try driving the", 1]], [
+{joint: {two: 0, ty: -.4}, view: 'home', spin: 60, title: 'So why doesn’t it shake?', go: {'made twice can fix': {two: 1, dur: .1}}},
+{joint: {...HIGH}, view: 'home', spin: 60, over: d => lines(d, {show: [d.k('The first one makes'), d.k('The first one makes'), d.k('The two cancel')]}), title: 'Bend both ends', say: [{t: 'They cancel out', at: 'The two cancel'}]},
+{joint: {...HIGH}, view: 'home', spin: 60, look: 'tube', over: d => lines(d, {blue: 1}), title: 'It keeps it to itself', titleAt: 'It just keeps it'},
+{joint: {...HIGH}, view: 'home', spin: 60, go: {'Turn one of them': {misalign: 90, dur: 1.4}}, over: d => lines(d, {mis: d.k('Turn one of them', 1.4)}), title: 'Line them up', say: [{t: 'Now it doubles', at: 'They add up'}]},
+{joint: {}, view: 'side', day: 1, spin: 20, go: {'the back of the': {look: 'input', label: 'input'}, 'The splines which': {look: 'spline', label: 'spline'}, 'The first joint which': {look: 'cross', label: 'joint1'}, 'The tube which carries': {look: 'tube', label: 'tube'}, 'The second joint which': {look: 'cross', label: 'joint2'}, 'the way in to': {look: 'output', label: 'output'}}},
+{joint: {}, view: 'home', spin: 90, title: 'That’s a driveshaft', go: {.3: {a1: 10, a2: 10, dur: .9}, 1.3: {a1: 27, a2: 27, slide: .8, dur: 1}, 2.6: {a1: 12, a2: 12, slide: .1, dur: 1}, 3.9: {a1: 26, a2: 26, slide: .8, dur: 1}, 5.2: {a1: 9, a2: 9, slide: 0, dur: 1}, 6.6: {a1: 25, a2: 25, slide: .7, dur: 1.1}, 8: {a1: 12, a2: 12, slide: .1, dur: 1.2}, 'in a straight line': {a1: 0, a2: 0, slide: 0, dur: 1}}, say: [{t: 'Unless you drive the front', at: "we'd be finished"}]},
+{draw: d => P2.topcar(1100, 555, 1.95, {steer: 30 * Math.sin(d.t * 2), glow: 'ab'}), day: 1, title: 'Now try the front'}
+]);
+</script>

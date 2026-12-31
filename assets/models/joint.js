@@ -37,7 +37,7 @@ function Joint(host) {
 function BallJoint(host) {
   const R = .78, st = Stage(host, {S: {bend: 25, open: 0, boot: 0, tear: 0, grease: 0, plane: 0, push: 0, cut: 1},
     VIEW: v => ({home: v(3.2, 2.4, 7.5, .5, 0, 0, 4.9), close: v(1.6, 1.4, 6, .1, 0, 0, 3.2), apart: v(3.5, 2.5, 8, .6, 0, 0, 6.2), side: {az: 0, el: 0, size: 4.4, tx: .4, ty: 0, tz: 0, fov: 8, ox: 0, side: 1}}),
-    LABELS: {cup: ['Cup', [-.7, .7, .3], [-150, -190], [-.9, .75, 0], [360, 190]], inner: ['Inner piece', [.15, .3, .3], [260, -230], [.1, .3, 0], [1250, 170]], balls: ['Balls', [0, -.8, .2], [-60, 230], [0, -.78, 0], [760, 960]], cage: ['Cage', [.15, .85, .2], [90, -250], [.05, .9, 0], [860, 120]], boot: ['Rubber boot', [1.6, .4, .3], [200, -220]], shaft: ['Side shaft', [2.4, 0, .1], [90, 230], [2.4, 0, 0], [1600, 900]]}});
+    LABELS: {cup: ['Cup', [-2.1, .7, .3], [-150, -190], [-.9, .75, 0], [360, 190]], inner: ['Inner piece', [1.3, .35, .4], [200, -260], [.1, .3, 0], [1250, 170]], balls: ['Balls', [-.38, -.8, .2], [-60, 230], [0, -.78, 0], [760, 960]], cage: ['Cage', [.15, .85, .2], [90, -250], [.05, .9, 0], [860, 120]], boot: ['Rubber boot', [1.6, .4, .3], [200, -220]], shaft: ['Side shaft', [2.4, 0, .1], [90, 230], [2.4, 0, 0], [1600, 900]]}});
   const {T, PI, mats, add, spinner, cyl, ring, lathe, gear, part, model, S} = st, V = (x, y, z) => new T.Vector3(x, y, z);
   part('cup'); part('inner'); part('balls'); part('cage'); part('shaft'); part('boot');
   // ---- cup: a hollow ball on a stub, with six grooves
