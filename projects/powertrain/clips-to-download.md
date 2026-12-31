@@ -3,6 +3,8 @@
 GitHub only fetches openly licensed photos. Save each file under this name in the project's `media/` folder,
 then add its row from `media-shortlist.csv` to `credits.csv`.
 
+The three clips for `powertrain-03a-gearbox` are optional: its scenes now use drawings in those places.
+
 | Project | Save as | Scenes | Licence | Page |
 | --- | --- | --- | --- | --- |
 | powertrain-03a-gearbox | shift-knob.mp4 | 01-hook; 05-choosing; 06-synchro | Pexels licence | https://www.pexels.com/video/shifting-gears-of-a-car-4707185/ |

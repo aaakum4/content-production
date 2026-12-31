@@ -11,7 +11,7 @@ function Car(host, {duration, engineRpm = () => 0, speedKmh = () => 0}) {
   world.environment = new T.PMREMGenerator(paint).fromScene(new T.RoomEnvironment(), .03).texture;
   const sun = new T.DirectionalLight(0xffffff, 2); sun.position.set(-2, 5, 4); world.add(sun);
   const camera = new T.PerspectiveCamera(26, 16 / 9, .05, 60);
-  const S = {az: -.6, el: .2, size: 3.4, tx: 0, ty: .6, engine: 0, clutch: 0, gearbox: 0, shaft: 0, diff: 0, wheels: 0, path: 0, red: 0};
+  const S = {az: -.6, el: .2, size: 3.4, tx: 0, ty: .6, engine: 0, clutch: 0, gearbox: 0, shaft: 0, diff: 0, wheels: 0, path: 0, red: 0, lamp: 1};
   const BLUE = new T.Color('#1f55ff'), groups = {};
   const metal = (color, rough = .4, metalness = .9) => new T.MeshStandardMaterial({color, roughness: rough, metalness});
   function add(name, shape, material, x = 0, y = 0, z = 0, parent) {
@@ -81,6 +81,7 @@ function Car(host, {duration, engineRpm = () => 0, speedKmh = () => 0}) {
     }
     lights[0][0].color.copy(OFF).lerp(lights[0][1], S.red); lights[2][0].color.copy(lights[2][1]).lerp(OFF, S.red);
     const d = S.size / 2 / Math.tan(26 * PI / 360);
+    lamp.visible = S.lamp > .5;
     camera.position.set(S.tx + d * Math.cos(S.el) * Math.sin(S.az), S.ty + d * Math.sin(S.el), d * Math.cos(S.el) * Math.cos(S.az));
     camera.lookAt(S.tx, S.ty, 0); camera.updateMatrixWorld(); paint.render(world, camera);
   }

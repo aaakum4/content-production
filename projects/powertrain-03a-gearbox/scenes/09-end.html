@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 900], ["You want torque", 900], ["speed once you are", 5200], ["The engine never escapes", 4600], ["The gearbox moves the", 6600], ["one slice at a", 4800], ["But all of it", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -6}, {"sound": "bite", "at": "not let the car change"}, {"sound": "whoosh", "at": "different kind of gear", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/car.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+const off = at('You want torque');
+Film([["So why can't one gear", 1], ["The engine never escapes its", 1], ["But all of it depends", 1], ["It turns out you can't", 1]], [
+{car: {az: -.62, el: .2, size: 4.4, tx: -.3, gearbox: 0}, say: [{t: 'Because it’s a trade', at: 'Because it\'s a trade'}, {t: 'And what you want changes', at: 'what you want keeps'}], go: {'Because it\'s a trade': {gearbox: 1}, 'and speed once you': {lamp: 0, size: 3.8, dur: .4}}},
+{draw: d => { const u = clamp01(d.p * 1.05) * 4, g = Math.min(4, Math.floor(u) + 1), lo = g === 1 ? 2000 : P2.kmh(6800, g - 1) / P2.kmh(1000, g) * 1000, r = mixn(lo, 6700, clamp01(u - g + 1)); return P2.hills({ink: d.ink, blue: g, dot: [r, g]}) + D.dial(330, 640, 200, r / 8000, 'Engine', d.ink); }, day: 1, title: 'One slice at a time'},
+{draw: d => { const h = 1 - d.k('A computer would never', 1.2), c = d.k('not let the car change', .8), e = d.k('let the car change gear', .4), y = mixn(1, -1, d.k('you pick the gear', .7)), z = d.k('you can pick the wrong', .7); let gx = mixn(0, -1, z), gy = y; if (d.on('A computer would never')) gx = mixn(-1, 0, d.k('So why not', .5)), gy = -1 + d.k('So why not', .3) + c; return P2.gate(1230, 540, 1.1, [gx, z > 0 && z < 1 ? -1 + Math.sin(z * Math.PI) : gy], {ink: d.ink, hand: h, hot: z === 1 && h > .5 ? 2 : 0}); }, say: [{t: 'It all depends on you'}, {t: 'Could the car do it?', at: 'So why not'}]},
+{draw: d => { const k = d.k('You need a completely', 1.6), b = 1 - d.k('You need a completely', .5); return `<g opacity="${b}">` + P2.gate(1230, 560, .95, [0, Math.sin(d.t * 1.6)], {ink: d.ink, hand: 0}) + D.path(`M1230,120 V${560 - 218 * Math.sin(d.t * 1.6) - 60}`, '#ff7a00', 44) + D.box(1130, 40, 200, 130, '#59636c') + '</g>' + `<g opacity="${k}">` + P2.planetary(1150, 540, 330, {hold: 'ring', grip: 0, turn: d.t * 1.5, ink: d.ink}) + '</g>'; }, say: [{t: 'A robot on the stick?', to: 'You need a completely'}, {t: 'Part two', at: 'That\'s part two'}]}
+], {speed: t => 68 * smooth((t - off) / 4)});
+</script>
