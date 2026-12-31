@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 1629.601,
+ "duration": 1629.711,
  "scenes": [
   {
    "scene": "01-hook",
@@ -52,9 +52,9 @@
    "scene": "02-the-heart",
    "file": "02-the-heart.flac",
    "start": 48.043,
-   "duration": 40.002,
-   "sha256": "f2d9452d96cdbf30cfa38d4d009874413052796dd4c785597bc29fbf59ad5f56",
-   "take": "fbc5eff56beaef20faf81f8a24c5fe65751174405d93cf4080c195ece29a0566",
+   "duration": 40.085,
+   "sha256": "b2cadfaaddd77d330731d5486b199aba23042260e9a54e20f41018bde0159b61",
+   "take": "058260bfb05281ad2afd8a691e2d5641df3df7ef0bbdb8bf303900192599852b",
    "paragraphs": [
     {
      "text": "The engine is the heart of a car. Everything else, the clutch, the gearbox, the axles, only passes on what the engine makes.",
@@ -78,18 +78,18 @@
      "duration": 12.323
     },
     {
-     "text": "An engine is that box, with a wall that moves. The one we're building is a Toyota 2JZ. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part two, you'll know if it deserves it.",
-     "spoken": "An engine is that box, with a wall that moves. The one we're building is a Toyota two jay zed. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part two, you'll know if it deserves it.",
+     "text": "An engine is that box, with a wall that moves. The one we're building is a Toyota 2JZ. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part four, you'll know if it deserves it.",
+     "spoken": "An engine is that box, with a wall that moves. The one we're building is a Toyota two jay zed. It's a three litre straight six from the nineties, and it has a reputation for refusing to die. By the end of part four, you'll know if it deserves it.",
      "seed": 7,
      "start": 25.993,
-     "duration": 14.009
+     "duration": 14.092
     }
    ]
   },
   {
    "scene": "03-one-cylinder",
    "file": "03-one-cylinder.flac",
-   "start": 88.845,
+   "start": 88.928,
    "duration": 72.133,
    "sha256": "e4e099369be6ec154061a5b80c8719e4ffc02f3479707f64adb51eeea0bddac5",
    "take": "688533ce5104b1e8336522fd84e678d15a5962a702d92a885da1f111bfab6ad8",
@@ -148,7 +148,7 @@
   {
    "scene": "04-four-strokes",
    "file": "04-four-strokes.flac",
-   "start": 161.778,
+   "start": 161.861,
    "duration": 93.536,
    "sha256": "74ce59f81a2937e3529bf01cad5ef81a045dc28e31b27a64d923bbcd99043c64",
    "take": "fb8ed0ac7ee2fda5cfb769d7ce4822e2376864abe02fcc477fcf6f39e3113fcf",
@@ -235,7 +235,7 @@
   {
    "scene": "05-the-block",
    "file": "05-the-block.flac",
-   "start": 256.114,
+   "start": 256.197,
    "duration": 53.99,
    "sha256": "a62c71b259155c6d05c7baa1116a5f9f849eb32ccdc7ade25fd4b7801d7d625b",
    "take": "303a5b20e8eae1ddb6d425f213cd09f7c63419d3123bb4788f8b331b921bbc96",
@@ -280,7 +280,7 @@
   {
    "scene": "06-casting",
    "file": "06-casting.flac",
-   "start": 310.904,
+   "start": 310.987,
    "duration": 96.063,
    "sha256": "6a0f590e74a9986fb8f005cec3cc02ff07f4de026304673ee885120a5fbd1ca2",
    "take": "57b3b693116c2fbc35d4f537d5882315fcbe6d54c2ed6aea7990812622334681",
@@ -353,7 +353,7 @@
   {
    "scene": "07-the-crank",
    "file": "07-the-crank.flac",
-   "start": 407.767,
+   "start": 407.85,
    "duration": 107.128,
    "sha256": "75029e7b16b0046c4e09c6e35bd51a88ae0c299ca5752c66068cb6423a1f5625",
    "take": "bac9de8615bf53f0c931addf88459c4cd8ed49ef37933b9db0bb7a802190c760",
@@ -433,7 +433,7 @@
   {
    "scene": "08-rods-and-pistons",
    "file": "08-rods-and-pistons.flac",
-   "start": 515.695,
+   "start": 515.778,
    "duration": 147.86,
    "sha256": "b9f9a2cbdf126e32e829448360201fcfea93ae997ef0c2cf951b4125f6f0711f",
    "take": "c36f46144eb0d9bd8fc18410af8f00bf99d61cd13ca196b7b42d41c0b1d1c0c8",
@@ -534,7 +534,7 @@
   {
    "scene": "09-oil",
    "file": "09-oil.flac",
-   "start": 664.355,
+   "start": 664.438,
    "duration": 70.767,
    "sha256": "ea0091334531c790f0eba94b9e8a61de03745368661ea510d2dc9f42be0c8f15",
    "take": "c8600c6f89f8307d75a53ffbf9a61b70dbf00b408b7a345217fd3ec99bdc4fbf",
@@ -586,7 +586,7 @@
   {
    "scene": "10-the-head",
    "file": "10-the-head.flac",
-   "start": 735.922,
+   "start": 736.005,
    "duration": 70.11,
    "sha256": "71c97345f551e88713450277799866e429c861ada94bb92923f2f4f2f1a47c02",
    "take": "04f7c520dd53b2f8c6e478e5cad0e467b218a1380d850d29de4a32dfe14ae020",
@@ -645,7 +645,7 @@
   {
    "scene": "11-valves-and-cams",
    "file": "11-valves-and-cams.flac",
-   "start": 806.832,
+   "start": 806.915,
    "duration": 120.533,
    "sha256": "ffdd6e8d2393b42e881850905027fb8c6a2590cf14269ef237e73f0066417931",
    "take": "db197568ca08d16096cb53b42158b4911293b8b5025d2baae5d597c30b62cfe3",
@@ -711,10 +711,10 @@
   {
    "scene": "12-intake",
    "file": "12-intake.flac",
-   "start": 928.165,
-   "duration": 62.775,
-   "sha256": "ee0b8ed6d6efbed9d50378771e42fc85ef16273d9e23aaef8d1264a315541714",
-   "take": "ac9ad1353ec0c4ecf0c47a753637069f3475368b22780ee1f4e26189bf364d88",
+   "start": 928.248,
+   "duration": 62.802,
+   "sha256": "c278ce9ea54d1b970d15e322f6180fc13579072725517afb4d99696762ccd22c",
+   "take": "25fea16ec306675ab7424ce1aacd390977fa5b79ce0b838687e883331640d0af",
    "paragraphs": [
     {
      "text": "We can open the doors now, but there's nothing coming in. An engine is really an air pump that happens to burn things. So the next job is feeding it air.",
@@ -745,18 +745,18 @@
      "duration": 12.006
     },
     {
-     "text": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part two you'll meet an engine that doesn't have one.",
-     "spoken": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part two you'll meet an engine that doesn't have one.",
+     "text": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part three you'll meet an engine that doesn't have one.",
+     "spoken": "It also means that at a gentle cruise, the flap is nearly closed, and the pistons are sucking against it. It's like breathing through a straw, and it wastes fuel. Remember that, because in part three you'll meet an engine that doesn't have one.",
      "seed": 7,
      "start": 48.598,
-     "duration": 14.177
+     "duration": 14.204
     }
    ]
   },
   {
    "scene": "13-fuel",
    "file": "13-fuel.flac",
-   "start": 991.74,
+   "start": 991.85,
    "duration": 77.864,
    "sha256": "24f5cdb8314111477ee7d1200a1ebc84a00e540d26cc24a254a2f3350f5536cc",
    "take": "339e9e99f4de4fd631ad4e4ccf36c85ed4c292f1b92a62c4fac1e6a99cd184f1",
@@ -808,7 +808,7 @@
   {
    "scene": "14-spark",
    "file": "14-spark.flac",
-   "start": 1070.404,
+   "start": 1070.514,
    "duration": 63.696,
    "sha256": "a53ac39b566a46483224ffa298d367133de38d6b8fbf616803312ed8d1a14611",
    "take": "ac0d828ba85801cad201d1afd7b447c368f653d90334a6d14a8cbb7de787fd90",
@@ -860,7 +860,7 @@
   {
    "scene": "15-brain",
    "file": "15-brain.flac",
-   "start": 1134.9,
+   "start": 1135.01,
    "duration": 57.654,
    "sha256": "ead1892a3c5e53aceba0848b8094fef960edced5f7350b0e6a089569116b2505",
    "take": "f9b6dc0ba9e13793f58cd9d443988e36d9f352b3dda71de26078a202efb34022",
@@ -905,7 +905,7 @@
   {
    "scene": "16-cooling",
    "file": "16-cooling.flac",
-   "start": 1193.354,
+   "start": 1193.464,
    "duration": 142.915,
    "sha256": "e518d18ade5da16ca213b3cd2ad01fae6c595c9403fa20d383e1fd0f90186780",
    "take": "f80c813f77803d99e13b3398f391728f07ff39966025d413225bfe21a47f63a3",
@@ -985,7 +985,7 @@
   {
    "scene": "17-exhaust",
    "file": "17-exhaust.flac",
-   "start": 1337.069,
+   "start": 1337.179,
    "duration": 59.079,
    "sha256": "bd7ad944a90c19d6c5ef72a9956f0d986ddc1e6761510292e6577f96f7537ae6",
    "take": "b1da71ff21d8da7904659b4395da9c38da190e5f7e9a5d400e15067c47de9c30",
@@ -1030,7 +1030,7 @@
   {
    "scene": "18-the-outside",
    "file": "18-the-outside.flac",
-   "start": 1396.948,
+   "start": 1397.058,
    "duration": 71.243,
    "sha256": "461fb97fece0c8503cb700236be8584a30f680580b4585018ea577cce1e09fbd",
    "take": "e71c4ab6d4cfa55679bcfaf35f441aee2ecf622f2c5ce9ee6078a65875e8c7c6",
@@ -1082,7 +1082,7 @@
   {
    "scene": "19-six-together",
    "file": "19-six-together.flac",
-   "start": 1468.991,
+   "start": 1469.101,
    "duration": 94.519,
    "sha256": "33f7a8a751642d9cf6c98abe725d9a6f556716e08ed9012600aa6be9ff8abb47",
    "take": "83f7eb67ae26758b06b8d02eb043b96ec80eecd2ff29f3de03ddda98db96c788",
@@ -1155,7 +1155,7 @@
   {
    "scene": "20-first-start",
    "file": "20-first-start.flac",
-   "start": 1564.31,
+   "start": 1564.42,
    "duration": 65.291,
    "sha256": "9ccddb95dda78c4cfbcad517411200c63b1882d5571924a209a1865484eb0046",
    "take": "7486d267814eff64dfc16cf538424d2e0c3366a643a574bc4deb4e220b7ae130",

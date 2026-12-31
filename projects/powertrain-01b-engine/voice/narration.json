@@ -1,15 +1,15 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 613.671,
+ "duration": 642.951,
  "scenes": [
   {
    "scene": "01-hook",
    "file": "01-hook.flac",
-   "start": 0,
-   "duration": 40.91,
-   "sha256": "9f5b7114a600cb203732f4e3b1653d09137fe7a6d4c3cc0300640e9857201daf",
-   "take": "0d53fffdd48588a3f0404af00ede483da59f8df50d3cf930633fb27f2e964261",
+   "start": 0.0,
+   "duration": 38.874,
+   "sha256": "ae26747dc666204a8eb7c7565624c774c4366287c4d79bfd645e54eac7de2ca6",
+   "take": "0b322bacccebf5b374a9f9a52efd020e4ed1e93bc1996e7159ce5b23b479398b",
    "paragraphs": [
     {
      "text": "This engine left the factory making about three hundred and twenty horsepower. People have pulled seven hundred out of it, without opening it up to change a single part inside.",
@@ -26,17 +26,17 @@
      "duration": 3.794
     },
     {
-     "text": "So what's the difference? To find out, we're going to push an engine until something breaks. And along the way we'll meet the engines that tried a completely different idea.",
-     "spoken": "So what's the difference? To find out, we're going to push an engine until something breaks. And along the way we'll meet the engines that tried a completely different idea.",
+     "text": "So where does all that extra power come from? We're going to push more and more air into an engine, until something pushes back.",
+     "spoken": "So where does all that extra power come from? We're going to push more and more air into an engine, until something pushes back.",
      "seed": 7,
      "start": 15.286,
-     "duration": 9.45
+     "duration": 7.414
     },
     {
      "text": "In part one, we asked how a lump of metal survives thousands of explosions a minute. If you missed it, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.",
      "spoken": "In part one, we asked how a lump of metal survives thousands of explosions a minute. If you missed it, here's all you need. An engine draws in air and fuel, squeezes it, burns it, and uses the push to turn a shaft. Everything else is there to stop it destroying itself.",
      "seed": 7,
-     "start": 25.186,
+     "start": 23.15,
      "duration": 15.724
     }
    ]
@@ -44,7 +44,7 @@
   {
    "scene": "02-more-air",
    "file": "02-more-air.flac",
-   "start": 41.71,
+   "start": 39.674,
    "duration": 48.47,
    "sha256": "4992724472ee10130a108a64374b1db7081b6ecba8f0052417c5b0ee96426cc8",
    "take": "844280919747a54d1558c971f7bdc20652a6af2f9aa3c653805171c03d43db41",
@@ -89,7 +89,7 @@
   {
    "scene": "03-without-a-turbo",
    "file": "03-without-a-turbo.flac",
-   "start": 90.98,
+   "start": 88.944,
    "duration": 106.136,
    "sha256": "65356acc10cf741869203646abb4ef8aaf1353a456ba92560891411615763087",
    "take": "6c69f0fe431b51b04d85797431decd0e799bdc00865abe1e84a69cdd0b89b1cb",
@@ -155,7 +155,7 @@
   {
    "scene": "04-turbo",
    "file": "04-turbo.flac",
-   "start": 197.916,
+   "start": 195.88,
    "duration": 105.237,
    "sha256": "39a8fe9330518023722e8c22f6edf5c68a46e42066f14c162f4a92b2da887a7f",
    "take": "63af673aa9d81298ccc0d46782736278ad966eb75b9101a606b9340ecf139f87",
@@ -228,7 +228,7 @@
   {
    "scene": "05-controlling-it",
    "file": "05-controlling-it.flac",
-   "start": 303.953,
+   "start": 301.917,
    "duration": 72.076,
    "sha256": "a1448f407de3a3691f15d01b431bc48eed6f3b46c19669a915b075544b8d0b9e",
    "take": "a131ecddd7a7b77c7f7507d927223b316e7a477135bd275e664d75fb44448c71",
@@ -287,7 +287,7 @@
   {
    "scene": "06-lag",
    "file": "06-lag.flac",
-   "start": 376.829,
+   "start": 374.793,
    "duration": 50.955,
    "sha256": "8d9c7000ef576486efd5161fc0f77169b374581a6f432991f626d430d1b6ba7d",
    "take": "e46f05113576c92b93ae753e5340e7ebe59901f4ce9198495a23d702bb4f960e",
@@ -332,7 +332,7 @@
   {
    "scene": "07-superchargers",
    "file": "07-superchargers.flac",
-   "start": 428.584,
+   "start": 426.548,
    "duration": 68.427,
    "sha256": "a7633cb2cf5f9d418b70b68d4f42571ee8e0cd8947d918bd75aab0fc68bed6ad",
    "take": "40fd7f146941469cbc6f8731f3dfe88a91af72ca5f5eb3055f72de0450720cae",
@@ -377,7 +377,7 @@
   {
    "scene": "08-knock",
    "file": "08-knock.flac",
-   "start": 497.811,
+   "start": 495.775,
    "duration": 115.86,
    "sha256": "beecaa9232dcd235dbea0a9b9bb1cb549de972cace4e1fe4dd3e429b61fe52e8",
    "take": "58d3a32d48d6b037062db37a91e4a84402a7d27a8e2e12209704835cb98f6457",
@@ -451,6 +451,30 @@
      "seed": 7,
      "start": 103.195,
      "duration": 12.665
+    }
+   ]
+  },
+  {
+   "scene": "09-end",
+   "file": "09-end.flac",
+   "start": 612.435,
+   "duration": 30.516,
+   "sha256": "39e3a4f616afdb539835543a7477d234b79709b00d19f36c731065d78d00e300",
+   "take": "4d7a0187bf2f7005d138fcd3a52e820d11a7d532e309316d0357364edafbd765",
+   "paragraphs": [
+    {
+     "text": "So that's how three hundred and twenty becomes seven hundred. You get more air in, with a wheel spun by exhaust that was on its way out. And the harder you squeeze that air, the closer you get to knock. Why this engine puts up with it, when others don't, is a story for part four.",
+     "spoken": "So that's how three hundred and twenty becomes seven hundred. You get more air in, with a wheel spun by exhaust that was on its way out. And the harder you squeeze that air, the closer you get to knock. Why this engine puts up with it, when others don't, is a story for part four.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 16.297
+    },
+    {
+     "text": "But everything so far has been one kind of engine. Six cylinders, in a line, lit by a spark. Open a few other bonnets, and you'll find engines folded in half, engines with no spark plugs, and one with no pistons at all. That's part three.",
+     "spoken": "But everything so far has been one kind of engine. Six cylinders, in a line, lit by a spark. Open a few other bonnets, and you'll find engines folded in half, engines with no spark plugs, and one with no pistons at all. That's part three.",
+     "seed": 7,
+     "start": 16.747,
+     "duration": 13.769
     }
    ]
   }

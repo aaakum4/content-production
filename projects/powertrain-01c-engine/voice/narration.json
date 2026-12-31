@@ -1,12 +1,43 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 449.292,
+ "duration": 503.909,
  "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 27.425,
+   "sha256": "f816064583adbd95b0c5dbb5857b6b900d06c2b759c5ae43160eb7b66a1051f9",
+   "take": "4361c62e09550eefcb631256cef22d49ef3874a9083ed85deca3cb1ee4519ea1",
+   "paragraphs": [
+    {
+     "text": "This engine has no pistons. This one has no spark plugs. And this one sits in the front of a Subaru, lying completely flat.",
+     "spoken": "This engine has no pistons. This one has no spark plugs. And this one sits in the front of a Subaru, lying completely flat.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.253
+    },
+    {
+     "text": "They all do the same job. They take in air and fuel, burn it, and turn a shaft. And they all fight the same four enemies. Heat, pressure, speed and friction. So why can't anyone agree on what an engine should look like?",
+     "spoken": "They all do the same job. They take in air and fuel, burn it, and turn a shaft. And they all fight the same four enemies. Heat, pressure, speed and friction. So why can't anyone agree on what an engine should look like?",
+     "seed": 7,
+     "start": 7.703,
+     "duration": 12.676
+    },
+    {
+     "text": "Let's start with the one we've been building in this series. It's a Toyota straight six, called the 2JZ.",
+     "spoken": "Let's start with the one we've been building in this series. It's a Toyota straight six, called the two jay zed.",
+     "seed": 7,
+     "start": 20.829,
+     "duration": 6.596
+    }
+   ]
+  },
   {
    "scene": "02-shapes",
    "file": "02-shapes.flac",
-   "start": 0,
+   "start": 28.225,
    "duration": 114.027,
    "sha256": "f3b18c4317776bc85d35433a0630f927650c4dc4b5d5e1adff0394ea0c6685d2",
    "take": "a1cc98b393fc5eeb8f5172ab6800d8042b0e1deff11a62a94eb5812841deb8ab",
@@ -72,10 +103,10 @@
   {
    "scene": "03-diesel",
    "file": "03-diesel.flac",
-   "start": 114.827,
-   "duration": 80.889,
-   "sha256": "c1eb735cc11b16e0a65c8f9f5d2a6d63a931fe9448b2bc98b1a566dc81db7f9d",
-   "take": "7b3aa7826a7db622a8517a6bd6ccb133ffa4008d128e06ae01b166cd85c8ea83",
+   "start": 143.052,
+   "duration": 84.055,
+   "sha256": "e0ef5a8e3ea2179c1bd2de77f0d94e36f9287d99efeda7b3969f39d6a9a94832",
+   "take": "6a36bfb026a7c797da5eaf53fbbb4c3fd3befc9e7c98a731d5c383be0906bd62",
    "paragraphs": [
     {
      "text": "In the eighteen nineties, Rudolf Diesel had a simple idea. We've seen that if you squeeze gas hard enough, it gets hot enough to light fuel. In a petrol engine, that's a disaster. He built an engine that does it on purpose.",
@@ -99,24 +130,24 @@
      "duration": 8.779
     },
     {
-     "text": "Remember the pistons sucking against a nearly closed flap? A diesel doesn't have to. That, and the bigger squeeze, is why diesels go further on the same fuel.",
-     "spoken": "Remember the pistons sucking against a nearly closed flap? A diesel doesn't have to. That, and the bigger squeeze, is why diesels go further on the same fuel.",
+     "text": "When you're cruising in a petrol car, the throttle is nearly closed, and the pistons have to suck against it. In most diesels, they don't. That, and the bigger squeeze, is why diesels go further on the same fuel.",
+     "spoken": "When you're cruising in a petrol car, the throttle is nearly closed, and the pistons have to suck against it. In most diesels, they don't. That, and the bigger squeeze, is why diesels go further on the same fuel.",
      "seed": 7,
      "start": 42.335,
-     "duration": 9.228
+     "duration": 12.394
     },
     {
      "text": "But there's a price. All that pressure has to be held by something, so the block, the rods and the crankshaft are usually thicker and heavier. That's also why they shrug off big turbo boost. The fuel isn't in there while the air's being squeezed, so it can't go off early in the same way.",
      "spoken": "But there's a price. All that pressure has to be held by something, so the block, the rods and the crankshaft are usually thicker and heavier. That's also why they shrug off big turbo boost. The fuel isn't in there while the air's being squeezed, so it can't go off early in the same way.",
      "seed": 7,
-     "start": 52.013,
+     "start": 55.178,
      "duration": 16.441
     },
     {
      "text": "There's one weak spot. On a freezing morning, all that cold metal soaks up the heat, and the air might not get hot enough. So diesels have glow plugs, small heaters that warm things up before you start.",
      "spoken": "There's one weak spot. On a freezing morning, all that cold metal soaks up the heat, and the air might not get hot enough. So diesels have glow plugs, small heaters that warm things up before you start.",
      "seed": 7,
-     "start": 68.904,
+     "start": 72.07,
      "duration": 11.985
     }
    ]
@@ -124,7 +155,7 @@
   {
    "scene": "04-rotary",
    "file": "04-rotary.flac",
-   "start": 196.516,
+   "start": 227.907,
    "duration": 112.218,
    "sha256": "e260d5e1ea4d6aea8e03ccde7e385f06698f7de0ff10da93e81c0dc976b8a111",
    "take": "677256e801ad2001b1169edc0d7989e675ced1a8768633774deb87d1ad18793f",
@@ -197,7 +228,7 @@
   {
    "scene": "05-hybrids",
    "file": "05-hybrids.flac",
-   "start": 309.534,
+   "start": 340.925,
    "duration": 72.766,
    "sha256": "a3ef54192611a7172ac184ee7dafec9e358ed5bcd644f51f983218feab139f93",
    "take": "86e6b138ea3413e54a9938d13bb128f9394a8fd7284b7a95f06d2b7ded1d053c",
@@ -249,7 +280,7 @@
   {
    "scene": "06-history",
    "file": "06-history.flac",
-   "start": 383.1,
+   "start": 414.491,
    "duration": 66.192,
    "sha256": "9f2a58909c20e351d624f5fdbeeda221d7b868db23dc2034d1ee77c5f9cbe0b0",
    "take": "9b9a730ebb447da2f58e0a93b6962b66fd21c783f44473eccd3f437487f00145",
@@ -288,6 +319,30 @@
      "seed": 7,
      "start": 57.681,
      "duration": 8.511
+    }
+   ]
+  },
+  {
+   "scene": "07-end",
+   "file": "07-end.flac",
+   "start": 481.483,
+   "duration": 22.426,
+   "sha256": "7edb7f7d85f1541854740dfe1684f939fa3afbdba8efec13d55c38995c984317",
+   "take": "261e3d754b95386490962bab85d59ce28dfd73959c1c4fdf299e68551c5b787a",
+   "paragraphs": [
+    {
+     "text": "So which one is best? The V is short. The flat one sits low. The diesel squeezes harder. The rotary is tiny. And the hybrid hides its weak spots behind a motor. Every one of them is good at something, and pays for it somewhere else.",
+     "spoken": "So which one is best? The V is short. The flat one sits low. The diesel squeezes harder. The rotary is tiny. And the hybrid hides its weak spots behind a motor. Every one of them is good at something, and pays for it somewhere else.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.535
+    },
+    {
+     "text": "But they all hold a fire inside metal, so they can all break. Next, we go back to our own engine, and find out what gives up first. That's part four.",
+     "spoken": "But they all hold a fire inside metal, so they can all break. Next, we go back to our own engine, and find out what gives up first. That's part four.",
+     "seed": 7,
+     "start": 13.985,
+     "duration": 8.441
     }
    ]
   }
