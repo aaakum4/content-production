@@ -42,6 +42,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add projects/*/media
+          git add -f projects/*/media/*.mp4 || true # short cut clips are small enough for Git
           git diff --cached --quiet && exit 0
           git commit -m "Save clips"
           git pull --rebase origin main
