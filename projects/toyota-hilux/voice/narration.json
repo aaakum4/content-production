@@ -1,0 +1,307 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 413.011,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 35.105,
+   "sha256": "9b0c5c52b0ab43abda64e69a290ab03cdbcaa8ac9a5ef2b1bc61660e11f70a93",
+   "take": "8d4a4a1f370dcc61e549ea79d78f6c119760274b4b14fb80c56d19d88a05a433",
+   "paragraphs": [
+    {
+     "text": "In 2003, a television show bought a used truck for a thousand pounds, and tried to murder it.",
+     "spoken": "In 2003, a television show bought a used truck for a thousand pounds, and tried to murder it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.59
+    },
+    {
+     "text": "They drove it into a tree. They tied it down on a beach and let the tide come in, and the ropes snapped, and it was gone for five hours. A mechanic got it going again without a single spare part. So they dropped a caravan on it, hit it with a wrecking ball, and set it on fire.",
+     "spoken": "They drove it into a tree. They tied it down on a beach and let the tide come in, and the ropes snapped, and it was gone for five hours. A mechanic got it going again without a single spare part. So they dropped a caravan on it, hit it with a wrecking ball, and set it on fire.",
+     "seed": 7,
+     "start": 7.04,
+     "duration": 16.038
+    },
+    {
+     "text": "It still ran. So they put it on the roof of a twenty three storey tower block, and blew up the building.",
+     "spoken": "It still ran. So they put it on the roof of a twenty three storey tower block, and blew up the building.",
+     "seed": 7,
+     "start": 23.529,
+     "duration": 6.0
+    },
+    {
+     "text": "The mechanic dug it out, reconnected the battery, added a bit of diesel, and it started.",
+     "spoken": "The mechanic dug it out, reconnected the battery, added a bit of diesel, and it started.",
+     "seed": 7,
+     "start": 29.978,
+     "duration": 5.127
+    }
+   ]
+  },
+  {
+   "scene": "02-broken-in-half",
+   "file": "02-broken-in-half.flac",
+   "start": 35.905,
+   "duration": 30.494,
+   "sha256": "1211a0308e55dfd5b21acc224eeaa53938cd8bdfc460166933bbd2d3a27451d9",
+   "take": "4a522dd8cd385671d9bd23a33d18d5c2451658b3b199653cc2168bf02e3d0134",
+   "paragraphs": [
+    {
+     "text": "That's the part everyone remembers. This is the part they don't. When they got it into the studio, they showed everyone the underneath, and the chassis had split right across. The frame of the truck was in two pieces, and the bodywork was holding it together.",
+     "spoken": "That's the part everyone remembers. This is the part they don't. When they got it into the studio, they showed everyone the underneath, and the chassis had split right across. The frame of the truck was in two pieces, and the bodywork was holding it together.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.906
+    },
+    {
+     "text": "So the most famous unbreakable truck in the world was broken in half. And the engine still ran. It's a Toyota HiLux, and I think that makes it more interesting, not less. Because the real story isn't that it never breaks. It's what happens when it does.",
+     "spoken": "So the most famous unbreakable truck in the world was broken in half. And the engine still ran. It's a Toyota High-lux, and I think that makes it more interesting, not less. Because the real story isn't that it never breaks. It's what happens when it does.",
+     "seed": 7,
+     "start": 15.356,
+     "duration": 15.138
+    }
+   ]
+  },
+  {
+   "scene": "03-a-small-truck",
+   "file": "03-a-small-truck.flac",
+   "start": 67.199,
+   "duration": 49.159,
+   "sha256": "13873961fd88820b676a56dc705e4bfd8d459d5fad85d92442c6b2b597068804",
+   "take": "5c6a0dc9f1a22e084362af97220e0e3ed9fc9ff75ec2a648fabc47cecbc5cfa3",
+   "paragraphs": [
+    {
+     "text": "It didn't start out as a legend. The first one, in 1968, was a small, ordinary work truck with less than eighty horsepower, developed with a truck maker called Hino.",
+     "spoken": "It didn't start out as a legend. The first one, in 1968, was a small, ordinary work truck with less than eighty horsepower, developed with a truck maker called Hee-no.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.806
+    },
+    {
+     "text": "Then it went abroad, and people did things with it that nobody in Japan had pictured. So Toyota sent its engineers out to see. One of them, Shigeo Asai, designed the first HiLux's frame, and later ran the whole project. He came to central Australia, saw the mud and the sand, and decided it had to have four wheel drive.",
+     "spoken": "Then it went abroad, and people did things with it that nobody in Japan had pictured. So Toyota sent its engineers out to see. One of them, Shig-ay-oh Ah-sigh, designed the first High-lux's frame, and later ran the whole project. He came to central Australia, saw the mud and the sand, and decided it had to have four wheel drive.",
+     "seed": 7,
+     "start": 11.256,
+     "duration": 19.488
+    },
+    {
+     "text": "You can see how he thought in the small things. The pedals were made light, so that nearly anyone could drive it. The power steering was tuned to soak up the shocks from the ground, instead of passing them on to your hands. Nobody puts that on a poster, but it's what you notice after ten hours on a bad road.",
+     "spoken": "You can see how he thought in the small things. The pedals were made light, so that nearly anyone could drive it. The power steering was tuned to soak up the shocks from the ground, instead of passing them on to your hands. Nobody puts that on a poster, but it's what you notice after ten hours on a bad road.",
+     "seed": 7,
+     "start": 31.194,
+     "duration": 17.965
+    }
+   ]
+  },
+  {
+   "scene": "04-the-ladder",
+   "file": "04-the-ladder.flac",
+   "start": 117.158,
+   "duration": 70.605,
+   "sha256": "3ef5288ceb8a6fc8b4a708e8eff694f68dba4eed84a4be74eb32cfcf3ed709b1",
+   "take": "265328f7900d2c4bf9b0f1628d58e5005b4a7be446cb637b504a3e83cde64c03",
+   "paragraphs": [
+    {
+     "text": "To see what makes it different underneath, start with a drink can. It's thin, it's light, and it's strong, because the shape does the work. Most cars are built like that. The floor, the sides and the roof are one shell.",
+     "spoken": "To see what makes it different underneath, start with a drink can. It's thin, it's light, and it's strong, because the shape does the work. Most cars are built like that. The floor, the sides and the roof are one shell.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.569
+    },
+    {
+     "text": "It's clever, and for a family car it's better. It's lighter, it's stiffer, and it crumples to protect you. But dent it badly enough, and you've bent the thing that everything else is attached to.",
+     "spoken": "It's clever, and for a family car it's better. It's lighter, it's stiffer, and it crumples to protect you. But dent it badly enough, and you've bent the thing that everything else is attached to.",
+     "seed": 7,
+     "start": 13.019,
+     "duration": 11.26
+    },
+    {
+     "text": "The HiLux is built more like a ladder with a box on top. Two long steel rails, with bars across. The engine sits on the ladder. The axles hang off it. The cab and the tray are bolted on afterwards.",
+     "spoken": "The High-lux is built more like a ladder with a box on top. Two long steel rails, with bars across. The engine sits on the ladder. The axles hang off it. The cab and the tray are bolted on afterwards.",
+     "seed": 7,
+     "start": 24.73,
+     "duration": 11.626
+    },
+    {
+     "text": "That's good for carrying weight, because the load goes straight into the steel. It also means you can bolt almost anything on the back. The price is that it's heavier, it sits higher, and it's bouncier. Empty, on a rough road, you'll feel every bit of it.",
+     "spoken": "That's good for carrying weight, because the load goes straight into the steel. It also means you can bolt almost anything on the back. The price is that it's heavier, it sits higher, and it's bouncier. Empty, on a rough road, you'll feel every bit of it.",
+     "seed": 7,
+     "start": 36.805,
+     "duration": 14.842
+    },
+    {
+     "text": "And it's a big part of why that truck was still in one piece. The frame had snapped, but the body was bolted to it on both sides of the break. It had help, too. A company that makes roll cages says it had fitted one to that truck, and yours won't have that. So don't take it as a crash test. It was lucky, as well as tough.",
+     "spoken": "And it's a big part of why that truck was still in one piece. The frame had snapped, but the body was bolted to it on both sides of the break. It had help, too. A company that makes roll cages says it had fitted one to that truck, and yours won't have that. So don't take it as a crash test. It was lucky, as well as tough.",
+     "seed": 7,
+     "start": 52.097,
+     "duration": 18.508
+    }
+   ]
+  },
+  {
+   "scene": "05-fix-it-anywhere",
+   "file": "05-fix-it-anywhere.flac",
+   "start": 188.563,
+   "duration": 48.597,
+   "sha256": "6debd990575ae2fdfe9315f6964b18c7c1ab88fb596a69862bfc38989a061e33",
+   "take": "8658199e4faf5bcf81cb089d9742aeb896eb2cf4a4ef3ac76cb8b67812881e0d",
+   "paragraphs": [
+    {
+     "text": "What impresses me more is the mechanic. After five hours in the sea, he had hammers, spanners and a can of WD-40, and he found his way back to a running engine. An old HiLux diesel is a simple thing, with room around it to get your hands in.",
+     "spoken": "What impresses me more is the mechanic. After five hours in the sea, he had hammers, spanners and a can of WD-40, and he found his way back to a running engine. An old High-lux diesel is a simple thing, with room around it to get your hands in.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.461
+    },
+    {
+     "text": "In Queensland, a windmill repairer called Jack Morris had one with more than six hundred and fifty thousand kilometres on the clock. That's sixteen times around the world. The story comes from Toyota, so of course they chose a good one. But nobody's surprised by it.",
+     "spoken": "In Queensland, a windmill repairer called Jack Morris had one with more than six hundred and fifty thousand kilometres on the clock. That's sixteen times around the world. The story comes from Toyota, so of course they chose a good one. But nobody's surprised by it.",
+     "seed": 7,
+     "start": 14.911,
+     "duration": 16.063
+    },
+    {
+     "text": "And it's been sold in more than a hundred and ninety countries and regions. So wherever one dies, there's a decent chance there's another nearby, and somebody who knows how to fix it. People buy it because it's easy to keep going, and it's easy to keep going because so many people bought it.",
+     "spoken": "And it's been sold in more than a hundred and ninety countries and regions. So wherever one dies, there's a decent chance there's another nearby, and somebody who knows how to fix it. People buy it because it's easy to keep going, and it's easy to keep going because so many people bought it.",
+     "seed": 7,
+     "start": 31.424,
+     "duration": 17.173
+    }
+   ]
+  },
+  {
+   "scene": "06-the-toyota-war",
+   "file": "06-the-toyota-war.flac",
+   "start": 237.96,
+   "duration": 84.075,
+   "sha256": "e307dc79a793aa878b8d11c0dd80089a06c4a0cb03090a2240747c2b9f44524e",
+   "take": "7196af01b06a0d30f0ddfe9dc1754855944abbca39f2030c9e8f415bcc76eeb0",
+   "paragraphs": [
+    {
+     "text": "That's exactly what you'd want on a farm. It's also what you'd want in a war. In 1987, Libya was occupying the north of its neighbour, Chad, with hundreds of tanks and an air force.",
+     "spoken": "That's exactly what you'd want on a farm. It's also what you'd want in a war. In 1987, Libya was occupying the north of its neighbour, Chad, with hundreds of tanks and an air force.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.444
+    },
+    {
+     "text": "Chad had about four hundred Toyotas, a mix of HiLuxes and bigger LandCruisers, supplied by its allies. France also sent missiles that could stop a tank, and aircraft to help cover the sky.",
+     "spoken": "Chad had about four hundred Toyotas, a mix of High-luxes and bigger LandCruisers, supplied by its allies. France also sent missiles that could stop a tank, and aircraft to help cover the sky.",
+     "seed": 7,
+     "start": 11.893,
+     "duration": 11.324
+    },
+    {
+     "text": "A tank is dangerous from the front, and slow to turn its gun around. So the Chadians didn't line up in front of them. They drove fast across open desert and came from two sides at once.",
+     "spoken": "A tank is dangerous from the front, and slow to turn its gun around. So the Chadians didn't line up in front of them. They drove fast across open desert and came from two sides at once.",
+     "seed": 7,
+     "start": 23.667,
+     "duration": 10.747
+    },
+    {
+     "text": "In January, they hit a base at a town called Fada. Historians put Libya's losses there at around a hundred tanks, and more than seven hundred dead. Chad's own losses were tiny by comparison, though the counts differ.",
+     "spoken": "In January, they hit a base at a town called Fahda. Historians put Libya's losses there at around a hundred tanks, and more than seven hundred dead. Chad's own losses were tiny by comparison, though the counts differ.",
+     "seed": 7,
+     "start": 34.864,
+     "duration": 12.84
+    },
+    {
+     "text": "By September there was a ceasefire. It wasn't free. Around a thousand Chadian soldiers died in that war. And the trucks didn't win it. The missiles did the damage, the French helped in the air, and the commanders knew the desert. But all of it depended on something that would keep running out there. That's why it's called the Toyota War.",
+     "spoken": "By September there was a ceasefire. It wasn't free. Around a thousand Chadian soldiers died in that war. And the trucks didn't win it. The missiles did the damage, the French helped in the air, and the commanders knew the desert. But all of it depended on something that would keep running out there. That's why it's called the Toyota War.",
+     "seed": 7,
+     "start": 48.155,
+     "duration": 20.002
+    },
+    {
+     "text": "There's an uncomfortable side to that. Armies use them, and so do rebels, and so did the Islamic State. In 2015, American officials asked Toyota how they'd ended up with so many. If you make a truck that anyone can rely on, you don't get to choose who.",
+     "spoken": "There's an uncomfortable side to that. Armies use them, and so do rebels, and so did the Islamic State. In 2015, American officials asked Toyota how they'd ended up with so many. If you make a truck that anyone can rely on, you don't get to choose who.",
+     "seed": 7,
+     "start": 68.607,
+     "duration": 15.468
+    }
+   ]
+  },
+  {
+   "scene": "07-the-end-of-the-earth",
+   "file": "07-the-end-of-the-earth.flac",
+   "start": 322.835,
+   "duration": 31.443,
+   "sha256": "09b878a5446fb37a22c84891e35f023c76f8bfdd558822c1188596da6269325e",
+   "take": "5c53d9b9c00a06d737597e49337de97045f3774459362e0d388faaabbb3b6b83",
+   "paragraphs": [
+    {
+     "text": "It's also been to the South Pole. You'll see that in the adverts, and it needs a footnote. Those trucks were rebuilt by a company from Iceland, with enormous soft tyres, new suspension, extra low gears, more heating, and jet fuel, because normal diesel can't take the cold.",
+     "spoken": "It's also been to the South Pole. You'll see that in the adverts, and it needs a footnote. Those trucks were rebuilt by a company from Iceland, with enormous soft tyres, new suspension, extra low gears, more heating, and jet fuel, because normal diesel can't take the cold.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 15.888
+    },
+    {
+     "text": "So it isn't the one from your local dealer. But in 2010, four of them carried scientists to the Pole and back, four thousand six hundred kilometres, in temperatures down to minus fifty six. And the engine, according to Toyota, was the standard one.",
+     "spoken": "So it isn't the one from your local dealer. But in 2010, four of them carried scientists to the Pole and back, four thousand six hundred kilometres, in temperatures down to minus fifty six. And the engine, according to Toyota, was the standard one.",
+     "seed": 7,
+     "start": 16.338,
+     "duration": 15.105
+    }
+   ]
+  },
+  {
+   "scene": "08-the-reputation",
+   "file": "08-the-reputation.flac",
+   "start": 355.078,
+   "duration": 38.523,
+   "sha256": "4cecec461fa87902c1069f6905ed86534b13a0c46e6bc9bd2f3c76d718622c7c",
+   "take": "eb25d92b5f8acb125f544f53d790783a093460822179b078df9f7e775eeed053",
+   "paragraphs": [
+    {
+     "text": "A reputation like that can hide things. From 2015, diesel HiLuxes sold in Australia, and two other Toyotas with them, had a faulty exhaust filter. In 2026, a court approved a settlement of seven hundred and fifty million Australian dollars. It covers more than two hundred and sixty thousand vehicles.",
+     "spoken": "A reputation like that can hide things. From 2015, diesel High-luxes sold in Australia, and two other Toyotas with them, had a faulty exhaust filter. In 2026, a court approved a settlement of seven hundred and fifty million Australian dollars. It covers more than two hundred and sixty thousand vehicles.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 19.73
+    },
+    {
+     "text": "That's the trade. The new ones are cleaner, safer and far nicer to drive, and there's a lot more in them to go wrong. You won't fix that with a hammer and a can of spray.",
+     "spoken": "That's the trade. The new ones are cleaner, safer and far nicer to drive, and there's a lot more in them to go wrong. You won't fix that with a hammer and a can of spray.",
+     "seed": 7,
+     "start": 20.18,
+     "duration": 9.666
+    },
+    {
+     "text": "Toyota knows which story people care about, though. When they made an electric one, they filmed an advert where they dropped a caravan on it.",
+     "spoken": "Toyota knows which story people care about, though. When they made an electric one, they filmed an advert where they dropped a caravan on it.",
+     "seed": 7,
+     "start": 30.296,
+     "duration": 8.227
+    }
+   ]
+  },
+  {
+   "scene": "09-the-key",
+   "file": "09-the-key.flac",
+   "start": 394.401,
+   "duration": 18.61,
+   "sha256": "488fd9bfd0a33cc1e3d8799e3c20ccd47b50dfdf8d54b98d9afcccd2a67b5ecf",
+   "take": "2b23d3a5160dd0399f525ca9bcb988935aeece25f1a29933a7e87d9ef4669d57",
+   "paragraphs": [
+    {
+     "text": "So look at that old red truck one last time. It wasn't unbreakable. It was broken in half. What it had was a simple engine, parts you could reach, and a mechanic who knew what he was looking at.",
+     "spoken": "So look at that old red truck one last time. It wasn't unbreakable. It was broken in half. What it had was a simple engine, parts you could reach, and a mechanic who knew what he was looking at.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.055
+    },
+    {
+     "text": "Nothing on earth lasts because it never breaks. It lasts because somebody can fix it, and thinks it's worth the trouble.",
+     "spoken": "Nothing on earth lasts because it never breaks. It lasts because somebody can fix it, and thinks it's worth the trouble.",
+     "seed": 7,
+     "start": 11.505,
+     "duration": 7.105
+    }
+   ]
+  }
+ ]
+}
