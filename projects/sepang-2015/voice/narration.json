@@ -1,0 +1,380 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 439.703,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 34.029,
+   "sha256": "23a54f2515489c2a83890d63504c0d75e71c9686015d3977afe84abda80b03f8",
+   "take": "d84e288dd2598e7d8fde7e914511b7510cd4734b32bf0f92b05559c6ddda8918",
+   "paragraphs": [
+    {
+     "text": "One of these two riders is about to lose a world championship. And it isn't the one who's about to crash.",
+     "spoken": "One of these two riders is about to lose a world championship. And it isn't the one who's about to crash.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.788
+    },
+    {
+     "text": "On the blue bike, Valentino Rossi. He's thirty six, he's leading the championship, and he hasn't won a title for six years. On the orange one, Marc Márquez. He's twenty two, he can't win the title any more, and he will not let Rossi past.",
+     "spoken": "On the blue bike, Valentino Rossi. He's thirty six, he's leading the championship, and he hasn't won a title for six years. On the orange one, Marc Markez. He's twenty two, he can't win the title any more, and he will not let Rossi past.",
+     "seed": 7,
+     "start": 6.238,
+     "duration": 13.684
+    },
+    {
+     "text": "In a few seconds they'll touch, and one of them will fall. More than ten years later, people still argue about what they saw. But this corner had been building for seven months, and it makes a lot more sense if you start at the beginning.",
+     "spoken": "In a few seconds they'll touch, and one of them will fall. More than ten years later, people still argue about what they saw. But this corner had been building for seven months, and it makes a lot more sense if you start at the beginning.",
+     "seed": 7,
+     "start": 20.373,
+     "duration": 13.656
+    }
+   ]
+  },
+  {
+   "scene": "02-last-chance",
+   "file": "02-last-chance.flac",
+   "start": 34.829,
+   "duration": 46.374,
+   "sha256": "7034ae193e4f13404552935396f2ccd59909a7c5912d4ef2abae3b156047b010",
+   "take": "18d25c4c0a8e0b7518de5a94206bf184e2c8c7ed9c5e6af1561fbfeef9b54fe4",
+   "paragraphs": [
+    {
+     "text": "Rossi already had nine world titles. The trouble was that the last one was in 2009. Since then he'd broken a leg, spent two years at Ducati without winning a race, and come back to Yamaha hoping it wasn't too late.",
+     "spoken": "Rossi already had nine world titles. The trouble was that the last one was in 2009. Since then he'd broken a leg, spent two years at Ducati without winning a race, and come back to Yamaha hoping it wasn't too late.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.454
+    },
+    {
+     "text": "Then, in 2015, it came back to him. He won the first race of the season. He finished in the top three in every one of the first twelve.",
+     "spoken": "Then, in 2015, it came back to him. He won the first race of the season. He finished in the top three in every one of the first twelve.",
+     "seed": 7,
+     "start": 13.904,
+     "duration": 8.425
+    },
+    {
+     "text": "The problem was in the same garage. His teammate, Jorge Lorenzo, won four races in a row, and by August they were dead level on points. Rossi was the steady one. Lorenzo, on his day, was faster than anybody.",
+     "spoken": "The problem was in the same garage. His teammate, Jorge Lorenzo, won four races in a row, and by August they were dead level on points. Rossi was the steady one. Lorenzo, on his day, was faster than anybody.",
+     "seed": 7,
+     "start": 22.779,
+     "duration": 12.103
+    },
+    {
+     "text": "Then there was Márquez. He'd been champion two years running, but this year he kept falling off, and by October he was mathematically out of it. He had nothing left to race for except wins.",
+     "spoken": "Then there was Markez. He'd been champion two years running, but this year he kept falling off, and by October he was mathematically out of it. He had nothing left to race for except wins.",
+     "seed": 7,
+     "start": 35.332,
+     "duration": 11.042
+    }
+   ]
+  },
+  {
+   "scene": "03-two-collisions",
+   "file": "03-two-collisions.flac",
+   "start": 82.003,
+   "duration": 39.696,
+   "sha256": "9d790e9143f507910e914cd5f93d85350c3a545308d3dd38fc3a42b273f40638",
+   "take": "ba9c35c9537e93cfafb3c31639109d3bf3a284357a862e73d01042508f0a18e0",
+   "paragraphs": [
+    {
+     "text": "He and Rossi had already hit each other twice that year. In Argentina, Márquez was leading, Rossi hunted him down, and as they fought for it, Márquez ran into Rossi's back wheel and crashed. Rossi won.",
+     "spoken": "He and Rossi had already hit each other twice that year. In Argentina, Markez was leading, Rossi hunted him down, and as they fought for it, Markez ran into Rossi's back wheel and crashed. Rossi won.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.7
+    },
+    {
+     "text": "Then came the Netherlands. They got to the last corner of the last lap together. Márquez dived up the inside, they bumped, and Rossi ran out of road. So he opened the throttle, went straight across the gravel, and came out the other side in front.",
+     "spoken": "Then came the Netherlands. They got to the last corner of the last lap together. Markez dived up the inside, they bumped, and Rossi ran out of road. So he opened the throttle, went straight across the gravel, and came out the other side in front.",
+     "seed": 7,
+     "start": 12.15,
+     "duration": 14.484
+    },
+    {
+     "text": "Márquez thought he'd been robbed. The officials went through the footage, decided Rossi had been ahead all the way in, and called it a racing incident. So that was two collisions, no penalties, and two wins for Rossi.",
+     "spoken": "Markez thought he'd been robbed. The officials went through the footage, decided Rossi had been ahead all the way in, and called it a racing incident. So that was two collisions, no penalties, and two wins for Rossi.",
+     "seed": 7,
+     "start": 27.084,
+     "duration": 12.612
+    }
+   ]
+  },
+  {
+   "scene": "04-phillip-island",
+   "file": "04-phillip-island.flac",
+   "start": 122.499,
+   "duration": 55.392,
+   "sha256": "fa0ac279e60a9c52178a8e7ec7dcf19f01685e49908176424ee6f0a6bd0bb31a",
+   "take": "3ebefd1d4554d149d6d0cb2ba226d67de0e771417fae76d7a6f3bf43a97c0db3",
+   "paragraphs": [
+    {
+     "text": "Now jump to October. There are three races left, Rossi leads Lorenzo by eighteen points, and they're in Australia.",
+     "spoken": "Now jump to October. There are three races left, Rossi leads Lorenzo by eighteen points, and they're in Australia.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.619
+    },
+    {
+     "text": "Four riders fight over it all afternoon, and it's one of the best races anyone can remember. On the last lap, Márquez passes Lorenzo and wins. Rossi's beaten to third by Andrea Iannone, and his lead shrinks to eleven. If you watch what happens after the flag, Rossi and Márquez shake hands.",
+     "spoken": "Four riders fight over it all afternoon, and it's one of the best races anyone can remember. On the last lap, Markez passes Lorenzo and wins. Rossi's beaten to third by Andrea Yannoney, and his lead shrinks to eleven. If you watch what happens after the flag, Rossi and Markez shake hands.",
+     "seed": 7,
+     "start": 7.069,
+     "duration": 17.164
+    },
+    {
+     "text": "Then Rossi went away and studied the lap times. Márquez's pace had gone up and down by more than half a second a lap. Márquez's explanation was that he'd been cooling an overheating front tyre. Rossi decided he'd been slowing down on purpose, to hold him up while Lorenzo got away.",
+     "spoken": "Then Rossi went away and studied the lap times. Markez's pace had gone up and down by more than half a second a lap. Markez's explanation was that he'd been cooling an overheating front tyre. Rossi decided he'd been slowing down on purpose, to hold him up while Lorenzo got away.",
+     "seed": 7,
+     "start": 24.683,
+     "duration": 16.326
+    },
+    {
+     "text": "There's an obvious hole in that. Márquez had just beaten Lorenzo, and taken five points off him by doing it. Rossi's answer was that Márquez was quick enough to do both: play with the riders behind, then catch Lorenzo whenever he liked.",
+     "spoken": "There's an obvious hole in that. Markez had just beaten Lorenzo, and taken five points off him by doing it. Rossi's answer was that Markez was quick enough to do both: play with the riders behind, then catch Lorenzo whenever he liked.",
+     "seed": 7,
+     "start": 41.459,
+     "duration": 13.933
+    }
+   ]
+  },
+  {
+   "scene": "05-thursday",
+   "file": "05-thursday.flac",
+   "start": 178.691,
+   "duration": 39.793,
+   "sha256": "4ee8e9feccf05d498c52fc0ec953eefeac9c13455260d0c287578db90f2e62d4",
+   "take": "83f9738b7edcf65740144585ab81324d3193eb2bbf97786904945965d346c9f1",
+   "paragraphs": [
+    {
+     "text": "Four days later, in Malaysia, Rossi had his first chance to win the championship. He sat down for the press conference with Lorenzo and Márquez beside him, and he said it in front of everybody. Lorenzo had a new supporter, and it was Marc.",
+     "spoken": "Four days later, in Malaysia, Rossi had his first chance to win the championship. He sat down for the press conference with Lorenzo and Markez beside him, and he said it in front of everybody. Lorenzo had a new supporter, and it was Marc.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.195
+    },
+    {
+     "text": "Some of the journalists wondered if he was joking. He wasn't. Márquez said that if he'd wanted to help Lorenzo, he wouldn't have passed him on the last lap.",
+     "spoken": "Some of the journalists wondered if he was joking. He wasn't. Markez said that if he'd wanted to help Lorenzo, he wouldn't have passed him on the last lap.",
+     "seed": 7,
+     "start": 14.645,
+     "duration": 8.962
+    },
+    {
+     "text": "If Rossi was right, he'd just warned the whole paddock what was going on. If he was wrong, he'd accused the rider who'd just won in Australia of cheating him, three days before the most important race he'd had in years. Either way, nobody was going to forget it by Sunday.",
+     "spoken": "If Rossi was right, he'd just warned the whole paddock what was going on. If he was wrong, he'd accused the rider who'd just won in Australia of cheating him, three days before the most important race he'd had in years. Either way, nobody was going to forget it by Sunday.",
+     "seed": 7,
+     "start": 24.057,
+     "duration": 15.736
+    }
+   ]
+  },
+  {
+   "scene": "06-the-fight",
+   "file": "06-the-fight.flac",
+   "start": 219.284,
+   "duration": 40.94,
+   "sha256": "92dd3f8b36fd16921be6821ba3a08a10a5c09a3862a75d60827f440e3bb909b5",
+   "take": "36e236784cb7744172bbddaf115d5b08507232bbc5ad46db4e1139168545861d",
+   "paragraphs": [
+    {
+     "text": "Sunday, the twenty fifth of October. Dani Pedrosa leads from the start and nobody catches him all day. Early on, Márquez runs wide, Lorenzo slips past into second, and that leaves Rossi and Márquez together, fighting over third.",
+     "spoken": "Sunday, the twenty fifth of October. Dani Pedrossa leads from the start and nobody catches him all day. Early on, Markez runs wide, Lorenzo slips past into second, and that leaves Rossi and Markez together, fighting over third.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.543
+    },
+    {
+     "text": "Rossi passes. Márquez passes him straight back. They swap places several times a lap, closer every time.",
+     "spoken": "Rossi passes. Markez passes him straight back. They swap places several times a lap, closer every time.",
+     "seed": 7,
+     "start": 13.993,
+     "duration": 6.108
+    },
+    {
+     "text": "And it's expensive. On lap five, the fight costs each of them about a second, and Lorenzo, the man Rossi actually has to beat, is disappearing up the road.",
+     "spoken": "And it's expensive. On lap five, the fight costs each of them about a second, and Lorenzo, the man Rossi actually has to beat, is disappearing up the road.",
+     "seed": 7,
+     "start": 20.551,
+     "duration": 8.981
+    },
+    {
+     "text": "Afterwards, Rossi said Márquez kept passing him and then slowing down in the middle of the corners. Márquez said they were simply in each other's way. By lap seven, Rossi had had enough.",
+     "spoken": "Afterwards, Rossi said Markez kept passing him and then slowing down in the middle of the corners. Markez said they were simply in each other's way. By lap seven, Rossi had had enough.",
+     "seed": 7,
+     "start": 29.982,
+     "duration": 10.958
+    }
+   ]
+  },
+  {
+   "scene": "07-turn-fourteen",
+   "file": "07-turn-fourteen.flac",
+   "start": 261.024,
+   "duration": 48.361,
+   "sha256": "53807bf3dbb77037526f48cbd46aff842dcf1226791359907068ff987f314a01",
+   "take": "df148ca5d81bf4758f2ff6c10c6f917f35bce7ac4ff41a52d7e983695fe2f548",
+   "paragraphs": [
+    {
+     "text": "Turn fourteen is a slow right hander. Rossi's on the inside. Márquez is on the outside.",
+     "spoken": "Turn fourteen is a slow right hander. Rossi's on the inside. Markez is on the outside.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.063
+    },
+    {
+     "text": "This is the line you'd normally take, and Rossi doesn't take it. He slows down, and he drifts out, and he keeps drifting. Márquez is running out of track.",
+     "spoken": "This is the line you'd normally take, and Rossi doesn't take it. He slows down, and he drifts out, and he keeps drifting. Markez is running out of track.",
+     "seed": 7,
+     "start": 5.513,
+     "duration": 8.88
+    },
+    {
+     "text": "Then he looks across, straight at him.",
+     "spoken": "Then he looks across, straight at him.",
+     "seed": 7,
+     "start": 14.843,
+     "duration": 2.068
+    },
+    {
+     "text": "Márquez leans in, because he has to turn somewhere. They touch. Rossi's leg comes off the bike, and Márquez goes down.",
+     "spoken": "Markez leans in, because he has to turn somewhere. They touch. Rossi's leg comes off the bike, and Markez goes down.",
+     "seed": 7,
+     "start": 17.361,
+     "duration": 6.744
+    },
+    {
+     "text": "Now, that leg. Honda said it was a kick. They said the data from the bike showed something hitting Márquez's front brake lever and locking the wheel, and they offered to show anyone who wanted to look.",
+     "spoken": "Now, that leg. Honda said it was a kick. They said the data from the bike showed something hitting Markez's front brake lever and locking the wheel, and they offered to show anyone who wanted to look.",
+     "seed": 7,
+     "start": 24.555,
+     "duration": 11.767
+    },
+    {
+     "text": "Rossi said look again, frame by frame. By the time his foot slips off the peg, Márquez is already falling. In front of the officials, he said he was only running wide, and Márquez happened to be there.",
+     "spoken": "Rossi said look again, frame by frame. By the time his foot slips off the peg, Markez is already falling. In front of the officials, he said he was only running wide, and Markez happened to be there.",
+     "seed": 7,
+     "start": 36.772,
+     "duration": 11.589
+    }
+   ]
+  },
+  {
+   "scene": "08-verdict",
+   "file": "08-verdict.flac",
+   "start": 310.185,
+   "duration": 53.817,
+   "sha256": "bba23cf31156aa08c2afa4527e10b55a8ce97a08fa0a9363f988f1b3390d9bea",
+   "take": "cf63d656c97b691a5fddaca90a15fff2d069f2c381943f3d28a51589f2fb477b",
+   "paragraphs": [
+    {
+     "text": "Rossi carried on and finished third, behind Lorenzo, so his lead was down to seven points with one race left. Then both riders were called in to explain themselves.",
+     "spoken": "Rossi carried on and finished third, behind Lorenzo, so his lead was down to seven points with one race left. Then both riders were called in to explain themselves.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.745
+    },
+    {
+     "text": "The officials never ruled that it was a kick. What they decided was that Rossi had run wide on purpose, to force another rider off line. The race director said there was fault on both sides. Márquez's riding had provoked him, but it didn't break a rule. Rossi's reaction did.",
+     "spoken": "The officials never ruled that it was a kick. What they decided was that Rossi had run wide on purpose, to force another rider off line. The race director said there was fault on both sides. Markez's riding had provoked him, but it didn't break a rule. Rossi's reaction did.",
+     "seed": 7,
+     "start": 10.195,
+     "duration": 16.235
+    },
+    {
+     "text": "They gave him three penalty points. He already had one from earlier in the season, and four meant starting the next race from last. The next race was the final one.",
+     "spoken": "They gave him three penalty points. He already had one from earlier in the season, and four meant starting the next race from last. The next race was the final one.",
+     "seed": 7,
+     "start": 26.879,
+     "duration": 9.659
+    },
+    {
+     "text": "One more thing, because it often gets left out. Once Márquez was gone, Rossi had clear track in front of him, and he still wasn't catching Lorenzo. From there to the flag, he only managed one lap quicker than him. The fight had cost him time, but it's hard to say it cost him second place.",
+     "spoken": "One more thing, because it often gets left out. Once Markez was gone, Rossi had clear track in front of him, and he still wasn't catching Lorenzo. From there to the flag, he only managed one lap quicker than him. The fight had cost him time, but it's hard to say it cost him second place.",
+     "seed": 7,
+     "start": 36.988,
+     "duration": 16.829
+    }
+   ]
+  },
+  {
+   "scene": "09-valencia",
+   "file": "09-valencia.flac",
+   "start": 364.802,
+   "duration": 42.668,
+   "sha256": "fb74a6137defcfb018e426f89e92a15ee5baea82f8dc58c19d45b7b6bec05105",
+   "take": "6fdecc21ece24627e28d218de4c9bc929e4dd6b824728568441ee015724ea647",
+   "paragraphs": [
+    {
+     "text": "Rossi's team appealed that night, and lost. He asked sport's highest court to freeze the penalty, and it refused. So this was the maths. If Lorenzo won in Valencia, Rossi had to finish second, from the very back.",
+     "spoken": "Rossi's team appealed that night, and lost. He asked sport's highest court to freeze the penalty, and it refused. So this was the maths. If Lorenzo won in Valencia, Rossi had to finish second, from the very back.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.527
+    },
+    {
+     "text": "And for a while it looked possible. He passed ten riders on the first lap, and by lap thirteen he was fourth.",
+     "spoken": "And for a while it looked possible. He passed ten riders on the first lap, and by lap thirteen he was fourth.",
+     "seed": 7,
+     "start": 12.977,
+     "duration": 6.37
+    },
+    {
+     "text": "But the three in front were gone. Lorenzo led all the way. Right behind him, never getting past, was Marc Márquez, a quarter of a second back at the line.",
+     "spoken": "But the three in front were gone. Lorenzo led all the way. Right behind him, never getting past, was Marc Markez, a quarter of a second back at the line.",
+     "seed": 7,
+     "start": 19.797,
+     "duration": 8.727
+    },
+    {
+     "text": "To Rossi, that was the proof. To Márquez, it was a race he'd tried to win and hadn't. Nobody has ever proved it either way.",
+     "spoken": "To Rossi, that was the proof. To Markez, it was a race he'd tried to win and hadn't. Nobody has ever proved it either way.",
+     "seed": 7,
+     "start": 28.974,
+     "duration": 6.888
+    },
+    {
+     "text": "What we do know is that Lorenzo won seven races that year, more than anyone, and he was champion by five points.",
+     "spoken": "What we do know is that Lorenzo won seven races that year, more than anyone, and he was champion by five points.",
+     "seed": 7,
+     "start": 36.312,
+     "duration": 6.356
+    }
+   ]
+  },
+  {
+   "scene": "10-decide",
+   "file": "10-decide.flac",
+   "start": 408.27,
+   "duration": 31.433,
+   "sha256": "c13c3a48764c8fef9f72477ac56fd3298ebf2475a50ccbe86f2e773163438288",
+   "take": "3eef676feb5084866441e8900c46ba79cae54b2124909aa9c5db1fa93d480c8f",
+   "paragraphs": [
+    {
+     "text": "It changed the sport. Within months, MotoGP took decisions like this away from the race director, and gave them to a separate panel. And Rossi raced for another six years, without ever winning that tenth title.",
+     "spoken": "It changed the sport. Within months, MotoGP took decisions like this away from the race director, and gave them to a separate panel. And Rossi raced for another six years, without ever winning that tenth title.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.458
+    },
+    {
+     "text": "Maybe Márquez was playing games with him. The officials thought there was something in it. But nobody made Rossi run wide. He was so sure Márquez was going to cost him the championship that, for one corner, he forgot who he was racing.",
+     "spoken": "Maybe Markez was playing games with him. The officials thought there was something in it. But nobody made Rossi run wide. He was so sure Markez was going to cost him the championship that, for one corner, he forgot who he was racing.",
+     "seed": 7,
+     "start": 12.908,
+     "duration": 13.612
+    },
+    {
+     "text": "The rider who crashed lost a race. The one who stayed on lost a championship.",
+     "spoken": "The rider who crashed lost a race. The one who stayed on lost a championship.",
+     "seed": 7,
+     "start": 26.97,
+     "duration": 4.463
+    }
+   ]
+  }
+ ]
+}
