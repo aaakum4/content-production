@@ -1,0 +1,12 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["And here it's the", 900], ["not going anywhere", 4800], ["We built something that", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -8}, {"sound": "whoosh", "at": "That's part two", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/diff.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+Film([["So how can one shaft", 1], ["In every corner you've ever", 1], ["And here it's the reason", 1], ["We built something that lets", 1]], [
+{draw: d => P2.bend(clamp01(d.p * .95 + .02), {s: 1.05, cx: 640, cy: 1130, R: 700}), day: 1, title: 'Don’t make them agree', titleAt: "You don't make them", say: [{t: 'Hold the middle, and push', at: 'You hold them both'}]},
+{draw: d => P2.stick(1180, 460, 22 * Math.sin(d.t * 1.7), {rope: 480}), day: 1, title: 'Right, in every corner'},
+{draw: d => P2.ice({show: 0, ink: d.ink, spinL: d.t * d.t * 1.8, cL: '#8a4a12'}), title: 'And stuck', titleAt: 'you\'re not going anywhere', say: [{t: 'For the same reason', at: 'The same thing that'}]},
+{diff: {}, view: 'heart', spin: 24, hide: 'case', go: {"Now we've got to": {roll: 60, dur: 3}, 'For about a hundred': {view: 'home', dur: 3}}, title: 'Let them disagree', say: [{t: 'But not that much', at: 'quite so much'}, {t: 'Part two', at: "That's part two"}]}
+]);
+</script>

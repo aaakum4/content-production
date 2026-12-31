@@ -1,0 +1,13 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 1800], ["have an argument", 2200], ["The one on the", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -10}, {"sound": "clunk", "at": "The answer's in here", "gain": -6}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/diff.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+Film([["Every time you turn a", 1], ["The one on the outside", 1], ["So the outside wheel has", 1], ["But both of them are", 1], ["The answer's in here", 1]], [
+{draw: d => P2.bend(clamp01(d.p * .55 + .03), {s: 1.05, cx: 640, cy: 1130, R: 700}), day: 1, title: 'Your back wheels argue', titleAt: 'your back wheels'},
+{draw: d => { const u = d.k("it's two point four metres", 1.2), modes = [[10, 0], [5, d.k("if it's a tight", .8)], [30, d.k('or a long sweeping', .8)]]; let R = 10; R = mixn(R, 5, modes[1][1]); R = mixn(R, 24, modes[2][1]); R = mixn(R, 10, d.k("It's always two point", .8)); const m = 26, li = Math.PI / 2 * (R - .7625), lo = Math.PI / 2 * (R + .7625), x = 620, b = `<g opacity="${u}">` + D.box(x, 420, li * m, 70, '#1b4dff') + D.box(x, 560, lo * m, 70, '#ff7a00') + D.box(x + li * m, 420, (lo - li) * m, 70, 'none', {line: '#15191d', lw: 5}) + D.text('Inside', x - 30, 472, {a: 'end', c: d.ink, s: 46}) + D.text('Outside', x - 30, 612, {a: 'end', c: d.ink, s: 46}) + D.text('2.4 m', x + li * m + (lo - li) * m / 2, 380, {c: d.ink, s: 54, w: 780}) + D.text(`A ${R.toFixed(0)} metre bend`, x, 760, {a: 'start', c: d.ink, s: 46}) + '</g>'; return `<g opacity="${1 - u}">` + P2.bend(clamp01(.6 + d.t * .08), {s: 1.05, cx: 640, cy: 1130, R: 700}) + '</g>' + b; }, day: 1, say: [{t: '2.4 metres further', at: "it's two point four metres"}, {t: 'Always 2.4 metres', at: "It's always two point"}]},
+{draw: d => { const R = 330 + 210 * Math.sin(d.t * 1.1), t = 92, cx = 760, cy = 960, u = 1.57, P = (r, q) => `${cx + r * Math.cos(q)},${cy + r * Math.sin(q)}`, arc = r => `M${P(r, -u)} A${r},${r} 0 0 1 ${P(r, 0)}`; return D.path(arc(R + 60), '#c5ced6', 300) + D.path(arc(R + 60 + t), '#ff7a00', 18) + D.path(arc(R + 60 - t), '#1b4dff', 18) + D.text('+2.4 m', 1560, 420, {c: '#d96400', s: 110, w: 780}) + D.text('whatever the bend', 1560, 480, {c: d.ink, s: 40}); }, day: 1, title: 'So it turns faster'},
+{diff: {cut: 0}, view: 'home', spin: 60, title: 'Same shaft, two speeds?', titleAt: 'how can they turn'},
+{diff: {cut: 0}, view: 'home', spin: 30, title: 'The answer’s in here', go: {'and it\'s so good': {view: 'gears', dur: 5}}}
+]);
+</script>
