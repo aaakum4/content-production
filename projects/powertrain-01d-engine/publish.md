@@ -1,0 +1,39 @@
+# Publishing details
+
+**Title:** What Really Kills an Engine (and Why the 2JZ Survives)
+
+**Other titles to test**
+- Why the Toyota 2JZ Refuses to Die
+- Six Ways to Destroy an Engine
+
+**Description**
+
+Overheating, old oil, a snapped belt, too much boost, the wrong gear. This is what breaks inside an engine, and how you'd know.
+Then we look at what the Toyota 2JZ does differently, and which of the legends about it are true.
+
+This is part 4 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
+
+0:00 A hole from the inside
+0:38 How engines die
+2:12 Iron or aluminium
+3:17 Open and closed decks
+4:22 Forged or cast pistons
+5:44 Why the 2JZ is a legend
+7:17 The other legends
+8:14 So how does it survive?
+
+The narration uses an AI voice, used with permission.
+
+Photo credits
+- "2017 ASA AutoX Honda S2000 (35963436572)" by Grant.C, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2017_ASA_AutoX_Honda_S2000_(35963436572).jpg (cropped)
+- "Lots of Carbon Fiber in this Corvette Engine Bay (5049453782)" by emilydickinsonridesabmx from Fort Hamilton Brooklyn, New York, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lots_of_Carbon_Fiber_in_this_Corvette_Engine_Bay_(5049453782).jpg (cropped)
+- Public domain and CC0: TTTNIS, others via Rawpixel
+
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+**Settings**
+- Thumbnail: `thumbnail.jpg`
+- Altered or synthetic content: Yes
+- Captions: upload the `.srt` file from the final download
+- Made for kids: No
+- Category: Education
