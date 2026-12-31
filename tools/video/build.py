@@ -195,10 +195,19 @@ def prepare(name, scene, quality):
             raise BuildError(f"{source.name} uses media/{file}, which does not exist.")
         (assets / "media" / file).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(project / "media" / file, assets / "media" / file)
+    clips = {}  # footage is cut into pictures, so that every frame of the video shows exactly the right one
+    for file in sorted(set(re.findall(r"assets/media/([\w./-]+\.(?:mp4|webm|mov))", body))):
+        frames = assets / "media" / f"{file}.frames"
+        frames.mkdir(parents=True, exist_ok=True)
+        fps = QUALITY[quality]["fps"]
+        run(["ffmpeg", "-v", "error", "-i", project / "media" / file, "-an", "-vf",
+             f"fps={fps},scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080", "-q:v", "3", frames / "%05d.jpg"])
+        (assets / "media" / file).unlink()
+        clips[file] = {"fps": fps, "count": len(list(frames.iterdir()))}
     length = scene["frames"] / QUALITY[quality]["fps"]
     words = [{"word": w["word"], "start": round(w["start"] + LEAD, 3), "end": round(w["end"] + LEAD, 3)}
              for w in scene["words"]]
-    data = json.dumps({"name": scene["scene"], "duration": length, "words": words}).replace("<", "\\u003c")
+    data = json.dumps({"name": scene["scene"], "duration": length, "words": words, "clips": clips}).replace("<", "\\u003c")
     (folder / "index.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>{scene["scene"]}</title><link rel="stylesheet" href="assets/kit.css">
 <script src="assets/gsap.min.js"></script><script>window.SCENE={data}</script>

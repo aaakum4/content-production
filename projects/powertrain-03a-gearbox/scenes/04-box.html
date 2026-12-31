@@ -1,0 +1,17 @@
+<script type="application/json" id="sound">
+{"curves": {"g": [[0, 0], ["end", 0]]}, "sounds": [{"sound": "clunk", "at": "the whole box would lock"}, {"sound": "bite", "at": "just need something to grab"}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/gearbox.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script>
+<script>
+Film([["This is what's inside a", 1], ["The first is the input", 1], ["Follow the power", 1], ["Nearly every gear you can", 1], ["Now here's something odd", 1], ["That should be impossible", 1], ["So here's the trick", 1], ["Leave it like that", 1], ["So all the gears are", 1]], [
+{photo: 'assets/media/manual-cutaway.jpg', pos: '50% 55%', zoom: [1.02, 1.2], say: [{t: 'Inside a real one'}, {t: 'Only three shafts', at: 'only three shafts'}]},
+{gearbox: {apart: 1}, view: 'home', hide: 'case forks', spin: 24, title: 'Three shafts', go: {'the input shaft': {look: 'input', label: 'input'}, 'The second runs along': {look: 'lay', label: 'lay'}, 'And the third is': {look: 'output', label: 'output'}, 'towards the wheels': {look: '', label: '', apart: 0, dur: 1.2}}},
+{gearbox: {s12: 1}, view: 'home', hide: 'case forks', spin: 24, title: 'Down, along, and back up', go: {'It comes in': {path: .22, dur: .9}, 'passes it down': {path: .36, dur: .9}, 'It runs along': {path: .72, dur: 1.4}, 'passes it back up': {path: 1, dur: 1.2}}},
+{gearbox: {}, view: 'front', hide: 'case forks', spin: 24, say: [{t: 'Small drives big'}, {t: 'Big drives small', at: 'the big one is doing'}], go: {'For first': {s12: 1, path: 1, dur: .8}, 'By the time you get': {s12: 0, path: 0, dur: .3}, 'to sixth': {s56: 1, path: 1, dur: .8}}},
+{gearbox: {}, view: 'side', hide: 'case forks', day: 1, spin: 60, title: 'All of them. All the time.', cutTo: 1},
+{gearbox: {}, view: 'home', hide: 'case forks', look: 'gears', cutTo: 1, title: 'What if they were all fixed?', say: [{t: 'Locked solid', at: 'the whole box would lock'}], go: {0: {turn: 0}, .05: {turn: 170, dur: 7.2}, 'the whole box would lock': {look: '', jam: 0}}},
+{gearbox: {}, view: 'close', hide: 'case forks sleeves', look: 'gears', spin: 40, title: 'They spin on the shaft, not with it'},
+{gearbox: {}, view: 'tail', hide: 'case forks', spin: 150, say: [{t: 'The engine spins them all'}, {t: 'Neutral', at: 'It\'s called neutral'}]},
+{gearbox: {}, view: 'sleeve', hide: 'case forks', spin: 30, title: 'Something has to grab one', go: {'something to grab one': {look: 'sleeves'}}}
+]);
+</script>

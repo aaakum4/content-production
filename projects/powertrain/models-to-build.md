@@ -1,4 +1,6 @@
-# Models the driveline episodes need
+# Models the driveline episodes use
+
+**All built on 31 December 2026.** See `assets/models/README.md`. This list records what each one had to get right.
 
 The storyboards for `03a` to `06b` use the pictures below by name. Each follows the rules in
 `assets/models/README.md`. Toyota figures come from its 1993 Supra New Car Features book; use its
@@ -16,6 +18,6 @@ drawings to check shapes, never on screen.
 | `torsen` | 3D | Fits inside `diff`. Six slanted gears in three pairs |
 | `tyre` | 3D and flat | Radius 318 mm. Side view with bristles, patch from under a glass road, layers that peel |
 
-`clip` shots are video. `film.js` only plays photos so far, so it needs a `clip` option.
+`cvjoint` is `balljoint` in a film shot, and `torsen` is `diff` with `kind: 1`. `synchro`, `planetary` and `converter` are drawings in `driveline.js`.
 
 The `seconds` column is estimated from the word count until each project has `timings.json`.

@@ -24,3 +24,19 @@ by geometry so that moving one moves the rest correctly.
 - A shot has one picture: `engine`, `cylinder`, `car`, `photo`, or `draw: d => svg`. It can also have `title`, `say` (changing titles), `mark` (heat, pressure, speed, friction), `count` (a running number) and `go` (changes that start on a spoken phrase).
 - `drawings.js` has flat shapes (`D.*`). `machines.js` has turbo, superchargers, rotary and cylinder layouts (`M2.*`).
 - Build one long project per push. GitHub allows 256 render jobs in a run, and each engine part uses about 160.
+
+## Driveline models
+Made for the gearbox to wheels episodes. Speeds come from the teeth or the geometry, so give one shaft's turn and the rest follows.
+
+| File | Shows |
+| --- | --- |
+| `stage.js` | The shared 3D camera, light, blue highlights, labels and gear teeth. The four models below need it |
+| `gearbox.js` | Six-speed manual with tooth counts that match the Supra's ratios to 0.1%. Reverse is left out |
+| `joint.js` | `Joint`: a driveshaft with one or two universal joints and the real speed wobble. `BallJoint`: a constant velocity joint with a boot |
+| `diff.js` | Differential with 15 and 47 teeth, plus a lock, plates, Torsen gears and a vectoring gear |
+| `tyre.js` | Tyre and wheel on a glass road: contact patch, water, and layers that peel off |
+| `driveline.js` | Flat drawings (`P2.*`): gears, planetary set, synchroniser, torque converter, tyre bristles, push against speed, car from above |
+
+- In a film shot, use `gearbox`, `joint`, `balljoint`, `diff` or `tyre` with a `view`. `projects/powertrain-03a-gearbox/scenes/04-box.html` is a working example.
+- Shown for clarity, not to scale: the differential's near end is opened up, and the push chart assumes 5% is lost on the way. With the tyres' limit at 9,300 newtons the lines cross at 82 km/h.
+- `clip: 'assets/media/file.mp4'` plays footage. The builder cuts it into pictures, so keep files short and at 1080p.
