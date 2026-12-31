@@ -1,0 +1,16 @@
+<script type="application/json" id="sound">
+{"curves": {"engine": [[0, 0], ["It starts with a", 1400], ["A clutch lets it", 2400], ["A gearbox trades its", 3200], ["A differential shares it", 2600], ["And in the end", 1500], ["They ask the road", 0], ["end", 0]]}, "sounds": [{"sound": "engine", "curve": "engine", "gain": -6}, {"sound": "bite", "at": "the car agree", "gain": -5}]}
+</script>
+<script src="assets/three.js"></script><script src="assets/models/car.js"></script><script src="assets/models/cylinder.js"></script><script src="assets/models/stage.js"></script><script src="assets/models/gearbox.js"></script><script src="assets/models/joint.js"></script><script src="assets/models/diff.js"></script><script src="assets/models/tyre.js"></script><script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/driveline.js"></script>
+<script>
+const disc = (x, y, turn, c, dir) => { let s = D.box(x + (dir < 0 ? -760 : 50), y - 46, 710, 92, '#7f8a94') + D.box(x + (dir < 0 ? -64 : 0), y - 300, 64, 600, c, {r: 10}); for (let i = 0; i < 8; i++) { const a = turn + i / 8 * 2 * Math.PI; if (Math.cos(a) > 0) s += D.box(x + (dir < 0 ? -64 : 0), y + 285 * Math.sin(a) - 9, 64, 18, '#fff', {r: 4, o: .75 * Math.cos(a)}); } return s; };
+Film([["So let's follow it one", 1], ["It starts with a flame", 1], ["A clutch lets it slip", 1], ["A gearbox trades its speed", 1], ["A driveshaft carries it to", 1], ["A differential shares it between", 1], ["And in the end it", 1]], [
+{draw: d => D.flame(960, 760, 60 + 330 * clamp01(d.t / 2.5), d.t, clamp01(d.t / .8)), say: [{t: 'One last time', at: 'one last time'}]},
+{cylinder: {turn: 350, size: 420, y: -170, rate: 180}, title: 'Fire'},
+{draw: d => { const t = d.T * 7, g = 60 * (1 - d.k('until the engine', 1)); return disc(1080 - g, 560, t, '#c58f3f', -1) + disc(1090 + g, 560, t * mixn(.25, 1, d.k('until the engine', 1.6)), '#98a3ac', 1); }, count: {from: 427, to: 427, unit: ' Nm', label: 'Clutch'}},
+{gearbox: {s12: 1, stick: 1, path: 1}, view: 'home', hide: 'case', spin: 110, count: {from: 427, to: 1634, at: .3, dur: 1.2, unit: ' Nm', label: 'Gearbox'}},
+{joint: {a1: 9, size: 5.6}, view: 'home', spin: 160, count: {from: 1634, to: 1634, unit: ' Nm', label: 'Driveshaft'}},
+{diff: {}, view: 'gears', hide: 'case', spin: 60, rollRate: 30, count: {from: 1634, to: 5120, at: .4, dur: 1.4, unit: ' Nm', label: 'Differential'}},
+{tyre: {patch: 0}, view: 'home', spin: 60, go: {'On two patches': {view: 'contact', patch: 1, dur: 3.5}, 'They ask the road': {view: 'under', dur: 3.5}}, title: 'It all arrives here', say: [{t: 'Asked: 16,000 N', s: 'About 15,000 after losses', at: 'They ask the road'}, {t: 'Held: 9,600 N', s: 'Our estimate, on a good dry road', at: 'And the road gives'}]}
+]);
+</script>
