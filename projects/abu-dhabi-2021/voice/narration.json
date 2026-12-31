@@ -1,0 +1,384 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 468.38,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 32.017,
+   "sha256": "42c86695c0776a058b47b6f18b5d9fe2981395083c6d27e6f3acd8aeffd7ef9e",
+   "take": "02709839f70deb3356fae07b322c81a7023c9f7222a4a2ebae261b431bf17294",
+   "paragraphs": [
+    {
+     "text": "This is the crash that decided the 2021 world championship. And neither of the men fighting for it was involved.",
+     "spoken": "This is the crash that decided the 2021 world championship. And neither of the men fighting for it was involved.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.332
+    },
+    {
+     "text": "It was a car in a fight for fifteenth place. Five laps from the end of the last race of the year, he hit the wall. Until that moment, it was over. Lewis Hamilton was about to win more championships than anyone in history.",
+     "spoken": "It was a car in a fight for fifteenth place. Five laps from the end of the last race of the year, he hit the wall. Until that moment, it was over. Lewis Hamilton was about to win more championships than anyone in history.",
+     "seed": 7,
+     "start": 7.782,
+     "duration": 12.949
+    },
+    {
+     "text": "Minutes later, he'd lost it. The race director was replaced, and the rule book was changed. To see how one lap did that much damage, you need the nearly nine months that came before it.",
+     "spoken": "Minutes later, he'd lost it. The race director was replaced, and the rule book was changed. To see how one lap did that much damage, you need the nearly nine months that came before it.",
+     "seed": 7,
+     "start": 21.181,
+     "duration": 10.836
+    }
+   ]
+  },
+  {
+   "scene": "02-the-line",
+   "file": "02-the-line.flac",
+   "start": 32.817,
+   "duration": 47.133,
+   "sha256": "aa7b192ae78db96052d41fa2e6b459136308f0233d8c2843b31f2759dec34197",
+   "take": "e45ed015f99e42717640b7b3699b8c3131bd840e36d077570ff82c06f2f10f47",
+   "paragraphs": [
+    {
+     "text": "This line is the whole season. When it's up here, Max Verstappen's leading. Down here, it's Hamilton.",
+     "spoken": "This line is the whole season. When it's up here, Max Verstappen's leading. Down here, it's Hamilton.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.844
+    },
+    {
+     "text": "Hamilton had seven titles, level with Michael Schumacher. One more, and he'd stand alone. Verstappen was twenty three, he had none, and he'd finally got a car that could win.",
+     "spoken": "Hamilton had seven titles, level with Michael Schumacher. One more, and he'd stand alone. Verstappen was twenty three, he had none, and he'd finally got a car that could win.",
+     "seed": 7,
+     "start": 6.294,
+     "duration": 10.062
+    },
+    {
+     "text": "For once, there was nothing between them. Hamilton wins the first race, Verstappen wins the second, and after five races there are four points in it.",
+     "spoken": "For once, there was nothing between them. Hamilton wins the first race, Verstappen wins the second, and after five races there are four points in it.",
+     "seed": 7,
+     "start": 16.806,
+     "duration": 8.777
+    },
+    {
+     "text": "Then Azerbaijan. Verstappen's leading comfortably when a tyre fails at full speed and puts him in the wall. It's a gift for Hamilton, and at the restart he makes a mistake of his own and scores nothing either.",
+     "spoken": "Then Azerbaijan. Verstappen's leading comfortably when a tyre fails at full speed and puts him in the wall. It's a gift for Hamilton, and at the restart he makes a mistake of his own and scores nothing either.",
+     "seed": 7,
+     "start": 26.033,
+     "duration": 12.318
+    },
+    {
+     "text": "Verstappen shrugs it off and wins the next three. He's thirty two points clear, more than a whole race win, and it's starting to look finished.",
+     "spoken": "Verstappen shrugs it off and wins the next three. He's thirty two points clear, more than a whole race win, and it's starting to look finished.",
+     "seed": 7,
+     "start": 38.801,
+     "duration": 8.332
+    }
+   ]
+  },
+  {
+   "scene": "03-contact",
+   "file": "03-contact.flac",
+   "start": 80.75,
+   "duration": 60.998,
+   "sha256": "97ddf69576e6b00479f62aed26c4f8a58e1e4b52354e131318df48f834f4dcac",
+   "take": "5674b2b1497b6b849423ed2f8ea03ffd739ed7c27592bdc4a176aa57c799c69a",
+   "paragraphs": [
+    {
+     "text": "Silverstone, first lap. They go into Copse, one of the fastest corners on the calendar, next to each other. Neither one backs out.",
+     "spoken": "Silverstone, first lap. They go into Cops, one of the fastest corners on the calendar, next to each other. Neither one backs out.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.605
+    },
+    {
+     "text": "They touch, and Verstappen hits the barrier at fifty one g. For an instant, his body weighs more than fifty times what it should. He walks away, but he spends the evening in hospital being checked.",
+     "spoken": "They touch, and Verstappen hits the barrier at fifty one g. For an instant, his body weighs more than fifty times what it should. He walks away, but he spends the evening in hospital being checked.",
+     "seed": 7,
+     "start": 8.055,
+     "duration": 11.62
+    },
+    {
+     "text": "The stewards put most of the blame on Hamilton, because there was room on the inside that he hadn't used. Most, but not all. He gets a ten second penalty, and wins the race anyway. Red Bull are furious. In one afternoon, thirty three points becomes eight.",
+     "spoken": "The stewards put most of the blame on Hamilton, because there was room on the inside that he hadn't used. Most, but not all. He gets a ten second penalty, and wins the race anyway. Red Bull are furious. In one afternoon, thirty three points becomes eight.",
+     "seed": 7,
+     "start": 20.125,
+     "duration": 15.031
+    },
+    {
+     "text": "At the next race, Hamilton's teammate brakes too late, causes a pile-up, and Verstappen limps home in a damaged car. Now Hamilton's ahead. Nobody at Red Bull is feeling charitable.",
+     "spoken": "At the next race, Hamilton's teammate brakes too late, causes a pile-up, and Verstappen limps home in a damaged car. Now Hamilton's ahead. Nobody at Red Bull is feeling charitable.",
+     "seed": 7,
+     "start": 35.606,
+     "duration": 10.576
+    },
+    {
+     "text": "In September, in Italy, they do it again. Verstappen goes for a gap too late, and his car ends up on top of Hamilton's. What keeps the wheel off Hamilton's head is a titanium hoop called the halo. This time, the stewards mostly blame Verstappen.",
+     "spoken": "In September, in Italy, they do it again. Verstappen goes for a gap too late, and his car ends up on top of Hamilton's. What keeps the wheel off Hamilton's head is a titanium hoop called the halo. This time, the stewards mostly blame Verstappen.",
+     "seed": 7,
+     "start": 46.632,
+     "duration": 14.366
+    }
+   ]
+  },
+  {
+   "scene": "04-comeback",
+   "file": "04-comeback.flac",
+   "start": 142.548,
+   "duration": 65.551,
+   "sha256": "d56563a153bc27b58fa4b7c026840bfd224527b10b494ce51e91875e06a0c7dd",
+   "take": "409a50a701de1bb69d4b5a1d1d86a40e403aa470974ae1bab9c7660f18f9a056",
+   "paragraphs": [
+    {
+     "text": "By Mexico, Verstappen's nineteen points ahead with four races to go. Hamilton has to win nearly everything. And in Brazil, it goes wrong before he's started.",
+     "spoken": "By Mexico, Verstappen's nineteen points ahead with four races to go. Hamilton has to win nearly everything. And in Brazil, it goes wrong before he's started.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.279
+    },
+    {
+     "text": "On the back of the car there's a flap that opens on the straights, so the air slips through instead of dragging. The slot can't be wider than eighty five millimetres, and the officials check it by pushing a gauge into it, like testing a gap under a door. In the middle, the gauge stops. At the outer edge, it goes through.",
+     "spoken": "On the back of the car there's a flap that opens on the straights, so the air slips through instead of dragging. The slot can't be wider than eighty five millimetres, and the officials check it by pushing a gauge into it, like testing a gap under a door. In the middle, the gauge stops. At the outer edge, it goes through.",
+     "seed": 7,
+     "start": 9.729,
+     "duration": 18.639
+    },
+    {
+     "text": "Mercedes said it was over by a fifth of a millimetre. That's about two sheets of paper. The stewards accepted that something had gone wrong with the part, and that nobody was cheating. But a limit's a limit. Hamilton's fastest in qualifying, and he's sent to the back.",
+     "spoken": "Mercedes said it was over by a fifth of a millimetre. That's about two sheets of paper. The stewards accepted that something had gone wrong with the part, and that nobody was cheating. But a limit's a limit. Hamilton's fastest in qualifying, and he's sent to the back.",
+     "seed": 7,
+     "start": 28.818,
+     "duration": 15.981
+    },
+    {
+     "text": "In Saturday's short race, he goes from last to fifth. Then an engine penalty drops him to tenth for Sunday. And he wins it. On the way, Verstappen defends so hard that they both end up off the track, and the stewards let it go.",
+     "spoken": "In Saturday's short race, he goes from last to fifth. Then an engine penalty drops him to tenth for Sunday. And he wins it. On the way, Verstappen defends so hard that they both end up off the track, and the stewards let it go.",
+     "seed": 7,
+     "start": 45.249,
+     "duration": 13.084
+    },
+    {
+     "text": "Remember that, because it's about to matter. Hamilton wins again in Qatar. It's eight points, with two races left.",
+     "spoken": "Remember that, because it's about to matter. Hamilton wins again in Qatar. It's eight points, with two races left.",
+     "seed": 7,
+     "start": 58.782,
+     "duration": 6.769
+    }
+   ]
+  },
+  {
+   "scene": "05-jeddah",
+   "file": "05-jeddah.flac",
+   "start": 208.899,
+   "duration": 57.507,
+   "sha256": "9a6f5da5ef39664b280e3ae6471cc3a337fef321f88825e1e909861a1f3bf298",
+   "take": "6b07558608cdfb55fa6c9990f8b3ef987459c19e4ae4b87090a10277c82a0363",
+   "paragraphs": [
+    {
+     "text": "Saudi Arabia. Verstappen runs off the track again while he's defending, and this time he's told to give the place back. But there's a line across the track, just before the last corner, and whoever crosses it second gets to open that flap on the next straight. So going first is nearly as bad as being passed.",
+     "spoken": "Saudi Arabia. Verstappen runs off the track again while he's defending, and this time he's told to give the place back. But there's a line across the track, just before the last corner, and whoever crosses it second gets to open that flap on the next straight. So going first is nearly as bad as being passed.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 18.186
+    },
+    {
+     "text": "Verstappen slows down to let Hamilton through before the line. Hamilton says nobody had told him what was going on, but he doesn't want to go first either. So you've got two men fighting for a world championship, at one of the fastest tracks in the world, both trying to go slower than the other.",
+     "spoken": "Verstappen slows down to let Hamilton through before the line. Hamilton says nobody had told him what was going on, but he doesn't want to go first either. So you've got two men fighting for a world championship, at one of the fastest tracks in the world, both trying to go slower than the other.",
+     "seed": 7,
+     "start": 18.636,
+     "duration": 17.049
+    },
+    {
+     "text": "Then Verstappen brakes hard, and Hamilton drives into the back of him. The stewards say Hamilton could have gone past earlier. But they decide the sudden braking was the main cause, and that's another penalty for Verstappen.",
+     "spoken": "Then Verstappen brakes hard, and Hamilton drives into the back of him. The stewards say Hamilton could have gone past earlier. But they decide the sudden braking was the main cause, and that's another penalty for Verstappen.",
+     "seed": 7,
+     "start": 36.135,
+     "duration": 13.155
+    },
+    {
+     "text": "Hamilton wins with a broken front wing. And after twenty one races, they've each got three hundred and sixty nine and a half points.",
+     "spoken": "Hamilton wins with a broken front wing. And after twenty one races, they've each got three hundred and sixty nine and a half points.",
+     "seed": 7,
+     "start": 49.74,
+     "duration": 7.767
+    }
+   ]
+  },
+  {
+   "scene": "06-the-trap",
+   "file": "06-the-trap.flac",
+   "start": 267.206,
+   "duration": 54.446,
+   "sha256": "78d9a56e3807bb77e9dfebbc38273b8227b2d3f744d697bc7c11a818739f8b10",
+   "take": "8dc6bd405d2fa29b056553204dab31f80f1ad9579a8117fa55887c503e68b049",
+   "paragraphs": [
+    {
+     "text": "Abu Dhabi. Whoever finishes ahead is champion. And if neither of them scores, Verstappen takes it, because he's won more races.",
+     "spoken": "Abu Dhabi. Whoever finishes ahead is champion. And if neither of them scores, Verstappen takes it, because he's won more races.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.624
+    },
+    {
+     "text": "Hamilton takes the lead off the line. Verstappen dives at him on the first lap, Hamilton cuts the corner and stays ahead, and race control decides he's given back anything he gained. After that, he's simply quicker. With six laps left, he's eleven seconds clear.",
+     "spoken": "Hamilton takes the lead off the line. Verstappen dives at him on the first lap, Hamilton cuts the corner and stays ahead, and race control decides he's given back anything he gained. After that, he's simply quicker. With six laps left, he's eleven seconds clear.",
+     "seed": 7,
+     "start": 8.074,
+     "duration": 15.348
+    },
+    {
+     "text": "And Nicholas Latifi hits the wall. Out comes the safety car, everyone has to slow down and queue up behind it, and Hamilton's lead is gone.",
+     "spoken": "And Nicholas Lateefee hits the wall. Out comes the safety car, everyone has to slow down and queue up behind it, and Hamilton's lead is gone.",
+     "seed": 7,
+     "start": 23.872,
+     "duration": 8.159
+    },
+    {
+     "text": "Now look at the trap he's in. If he stops for new tyres, Verstappen stays out and takes the lead, and the race might never restart. If he stays out, Verstappen stops instead. Whatever Hamilton does, Verstappen can do the opposite.",
+     "spoken": "Now look at the trap he's in. If he stops for new tyres, Verstappen stays out and takes the lead, and the race might never restart. If he stays out, Verstappen stops instead. Whatever Hamilton does, Verstappen can do the opposite.",
+     "seed": 7,
+     "start": 32.482,
+     "duration": 13.455
+    },
+    {
+     "text": "Hamilton stays out, on tyres that have already done about forty laps. Verstappen gets a brand new set of the softest ones they've got.",
+     "spoken": "Hamilton stays out, on tyres that have already done about forty laps. Verstappen gets a brand new set of the softest ones they've got.",
+     "seed": 7,
+     "start": 46.387,
+     "duration": 8.059
+    }
+   ]
+  },
+  {
+   "scene": "07-five-cars",
+   "file": "07-five-cars.flac",
+   "start": 322.452,
+   "duration": 53.375,
+   "sha256": "d94605e2763a1fd4caae763e2e4d2820e8db353197c8f5e749f15ebcac419afb",
+   "take": "77f5530f062b2c4a2cd48a38d8e528cb398741e11cff2da13edca3e44cb68045",
+   "paragraphs": [
+    {
+     "text": "There's still something between them. Eight slower cars, all a lap behind, are mixed up in the queue. Five of them are sitting between first and second.",
+     "spoken": "There's still something between them. Eight slower cars, all a lap behind, are mixed up in the queue. Five of them are sitting between first and second.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.114
+    },
+    {
+     "text": "Normally, slower cars are waved past so they're out of the way. Then the safety car stays out for one more lap, and comes in. But by the time the wreck's cleared, there isn't one more lap to spare. Do it that way, and the race finishes behind the safety car, and Hamilton's champion.",
+     "spoken": "Normally, slower cars are waved past so they're out of the way. Then the safety car stays out for one more lap, and comes in. But by the time the wreck's cleared, there isn't one more lap to spare. Do it that way, and the race finishes behind the safety car, and Hamilton's champion.",
+     "seed": 7,
+     "start": 9.563,
+     "duration": 16.598
+    },
+    {
+     "text": "First, race control says the slower cars have to stay put. That gets the race going again, but Verstappen would have to fight past all five.",
+     "spoken": "First, race control says the slower cars have to stay put. That gets the race going again, but Verstappen would have to fight past all five.",
+     "seed": 7,
+     "start": 26.611,
+     "duration": 8.362
+    },
+    {
+     "text": "Then, on the second last lap, it changes. Five cars are told to go. The five between Hamilton and Verstappen. The other three are left where they are.",
+     "spoken": "Then, on the second last lap, it changes. Five cars are told to go. The five between Hamilton and Verstappen. The other three are left where they are.",
+     "seed": 7,
+     "start": 35.424,
+     "duration": 8.852
+    },
+    {
+     "text": "And the safety car comes in straight away, without the extra lap. That leaves one lap of racing, with old tyres in front and new tyres right behind.",
+     "spoken": "And the safety car comes in straight away, without the extra lap. That leaves one lap of racing, with old tyres in front and new tyres right behind.",
+     "seed": 7,
+     "start": 44.726,
+     "duration": 8.649
+    }
+   ]
+  },
+  {
+   "scene": "08-last-lap",
+   "file": "08-last-lap.flac",
+   "start": 376.627,
+   "duration": 19.851,
+   "sha256": "61094fd9059c44e3fe2f43ab46cb189fa832301a20f36d45d59dbfac66518bbf",
+   "take": "06e12bb6f520a63165813a2a3efd41c0b246528c30dc20c1b13b2839ae0b43e0",
+   "paragraphs": [
+    {
+     "text": "They go. Verstappen waits through the first few corners, and then, at turn five, he goes for the inside, and he's through.",
+     "spoken": "They go. Verstappen waits through the first few corners, and then, at turn five, he goes for the inside, and he's through.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.973
+    },
+    {
+     "text": "Hamilton isn't finished. He gets a run at him down the back straight, and they nearly touch going into turn nine. But he can't make it stick.",
+     "spoken": "Hamilton isn't finished. He gets a run at him down the back straight, and they nearly touch going into turn nine. But he can't make it stick.",
+     "seed": 7,
+     "start": 7.423,
+     "duration": 8.254
+    },
+    {
+     "text": "Two seconds apart at the flag, Max Verstappen's world champion.",
+     "spoken": "Two seconds apart at the flag, Max Verstappen's world champion.",
+     "seed": 7,
+     "start": 16.126,
+     "duration": 3.725
+    }
+   ]
+  },
+  {
+   "scene": "09-verdict",
+   "file": "09-verdict.flac",
+   "start": 397.278,
+   "duration": 71.102,
+   "sha256": "d80c1b691d6ae1ab8316840f1b5d3e065589cd1e57ce1721dc74c9af65f9ce42",
+   "take": "11304e97b384ba8ff85dfc284b4b695dcc6697af4a0fe4d4671cb59b712f18dd",
+   "paragraphs": [
+    {
+     "text": "Mercedes protested that night, and lost. The stewards pointed to another rule, which gives the race director control of the safety car. Once he's said it's coming in, they decided, it comes in.",
+     "spoken": "Mercedes protested that night, and lost. The stewards pointed to another rule, which gives the race director control of the safety car. Once he's said it's coming in, they decided, it comes in.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.317
+    },
+    {
+     "text": "Three months later, the sport's own report was less comfortable. It said that leaving three cars behind was human error. It said the rules could be read more than one way. It also said the race director, Michael Masi, had acted in good faith, under enormous pressure, and that the result would stand.",
+     "spoken": "Three months later, the sport's own report was less comfortable. It said that leaving three cars behind was human error. It said the rules could be read more than one way. It also said the race director, Michael Massey, had acted in good faith, under enormous pressure, and that the result would stand.",
+     "seed": 7,
+     "start": 11.767,
+     "duration": 17.957
+    },
+    {
+     "text": "There's some context he deserves. The teams had told him, long before that night, that they didn't want races ending behind a safety car. And two team bosses were in his ear while he was trying to decide.",
+     "spoken": "There's some context he deserves. The teams had told him, long before that night, that they didn't want races ending behind a safety car. And two team bosses were in his ear while he was trying to decide.",
+     "seed": 7,
+     "start": 30.174,
+     "duration": 11.383
+    },
+    {
+     "text": "None of it was Verstappen's doing. He was given one lap, and he took it. But Hamilton had done enough as well. He was five laps from the title when it was taken out of his hands.",
+     "spoken": "None of it was Verstappen's doing. He was given one lap, and he took it. But Hamilton had done enough as well. He was five laps from the title when it was taken out of his hands.",
+     "seed": 7,
+     "start": 42.007,
+     "duration": 10.198
+    },
+    {
+     "text": "Now a computer lists the cars that have to go, and one word in the rules has changed. It used to say any lapped cars. Now it says all of them.",
+     "spoken": "Now a computer lists the cars that have to go, and one word in the rules has changed. It used to say any lapped cars. Now it says all of them.",
+     "seed": 7,
+     "start": 52.655,
+     "duration": 8.144
+    },
+    {
+     "text": "After twenty one races, two of the best drivers there have ever been couldn't be separated by half a point. In the end, it came down to a car that was running fifteenth.",
+     "spoken": "After twenty one races, two of the best drivers there have ever been couldn't be separated by half a point. In the end, it came down to a car that was running fifteenth.",
+     "seed": 7,
+     "start": 61.249,
+     "duration": 9.853
+    }
+   ]
+  }
+ ]
+}
