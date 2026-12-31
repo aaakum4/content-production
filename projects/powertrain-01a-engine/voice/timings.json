@@ -1,5 +1,5 @@
 {
- "duration": 1629.601,
+ "duration": 1629.711,
  "review": [
   {
    "paragraph": "20-first-start.4",
@@ -771,9 +771,9 @@
   {
    "scene": "02-the-heart",
    "file": "02-the-heart.flac",
-   "sha256": "f2d9452d96cdbf30cfa38d4d009874413052796dd4c785597bc29fbf59ad5f56",
+   "sha256": "b2cadfaaddd77d330731d5486b199aba23042260e9a54e20f41018bde0159b61",
    "start": 48.043,
-   "duration": 40.002,
+   "duration": 40.085,
    "words": [
     {
      "word": "The",
@@ -1218,237 +1218,237 @@
     {
      "word": "engine",
      "start": 26.173,
-     "end": 26.513
+     "end": 26.453
     },
     {
      "word": "is",
-     "start": 26.513,
-     "end": 26.733
+     "start": 26.453,
+     "end": 26.713
     },
     {
      "word": "that",
-     "start": 26.733,
-     "end": 26.953
+     "start": 26.713,
+     "end": 26.913
     },
     {
      "word": "box,",
-     "start": 26.953,
-     "end": 27.293
+     "start": 26.913,
+     "end": 27.273
     },
     {
      "word": "with",
-     "start": 27.493,
+     "start": 27.273,
      "end": 27.613
     },
     {
      "word": "a",
      "start": 27.613,
-     "end": 27.713
+     "end": 27.733
     },
     {
      "word": "wall",
-     "start": 27.713,
-     "end": 27.913
+     "start": 27.733,
+     "end": 27.933
     },
     {
      "word": "that",
-     "start": 27.913,
-     "end": 28.093
+     "start": 27.933,
+     "end": 28.113
     },
     {
      "word": "moves.",
-     "start": 28.093,
-     "end": 28.413
+     "start": 28.113,
+     "end": 28.473
     },
     {
      "word": "The",
-     "start": 29.133,
-     "end": 29.273
+     "start": 29.093,
+     "end": 29.153
     },
     {
      "word": "one",
-     "start": 29.273,
-     "end": 29.413
+     "start": 29.153,
+     "end": 29.333
     },
     {
      "word": "we're",
-     "start": 29.413,
-     "end": 29.613
+     "start": 29.333,
+     "end": 29.553
     },
     {
      "word": "building",
-     "start": 29.613,
-     "end": 29.913
+     "start": 29.553,
+     "end": 29.833
     },
     {
      "word": "is",
-     "start": 29.913,
-     "end": 30.173
+     "start": 29.833,
+     "end": 30.113
     },
     {
      "word": "a",
-     "start": 30.173,
-     "end": 30.313
+     "start": 30.113,
+     "end": 30.233
     },
     {
      "word": "Toyota",
-     "start": 30.313,
-     "end": 30.613
+     "start": 30.233,
+     "end": 30.593
     },
     {
      "word": "2JZ.",
-     "start": 30.613,
-     "end": 32.013
+     "start": 30.593,
+     "end": 32.033
     },
     {
      "word": "It's",
-     "start": 32.013,
-     "end": 32.193
+     "start": 32.033,
+     "end": 32.213
     },
     {
      "word": "a",
-     "start": 32.193,
-     "end": 32.293
+     "start": 32.213,
+     "end": 32.333
     },
     {
      "word": "three",
-     "start": 32.293,
-     "end": 32.563
+     "start": 32.333,
+     "end": 32.613
     },
     {
      "word": "litre",
-     "start": 32.563,
-     "end": 32.833
+     "start": 32.613,
+     "end": 32.893
     },
     {
      "word": "straight",
-     "start": 32.833,
-     "end": 33.103
+     "start": 32.893,
+     "end": 33.173
     },
     {
      "word": "six",
-     "start": 33.103,
-     "end": 33.373
+     "start": 33.173,
+     "end": 33.453
     },
     {
      "word": "from",
-     "start": 33.373,
-     "end": 33.593
+     "start": 33.453,
+     "end": 33.693
     },
     {
      "word": "the",
-     "start": 33.593,
-     "end": 33.733
+     "start": 33.693,
+     "end": 33.813
     },
     {
      "word": "nineties,",
-     "start": 33.733,
-     "end": 34.233
+     "start": 33.813,
+     "end": 34.493
     },
     {
      "word": "and",
-     "start": 34.233,
-     "end": 34.313
+     "start": 34.493,
+     "end": 34.733
     },
     {
      "word": "it",
-     "start": 34.313,
-     "end": 34.413
+     "start": 34.733,
+     "end": 34.833
     },
     {
      "word": "has",
-     "start": 34.413,
-     "end": 34.613
+     "start": 34.833,
+     "end": 35.013
     },
     {
      "word": "a",
-     "start": 34.613,
-     "end": 34.773
-    },
-    {
-     "word": "reputation",
-     "start": 34.773,
+     "start": 35.013,
      "end": 35.153
     },
     {
-     "word": "for",
+     "word": "reputation",
      "start": 35.153,
-     "end": 35.613
+     "end": 35.473
+    },
+    {
+     "word": "for",
+     "start": 35.473,
+     "end": 35.913
     },
     {
      "word": "refusing",
-     "start": 35.613,
-     "end": 36.013
+     "start": 35.913,
+     "end": 36.213
     },
     {
      "word": "to",
-     "start": 36.013,
-     "end": 36.293
+     "start": 36.213,
+     "end": 36.453
     },
     {
      "word": "die.",
-     "start": 36.293,
-     "end": 36.553
+     "start": 36.453,
+     "end": 36.713
     },
     {
      "word": "By",
-     "start": 37.353,
-     "end": 37.453
+     "start": 37.373,
+     "end": 37.493
     },
     {
      "word": "the",
-     "start": 37.453,
-     "end": 37.573
+     "start": 37.493,
+     "end": 37.613
     },
     {
      "word": "end",
-     "start": 37.573,
-     "end": 37.693
+     "start": 37.613,
+     "end": 37.753
     },
     {
      "word": "of",
-     "start": 37.693,
-     "end": 37.853
+     "start": 37.753,
+     "end": 37.913
     },
     {
      "word": "part",
-     "start": 37.853,
-     "end": 37.993
+     "start": 37.913,
+     "end": 38.053
     },
     {
-     "word": "two,",
-     "start": 37.993,
-     "end": 38.313
+     "word": "four,",
+     "start": 38.053,
+     "end": 38.673
     },
     {
      "word": "you'll",
-     "start": 38.613,
-     "end": 38.753
+     "start": 38.673,
+     "end": 38.893
     },
     {
      "word": "know",
-     "start": 38.753,
-     "end": 38.873
-    },
-    {
-     "word": "if",
-     "start": 38.873,
+     "start": 38.893,
      "end": 39.033
     },
     {
-     "word": "it",
+     "word": "if",
      "start": 39.033,
-     "end": 39.173
+     "end": 39.193
+    },
+    {
+     "word": "it",
+     "start": 39.193,
+     "end": 39.293
     },
     {
      "word": "deserves",
-     "start": 39.173,
-     "end": 39.493
+     "start": 39.293,
+     "end": 39.533
     },
     {
      "word": "it.",
-     "start": 39.493,
-     "end": 39.793
+     "start": 39.533,
+     "end": 39.813
     }
    ]
   },
@@ -1456,7 +1456,7 @@
    "scene": "03-one-cylinder",
    "file": "03-one-cylinder.flac",
    "sha256": "e4e099369be6ec154061a5b80c8719e4ffc02f3479707f64adb51eeea0bddac5",
-   "start": 88.845,
+   "start": 88.928,
    "duration": 72.133,
    "words": [
     {
@@ -2635,7 +2635,7 @@
    "scene": "04-four-strokes",
    "file": "04-four-strokes.flac",
    "sha256": "74ce59f81a2937e3529bf01cad5ef81a045dc28e31b27a64d923bbcd99043c64",
-   "start": 161.778,
+   "start": 161.861,
    "duration": 93.536,
    "words": [
     {
@@ -4079,7 +4079,7 @@
    "scene": "05-the-block",
    "file": "05-the-block.flac",
    "sha256": "a62c71b259155c6d05c7baa1116a5f9f849eb32ccdc7ade25fd4b7801d7d625b",
-   "start": 256.114,
+   "start": 256.197,
    "duration": 53.99,
    "words": [
     {
@@ -4928,7 +4928,7 @@
    "scene": "06-casting",
    "file": "06-casting.flac",
    "sha256": "6a0f590e74a9986fb8f005cec3cc02ff07f4de026304673ee885120a5fbd1ca2",
-   "start": 310.904,
+   "start": 310.987,
    "duration": 96.063,
    "words": [
     {
@@ -6392,7 +6392,7 @@
    "scene": "07-the-crank",
    "file": "07-the-crank.flac",
    "sha256": "75029e7b16b0046c4e09c6e35bd51a88ae0c299ca5752c66068cb6423a1f5625",
-   "start": 407.767,
+   "start": 407.85,
    "duration": 107.128,
    "words": [
     {
@@ -8056,7 +8056,7 @@
    "scene": "08-rods-and-pistons",
    "file": "08-rods-and-pistons.flac",
    "sha256": "b9f9a2cbdf126e32e829448360201fcfea93ae997ef0c2cf951b4125f6f0711f",
-   "start": 515.695,
+   "start": 515.778,
    "duration": 147.86,
    "words": [
     {
@@ -10370,7 +10370,7 @@
    "scene": "09-oil",
    "file": "09-oil.flac",
    "sha256": "ea0091334531c790f0eba94b9e8a61de03745368661ea510d2dc9f42be0c8f15",
-   "start": 664.355,
+   "start": 664.438,
    "duration": 70.767,
    "words": [
     {
@@ -11534,7 +11534,7 @@
    "scene": "10-the-head",
    "file": "10-the-head.flac",
    "sha256": "71c97345f551e88713450277799866e429c861ada94bb92923f2f4f2f1a47c02",
-   "start": 735.922,
+   "start": 736.005,
    "duration": 70.11,
    "words": [
     {
@@ -12688,7 +12688,7 @@
    "scene": "11-valves-and-cams",
    "file": "11-valves-and-cams.flac",
    "sha256": "ffdd6e8d2393b42e881850905027fb8c6a2590cf14269ef237e73f0066417931",
-   "start": 806.832,
+   "start": 806.915,
    "duration": 120.533,
    "words": [
     {
@@ -14636,9 +14636,9 @@
   {
    "scene": "12-intake",
    "file": "12-intake.flac",
-   "sha256": "ee0b8ed6d6efbed9d50378771e42fc85ef16273d9e23aaef8d1264a315541714",
-   "start": 928.165,
-   "duration": 62.775,
+   "sha256": "c278ce9ea54d1b970d15e322f6180fc13579072725517afb4d99696762ccd22c",
+   "start": 928.248,
+   "duration": 62.802,
    "words": [
     {
      "word": "We",
@@ -15403,26 +15403,26 @@
     {
      "word": "It",
      "start": 48.598,
-     "end": 49.098
+     "end": 49.158
     },
     {
      "word": "also",
-     "start": 49.098,
-     "end": 49.298
+     "start": 49.158,
+     "end": 49.398
     },
     {
      "word": "means",
-     "start": 49.298,
-     "end": 49.678
+     "start": 49.398,
+     "end": 49.718
     },
     {
      "word": "that",
-     "start": 49.678,
-     "end": 49.978
+     "start": 49.718,
+     "end": 49.958
     },
     {
      "word": "at",
-     "start": 49.978,
+     "start": 49.958,
      "end": 50.078
     },
     {
@@ -15433,126 +15433,126 @@
     {
      "word": "gentle",
      "start": 50.198,
-     "end": 50.458
+     "end": 50.418
     },
     {
      "word": "cruise,",
-     "start": 50.458,
+     "start": 50.418,
      "end": 50.878
     },
     {
      "word": "the",
-     "start": 51.118,
+     "start": 50.878,
      "end": 51.178
     },
     {
      "word": "flap",
      "start": 51.178,
-     "end": 51.458
+     "end": 51.418
     },
     {
      "word": "is",
-     "start": 51.458,
-     "end": 51.638
+     "start": 51.418,
+     "end": 51.658
     },
     {
      "word": "nearly",
-     "start": 51.638,
-     "end": 51.938
+     "start": 51.658,
+     "end": 51.978
     },
     {
      "word": "closed,",
-     "start": 51.938,
-     "end": 52.358
+     "start": 51.978,
+     "end": 52.418
     },
     {
      "word": "and",
-     "start": 52.358,
-     "end": 52.878
+     "start": 52.418,
+     "end": 52.858
     },
     {
      "word": "the",
-     "start": 52.878,
-     "end": 52.998
+     "start": 52.858,
+     "end": 52.978
     },
     {
      "word": "pistons",
-     "start": 52.998,
-     "end": 53.438
+     "start": 52.978,
+     "end": 53.478
     },
     {
      "word": "are",
-     "start": 53.438,
-     "end": 53.658
+     "start": 53.478,
+     "end": 53.678
     },
     {
      "word": "sucking",
-     "start": 53.658,
-     "end": 53.958
+     "start": 53.678,
+     "end": 54.078
     },
     {
      "word": "against",
-     "start": 53.958,
-     "end": 54.238
-    },
-    {
-     "word": "it.",
-     "start": 54.238,
+     "start": 54.078,
      "end": 54.558
     },
     {
+     "word": "it.",
+     "start": 54.558,
+     "end": 55.018
+    },
+    {
      "word": "It's",
-     "start": 55.098,
-     "end": 55.298
+     "start": 55.018,
+     "end": 55.598
     },
     {
      "word": "like",
-     "start": 55.298,
-     "end": 55.438
+     "start": 55.598,
+     "end": 55.758
     },
     {
      "word": "breathing",
-     "start": 55.438,
-     "end": 55.798
+     "start": 55.758,
+     "end": 56.078
     },
     {
      "word": "through",
-     "start": 55.798,
-     "end": 56.178
+     "start": 56.078,
+     "end": 56.338
     },
     {
      "word": "a",
-     "start": 56.178,
-     "end": 56.438
+     "start": 56.338,
+     "end": 56.458
     },
     {
      "word": "straw,",
-     "start": 56.438,
-     "end": 56.758
+     "start": 56.458,
+     "end": 56.778
     },
     {
      "word": "and",
-     "start": 56.758,
-     "end": 57.238
+     "start": 56.778,
+     "end": 57.358
     },
     {
      "word": "it",
-     "start": 57.238,
-     "end": 57.338
+     "start": 57.358,
+     "end": 57.458
     },
     {
      "word": "wastes",
-     "start": 57.338,
-     "end": 57.698
+     "start": 57.458,
+     "end": 57.738
     },
     {
      "word": "fuel.",
-     "start": 57.698,
-     "end": 58.198
+     "start": 57.738,
+     "end": 58.238
     },
     {
      "word": "Remember",
-     "start": 58.958,
+     "start": 58.238,
      "end": 59.098
     },
     {
@@ -15562,27 +15562,27 @@
     },
     {
      "word": "because",
-     "start": 59.698,
+     "start": 59.438,
      "end": 59.938
     },
     {
      "word": "in",
      "start": 59.938,
-     "end": 60.118
+     "end": 60.098
     },
     {
      "word": "part",
-     "start": 60.118,
-     "end": 60.278
+     "start": 60.098,
+     "end": 60.298
     },
     {
-     "word": "two",
-     "start": 60.278,
-     "end": 60.578
+     "word": "three",
+     "start": 60.298,
+     "end": 60.618
     },
     {
      "word": "you'll",
-     "start": 60.578,
+     "start": 60.618,
      "end": 60.818
     },
     {
@@ -15593,16 +15593,16 @@
     {
      "word": "an",
      "start": 60.938,
-     "end": 61.098
+     "end": 61.078
     },
     {
      "word": "engine",
-     "start": 61.098,
-     "end": 61.418
+     "start": 61.078,
+     "end": 61.438
     },
     {
      "word": "that",
-     "start": 61.418,
+     "start": 61.438,
      "end": 61.658
     },
     {
@@ -15613,12 +15613,12 @@
     {
      "word": "have",
      "start": 61.998,
-     "end": 62.258
+     "end": 62.278
     },
     {
      "word": "one.",
-     "start": 62.258,
-     "end": 62.518
+     "start": 62.278,
+     "end": 62.538
     }
    ]
   },
@@ -15626,7 +15626,7 @@
    "scene": "13-fuel",
    "file": "13-fuel.flac",
    "sha256": "24f5cdb8314111477ee7d1200a1ebc84a00e540d26cc24a254a2f3350f5536cc",
-   "start": 991.74,
+   "start": 991.85,
    "duration": 77.864,
    "words": [
     {
@@ -16865,7 +16865,7 @@
    "scene": "14-spark",
    "file": "14-spark.flac",
    "sha256": "a53ac39b566a46483224ffa298d367133de38d6b8fbf616803312ed8d1a14611",
-   "start": 1070.404,
+   "start": 1070.514,
    "duration": 63.696,
    "words": [
     {
@@ -17914,7 +17914,7 @@
    "scene": "15-brain",
    "file": "15-brain.flac",
    "sha256": "ead1892a3c5e53aceba0848b8094fef960edced5f7350b0e6a089569116b2505",
-   "start": 1134.9,
+   "start": 1135.01,
    "duration": 57.654,
    "words": [
     {
@@ -18833,7 +18833,7 @@
    "scene": "16-cooling",
    "file": "16-cooling.flac",
    "sha256": "e518d18ade5da16ca213b3cd2ad01fae6c595c9403fa20d383e1fd0f90186780",
-   "start": 1193.354,
+   "start": 1193.464,
    "duration": 142.915,
    "words": [
     {
@@ -21032,7 +21032,7 @@
    "scene": "17-exhaust",
    "file": "17-exhaust.flac",
    "sha256": "bd7ad944a90c19d6c5ef72a9956f0d986ddc1e6761510292e6577f96f7537ae6",
-   "start": 1337.069,
+   "start": 1337.179,
    "duration": 59.079,
    "words": [
     {
@@ -21891,7 +21891,7 @@
    "scene": "18-the-outside",
    "file": "18-the-outside.flac",
    "sha256": "461fb97fece0c8503cb700236be8584a30f680580b4585018ea577cce1e09fbd",
-   "start": 1396.948,
+   "start": 1397.058,
    "duration": 71.243,
    "words": [
     {
@@ -22975,7 +22975,7 @@
    "scene": "19-six-together",
    "file": "19-six-together.flac",
    "sha256": "33f7a8a751642d9cf6c98abe725d9a6f556716e08ed9012600aa6be9ff8abb47",
-   "start": 1468.991,
+   "start": 1469.101,
    "duration": 94.519,
    "words": [
     {
@@ -24464,7 +24464,7 @@
    "scene": "20-first-start",
    "file": "20-first-start.flac",
    "sha256": "9ccddb95dda78c4cfbcad517411200c63b1882d5571924a209a1865484eb0046",
-   "start": 1564.31,
+   "start": 1564.42,
    "duration": 65.291,
    "words": [
     {
