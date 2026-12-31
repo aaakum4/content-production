@@ -1,0 +1,429 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 594.564,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 52.175,
+   "sha256": "fbaf42a32d4428bd503501c5d90027d523cb019bc0bbf6d50df00558bebeda02",
+   "take": "7a6241e33c52e6ead5511815a9ef704be702b8eb1528183dba9e02cb361f8267",
+   "paragraphs": [
+    {
+     "text": "One wheel's spinning like mad. The other one's on dry road, with all the grip you could want, and it isn't doing a thing.",
+     "spoken": "One wheel's spinning like mad. The other one's on dry road, with all the grip you could want, and it isn't doing a thing.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.815
+    },
+    {
+     "text": "There's more than enough grip here to drive away. The car just can't get at it.",
+     "spoken": "There's more than enough grip here to drive away. The car just can't get at it.",
+     "seed": 7,
+     "start": 7.265,
+     "duration": 4.532
+    },
+    {
+     "text": "In part one, we asked how one shaft can drive two wheels that never agree. If you missed it, here's all you need. In a corner, the outside wheel has further to go. So a small gear called a spider gear, held in a frame between the two, lets one get ahead of the other. That's the differential.",
+     "spoken": "In part one, we asked how one shaft can drive two wheels that never agree. If you missed it, here's all you need. In a corner, the outside wheel has further to go. So a small gear called a spider gear, held in a frame between the two, lets one get ahead of the other. That's the differential.",
+     "seed": 7,
+     "start": 12.247,
+     "duration": 16.983
+    },
+    {
+     "text": "But it always pushes both sides equally hard. If the wheel on the ice can only push with the weight of forty kilos, the one on the dry road gets forty as well, when it could have managed three hundred and fifty.",
+     "spoken": "But it always pushes both sides equally hard. If the wheel on the ice can only push with the weight of forty kilos, the one on the dry road gets forty as well, when it could have managed three hundred and fifty.",
+     "seed": 7,
+     "start": 29.68,
+     "duration": 12.366
+    },
+    {
+     "text": "You could join the two wheels solidly, and get all of it. But then a tyre would have to skid round every corner. So how do you get the grip back, and still let the car turn?",
+     "spoken": "You could join the two wheels solidly, and get all of it. But then a tyre would have to skid round every corner. So how do you get the grip back, and still let the car turn?",
+     "seed": 7,
+     "start": 42.495,
+     "duration": 9.68
+    }
+   ]
+  },
+  {
+   "scene": "02-lock",
+   "file": "02-lock.flac",
+   "start": 52.975,
+   "duration": 44.412,
+   "sha256": "482c3be7812fc32ffeefa9854edb5eaa26c4a3b6ab5a71de38e222b36769e095",
+   "take": "cfcda520e0b7e039229790a136a0459b1cbaf6a566bd33a4245e04e04a97cff6",
+   "paragraphs": [
+    {
+     "text": "The simplest idea is a switch. Most of the time, let it work. When you're stuck, turn it off.",
+     "spoken": "The simplest idea is a switch. Most of the time, let it work. When you're stuck, turn it off.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.344
+    },
+    {
+     "text": "This is a locking differential. A collar with teeth slides across, and joins one of the wheels straight to the frame. If you've seen the gearbox episode, it's the same trick as the sleeve. Now nothing in there can roll.",
+     "spoken": "This is a locking differential. A collar with teeth slides across, and joins one of the wheels straight to the frame. If you've seen the gearbox episode, it's the same trick as the sleeve. Now nothing in there can roll.",
+     "seed": 7,
+     "start": 5.794,
+     "duration": 12.737
+    },
+    {
+     "text": "Both wheels have to turn together. So on our icy road, you get everything. Forty from one side, and three hundred and fifty from the other.",
+     "spoken": "Both wheels have to turn together. So on our icy road, you get everything. Forty from one side, and three hundred and fifty from the other.",
+     "seed": 7,
+     "start": 18.982,
+     "duration": 8.19
+    },
+    {
+     "text": "But now your two wheels are stuck together again, with everything that's wrong with that. In mud, or on rocks, that's fine. The ground's loose, so the tyres can slip. On a dry road, you'd be dragging a tyre round every corner. So it's perfect for crawling, and useless for driving home.",
+     "spoken": "But now your two wheels are stuck together again, with everything that's wrong with that. In mud, or on rocks, that's fine. The ground's loose, so the tyres can slip. On a dry road, you'd be dragging a tyre round every corner. So it's perfect for crawling, and useless for driving home.",
+     "seed": 7,
+     "start": 27.622,
+     "duration": 16.79
+    }
+   ]
+  },
+  {
+   "scene": "03-rub",
+   "file": "03-rub.flac",
+   "start": 98.187,
+   "duration": 53.844,
+   "sha256": "0a562c6be5e9fb7df427daef2f47c02ea5d998f67d4f2440c659146a4ea96a3e",
+   "take": "048b1631787de7227e438c5eac1b1c11d92070bfaa72242166552ca572fd7467",
+   "paragraphs": [
+    {
+     "text": "What you'd really like is something in the middle. Mostly free, but it fights back when things get silly.",
+     "spoken": "What you'd really like is something in the middle. Mostly free, but it fights back when things get silly.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.017
+    },
+    {
+     "text": "So take a stack of thin plates. Fix every second one to the wheel, and the ones in between to the frame, and squeeze them together. It's a clutch. When one wheel tries to run away, the plates rub, and hold it back.",
+     "spoken": "So take a stack of thin plates. Fix every second one to the wheel, and the ones in between to the frame, and squeeze them together. It's a clutch. When one wheel tries to run away, the plates rub, and hold it back.",
+     "seed": 7,
+     "start": 6.467,
+     "duration": 12.385
+    },
+    {
+     "text": "You already know what decides how strong it is. How hard you squeeze, how well it grips, how big it is, and how many faces there are.",
+     "spoken": "You already know what decides how strong it is. How hard you squeeze, how well it grips, how big it is, and how many faces there are.",
+     "seed": 7,
+     "start": 19.303,
+     "duration": 7.641
+    },
+    {
+     "text": "A lot of them have a neat extra. The spider gears sit in sloped slots. Put your foot down, and they get pushed up the slopes, and force the plates together. The harder you drive, the harder it holds.",
+     "spoken": "A lot of them have a neat extra. The spider gears sit in sloped slots. Put your foot down, and they get pushed up the slopes, and force the plates together. The harder you drive, the harder it holds.",
+     "seed": 7,
+     "start": 27.394,
+     "duration": 11.412
+    },
+    {
+     "text": "This is what's called a limited slip differential. It works well, but it's a clutch, so the plates wear out. There's another kind that uses very thick fluid instead of plates. It lasts, but it has to start slipping before it does anything about it.",
+     "spoken": "This is what's called a limited slip differential. It works well, but it's a clutch, so the plates wear out. There's another kind that uses very thick fluid instead of plates. It lasts, but it has to start slipping before it does anything about it.",
+     "seed": 7,
+     "start": 39.256,
+     "duration": 14.588
+    }
+   ]
+  },
+  {
+   "scene": "04-sense",
+   "file": "04-sense.flac",
+   "start": 152.831,
+   "duration": 82.928,
+   "sha256": "a38a9829d5f8da90586a87a22a353e04315d967d38e04e9131cb1effbd5b2c89",
+   "take": "0fc5594a1d2992ad0ce4be90fae5faaf29e11fc8185366536e410933722b4f81",
+   "paragraphs": [
+    {
+     "text": "Our Supra does something cleverer. The model before it used plates. For this one, Toyota got rid of them. There's nothing to squeeze, and nothing to switch on. It's all gears.",
+     "spoken": "Our Supra does something cleverer. The model before it used plates. For this one, Toyota got rid of them. There's nothing to squeeze, and nothing to switch on. It's all gears.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.294
+    },
+    {
+     "text": "It's called a Torsen, which is short for torque sensing. Instead of spider gears, it's got six slanted ones, working in pairs.",
+     "spoken": "It's called a Tor-sen, which is short for torque sensing. Instead of spider gears, it's got six slanted ones, working in pairs.",
+     "seed": 7,
+     "start": 10.744,
+     "duration": 7.287
+    },
+    {
+     "text": "Remember what slanted teeth do? They try to push themselves along. In a gearbox, that's a nuisance. In here, it's the whole idea. Put torque through these gears, and they shove themselves hard against the case, and rub. The more torque there is, the more they rub.",
+     "spoken": "Remember what slanted teeth do? They try to push themselves along. In a gearbox, that's a nuisance. In here, it's the whole idea. Put torque through these gears, and they shove themselves hard against the case, and rub. The more torque there is, the more they rub.",
+     "seed": 7,
+     "start": 18.481,
+     "duration": 15.406
+    },
+    {
+     "text": "And that rubbing means the two sides don't have to be equal any more. The wheel with grip can take several times as much as the one without. Four times, say, depending on how it's built.",
+     "spoken": "And that rubbing means the two sides don't have to be equal any more. The wheel with grip can take several times as much as the one without. Four times, say, depending on how it's built.",
+     "seed": 7,
+     "start": 34.337,
+     "duration": 10.85
+    },
+    {
+     "text": "So back to the ice. The slippery wheel can hold forty. The good one now gets up to a hundred and sixty. That's two hundred altogether, instead of eighty. And it did it without waiting for anything to slip.",
+     "spoken": "So back to the ice. The slippery wheel can hold forty. The good one now gets up to a hundred and sixty. That's two hundred altogether, instead of eighty. And it did it without waiting for anything to slip.",
+     "seed": 7,
+     "start": 45.637,
+     "duration": 12.057
+    },
+    {
+     "text": "But people get carried away with these. Lift that wheel right off the ground, and it can't hold anything. And four times nothing is still nothing. So the cleverest one of the lot can be beaten by a wheel in the air.",
+     "spoken": "But people get carried away with these. Lift that wheel right off the ground, and it can't hold anything. And four times nothing is still nothing. So the cleverest one of the lot can be beaten by a wheel in the air.",
+     "seed": 7,
+     "start": 58.145,
+     "duration": 12.661
+    },
+    {
+     "text": "There's an old trick for that. Touch the brake, very gently, while you're on the power. Now the wheel in the air has got something to push against. So the other side gets four times that, and off you go.",
+     "spoken": "There's an old trick for that. Touch the brake, very gently, while you're on the power. Now the wheel in the air has got something to push against. So the other side gets four times that, and off you go.",
+     "seed": 7,
+     "start": 71.256,
+     "duration": 11.672
+    }
+   ]
+  },
+  {
+   "scene": "05-brake",
+   "file": "05-brake.flac",
+   "start": 236.559,
+   "duration": 38.618,
+   "sha256": "e44129b3e2b4258324bd1161fb212e0d8c7f0a90c584264cbd60dbdb281852f9",
+   "take": "f9acb0f32f624c308a5d7b2ac51c9218179a9a24afa6c636dc0b9597bff17e0c",
+   "paragraphs": [
+    {
+     "text": "That's such a good trick that carmakers taught it to a computer.",
+     "spoken": "That's such a good trick that carmakers taught it to a computer.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.754
+    },
+    {
+     "text": "Your car already has a sensor on every wheel, and brakes that it can work by itself. So when one wheel starts to spin, it brakes that wheel, and only that one. The differential can't tell the difference between a brake and a road. It feels something pushing back, and it sends the same amount to the other side.",
+     "spoken": "Your car already has a sensor on every wheel, and brakes that it can work by itself. So when one wheel starts to spin, it brakes that wheel, and only that one. The differential can't tell the difference between a brake and a road. It feels something pushing back, and it sends the same amount to the other side.",
+     "seed": 7,
+     "start": 4.204,
+     "duration": 18.346
+    },
+    {
+     "text": "It hardly costs anything, because all the parts are there already. That's why so many ordinary cars have it. But you're using the engine to fight the brakes, so it wastes power, and it gets hot. It's for getting you out of a car park. You wouldn't cross a desert with it.",
+     "spoken": "It hardly costs anything, because all the parts are there already. That's why so many ordinary cars have it. But you're using the engine to fight the brakes, so it wastes power, and it gets hot. It's for getting you out of a car park. You wouldn't cross a desert with it.",
+     "seed": 7,
+     "start": 23.0,
+     "duration": 15.618
+    }
+   ]
+  },
+  {
+   "scene": "06-two-more",
+   "file": "06-two-more.flac",
+   "start": 275.977,
+   "duration": 102.837,
+   "sha256": "a1a7818ad24c1920d7f4e764750e9647e7736d2620101deb9ba94316cf91ab0c",
+   "take": "4fd4825c0dea579b363311ddefa85d279790e9e65296dfa0296545e3d012dd94",
+   "paragraphs": [
+    {
+     "text": "Now let's make it harder. Drive all four wheels.",
+     "spoken": "Now let's make it harder. Drive all four wheels.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 2.836
+    },
+    {
+     "text": "In a corner, it isn't only left and right that disagree. The front wheels swing wider than the back ones. Go round a bend with a radius of ten metres, and by a quarter of the way round, the front of our car has gone about half a metre further than the back. And unlike left and right, this one does change.",
+     "spoken": "In a corner, it isn't only left and right that disagree. The front wheels swing wider than the back ones. Go round a bend with a radius of ten metres, and by a quarter of the way round, the front of our car has gone about half a metre further than the back. And unlike left and right, this one does change.",
+     "seed": 7,
+     "start": 3.286,
+     "duration": 17.741
+    },
+    {
+     "text": "The tighter the bend, the bigger it gets. So front and back need to be able to turn at different speeds too.",
+     "spoken": "The tighter the bend, the bigger it gets. So front and back need to be able to turn at different speeds too.",
+     "seed": 7,
+     "start": 21.477,
+     "duration": 6.294
+    },
+    {
+     "text": "A lot of proper off roaders just don't let them. They have a box behind the gearbox, called a transfer case, and when you choose four wheel drive, it locks the front and the back together.",
+     "spoken": "A lot of proper off roaders just don't let them. They have a box behind the gearbox, called a transfer case, and when you choose four wheel drive, it locks the front and the back together.",
+     "seed": 7,
+     "start": 28.221,
+     "duration": 11.031
+    },
+    {
+     "text": "On sand or mud, that's what you want. On dry road, it's the same old problem. The front wants to go further, it can't, and the whole system winds itself up. That's why the handbook tells you to keep it for loose ground.",
+     "spoken": "On sand or mud, that's what you want. On dry road, it's the same old problem. The front wants to go further, it can't, and the whole system winds itself up. That's why the handbook tells you to keep it for loose ground.",
+     "seed": 7,
+     "start": 39.701,
+     "duration": 12.446
+    },
+    {
+     "text": "So here's what those letters mean. Two H is two wheel drive, in high range. That's ordinary driving. Four H is all four wheels, locked front to back, at normal speeds. Snow, or gravel.",
+     "spoken": "So here's what those letters mean. two aitch is two wheel drive, in high range. That's ordinary driving. four aitch is all four wheels, locked front to back, at normal speeds. Snow, or gravel.",
+     "seed": 7,
+     "start": 52.597,
+     "duration": 11.206
+    },
+    {
+     "text": "And four L is all four, in low range. Remember the planetary gears? There's often a set in here. Hold the ring still, and everything slows down again. On one Jeep, it's by two point seven times. On the serious one, it's four. So you can creep down a rock face, at walking pace, with the engine holding you back.",
+     "spoken": "And four ell is all four, in low range. Remember the planetary gears? There's often a set in here. Hold the ring still, and everything slows down again. On one Jeep, it's by two point seven times. On the serious one, it's four. So you can creep down a rock face, at walking pace, with the engine holding you back.",
+     "seed": 7,
+     "start": 64.253,
+     "duration": 18.263
+    },
+    {
+     "text": "You'll notice there usually isn't a two L. In four L, all that extra torque has two ways to go, front and back. With only the back wheels, one shaft would have to take the lot. So on some trucks, the lever simply won't go there unless the front's joined in. And if the ground's bad enough for low range, you'd want all four wheels anyway.",
+     "spoken": "You'll notice there usually isn't a two ell. In four ell, all that extra torque has two ways to go, front and back. With only the back wheels, one shaft would have to take the lot. So on some trucks, the lever simply won't go there unless the front's joined in. And if the ground's bad enough for low range, you'd want all four wheels anyway.",
+     "seed": 7,
+     "start": 82.966,
+     "duration": 19.871
+    }
+   ]
+  },
+  {
+   "scene": "07-badges",
+   "file": "07-badges.flac",
+   "start": 379.614,
+   "duration": 59.668,
+   "sha256": "d4c12d933b08488d4af53590bfee11f1ea3a6280508249f6f3c138a62ad9f2d5",
+   "take": "372644c9c8df9684b5a80a5c94e1d504ae3a9a4da4be83da99a5a75a4f4adec7",
+   "paragraphs": [
+    {
+     "text": "So what about cars that drive all four wheels all the time, on the road? This is where the names get messy. Four wheel drive, all wheel drive, four by four. There's no rule about who can use which. So ignore the badge, and ask one question. What's in the middle?",
+     "spoken": "So what about cars that drive all four wheels all the time, on the road? This is where the names get messy. Four wheel drive, all wheel drive, four by four. There's no rule about who can use which. So ignore the badge, and ask one question. What's in the middle?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 15.298
+    },
+    {
+     "text": "It could be a lock, like the ones we've just seen. It could be another differential, letting the front and back disagree, exactly like left and right. Or it could be a clutch, that only joins the other two wheels in when they're needed.",
+     "spoken": "It could be a lock, like the ones we've just seen. It could be another differential, letting the front and back disagree, exactly like left and right. Or it could be a clutch, that only joins the other two wheels in when they're needed.",
+     "seed": 7,
+     "start": 15.748,
+     "duration": 13.81
+    },
+    {
+     "text": "Audi's quattro is the perfect example, because it's been all of them. The first one, in nineteen eighty, had a differential in the middle that you could lock by hand. In nineteen eighty six, they put a Torsen there instead. In nineteen ninety eight, the smaller cars got a clutch. And in two thousand and five came one that normally sends sixty percent to the back.",
+     "spoken": "Audi's kwattro is the perfect example, because it's been all of them. The first one, in nineteen eighty, had a differential in the middle that you could lock by hand. In nineteen eighty six, they put a Tor-sen there instead. In nineteen ninety eight, the smaller cars got a clutch. And in two thousand and five came one that normally sends sixty percent to the back.",
+     "seed": 7,
+     "start": 30.009,
+     "duration": 21.086
+    },
+    {
+     "text": "It's the same badge, on completely different machines. So if somebody tells you their car's got quattro, you're allowed to ask, which one?",
+     "spoken": "It's the same badge, on completely different machines. So if somebody tells you their car's got kwattro, you're allowed to ask, which one?",
+     "seed": 7,
+     "start": 51.544,
+     "duration": 8.124
+    }
+   ]
+  },
+  {
+   "scene": "08-push",
+   "file": "08-push.flac",
+   "start": 440.082,
+   "duration": 65.033,
+   "sha256": "7c11960f5dc525410394ca308de4f7ff05cdeb62a9b3297b7d2897a646cb4c22",
+   "take": "d0b6fdb958426b074b5ed151c15e277e7aefe42157a41207dd53e555cec2af99",
+   "paragraphs": [
+    {
+     "text": "There's one more step, and it turns the whole problem round. Everything so far that limits the slipping does the same thing. It takes torque from the faster wheel, and gives it to the slower one. In a corner, the slower wheel is the one on the inside. Push harder on that one, and you're pushing the car out of the bend.",
+     "spoken": "There's one more step, and it turns the whole problem round. Everything so far that limits the slipping does the same thing. It takes torque from the faster wheel, and gives it to the slower one. In a corner, the slower wheel is the one on the inside. Push harder on that one, and you're pushing the car out of the bend.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 18.83
+    },
+    {
+     "text": "What you'd like is the opposite. Think of a rowing boat. Pull harder on one side, and it turns. So push harder on the outside wheel, and you can steer the car with the engine.",
+     "spoken": "What you'd like is the opposite. Think of a rowing boat. Pull harder on one side, and it turns. So push harder on the outside wheel, and you can steer the car with the engine.",
+     "seed": 7,
+     "start": 19.28,
+     "duration": 10.165
+    },
+    {
+     "text": "The trouble is, that wheel's already going faster, and torque won't flow from a slower wheel to a faster one by itself. So you add another pair of gears on each side, that try to spin the wheel even faster than it's going. Close a clutch on that side, and it gets pulled along. It's called torque vectoring. We've gone from letting the wheels disagree, to starting the argument on purpose.",
+     "spoken": "The trouble is, that wheel's already going faster, and torque won't flow from a slower wheel to a faster one by itself. So you add another pair of gears on each side, that try to spin the wheel even faster than it's going. Close a clutch on that side, and it gets pulled along. It's called torque vectoring. We've gone from letting the wheels disagree, to starting the argument on purpose.",
+     "seed": 7,
+     "start": 29.895,
+     "duration": 22.664
+    },
+    {
+     "text": "And an electric car can do it with two motors, one for each wheel. There's no differential in between them at all. After a hundred years of gears, the best answer might be to give each wheel its own engine.",
+     "spoken": "And an electric car can do it with two motors, one for each wheel. There's no differential in between them at all. After a hundred years of gears, the best answer might be to give each wheel its own engine.",
+     "seed": 7,
+     "start": 53.009,
+     "duration": 12.024
+    }
+   ]
+  },
+  {
+   "scene": "09-made-of",
+   "file": "09-made-of.flac",
+   "start": 505.915,
+   "duration": 49.817,
+   "sha256": "f482d929016dc2704fbc180044126dba4cdb3d446518254e1267f06ad444b26e",
+   "take": "e1c9b71babd0632dcb36acf739a12098c57b51aa70e5994ce25e89568cca751b",
+   "paragraphs": [
+    {
+     "text": "There's a reason your mechanic won't sell you just the ring gear, the big one that drives all of this. It's made as a pair with the pinion, the small gear that turns it. They're finished together, and matched, and you don't split them up. To set them up, you paint the teeth, turn them, and look at the mark they leave. If it's in the wrong place, it'll whine for the rest of its life.",
+     "spoken": "There's a reason your mechanic won't sell you just the ring gear, the big one that drives all of this. It's made as a pair with the pinion, the small gear that turns it. They're finished together, and matched, and you don't split them up. To set them up, you paint the teeth, turn them, and look at the mark they leave. If it's in the wrong place, it'll whine for the rest of its life.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 22.054
+    },
+    {
+     "text": "The spider gears look far too small. They can be, because most of the time, they hardly turn. But sit there spinning one wheel in the snow, and they're going flat out, on a plain steel pin, without much oil getting to them. Do it for long enough, and the gear can weld itself to the pin.",
+     "spoken": "The spider gears look far too small. They can be, because most of the time, they hardly turn. But sit there spinning one wheel in the snow, and they're going flat out, on a plain steel pin, without much oil getting to them. Do it for long enough, and the gear can weld itself to the pin.",
+     "seed": 7,
+     "start": 22.504,
+     "duration": 16.735
+    },
+    {
+     "text": "And drifters sometimes weld them together on purpose. It's the cheapest way there is to lock a differential. It also means that car now argues with every corner it meets.",
+     "spoken": "And drifters sometimes weld them together on purpose. It's the cheapest way there is to lock a differential. It also means that car now argues with every corner it meets.",
+     "seed": 7,
+     "start": 39.69,
+     "duration": 10.127
+    }
+   ]
+  },
+  {
+   "scene": "10-end",
+   "file": "10-end.flac",
+   "start": 556.532,
+   "duration": 38.032,
+   "sha256": "1161e8fca154be0d31d96e68c40cd083894dcd917941d86dcfadab0f3eeaa3d0",
+   "take": "8116594865b7b76f49dedc11cad531f43be8b5dbdd31d1af03fa9205be699d2d",
+   "paragraphs": [
+    {
+     "text": "So how do you stop one wheel spinning? You lock it, or you rub it, or you brake it. And every one of those is somebody deciding how much disagreement they can live with.",
+     "spoken": "So how do you stop one wheel spinning? You lock it, or you rub it, or you brake it. And every one of those is somebody deciding how much disagreement they can live with.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.874
+    },
+    {
+     "text": "So here's where we are. In first gear, more than five thousand newton metres comes out of the differential in our car. In a straight line, about two and a half thousand goes to each wheel. That's the most our engine, and all our gears, can do on paper.",
+     "spoken": "So here's where we are. In first gear, more than five thousand newton metres comes out of the differential in our car. In a straight line, about two and a half thousand goes to each wheel. That's the most our engine, and all our gears, can do on paper.",
+     "seed": 7,
+     "start": 10.324,
+     "duration": 14.465
+    },
+    {
+     "text": "And it still hasn't moved the car. All we've done is twist a wheel. Something has to turn that twist into a push. And it has to happen here, where the rubber touches the road. In a part of the wheel that isn't even moving.",
+     "spoken": "And it still hasn't moved the car. All we've done is twist a wheel. Something has to turn that twist into a push. And it has to happen here, where the rubber touches the road. In a part of the wheel that isn't even moving.",
+     "seed": 7,
+     "start": 25.239,
+     "duration": 12.793
+    }
+   ]
+  }
+ ]
+}
