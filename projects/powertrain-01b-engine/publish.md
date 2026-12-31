@@ -32,8 +32,14 @@ Photo credits
 
 CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
+#turbo #engine #cars
+
+**Tags** (paste into the Tags box, not the description)
+
+how a turbo works, turbocharger explained, supercharger vs turbo, supercharger explained, turbo lag, wastegate, intercooler, blow off valve, engine knock, boost, more horsepower, 2JZ, 700 horsepower, Toyota Supra, VTEC explained, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
+
 **Settings**
-- Thumbnail: `thumbnail.jpg`
+- Thumbnail: [01b-engine-2of4-700-horsepower.jpg](../powertrain/thumbnails/01b-engine-2of4-700-horsepower.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No

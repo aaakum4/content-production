@@ -30,8 +30,14 @@ Photo credits
 
 CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
+#engine #rotary #cars
+
+**Tags** (paste into the Tags box, not the description)
+
+engine types explained, V8 vs straight six, boxer engine, flat plane crank, V8 burble, how a diesel engine works, diesel vs petrol, rotary engine explained, Wankel engine, Mazda rotary, hybrid engine, V6 engine, inline 6, engine efficiency, Formula 1 engine, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
+
 **Settings**
-- Thumbnail: `thumbnail.jpg`
+- Thumbnail: [01c-engine-3of4-so-many-shapes.jpg](../powertrain/thumbnails/01c-engine-3of4-so-many-shapes.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No

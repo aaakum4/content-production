@@ -20,8 +20,8 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 4. **Find visuals.** Search open footage first and log it in `credits.csv`.
 5. **Narration.** `narration` skill.
 6. **Build scenes** to `timings.json`, then a preview. **Approval.**
-7. **Final render, then publishing details:** title, description with credits, thumbnail,
-   and "AI use" set to Yes.
+7. **Final render, then publishing details:** title, description with chapters, credits and
+   three hashtags, tags (under 500 characters), thumbnail, and "AI use" set to Yes.
 
 ## Script
 
