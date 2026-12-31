@@ -1,0 +1,74 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,6.3,joint,"macro on black, left number steady at 1,000",Perfectly steady
+01-hook,2,7.0,joint,"second shaft swings 940 to 1,064",Not steady
+01-hook,3,5.3,joint,two marks drift apart and come back,Twice every turn
+01-hook,4,15.2,car,"wheel jumps a bump, shaft bends behind the gearbox",How do you drive that?
+02-gap,1,15.2,car,"gearbox tail, shaft end in open air, 1,634 Nm","1,634 Nm, on paper"
+02-gap,2,5.6,car,camera pulls back along the gap to the rear wheels,It's needed over there
+02-gap,3,7.3,car,"rigid bar drops in, bump, bar snaps",Without a joint
+02-gap,4,11.3,drawing,"bar tilts as the wheel rises, a gap opens",It has to get longer too
+02-gap,5,14.9,photo,"hilux, side view drawing over it: solid axle swings",The whole axle moves
+02-gap,6,18.2,car,"differential held on rubber, side shafts swing",Only the short ones move
+02-gap,7,10.6,car,two names appear,Driveshaft. Side shafts.
+02-gap,8,9.3,card,"carry the twist, bend, change length",Three jobs
+03-tube,1,9.3,drawing,"shaft cut in half, empty",Why is it hollow?
+03-tube,2,12.3,drawing,"end of a solid bar twisted: orange rim, idle middle",The middle does nothing
+03-tube,3,9.6,drawing,"middle drains outwards into a tube, weight unchanged","Same weight, wider"
+03-tube,4,22.2,drawing,"bar winds up, tube barely moves; size labels",18 times stiffer
+03-tube,5,15.2,joint,splined end slides in and out while turning,Splines
+03-tube,6,6.3,joint,"one end tilts, stops",Still can't bend
+04-simple-joint,1,7.6,joint,"appears as an old ink drawing, then becomes solid",A universal joint
+04-simple-joint,2,11.6,joint,"one fork rocks, then the other, then both turning",Two forks and a cross
+04-simple-joint,3,6.0,chart,"steady line in, wavy line out",Where does that come from?
+04-simple-joint,4,10.6,joint,"camera locked to the cross, two circles drawn, one tilted","Two circles, one tilted"
+04-simple-joint,5,14.9,joint,"slow quarter turn, cross leans, one side gets ahead","It pushes ahead, then holds back"
+04-simple-joint,6,18.6,drawing,"tilted plate seen as an oval, dot rushes and dawdles",Tilt a plate
+04-simple-joint,7,10.6,chart,"angle dial 10, 20, 30: 3, 12, 29 percent peak to peak","Double the angle, four times worse"
+04-simple-joint,8,11.6,car,"shudders, mirror blurs",You'd feel it in your teeth
+05-cancelling,1,6.3,joint,second joint appears at the far end,Why doesn't your car shake?
+05-cancelling,2,12.6,joint,"three speed lines: flat, wavy, flat",The mistakes cancel
+05-cancelling,3,10.6,joint,middle line turns blue,It keeps it to itself
+05-cancelling,4,14.3,joint,"one joint turned a quarter turn, third line doubles",Out of line: they add up
+05-cancelling,5,19.2,joint,"labelled side view on pale, slow","Splines, joint, tube, joint"
+05-cancelling,6,13.6,joint,back to 3D over rough ground,That's a driveshaft
+05-cancelling,7,2.3,drawing,"steering wheel turns, front wheels turn",Now try the front ones
+06-front-wheels,1,13.3,cvjoint,"front wheel steers and bounces, angle number restless",Up to about 50 degrees
+06-front-wheels,2,10.3,chart,two-joint trick fails: last line wavy,The angles never match
+06-front-wheels,3,12.3,drawing,two pencils meet at a mirror,What if there's no mistake?
+06-front-wheels,4,12.9,drawing,"mirror plane glows, both sides turn together",Meet in the mirror
+06-front-wheels,5,5.6,cvjoint,"cut open, bending, sheet of light on the halfway plane",Constant velocity
+06-front-wheels,6,15.9,cvjoint,"exploded, each part blue on its name","Cup, inner, six balls"
+06-front-wheels,7,13.6,cvjoint,cage tilts by half: 40 and 20,The cage: always halfway
+06-front-wheels,8,5.0,chart,"flat in, flat out, angle dial swinging","Steady in, steady out"
+06-front-wheels,9,13.9,cvjoint,inner end slides as the wheel bounces,"One bends, one slides"
+06-front-wheels,10,12.3,photo,cv-shaft,One at each end
+07-layouts,1,7.6,car,"from above on pale, parts lift out",Where do you put it all?
+07-layouts,2,14.3,photo,"mini-bay, engine drawn sideways over it",No long shaft
+07-layouts,3,13.9,drawing,"front tyres with two arrows each, unequal side shafts",Steer and pull at once
+07-layouts,4,13.6,car,"Supra from above, shaft and tunnel lit","Long shaft, tunnel, weight"
+07-layouts,5,11.6,photo,rear-gearbox-dtm,Gearbox at the back
+07-layouts,6,15.9,photo,"awd-whole-line, slow pan front to back",The whole line
+07-layouts,7,5.3,card,"four layouts: space, weight, grip",Always a trade
+08-spring,1,6.3,drawing,white line on a shaft curls into a spiral,Exaggerated
+08-spring,2,16.2,drawing,"Supra side shaft, 29 mm by 52 cm, twists 8 degrees",About 8 degrees
+08-spring,3,16.2,clip,launch,Axle hop
+09-whirl,1,13.9,drawing,skipping rope bows out as it speeds up,Only speed
+09-whirl,2,16.6,drawing,"steel tube at 4,000, 5,000, 6,000 bows and tears loose",It runs away
+09-whirl,3,12.9,chart,"1.27 m tube: 6,000. Our car flat out: 6,500",Faster than its limit
+09-whirl,4,15.6,drawing,"tube splits in two with a bearing between, stays straight","Half as long, four times the speed"
+09-whirl,5,9.3,drawing,carbon tube takes its place,Stiffer and lighter
+09-whirl,6,18.6,drawing,"Supra shaft from the side, three joints lit in turn, last one rubber",Two joints and a ring of rubber
+09-whirl,7,17.6,drawing,small square of steel turns blue,A balance weight
+10-made-of,1,16.9,drawing,"flat strip rolls into a tube, weld runs along it",Rolled and welded
+10-made-of,2,18.2,drawing,"side shaft glows in a ring, then water",Heat only the skin
+10-made-of,3,16.2,cvjoint,"balls rolling in grease, close","One squirt, for years"
+10-made-of,4,11.9,photo,fibre-winding,Wound like thread
+11-failure,1,10.9,photo,"cv-shaft, boot picked out in blue",The cheapest part
+11-failure,2,7.3,cvjoint,"boot splits, grease flies, grit gets in","Grease out, grit in"
+11-failure,3,8.3,car,"turning out of a junction, clicking","Click, click, click"
+11-failure,4,13.6,card,"clunk, then shake",A clunk. A shake.
+11-failure,5,13.3,drawing,"boot, joint and shaft side by side, boot blue",It's always the small part
+12-end,1,8.0,car,"along the whole line, 1,634 Nm the whole way","Refuses to twist, lets the rest go"
+12-end,2,16.2,car,number turns blue,"Same in, same out"
+12-end,3,7.3,car,closed lump between the back wheels,"One in, two out"
+12-end,4,11.6,drawing,"from above, outside wheel pulls ahead in a bend",One of them has to be wrong

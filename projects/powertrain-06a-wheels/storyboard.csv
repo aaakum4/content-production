@@ -1,0 +1,50 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,6.0,clip,"wheel-side, live number 100 km/h",The top is doing 200
+01-hook,2,5.3,tyre,"side view, arrows 200, 100, 0",The bottom is doing 0
+01-hook,3,9.0,photo,wheel-blur,"Down, still, up"
+01-hook,4,13.9,car,whole line flashes past: flame to rubber,All of it ends here
+01-hook,5,2.3,tyre,"close on the patch, car moving above",So how does it move a car?
+02-push,1,11.3,car,"one back wheel, twisting arrow 2,560 Nm",A twist isn't a push
+02-push,2,4.6,car,"hung in the air, wheels spinning",Without the road: nowhere
+02-push,3,7.0,tyre,twist unrolls into a push at the road,Pushes the road back
+02-push,4,10.6,tyre,"equal arrow forwards, blue",The road pushes you
+02-push,5,16.2,clip,dyno,"Here, the rollers move instead"
+02-push,6,21.9,tyre,ruler hub to road 32 cm; outlined arrow 16 kN,"Asked for: 16,000 newtons"
+02-push,7,10.3,drawing,"small and large wheel, same twist, shorter arrow",The wheel is a gear too
+02-push,8,5.6,tyre,"under glass, four patches glow",Ask with what?
+03-patch,1,7.0,tyre,"under glass, car drives over us",The only parts that touch
+03-patch,2,9.9,drawing,one patch beside a flat hand,About one hand each
+03-patch,3,5.3,drawing,four patches slide onto a sheet of A4,One sheet of paper
+03-patch,4,14.6,drawing,"air pressure on the flat part, weight above",Weight divided by pressure
+03-patch,5,11.3,drawing,"narrow and wide tyre, patches change shape","Wider, but shorter"
+03-patch,6,16.9,photo,"asphalt, dives in until it's mountains",Only 5 to 10 percent touches
+03-patch,7,9.0,drawing,sheet of paper shrinks to a playing card,For the whole car
+04-rubber,1,6.3,photo,"asphalt, very close",How does it hold on?
+04-rubber,2,13.3,drawing,"rubber dragged over a stone, slow to close behind",It squashes round
+04-rubber,3,10.3,drawing,arrows on the front of the stone only,That's grip
+04-rubber,4,13.3,drawing,"molecules stick, stretch, let go, stick",And it sticks
+04-rubber,5,14.6,drawing,"water spreads, molecules can't reach",Rain takes one of the two
+04-rubber,6,12.3,chart,"down and sideways arrows equal, 1.0",Equal: a grip of one
+04-rubber,7,14.6,chart,"sideways arrow longer, 1.1",One isn't the limit
+05-last-clutch,1,10.9,tyre,"bristles from the side on pale, slow",Picture a brush
+05-last-clutch,2,5.0,tyre,"rolling free, bristles straight","Down, still, up"
+05-last-clutch,3,17.2,tyre,"power on, bristles lean and flick free",They bend
+05-last-clutch,4,10.6,tyre,105 beside 100,Turns 105 to go 100
+05-last-clutch,5,10.3,clutch,side view for a second beside the tyre,Slip
+05-last-clutch,6,6.6,chart,"slip against push, dot climbs","More slip, more push"
+05-last-clutch,7,18.9,chart,"peak at 15 percent, one braking test on dry asphalt",There's always a peak
+05-last-clutch,8,8.3,tyre,bristles all let go at once,"Past it, less grip"
+05-last-clutch,9,12.6,clutch,"spinning beside still, dissolves into a tyre on the road",The road is standing still
+05-last-clutch,10,8.6,tyre,"large, held",The last clutch
+06-too-much,1,18.2,chart,"gear hills again, 16 falls to 15",Remember this?
+06-too-much,2,14.9,chart,"flat line drops to 9.6, orange above it",What the tyres can hold
+06-too-much,3,12.6,clip,burnout-start,Asked 15. Got 9.5.
+06-too-much,4,15.6,chart,"crossing point near 80 km/h, tyres left, engine right","Below 80, the tyres decide"
+06-too-much,5,8.6,car,"320 climbs to 1,000",What if we add power?
+06-too-much,6,16.9,chart,"hills grow, line still, crossing slides to 260","On paper, stuck until 260"
+06-too-much,7,9.3,drawing,two cars leave together,Just harder to drive
+06-too-much,8,10.6,chart,"flat line alone, blue",This is all you get
+07-end,1,10.9,tyre,"rolling at 100, patch still",The road pushes you
+07-end,2,6.6,tyre,"outline 15, solid 9.6",Only what the rubber can hold
+07-end,3,6.3,chart,small arrow lifts the line,Lift the line
+07-end,4,11.9,tyre,"patch grows, warms, then water slides in",Part two

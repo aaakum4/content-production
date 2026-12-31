@@ -1,0 +1,38 @@
+# Publishing details
+
+**Title:** Why Car Engines Come in So Many Shapes
+
+**Other titles to test**
+- The Engine With No Pistons (and Other Odd Ideas)
+- V8, Boxer, Diesel, Rotary: Which Is Best?
+
+**Description**
+
+One engine has no pistons. One has no spark plugs. One lies completely flat. They all do the same job.
+This is why nobody agrees on what an engine should look like, and what each kind gives up to get what it wants.
+
+This is part 3 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
+
+0:00 Same job, different engines
+0:37 Straight six, V6, V8 and flat
+2:31 Diesel
+3:56 Rotary
+5:49 Hybrids
+7:03 From 4 percent to 50 percent
+8:10 So which is best?
+
+The narration uses an AI voice, used with permission.
+
+Photo credits
+- "Stena Hollandica, Engine room (15232774475)" by Roel Hemkes from Amersfoort, Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Stena_Hollandica,_Engine_room_(15232774475).jpg (cropped)
+- "2016 Williams FW38 Formula 1 Car (53436323345)" by David Merrett from Daventry, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2016_Williams_FW38_Formula_1_Car_(53436323345).jpg (cropped)
+- Public domain and CC0: Retired electrician, Warren K. Leffler
+
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+**Settings**
+- Thumbnail: `thumbnail.jpg`
+- Altered or synthetic content: Yes
+- Captions: upload the `.srt` file from the final download
+- Made for kids: No
+- Category: Education

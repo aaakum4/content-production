@@ -1,0 +1,66 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,3.6,clip,"shift-knob, hand pulls into sixth",Pull away in sixth
+01-hook,2,9.3,car,"green light, engine 700 to 100, shudders and dies",It needs 700. It gets 100.
+01-hook,3,10.3,car,"leaps away in first, engine 6,800, speed stuck at 68",Out of revs at 68 km/h
+01-hook,4,14.3,chart,"two dials: narrow blue engine band, wide road speed","One narrow band, every speed"
+01-hook,5,8.0,gearbox,"camera flies down the clutch shaft into the dark, teeth catch the light",The gearbox
+02-trade,1,13.9,clip,"bike-chain, then gears turning",What does a gear do?
+02-trade,2,12.6,drawing,"long lever lifts a heavy block; big hand movement, small lift","Easier, but further"
+02-trade,3,15.9,drawing,levers fan out in a circle and become a toothed wheel,A lever that never runs out
+02-trade,4,19.6,drawing,"small gear drives big gear, equal push arrows where they touch","Further out, more torque"
+02-trade,5,10.6,drawing,"same two gears with turn counters, 4 to 1","More torque, less speed"
+02-trade,6,12.3,chart,"bars: torque up, speed down, power never moves",Speed for torque
+02-trade,7,22.9,car,"gearbox lit; running total 427 to 1,634 Nm","427 Nm in, 1,634 Nm out"
+02-trade,8,9.3,clutch,"cutaway flashes blue, note beside it",A stronger clutch than episode 2
+02-trade,9,8.0,chart,"two spinning shafts: 4,000 and 1,045 rpm",The price: a quarter of the speed
+03-why-six,1,8.6,car,"first gear, speed stuck at 68 km/h",Why six?
+03-why-six,2,9.9,chart,push against speed; first gear draws a tall narrow hill,"First: huge push, short road"
+03-why-six,3,11.6,chart,"second to sixth draw themselves, lower and wider",Each gear covers more road
+03-why-six,4,12.3,chart,a dot climbs one hill and hops to the next,Hop from hill to hill
+03-why-six,5,10.9,chart,"rpm falls 6,800 to 4,193 at the change",Back where it's strong
+03-why-six,6,10.9,chart,"wide steps with a hole, close steps without",Big steps leave a hole
+03-why-six,7,16.2,car,"cruising at 110; third 4,845 rpm, sixth 2,280","Same speed, half the revs"
+03-why-six,8,6.6,drawing,"six numbers float in space, waiting","Six trades, one box"
+04-box,1,6.6,photo,"manual-cutaway, slow push in",Inside a real one
+04-box,2,12.6,gearbox,"casing fades, three shafts explode apart and close, each blue on its name",Input. Layshaft. Output.
+04-box,3,16.2,gearbox,"power path glows: in, down, along, up, out","Down, along, and back up"
+04-box,4,12.9,gearbox,"gear pairs light in turn: 1 2 3 4 6, gap at 5",Small drives big. Big drives small.
+04-box,5,9.3,gearbox,"every pair turns together, hold",All of them. All the time.
+04-box,6,13.3,gearbox,"all fixed to the output shaft: jolt, stop",Without it: locked solid
+04-box,7,12.9,gearbox,"output gears blue, spinning free on a still shaft","They spin on the shaft, not with it"
+04-box,8,9.6,gearbox,"engine roars, output still",Neutral
+04-box,9,4.3,gearbox,sleeve between two free gears catches the light,Something has to grab one
+05-choosing,1,10.3,clip,"shift-knob, hand moves the stick",What does the stick move?
+05-choosing,2,9.9,gearbox,"stick moves rod, rod moves fork, fork moves sleeve",The sleeve
+05-choosing,3,17.9,gearbox,"close: sleeve slides, small teeth drop in",Dog teeth
+05-choosing,4,5.0,gearbox,"gear and shaft light together, output number jumps from 0",One gear in charge
+05-choosing,5,17.2,gearbox,"swing to labelled side view on pale, slow; parts named one at a time","Input, layshaft, output, sleeves, forks"
+05-choosing,6,11.6,gearbox,"side view: first gear path, then third",Only the way back up changes
+05-choosing,7,14.6,gearbox,"side view: sleeve joins input to output, layshaft path dark",Fifth: straight through
+05-choosing,8,5.3,gearbox,"swing back to 3D, running in fifth","One problem, and you can hear it"
+06-synchro,1,9.0,card,"black, the crunch heard first, then the words",What was that noise?
+06-synchro,2,18.2,synchro,"two rows of teeth at 6,800 and 4,855","2,000 revs too fast"
+06-synchro,3,9.9,synchro,"clutch side goes grey, metal still spinning",Still spinning
+06-synchro,4,9.0,synchro,brass ring turns blue,Who matches the speeds?
+06-synchro,5,21.2,synchro,"cutaway: cone slides onto cone, orange where it rubs",A tiny clutch
+06-synchro,6,12.9,synchro,"cones nest: three, two, one",Three cones for first and second
+06-synchro,7,13.6,synchro,"slow: ring twists, its teeth block the sleeve",Not yet
+06-synchro,8,9.0,synchro,"speeds match, twist relaxes, sleeve clicks through",Click
+06-synchro,9,7.6,clip,"shift-knob at normal speed, small ring diagram over it",That's the push you feel
+06-synchro,10,12.3,gearbox,"runs up through the gears, 3D",That's a manual gearbox
+06-synchro,11,2.7,card,"goes dark, whine rises",Not everyone is polite
+07-dogs,1,8.6,clip,rally-240sx,No time to match speeds
+07-dogs,2,11.9,synchro,cone vanishes; five big teeth replace dozens,A dog box
+07-dogs,3,10.6,synchro,gentle: teeth chip. Hard: they lock,Gentle makes it worse
+07-dogs,4,11.6,drawing,straight teeth beside slanted teeth,The whine comes from here
+08-money-shift,1,9.3,drawing,"gear stick gate from above: third towards fourth, lands in second","Third, to second"
+08-money-shift,2,11.6,synchro,"ring rubs, speeds match, sleeve goes home",It does what you asked
+08-money-shift,3,8.3,chart,154 km/h against second gear's limit of 110,44 too fast
+08-money-shift,4,16.9,gearbox,"power arrows reverse; engine 7,000, 8,000, 9,524",The wheels drive the engine
+08-money-shift,5,9.9,chart,"fuel line cut to zero, revs keep climbing",The limiter only cuts fuel
+08-money-shift,6,11.9,engine,"one rod at the top of its stroke, stretching, force nearly doubles",Nearly twice the pull
+08-money-shift,7,3.0,card,"number spins like a petrol pump, stops on question marks",A money shift
+09-end,1,9.3,car,"the green light again, first gear lit",Because what you want keeps changing
+09-end,2,7.6,chart,"dot hops along the hills, engine needle stays in its band",One slice at a time
+09-end,3,12.9,drawing,"hand fades, stick moves by itself",Could the car do it?
+09-end,4,10.6,planetary,"turns out of the dark, unnamed",Part two

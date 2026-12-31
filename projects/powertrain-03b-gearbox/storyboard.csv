@@ -1,0 +1,47 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,7.0,car,"pulls away, gear number climbs 1 2 3, no pedal",Nobody's touching anything
+01-hook,2,6.6,chart,push drops to zero at every manual change,Every change leaves a gap
+01-hook,3,20.2,gearbox,"recap in ten seconds: bike, three shafts, sleeve, ring, 427 to 1,634",Part one in ten seconds
+01-hook,4,5.3,drawing,"hand, pedal and gap fade out one at a time",No hand. No pedal. No gap.
+02-planetary,1,12.3,drawing,"mechanical hand works clutch and stick, push drops to zero",A robot still leaves the gap
+02-planetary,2,8.0,clip,"planetary-1953, dissolves into our own version",Planetary gears
+02-planetary,3,10.9,planetary,each part blue on its name,Sun. Planets. Ring.
+02-planetary,4,10.9,planetary,"all parts spin free, going nowhere","Drive one, hold one"
+02-planetary,5,13.6,planetary,"ring gripped in orange, sun drives, counter 3 to 1",Hold the ring: 3 to 1
+02-planetary,6,6.0,planetary,"sun gripped, ring drives, 1.5 to 1",Hold the sun: 1.5 to 1
+02-planetary,7,4.3,planetary,"two parts locked, turns as a block",Lock two: 1 to 1
+02-planetary,8,8.0,planetary,"carrier gripped, ring turns backwards",Hold the carrier: reverse
+02-planetary,9,15.9,planetary,"one grip lets go as another takes hold, push line barely dips",No gap
+02-planetary,10,12.6,photo,"auto-cutaway, then four sets and eight numbers over it","4 sets, 5 grips, 8 gears"
+03-fluid,1,6.3,clutch,fades away at a red light,Where did the pedal go?
+03-fluid,2,18.2,converter,"side view: two fans in air, then sealed in oil; one starts the other",Oil does it
+03-fluid,3,11.3,photo,converter-cutaway,A torque converter
+03-fluid,4,22.2,converter,"third small wheel turns blue, oil bounces back into the push",The stator
+03-fluid,5,11.6,converter,live number x2.0 slides to x1.0,"Double, then nothing"
+03-fluid,6,9.6,converter,orange spreads through the oil,Slip makes heat
+03-fluid,7,14.6,drawing,7.5 kW beside three boiling kettles,Three kettles
+03-fluid,8,24.9,drawing,"split: manual splash, automatic pipes and cooler",One sheds heat. One needs a cooler.
+03-fluid,9,10.6,converter,"plate closes, fans lock, orange fades",They put the clutch back
+04-two-more,1,7.0,chart,two columns: waste against gap,Can you have both?
+04-two-more,2,12.9,drawing,"two paths, blue odd gears, grey even gears",Two gearboxes in one
+04-two-more,3,11.6,photo,twin-clutch,Twin clutch
+04-two-more,4,17.6,drawing,"two pulleys and a belt, ratio slides smoothly",No gears at all: a CVT
+04-two-more,5,10.3,chart,"engine flat, road speed climbs","Perfect, on paper"
+04-two-more,6,12.9,drawing,"pulleys squeeze harder, orange at the belt",Squeezing costs energy
+04-two-more,7,12.3,chart,"fuel saved against number of gears, flat after seven",About seven is enough
+05-material,1,8.6,photo,"gears-close-2, one tooth picked out",One small tooth
+05-material,2,15.6,drawing,"two curved teeth roll, speed line flat",The curve keeps it steady
+05-material,3,24.2,drawing,"straight teeth clap, slanted teeth share",Slanted is quieter
+05-material,4,15.9,drawing,"hard tooth chips, soft tooth flattens","Hard, or tough?"
+05-material,5,9.9,drawing,spinning cutter rolls teeth into a soft blank,Cut while it's soft
+05-material,6,11.9,drawing,"furnace, carbon dots soak in about 1 mm","Carbon, one millimetre deep"
+05-material,7,14.3,drawing,"tooth cut open: dark skin, light core","Hard skin, tough heart"
+05-material,8,10.3,drawing,"grinding wheel runs along a tooth, then steel shot; a crack stops","Ground, then peened"
+06-dying,1,17.2,synchro,"worn cone slips, teeth clash",Crunch in one gear? That ring.
+06-dying,2,11.6,photo,pitted-tooth,A pit
+06-dying,3,2.7,photo,broken-teeth,And then this
+06-dying,4,10.3,drawing,oil turns from red to brown,Cooked oil
+07-end,1,11.3,planetary,"with the two fans glowing behind, car changing up",It chooses what to hold
+07-end,2,6.3,drawing,"four gearboxes in a row, one trade running through","Speed for torque, always"
+07-end,3,10.3,gearbox,"manual again; running total 427 to 1,634","More than 1,600 out the back"
+07-end,4,16.6,car,camera leaves the gearbox tail; far wheel jumps a bump,Steel doesn't bend

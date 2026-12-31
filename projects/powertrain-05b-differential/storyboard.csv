@@ -1,0 +1,47 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,8.0,car,"one wheel screams on ice, other still on dry road","All that grip, doing nothing"
+01-hook,2,5.3,chart,"still wheel blue, big unused number",It can't get at it
+01-hook,3,19.2,diff,"recap in ten seconds: two lines, stick, spider gear",Part one in ten seconds
+01-hook,4,13.9,chart,"40 + 40, with 350 unused",Always equal
+01-hook,5,12.3,drawing,solid axle skids round a dry bend,How do you get both?
+02-lock,1,6.3,photo,jeep-rock,What if you could switch it off?
+02-lock,2,13.3,diff,toothed collar slides across to the frame,A locking differential
+02-lock,3,8.6,chart,ice test: 40 + 350,All of it
+02-lock,4,17.2,clip,wheel-on-rocks,Good on rocks. Not on the way home.
+03-rub,1,6.3,drawing,collar dissolves into a stack of thin plates,Something in between
+03-rub,2,14.3,diff,alternate blue and grey plates between side gear and frame,A clutch
+03-rub,3,9.0,card,"squeeze, grip, size, faces",You know these four
+03-rub,4,12.9,diff,"sloped slots wedge apart, plates squeezed","Drive harder, holds harder"
+03-rub,5,14.9,drawing,plates wear thin; sealed one full of thick fluid beside it,Plates wear. Fluid waits.
+04-sense,1,10.3,car,"from below, differential glows",What does ours use?
+04-sense,2,7.3,torsen,"cutaway, six slanted gears in pairs, slow orbit",Torque sensing
+04-sense,3,15.6,torsen,"gears shove sideways into the case, orange where they press","More torque, more rubbing"
+04-sense,4,11.9,chart,"40 on one side, other climbs 80, 120, 160","Up to four times, say"
+04-sense,5,12.9,chart,"open 80, Torsen 200, locked 390","200, without slipping first"
+04-sense,6,13.9,torsen,"wheel lifts, 40 falls to 0",Four times nothing
+04-sense,7,13.3,car,"foot on the brake, hanging wheel slows, car moves",Touch the brake
+05-brake,1,4.0,card,a brake pedal and a chip,Could the car do that?
+05-brake,2,19.6,diff,"open one: single brake grabs the spinning wheel, both arrows grow","Brake one, push the other"
+05-brake,3,17.2,drawing,brake disc turns orange,"Cheap, but it wastes power"
+06-two-more,1,3.0,drawing,"from above, four lines, all different",Now drive all four
+06-two-more,2,20.6,drawing,"front path longer: 0.5 m at 10 m, nearly 1 m at 5 m",Half a metre further
+06-two-more,3,7.3,drawing,front and back shafts at slightly different speeds,Front and back disagree too
+06-two-more,4,11.9,photo,transfer-cutaway,A transfer case
+06-two-more,5,14.3,drawing,shafts wind up like a spring on dry road,Only for loose ground
+06-two-more,6,11.3,drawing,"one clear lever, positions light in turn; car from above shows driven wheels",2H. 4H.
+06-two-more,7,19.9,planetary,"ring held, output crawls","4L: slower, and stronger"
+06-two-more,8,21.9,drawing,"2L greyed out, one rear shaft glowing",Why no 2L?
+07-badges,1,16.9,card,"4WD, AWD and 4x4 fall in a heap",What's in the middle?
+07-badges,2,14.6,drawing,"car from above, only the middle part swaps","Lock, differential or clutch"
+07-badges,3,21.9,photo,"quattro-1980, dates step 1980, 1986, 1998, 2005","One badge, four machines"
+07-badges,4,7.6,photo,quattro-action,Which one?
+08-push,1,20.6,drawing,"fast bend, inside arrow grows, nose drifts wide",Pushing the wrong wheel
+08-push,2,11.6,drawing,"rowing boat, one oar pulls harder","Pull one side, and it turns"
+08-push,3,23.5,diff,"extra gear and clutch on one side, outside wheel driven faster",Torque vectoring
+08-push,4,13.3,drawing,"electric car, two motors, differential fades",One motor each
+09-made-of,1,25.2,drawing,"ring teeth painted, oval mark on each",A matched pair
+09-made-of,2,18.9,diff,"tiny spider gears at huge speed on a pin, orange",It can weld itself
+09-made-of,3,9.9,drawing,"spider gears as one welded lump, car sideways",The cheapest lock there is
+10-end,1,11.3,diff,"quick run: locked, plates, Torsen, brake, vectoring",How much can you live with?
+10-end,2,16.2,car,"5,120 splits to 2,560 and 2,560, follow one side shaft","2,560 Nm each"
+10-end,3,14.9,tyre,"through the wheel, down the sidewall, to the road",It still hasn't moved

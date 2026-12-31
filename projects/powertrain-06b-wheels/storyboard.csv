@@ -1,0 +1,49 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,8.6,drawing,"two cars at a red light, 320 and 1,000",Same tyres
+01-hook,2,6.6,drawing,"green, wheel to wheel, one smoking",Hardly anything in it
+01-hook,3,5.6,tyre,"under glass, two patches and a hand",Two patches this big
+01-hook,4,22.5,tyre,"recap in ten seconds: twist, bend, push, peak",Part one in ten seconds
+01-hook,5,7.0,chart,flat line with a question mark and an arrow,How do you lift it?
+02-weight,1,15.2,car,"side view, nose lifts, tail sinks",Press down harder
+02-weight,2,18.6,car,number 190 kg front to back,About 190 kg more on the back
+02-weight,3,9.0,drawing,"dragster, front patches shrink",A gift for the back wheels
+02-weight,4,11.9,drawing,"front driven: weight leaves, arrow shorter",The wrong way for the front
+02-weight,5,16.6,chart,"bars 7, 10, 16, outline at 15",All four: 70 percent more to use
+02-weight,6,14.6,chart,past 80 the engine is under both lines,Only while tyres are the limit
+03-lets-go,1,13.6,clip,burnout-night,It feeds itself
+03-lets-go,2,14.9,chart,dot falls off the curve and is nudged back,Ask for less
+03-lets-go,3,16.9,drawing,"circle with one arrow, forward then sideways",One budget to share
+03-lets-go,4,16.2,photo,dragster-smoke,Wrinkled on purpose
+04-heat,1,11.6,clip,race-tyre-change,Temperature
+04-heat,2,9.9,drawing,"cold rubber sits on stones, warm rubber flows in",Cold is stiff
+04-heat,3,11.3,drawing,"orange, lumps tear off",Too hot tears
+04-heat,4,16.2,chart,gauge with a narrow blue band,A narrow window
+05-rolling,1,12.6,tyre,one section flattens and springs back,Squashed every turn
+05-rolling,2,12.3,tyre,"counter 15 a second, glow builds",15 times a second
+05-rolling,3,13.9,chart,"sliders joined: grip up, fuel economy down",Grip costs fuel
+05-rolling,4,10.6,drawing,soft tyre glows beside a correct one,Soft tyres run hot
+05-rolling,5,15.2,chart,"fuel bar falls to 18 to 25 percent, 5 to 7 turns orange",A fifth to a quarter gets there
+06-water,1,11.3,clip,tyre-rain,Why cut it away?
+06-water,2,11.3,photo,"tread, blue water runs along the grooves",Drains
+06-water,3,12.6,tyre,"under glass, wedge creeps in, blue shrinks",It lifts off
+06-water,4,22.9,drawing,"split: crank on oil, tyre on water","Thick, or heavy"
+06-water,5,18.2,tyre,"steering turns, car goes straight; 70 and 50 km/h",Aquaplaning
+06-water,6,11.3,photo,winter-tread,Hundreds of edges
+07-inside,1,8.6,drawing,a plain rubber tyre is pumped up and swells like a balloon,Not just rubber
+07-inside,2,17.2,tyre,"peels apart, each layer blue on its name",Cords. Belts. Beads.
+07-inside,3,12.6,tyre,car hangs from the cords,Your car hangs in its tyres
+07-inside,4,11.6,drawing,black powder into pale rubber,Soot
+07-inside,5,19.6,drawing,"soft smooth tyre into a mould, comes out finished","In like gum, out as a tyre"
+07-inside,6,13.6,drawing,"tyre meets rim, paint mark shifts",Only friction
+08-whole-line,1,3.6,card,"black, then one flame; one camera move starts and never cuts",One last time
+08-whole-line,2,6.0,engine,"inside the cylinder, flame, piston, crank",Fire
+08-whole-line,3,4.0,clutch,"disc and plate meet, 427 Nm",Clutch
+08-whole-line,4,2.3,gearbox,"input, layshaft, first gear, 1,634 Nm",Gearbox
+08-whole-line,5,4.0,joint,along the driveshaft,Driveshaft
+08-whole-line,6,3.3,diff,"spider rolls, 5,120 Nm, two arrows",Differential
+08-whole-line,7,13.3,tyre,"down to the patch: 16 asked, 9.6 held",Two hands of rubber
+09-end,1,19.2,tyre,"bristles bending, one after another",Friction
+09-end,2,9.0,drawing,"oil, bearings and grease flash past, then dry road",We take the oil away
+09-end,3,11.6,car,"camera rises, whole car running",One can't stop. One never moves.
+09-end,4,7.0,car,turns solid at a red light,You won't think about it
+09-end,5,3.0,car,"green, pulls away until it's gone","Four hands, holding on"
