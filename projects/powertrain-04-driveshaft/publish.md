@@ -1,0 +1,53 @@
+# Publishing details
+
+**Title:** How Do You Drive a Wheel That Won't Stay Still?
+
+**Other titles to test**
+- Turn a Driveshaft Smoothly, and It Comes Out Wobbly
+- How Driveshafts Work (and Why They're Hollow)
+
+**Description**
+
+Turn a shaft at a perfectly steady speed, send it round a corner, and it comes out speeding up and slowing down. So why doesn't your car shake itself to pieces?
+This is how a car carries its torque to wheels that never sit still: hollow shafts, universal joints, CV joints, and the speed at which a shaft bows and destroys itself.
+
+Part 4 of Powertrain, a series that follows the power from the engine to the tyres.
+
+0:00 Steady in, unsteady out
+0:42 The gap to the wheels
+2:08 Why the shaft is hollow
+3:20 The universal joint
+4:44 How two wobbles cancel
+5:59 The CV joint
+7:49 Front, rear or all four
+9:07 The shaft is a spring
+9:43 The speed that destroys it
+11:20 How it's made
+12:21 What goes wrong
+13:10 The short version
+
+Some figures for our car are our own estimates, and are labelled in the video.
+
+The narration uses an AI voice, used with permission.
+
+Photo credits
+- "1982 Toyota Hilux Utility" by Cars Down Under, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1982_Toyota_Hilux_Utility.jpg (cropped)
+- "1966 Austin Mini Cooper S (16157055528)" by Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1966_Austin_Mini_Cooper_S_(16157055528).jpg (cropped)
+- "DTM Mercedes mit Transaxle Antriebsstrang (53258450672)" by Thomas Vogt, CC BY 2.0, https://commons.wikimedia.org/wiki/File:DTM_Mercedes_mit_Transaxle_Antriebsstrang_(53258450672).jpg (cropped)
+- CV joint half axle by BiH, fibre winding by ENERGY.GOV: public domain
+- Toyota GR Yaris cutaway by TTTNIS: CC0
+
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+#driveshaft #cars #engineering
+
+**Tags** (paste into the Tags box, not the description)
+
+how a driveshaft works, driveshaft explained, universal joint, U joint, CV joint explained, constant velocity joint, prop shaft, half shaft, front wheel drive vs rear wheel drive, transaxle, critical speed, wheel hop, clicking when turning, CV boot, driveshaft vibration, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
+
+**Settings**
+- Thumbnail: [04-driveshaft-a-wheel-that-wont-stay-still.jpg](../powertrain/thumbnails/04-driveshaft-a-wheel-that-wont-stay-still.jpg)
+- Altered or synthetic content: Yes
+- Captions: upload the `.srt` file from the final download
+- Made for kids: No
+- Category: Education

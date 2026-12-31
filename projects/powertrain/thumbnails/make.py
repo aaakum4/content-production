@@ -35,7 +35,7 @@ THUMBS = {
     "03b": ("gearbox-2of2-changing-gear-by-itself", "Gearbox 2/2", "No<br>clutch<br><b>pedal?</b>", 180, "driveline",
             "{draw: d => P2.planetary(1370, 540, 430, {hold: 'none', turn: .5, ink: d.ink})}"),
     "04": ("driveshaft-a-wheel-that-wont-stay-still", "Driveshaft", "Smooth in.<br><b>Wobbly</b> out.", 150, "joint",
-            "{joint: {a1: 28, a2: 28, turn: 35}, view: 'home', spin: 0, size: 7, ox: -60, oy: -170}"),
+            "{joint: {a1: 28, two: 0, turn: 35}, view: 'home', spin: 0, size: 5.4, tx: -1.1, ty: -.6, ox: -190, oy: -130}"),
     "05a": ("differential-1of2-your-wheels-never-agree", "Differential 1/2", "Your<br>wheels<br><b>disagree</b>", 160, "diff",
             "{diff: {turn: 20, roll: 30}, view: 'home', hide: 'case', spin: 0, size: 5.6, ox: -420}"),
     "05b": ("differential-2of2-stop-one-wheel-spinning", "Differential 2/2", "Why<br>only <b>one<br>wheel?</b>", 175, "driveline",
