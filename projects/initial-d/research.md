@@ -1,12 +1,12 @@
-# The Cartoon That Made a Cheap Toyota Expensive
+# The Anime That Made a Cheap Toyota Expensive
 
 Research pack. Nothing here is scripted or recorded yet.
 
-**Working title:** The Cartoon That Made a Cheap Toyota Expensive
+**Working title:** The Anime That Made a Cheap Toyota Expensive
 
 **Other titles:** The Slow Car Everybody Wants; How a Tofu Delivery Car Became a Legend
 
-**Opening line to test:** “This car has about 130 horsepower. People pay extra because of a cartoon.”
+**Opening line to test:** “This car has about 130 horsepower. People pay extra because of an anime.”
 
 ## Story plan
 
