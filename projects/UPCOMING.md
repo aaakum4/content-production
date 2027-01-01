@@ -10,7 +10,7 @@ Each folder has `research.md` (story plan, facts, what to check), `claims.csv` (
 | --- | --- | --- |
 | Why Everyone Uses the Same Engine | [script](ls-engine/script.md), [model sheet](ls-engine/model.md) | 7.7 min |
 | The LS2 reel | [script](short-ls2/script.md) | 1.0 min |
-| I Built the Ultimate Off-Roader in 3D (79 Series dual cab) | [script](ultimate-off-roader/script.md), [model sheet](ultimate-off-roader/model.md) | 8.3 min |
+| I Built the Ultimate Off-Roader in 3D (79 Series dual cab) | [script](ultimate-off-roader/script.md), [model sheet](ultimate-off-roader/model.md) | 9.0 min |
 | What Makes the Nürburgring So Special | [script](nurburgring/script.md) | 6.2 min |
 | This Car Empties Its Tank in About 12 Minutes | [script](veyron-flat-out/script.md) | 6.0 min |
 | The Rivalry F1 Never Got to Finish | [script](senna-schumacher/script.md) | 5.5 min |

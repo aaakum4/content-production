@@ -20,10 +20,10 @@ Unbadged. 2025 GXL dual cab with the 4.5 litre V8 and five-speed manual. Dimensi
 Still to find: frame rail depth and spacing, leaf count and length, cab and bonnet dimensions. Use Toyota's body-builder drawings if they can be found.
 
 ## Must be right
-- Live axle and coils at the front, live axle and leaf springs at the back. After the swap: coils, four links and a sway bar at the back.
+- Live axle and coils at the front, live axle and leaf springs at the back. After the swap, all bolted on, with no cutting: coils, four links and a sway bar at the back.
 - Use the 2023-on face, with round headlights. Match every photo to that year before copying a detail.
 - Rear wheels sit 47.5 mm further in on each side until the axle is swapped.
-- Tyres raise the axles by 48 mm. Springs raise the body by 75 mm and leave the axles alone.
+- Tyres raise the axles by 48 mm. Springs raise the body by 75 to 100 mm (model it at 75) and leave the axles alone.
 - The snorkel is swapped for a bigger one. It runs up the windscreen pillar and into the airbox. Check which side from photos.
 - The winch sits inside the bar, bolted to a plate, rope out through the fairlead.
 - Turn the front wheels to full lock and push each axle to full travel. No tyre may pass through a guard.
@@ -34,25 +34,25 @@ Still to find: frame rail depth and spacing, leaf count and length, cab and bonn
 - 180 litre tank, slim battery behind the rear seat, twin compressor.
 
 ## Running numbers
-| After | Cost of parts | Payload left |
+| After | Total cost | Payload left |
 | --- | --- | --- |
-| Bare | $0 | 1,295 |
-| Wheels and tyres | $5,475 | 1,295 (weight not counted) |
-| Coil kit, wider axle, 3 inch lift | $38,925 | 1,295 (weight not counted) |
-| Bar | $42,575 | 1,239 |
-| Winch | $44,855 | 1,206 |
-| Recovery gear | $45,755 | 1,161 |
-| Engine package, snorkel, exhaust, tune | $71,980 | 1,161 (weight not counted) |
-| Front brakes | $76,840 | 1,161 (weight not counted) |
-| Base and canopy | $103,620 | 760 |
-| Drawers and fridge | $108,360 | 620 |
-| Roof rack | $109,790 | 575 |
-| Water | $109,790 | 495 |
-| Screen, console, UHF | $113,540 | 495 (weight not counted) |
-| Tank, battery, compressor (cab parts included in weight) | $118,790 | 395 |
-| Four people | $118,790 | 95 |
-| Bags and food | $118,790 | -5 |
-| Van on the ball | $118,790 | -305 |
-| Engineer approves 4,200 kg | $118,790 | 385 |
+| Bare | $0 | 1,270 |
+| Wheels and tyres | $5,475 | 1,270 (weight not counted) |
+| Coil kit, wider axle, fitting | $39,885 | 1,270 (weight not counted) |
+| Bar | $43,535 | 1,214 |
+| Winch | $45,815 | 1,181 |
+| Recovery gear | $46,715 | 1,136 |
+| Engine package, snorkel, exhaust, tune | $72,940 | 1,136 (weight not counted) |
+| Front brakes | $77,800 | 1,136 (weight not counted) |
+| Base and canopy | $104,580 | 735 |
+| Drawers and fridge | $109,320 | 595 |
+| Roof rack | $110,750 | 550 |
+| Water | $110,750 | 470 |
+| Screen, console, UHF | $114,500 | 470 (weight not counted) |
+| Tank, battery, compressor (cab parts included in weight) | $119,750 | 370 |
+| Four people | $119,750 | 70 |
+| Bags and food | $119,750 | -30 |
+| Van on the ball | $119,750 | -330 |
+| Engineering, if 4,200 kg is approved | $126,250 | 360 |
 
-Say on screen: “Tyre, axle and engine weight not counted.”
+Say on screen: “Extra tyre, axle and engine weight not included. The real overload is greater.” Still to find: how much weight the coil kit adds.
