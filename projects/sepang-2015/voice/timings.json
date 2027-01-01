@@ -1,13 +1,6 @@
 {
- "duration": 439.703,
- "review": [
-  {
-   "paragraph": "06-the-fight.2",
-   "difference": 0.18,
-   "script": "Rossi passes. Márquez passes him straight back. They swap places several times a lap, closer every time.",
-   "heard": "Rossi passes. Marques passes him Strack. They swap places several times a lap, closer every time."
-  }
- ],
+ "duration": 439.658,
+ "review": [],
  "scenes": [
   {
    "scene": "01-hook",
@@ -3377,9 +3370,9 @@
   {
    "scene": "06-the-fight",
    "file": "06-the-fight.flac",
-   "sha256": "92dd3f8b36fd16921be6821ba3a08a10a5c09a3862a75d60827f440e3bb909b5",
+   "sha256": "b1bc856d3ea9d9018c0ce9256d36fdd257e6a6f49893a4254b5e40df7727ec42",
    "start": 219.284,
-   "duration": 40.94,
+   "duration": 40.895,
    "words": [
     {
      "word": "Sunday,",
@@ -3574,397 +3567,397 @@
     {
      "word": "Rossi",
      "start": 13.993,
-     "end": 14.293
+     "end": 14.333
     },
     {
      "word": "passes.",
-     "start": 14.293,
+     "start": 14.333,
      "end": 14.793
     },
     {
      "word": "Márquez",
      "start": 14.793,
-     "end": 15.573
+     "end": 15.433
     },
     {
      "word": "passes",
-     "start": 15.573,
-     "end": 16.033
+     "start": 15.433,
+     "end": 15.913
     },
     {
      "word": "him",
-     "start": 16.033,
-     "end": 16.193
+     "start": 15.913,
+     "end": 16.153
     },
     {
      "word": "straight",
-     "start": 16.193,
-     "end": 16.643
+     "start": 16.153,
+     "end": 16.453
     },
     {
      "word": "back.",
-     "start": 16.643,
-     "end": 17.093
+     "start": 16.453,
+     "end": 16.793
     },
     {
      "word": "They",
-     "start": 17.093,
-     "end": 17.213
+     "start": 16.993,
+     "end": 17.053
     },
     {
      "word": "swap",
-     "start": 17.213,
-     "end": 17.433
+     "start": 17.053,
+     "end": 17.293
     },
     {
      "word": "places",
-     "start": 17.433,
-     "end": 17.813
+     "start": 17.293,
+     "end": 17.593
     },
     {
      "word": "several",
-     "start": 17.813,
-     "end": 18.193
+     "start": 17.593,
+     "end": 17.913
     },
     {
      "word": "times",
-     "start": 18.193,
-     "end": 18.473
+     "start": 17.913,
+     "end": 18.273
     },
     {
      "word": "a",
-     "start": 18.473,
-     "end": 18.633
+     "start": 18.273,
+     "end": 18.433
     },
     {
      "word": "lap,",
-     "start": 18.633,
-     "end": 18.833
+     "start": 18.433,
+     "end": 18.653
     },
     {
      "word": "closer",
-     "start": 18.993,
-     "end": 19.233
+     "start": 18.813,
+     "end": 19.093
     },
     {
      "word": "every",
-     "start": 19.233,
-     "end": 19.553
+     "start": 19.093,
+     "end": 19.473
     },
     {
      "word": "time.",
-     "start": 19.553,
-     "end": 19.833
+     "start": 19.473,
+     "end": 19.793
     },
     {
      "word": "And",
-     "start": 20.551,
-     "end": 20.711
+     "start": 20.505,
+     "end": 20.665
     },
     {
      "word": "it's",
-     "start": 20.711,
-     "end": 20.871
+     "start": 20.665,
+     "end": 20.825
     },
     {
      "word": "expensive.",
-     "start": 20.871,
-     "end": 21.311
+     "start": 20.825,
+     "end": 21.265
     },
     {
      "word": "On",
-     "start": 21.951,
-     "end": 22.051
+     "start": 21.905,
+     "end": 22.005
     },
     {
      "word": "lap",
-     "start": 22.051,
-     "end": 22.211
+     "start": 22.005,
+     "end": 22.165
     },
     {
      "word": "five,",
-     "start": 22.211,
-     "end": 22.891
+     "start": 22.165,
+     "end": 22.845
     },
     {
      "word": "the",
-     "start": 22.891,
-     "end": 23.031
+     "start": 22.845,
+     "end": 22.985
     },
     {
      "word": "fight",
-     "start": 23.031,
-     "end": 23.251
+     "start": 22.985,
+     "end": 23.205
     },
     {
      "word": "costs",
-     "start": 23.251,
-     "end": 23.631
+     "start": 23.205,
+     "end": 23.585
     },
     {
      "word": "each",
-     "start": 23.631,
-     "end": 23.891
+     "start": 23.585,
+     "end": 23.845
     },
     {
      "word": "of",
-     "start": 23.891,
-     "end": 24.051
+     "start": 23.845,
+     "end": 24.005
     },
     {
      "word": "them",
-     "start": 24.051,
-     "end": 24.211
+     "start": 24.005,
+     "end": 24.165
     },
     {
      "word": "about",
-     "start": 24.211,
-     "end": 24.411
+     "start": 24.165,
+     "end": 24.365
     },
     {
      "word": "a",
-     "start": 24.411,
-     "end": 24.591
+     "start": 24.365,
+     "end": 24.545
     },
     {
      "word": "second,",
-     "start": 24.591,
-     "end": 24.871
+     "start": 24.545,
+     "end": 24.825
     },
     {
      "word": "and",
-     "start": 25.211,
-     "end": 25.411
+     "start": 25.165,
+     "end": 25.365
     },
     {
      "word": "Lorenzo,",
-     "start": 25.411,
-     "end": 25.791
+     "start": 25.365,
+     "end": 25.745
     },
     {
      "word": "the",
-     "start": 26.051,
-     "end": 26.051
+     "start": 26.005,
+     "end": 26.005
     },
     {
      "word": "man",
-     "start": 26.051,
-     "end": 26.211
+     "start": 26.005,
+     "end": 26.165
     },
     {
      "word": "Rossi",
-     "start": 26.211,
-     "end": 26.511
+     "start": 26.165,
+     "end": 26.465
     },
     {
      "word": "actually",
-     "start": 26.511,
-     "end": 26.951
+     "start": 26.465,
+     "end": 26.905
     },
     {
      "word": "has",
-     "start": 26.951,
-     "end": 27.171
+     "start": 26.905,
+     "end": 27.125
     },
     {
      "word": "to",
-     "start": 27.171,
-     "end": 27.391
+     "start": 27.125,
+     "end": 27.345
     },
     {
      "word": "beat,",
-     "start": 27.391,
-     "end": 27.631
+     "start": 27.345,
+     "end": 27.585
     },
     {
      "word": "is",
-     "start": 27.891,
-     "end": 28.151
+     "start": 27.865,
+     "end": 28.105
     },
     {
      "word": "disappearing",
-     "start": 28.151,
-     "end": 28.651
+     "start": 28.105,
+     "end": 28.605
     },
     {
      "word": "up",
-     "start": 28.651,
-     "end": 28.891
+     "start": 28.605,
+     "end": 28.845
     },
     {
      "word": "the",
-     "start": 28.891,
-     "end": 29.011
+     "start": 28.845,
+     "end": 28.965
     },
     {
      "word": "road.",
-     "start": 29.011,
-     "end": 29.231
+     "start": 28.965,
+     "end": 29.185
     },
     {
      "word": "Afterwards,",
-     "start": 29.982,
-     "end": 30.742
+     "start": 29.937,
+     "end": 30.697
     },
     {
      "word": "Rossi",
-     "start": 31.202,
-     "end": 31.222
+     "start": 31.157,
+     "end": 31.177
     },
     {
      "word": "said",
-     "start": 31.222,
-     "end": 31.602
+     "start": 31.177,
+     "end": 31.557
     },
     {
      "word": "Márquez",
-     "start": 31.602,
-     "end": 31.922
+     "start": 31.557,
+     "end": 31.877
     },
     {
      "word": "kept",
-     "start": 31.922,
-     "end": 32.162
+     "start": 31.877,
+     "end": 32.117
     },
     {
      "word": "passing",
-     "start": 32.162,
-     "end": 32.522
+     "start": 32.117,
+     "end": 32.457
     },
     {
      "word": "him",
-     "start": 32.522,
-     "end": 32.762
+     "start": 32.457,
+     "end": 32.717
     },
     {
      "word": "and",
-     "start": 32.762,
-     "end": 32.982
+     "start": 32.717,
+     "end": 32.937
     },
     {
      "word": "then",
-     "start": 32.982,
-     "end": 33.122
+     "start": 32.937,
+     "end": 33.077
     },
     {
      "word": "slowing",
-     "start": 33.122,
-     "end": 33.442
+     "start": 33.077,
+     "end": 33.397
     },
     {
      "word": "down",
-     "start": 33.442,
-     "end": 33.822
+     "start": 33.397,
+     "end": 33.777
     },
     {
      "word": "in",
-     "start": 33.822,
-     "end": 34.002
+     "start": 33.777,
+     "end": 33.957
     },
     {
      "word": "the",
-     "start": 34.002,
-     "end": 34.082
+     "start": 33.957,
+     "end": 34.037
     },
     {
      "word": "middle",
-     "start": 34.082,
-     "end": 34.202
+     "start": 34.037,
+     "end": 34.157
     },
     {
      "word": "of",
-     "start": 34.202,
-     "end": 34.382
+     "start": 34.157,
+     "end": 34.337
     },
     {
      "word": "the",
-     "start": 34.382,
-     "end": 34.482
+     "start": 34.337,
+     "end": 34.437
     },
     {
      "word": "corners.",
-     "start": 34.482,
-     "end": 34.782
+     "start": 34.437,
+     "end": 34.757
     },
     {
      "word": "Márquez",
-     "start": 34.782,
-     "end": 35.522
+     "start": 34.757,
+     "end": 35.477
     },
     {
      "word": "said",
-     "start": 35.522,
-     "end": 36.082
+     "start": 35.477,
+     "end": 36.037
     },
     {
      "word": "they",
-     "start": 36.082,
-     "end": 36.242
+     "start": 36.037,
+     "end": 36.197
     },
     {
      "word": "were",
-     "start": 36.242,
-     "end": 36.382
+     "start": 36.197,
+     "end": 36.337
     },
     {
      "word": "simply",
-     "start": 36.382,
-     "end": 36.702
+     "start": 36.337,
+     "end": 36.657
     },
     {
      "word": "in",
-     "start": 36.702,
-     "end": 37.022
+     "start": 36.657,
+     "end": 36.977
     },
     {
      "word": "each",
-     "start": 37.022,
-     "end": 37.182
+     "start": 36.977,
+     "end": 37.137
     },
     {
      "word": "other's",
-     "start": 37.182,
-     "end": 37.502
+     "start": 37.137,
+     "end": 37.457
     },
     {
      "word": "way.",
-     "start": 37.502,
-     "end": 37.742
+     "start": 37.457,
+     "end": 37.697
     },
     {
      "word": "By",
-     "start": 38.342,
-     "end": 38.462
+     "start": 38.297,
+     "end": 38.417
     },
     {
      "word": "lap",
-     "start": 38.462,
-     "end": 38.662
+     "start": 38.417,
+     "end": 38.617
     },
     {
      "word": "seven,",
-     "start": 38.662,
-     "end": 39.142
+     "start": 38.617,
+     "end": 39.097
     },
     {
      "word": "Rossi",
-     "start": 39.722,
-     "end": 39.882
+     "start": 39.677,
+     "end": 39.837
     },
     {
      "word": "had",
-     "start": 39.882,
-     "end": 40.122
+     "start": 39.837,
+     "end": 40.077
     },
     {
      "word": "had",
-     "start": 40.122,
-     "end": 40.342
+     "start": 40.077,
+     "end": 40.297
     },
     {
      "word": "enough.",
-     "start": 40.342,
-     "end": 40.582
+     "start": 40.297,
+     "end": 40.537
     }
    ]
   },
@@ -3972,7 +3965,7 @@
    "scene": "07-turn-fourteen",
    "file": "07-turn-fourteen.flac",
    "sha256": "53807bf3dbb77037526f48cbd46aff842dcf1226791359907068ff987f314a01",
-   "start": 261.024,
+   "start": 260.979,
    "duration": 48.361,
    "words": [
     {
@@ -4721,7 +4714,7 @@
    "scene": "08-verdict",
    "file": "08-verdict.flac",
    "sha256": "bba23cf31156aa08c2afa4527e10b55a8ce97a08fa0a9363f988f1b3390d9bea",
-   "start": 310.185,
+   "start": 310.14,
    "duration": 53.817,
    "words": [
     {
@@ -5560,7 +5553,7 @@
    "scene": "09-valencia",
    "file": "09-valencia.flac",
    "sha256": "fb74a6137defcfb018e426f89e92a15ee5baea82f8dc58c19d45b7b6bec05105",
-   "start": 364.802,
+   "start": 364.757,
    "duration": 42.668,
    "words": [
     {
@@ -6254,7 +6247,7 @@
    "scene": "10-decide",
    "file": "10-decide.flac",
    "sha256": "c13c3a48764c8fef9f72477ac56fd3298ebf2475a50ccbe86f2e773163438288",
-   "start": 408.27,
+   "start": 408.225,
    "duration": 31.433,
    "words": [
     {
