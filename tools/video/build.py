@@ -394,6 +394,25 @@ def missing_credits(project):
     return sorted(used - logged)
 
 
+def accepted(project):
+    """Flagged paragraphs a person has listened to and passed. A new take is heard afresh."""
+    path = project / "voice/accepted.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8", newline="") as file:
+        return {(row["paragraph"], row["heard"]) for row in csv.DictReader(file)}
+
+
+def check_narration(project):
+    """Stops a final video while both narration checks still hear a wrong word."""
+    rows = (load(project / "voice/timings.json") or {"review": []})["review"]
+    wrong = [row["paragraph"] for row in rows
+             if row.get("level") == "fix" and (row["paragraph"], row["heard"]) not in accepted(project)]
+    if wrong:
+        raise BuildError("Both checks heard wrong words in " + ", ".join(wrong) + ". Voice them again, "
+                         "or list them in voice/accepted.csv after listening.")
+
+
 def finish(name, quality):
     fps, project, work = QUALITY[quality]["fps"], ROOT / "projects" / name, ROOT / "build" / name
     scenes, voiced = read_timeline(name, fps)
@@ -431,7 +450,8 @@ def finish(name, quality):
     if not voiced:
         warnings.append("Not voiced yet, so the timing is estimated")
     for row in (load(project / "voice/timings.json") or {"review": []})["review"]:
-        warnings.append(f"Possible misreading in {row['paragraph']}: heard \"{row['heard']}\"")
+        if (row["paragraph"], row["heard"]) not in accepted(project):
+            warnings.append(f"Possible misreading in {row['paragraph']}: heard \"{row['heard']}\"")
     warnings += [f"No credit logged for media/{file}" for file in missing_credits(project)]
     length = total / fps
     lines = [f"## {name}: {quality}", "",
@@ -488,6 +508,8 @@ def main():
         return finish(name, options.quality)
     scenes, _ = read_timeline(name, QUALITY[options.quality]["fps"])
     if options.step == "plan":
+        if options.quality == "final":
+            check_narration(ROOT / "projects" / name)
         return print(json.dumps([{"scene": scene["scene"], "part": part}
                                  for scene in scenes for part in range(len(parts(scene, options.quality)))]))
     match = [scene for scene in scenes if scene["scene"] == options.scene]

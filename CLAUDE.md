@@ -43,6 +43,9 @@ Every long-form video opens with the channel intro, then its title card, unless 
 Add `scenes/00-title.html` (copy one from a Powertrain project) and the builder puts both in. Shorts and reels never have
 the intro. Chapter times, and anything placed by time, must allow for it.
 
+Narration is checked twice, and every correction is checked twice again, before a final render. Follow the
+`narration` skill and report what was flagged, even when nothing needed changing.
+
 Make the thumbnail and `publish.md` without being asked, and send the owner the thumbnail along with the video.
 
 ## Development approach

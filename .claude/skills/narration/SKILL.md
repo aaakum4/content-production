@@ -22,14 +22,24 @@ Keep paragraphs to one to four sentences. Write numbers and units the way they s
 3. Ask the user to listen to the whole narration.
 4. Commit and push the whole `voice/` folder together. This starts the "Check narration"
    workflow, which commits `voice/timings.json`. Pull before continuing.
-5. Read `review` in `timings.json`. For each paragraph, decide whether it was misread:
+5. Read `review` in `timings.json`. Every paragraph is heard twice, by two different models, and
+   compared with the script word by word. `fix` means both heard a wrong word: voice it again.
+   `listen` means one was unsure, or it is a name: look into every one and say what you decided.
    - Wrong sound: add the word to `projects/<name>/pronunciation.csv` (`word,say`), or to
      `tools/narrator/pronunciation.csv` if every video needs it, then repeat from step 2.
    - Skipped or garbled: `narrate.py projects/<name> --retake 02-friction.1`, then repeat from step 3.
-   - Only heard differently: leave it.
+   - Only heard differently: ask the user to listen to that line, then add it to
+     `voice/accepted.csv` (`paragraph,heard,reason`, with `heard` copied from `timings.json`).
+6. **After any correction, check again.** A new take goes through both checks by itself when it is
+   pushed. Repeat steps 2 to 5 until no `fix` is left and every `listen` is explained.
+7. Last, ask the user to play the whole narration once with the script open. Software cannot hear
+   a wrong stress ("lead" the metal, "lead" the race) or an odd tone. Never say the narration is
+   free of errors without saying which checks it passed and who listened.
 
 ## Rules
 
+- A final video does not build while a `fix` is open. Never work around that.
+- To check finished narration again from the start, run "Check narration" by hand with the project's name.
 - Pushed narration is public before the video is. No other audio belongs in Git.
 - The engine's weights are licensed for non-commercial use, which suits an unmonetised channel.
   If the channel starts earning, set `monetised` to `true` in `voice.json` and change the engine.

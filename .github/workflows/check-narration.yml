@@ -1,10 +1,14 @@
 name: Check narration
 
-# Listens to new narration, compares it with the script and saves the time
+# Listens to new narration twice, compares it with the script word by word and saves the time
 # of every word to projects/<name>/voice/timings.json.
 # Runs when a project's narration.json changes, or by hand from the Actions tab.
 on:
   workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder to check again from the start. Leave empty for new narration only.
+        type: string
   push:
     paths:
       - projects/*/voice/narration.json
@@ -18,19 +22,26 @@ permissions:
   contents: write # commits timings.json
 
 concurrency:
-  group: check-narration-${{ github.ref }}
+  group: check-narration-${{ inputs.project || github.ref }}
 
 jobs:
   check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Find narration to check
         id: find
+        env:
+          PROJECT: ${{ inputs.project }}
         run: |
-          python3 tools/narrator/check_words.py --pending | tee pending.txt
+          if [ -n "$PROJECT" ]; then
+            test -f "projects/$PROJECT/voice/narration.json"
+            echo "$PROJECT" | tee pending.txt
+          else
+            python3 tools/narrator/check_words.py --pending | tee pending.txt
+          fi
           echo "count=$(wc -l < pending.txt)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -62,6 +73,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add projects/*/voice/timings.json
+          git diff --cached --quiet && exit 0
           git commit --message "Time narration words"
           git pull --rebase
           git push

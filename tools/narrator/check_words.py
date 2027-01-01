@@ -7,8 +7,15 @@ Runs on GitHub Actions (check-narration.yml) with the Whisper in tools/requireme
 
 Reads   PROJECT/voice/narration.json and the scene FLAC files beside it
 Writes  PROJECT/voice/timings.json
+
+Every paragraph is heard twice, by two different Whisper models, and compared word by word.
+    fix     both models heard the same words differently from the script. A final video will not
+            build until the paragraph is voiced again or listed in voice/accepted.csv.
+    listen  only one model did, or it is a name, or the pace or a pause is odd. A person decides.
+A paragraph that is voiced again is new audio, so it goes through both checks again by itself.
 """
 import argparse
+import csv
 import difflib
 import hashlib
 import json
@@ -18,8 +25,11 @@ from pathlib import Path
 
 from script_text import NarrationError
 
-MODEL = "small.en"
-MAX_WORD_ERROR = 0.1  # share of words that may differ before a paragraph is flagged
+MODEL = "small.en"  # first check, which also times the words
+SECOND = "turbo"  # second check: a larger model, so the two rarely make the same mistake
+CHECKS = 2  # raise this when the checks change, so a repeat run listens to everything again
+PAUSE = 1.6  # seconds of silence inside a paragraph that sound like a fault
+PACE = (1.5, 4.8)  # words a second that sound normal
 RATE = 16000  # samples per second that Whisper works in
 
 
@@ -36,15 +46,64 @@ def is_pending(project):
     return not timings or wanted != [(s["scene"], s["sha256"], s["start"]) for s in timings["scenes"]]
 
 
-def word_error(expected, heard):
-    """Share of expected words that were changed, dropped or added."""
-    previous = list(range(len(heard) + 1))
-    for i, a in enumerate(expected, 1):
-        row = [i]
-        for j, b in enumerate(heard, 1):
-            row.append(min(previous[j] + 1, row[-1] + 1, previous[j - 1] + (a != b)))
-        previous = row
-    return previous[-1] / max(1, len(expected))
+def differences(expected, heard):
+    """Every place the two lists of words differ: (first word, last word, script, heard)."""
+    found = []
+    for kind, a, b, c, d in difflib.SequenceMatcher(None, expected, heard, autojunk=False).get_opcodes():
+        # "line up" and "lineup" sound the same
+        if kind != "equal" and "".join(expected[a:b]) != "".join(heard[c:d]):
+            found.append((a, b, " ".join(expected[a:b]), " ".join(heard[c:d])))
+    return found
+
+
+def known_names(project):
+    """Words with their own pronunciation. Whisper often spells these its own way."""
+    names = {}
+    for path in (Path(__file__).with_name("pronunciation.csv"), project / "pronunciation.csv"):
+        if path.exists():
+            with path.open(encoding="utf-8", newline="") as file:
+                for row in csv.DictReader(file):
+                    names[row["word"]] = row["say"]
+    return names
+
+
+def compare(text, first, second, normalise, names):
+    """Compares both hearings with the script. Returns (fix, listen) lists of (script, heard)."""
+    for name, say in names.items():  # the respelling counts as the name
+        pattern = re.compile(rf"\b{re.escape(say)}\b", re.IGNORECASE)
+        first, second = pattern.sub(name, first), pattern.sub(name, second)
+    expected = normalise(text).split()
+    called = {word for name in names for word in normalise(name).split()}
+    one, two = (differences(expected, normalise(said).split()) for said in (first, second))
+
+    def meets(x, y):
+        return x[0] <= y[1] and y[0] <= x[1]
+
+    fix, listen = [], []
+    for row in one:
+        both = [other for other in two if meets(row, other)]
+        named = bool(called & set(row[2].split()))
+        (fix if both and not named else listen).append((row[2], row[3]))
+    listen += [(row[2], row[3]) for row in two if not any(meets(row, other) for other in one)]
+    return fix, listen
+
+
+def odd_delivery(clip, words):
+    """Long silences or a strange pace inside one paragraph."""
+    notes = []
+    block = RATE // 20
+    loud = [abs(clip[i:i + block]).max() > 0.01 for i in range(0, max(1, len(clip) - block), block)]
+    if any(loud):
+        inside = loud[loud.index(True):len(loud) - loud[::-1].index(True)]
+        longest = max((len(run) for run in "".join("x" if v else "." for v in inside).split("x")), default=0) / 20
+        if longest > PAUSE:
+            notes.append(f"a {longest:.1f} second pause")
+        pace = words / max(0.1, len(inside) / 20)
+        if words >= 8 and not PACE[0] <= pace <= PACE[1]:
+            notes.append(f"{pace:.1f} words a second")
+    else:
+        notes.append("silence")
+    return notes
 
 
 def bare(word):
@@ -88,20 +147,21 @@ def whole_words(pieces):
     return words
 
 
-def check_scene(scene, audio, transcribe, normalise):
+def check_scene(scene, audio, transcribe, again, normalise, names):
     words, flagged = [], []
     for number, paragraph in enumerate(scene["paragraphs"], 1):
-        begin, length = paragraph["start"], paragraph["duration"]
+        begin, length, text = paragraph["start"], paragraph["duration"], paragraph["text"]
         clip = audio[int(begin * RATE):int((begin + length) * RATE)]
         heard = whole_words(transcribe(clip))
-        said = " ".join(word["word"].strip() for word in heard)
-        # A respelled word is usually heard back in its normal spelling, so accept either.
-        error = min(word_error(normalise(wanted).split(), normalise(said).split())
-                    for wanted in (paragraph["text"], paragraph["spoken"]))
-        if error > MAX_WORD_ERROR:
-            flagged.append({"paragraph": f"{scene['scene']}.{number}", "difference": round(error, 2),
-                            "script": paragraph["text"], "heard": said})
-        for word in time_script_words(paragraph["text"], heard, length):
+        first, second = " ".join(word["word"].strip() for word in heard), again(clip)
+        fix, listen = compare(text, first, second, normalise, names)
+        odd = odd_delivery(clip, len(text.split()))
+        if fix or listen or odd:
+            say = lambda rows: [f"“{a or 'nothing'}” heard as “{b or 'nothing'}”" for a, b in rows]
+            flagged.append({"paragraph": f"{scene['scene']}.{number}", "level": "fix" if fix else "listen",
+                            "fix": say(fix), "listen": say(listen) + odd, "script": text,
+                            "heard": first, "heard_again": second})
+        for word in time_script_words(text, heard, length):
             words.append({"word": word["word"], "start": round(begin + word["start"], 3),
                           "end": round(begin + min(word["end"], length), 3)})
     return words, flagged
@@ -113,8 +173,9 @@ def check(project):
 
     narration = load(project / "voice/narration.json")
     earlier = load(project / "voice/timings.json") or {"scenes": [], "review": []}
-    done = {scene["sha256"]: scene for scene in earlier["scenes"]}
-    model = None
+    done = {scene["sha256"]: scene for scene in earlier["scenes"]} if earlier.get("checks") == CHECKS else {}
+    names = known_names(project)
+    model = second = None
     scenes, review = [], []
     for scene in narration["scenes"]:
         kept = done.get(scene["sha256"])
@@ -127,30 +188,38 @@ def check(project):
             if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != scene["sha256"]:
                 raise NarrationError(f"{scene['file']} is missing or does not match narration.json. "
                                      "Commit the whole voice folder together.")
-            model = model or whisper.load_model(MODEL)
+            model, second = model or whisper.load_model(MODEL), second or whisper.load_model(SECOND)
 
             def transcribe(clip):
                 result = model.transcribe(clip, language="en", word_timestamps=True, fp16=False,
                                           condition_on_previous_text=False)
                 return [word for segment in result["segments"] for word in segment["words"]]
 
-            words, flagged = check_scene(scene, whisper.load_audio(str(path)), transcribe,
-                                         EnglishTextNormalizer())
+            def again(clip):
+                return second.transcribe(clip, language="en", fp16=False,
+                                         condition_on_previous_text=False)["text"].strip()
+
+            words, flagged = check_scene(scene, whisper.load_audio(str(path)), transcribe, again,
+                                         EnglishTextNormalizer(), names)
         scenes.append({"scene": scene["scene"], "file": scene["file"], "sha256": scene["sha256"],
                        "start": scene["start"], "duration": scene["duration"],
                        "words": [{k: float(v) if k != "word" else v for k, v in w.items()} for w in words]})
         review += flagged
     (project / "voice/timings.json").write_text(json.dumps(
-        {"duration": narration["duration"], "review": review, "scenes": scenes},
+        {"duration": narration["duration"], "checks": CHECKS, "review": review, "scenes": scenes},
         indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     count = sum(len(scene["words"]) for scene in scenes)
     print(f"### {project.name}\n\n{count} words timed in {len(scenes)} scenes.\n")
-    if review:
-        print("Listen to these paragraphs. They may be misread:\n")
-        for row in review:
-            print(f"- **{row['paragraph']}**\n  - Script: {row['script']}\n  - Heard: {row['heard']}")
-    else:
-        print("Every paragraph matches the script.")
+    for level, title in (("fix", "Voice these again. Both checks heard something else"),
+                         ("listen", "Listen to these. One check was unsure")):
+        rows = [row for row in review if row["level"] == level]
+        if rows:
+            print(f"**{title}:**\n")
+            for row in rows:
+                print(f"- **{row['paragraph']}**: " + "; ".join(row["fix"] + row["listen"]) + f"\n  - Script: {row['script']}")
+            print()
+    if not review:
+        print("Both checks heard every word of the script.")
 
 
 def main():
