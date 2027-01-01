@@ -36,7 +36,8 @@ a source before building. Say when movement is exaggerated or a number is illust
 
 ## Pace
 
-- Open on a claim or question in the first line. No greeting and no channel intro.
+- Open on a claim or question in the first line. No greeting. In long-form videos the channel intro
+  and title card play before that line. Shorts and reels have no intro.
 - Something is nearly always moving, usually a slow camera move.
 - Hold and move slowly to explain. Cut faster, about every 3 to 5 seconds, for real footage.
 - Visuals follow the narrator's words, using `timings.json`.

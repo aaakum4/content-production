@@ -26,7 +26,8 @@ Built so far: all except Shorts.
   `CLAUDE.md` and `AGENTS.md` that `hyperframes init` creates.
 - Final renders are started by hand, which is the approval. They stop if any scene still lacks
   graphics or narration, or if the script changed after it was voiced.
-- Every video opens with the channel intro (`assets/intro/`), then its own title card.
+- Every long-form video opens with the channel intro (`assets/intro/`), then its own title card, unless the
+  owner says otherwise. Add `scenes/00-title.html` and the builder puts both in. Shorts and reels have no intro.
 - Photos come from the library in `assets/library/`. Only public domain, CC0 and CC BY are used.
 - No music. Sound effects are generated from the numbers on screen, so nothing needs a licence
   and no audio files are stored. They sit under the narration and dip while he speaks.

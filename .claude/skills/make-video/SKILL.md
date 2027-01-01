@@ -19,7 +19,8 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 3. **Script.** `script.md`, with a `>` line saying what is on screen for every paragraph. **Approval.**
 4. **Find visuals.** Search open footage first and log it in `credits.csv`.
 5. **Narration.** `narration` skill.
-6. **Build scenes** to `timings.json`, then a preview. **Approval.**
+6. **Build scenes** to `timings.json`, then a preview. **Approval.** Long-form videos always include
+   `scenes/00-title.html`, which also adds the channel intro, unless the owner says otherwise. Shorts never do.
 7. **Final render, then publishing details:** title, description with chapters, credits and
    three hashtags, tags (under 500 characters), thumbnail, and "AI use" set to Yes.
    Always save them as `publish.md` and `<video-title>-thumbnail.jpg` in the project folder, and push both.

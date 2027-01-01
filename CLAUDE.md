@@ -39,7 +39,11 @@ A video is not finished until its project folder in this repository holds both o
 - `<video-title>-thumbnail.jpg`, 1280 x 720, named after the video's title so it is easy to recognise once downloaded. Never just `thumbnail.jpg`. Describe it in `thumbnail.json` and run `python3 tools/video/thumbnail.py <name>`.
 - `publish.md`, with the title, other titles, description with chapters and credits, tags, thumbnail link and settings.
 
-Make both without being asked, and send the owner the thumbnail along with the video.
+Every long-form video opens with the channel intro, then its title card, unless the owner says otherwise for that video.
+Add `scenes/00-title.html` (copy one from a Powertrain project) and the builder puts both in. Shorts and reels never have
+the intro. Chapter times, and anything placed by time, must allow for it.
+
+Make the thumbnail and `publish.md` without being asked, and send the owner the thumbnail along with the video.
 
 ## Development approach
 - Work in stages and explain significant decisions.
