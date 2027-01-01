@@ -1,0 +1,318 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 372.092,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 22.676,
+   "sha256": "6e2697ce0045cdec2fdb89561d5ecaed597a66b9a49238898ca9a1c429a1b0c4",
+   "take": "569eb7a9c7b384d72016b58b992be878437464c88bb0b833f295b9b5d3ab0591",
+   "paragraphs": [
+    {
+     "text": "This car has about a hundred and thirty horsepower. People pay extra for it, because of an anime.",
+     "spoken": "This car has about a hundred and thirty horsepower. People pay extra for it, because of an anime.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.543
+    },
+    {
+     "text": "It's an old Toyota. It was fairly cheap when it was new, and not that special. Now people call the extra money a tax, and they've named it after someone who isn't real.",
+     "spoken": "It's an old Toyota. It was fairly cheap when it was new, and not that special. Now people call the extra money a tax, and they've named it after someone who isn't real.",
+     "seed": 7,
+     "start": 5.993,
+     "duration": 9.454
+    },
+    {
+     "text": "Lots of old cars got expensive, so normally that'd be hard to prove. But this one had a twin. And that lets us check.",
+     "spoken": "Lots of old cars got expensive, so normally that'd be hard to prove. But this one had a twin. And that lets us check.",
+     "seed": 7,
+     "start": 15.896,
+     "duration": 6.78
+    }
+   ]
+  },
+  {
+   "scene": "02-a-boy-and-some-tofu",
+   "file": "02-a-boy-and-some-tofu.flac",
+   "start": 23.476,
+   "duration": 56.271,
+   "sha256": "c59328763f5c8f0f638ebcf8d0ba2f7fc555a9ca7a17caa2c310cd898ef522ee",
+   "take": "3597974b8947e2954780cc01686603a62f4b86d08f846d891be186bf70128f6f",
+   "paragraphs": [
+    {
+     "text": "If you've never heard of it, it's called Initial D. It's a Japanese comic that started in 1995, and it's about a teenager called Takumi, who doesn't care about cars at all.",
+     "spoken": "If you've never heard of it, it's called Initial D. It's a Japanese comic that started in 1995, and it's about a teenager called Tah-koo-mee, who doesn't care about cars at all.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.278
+    },
+    {
+     "text": "His dad has a tofu shop. Every morning, before school, he has to drive the tofu up a mountain to a hotel. He's been doing it for five years, which means he started years before he was allowed to. And then he has to drive home.",
+     "spoken": "His dad has a tofu shop. Every morning, before school, he has to drive the tofu up a mountain to a hotel. He's been doing it for five years, which means he started years before he was allowed to. And then he has to drive home.",
+     "seed": 7,
+     "start": 11.728,
+     "duration": 12.986
+    },
+    {
+     "text": "His dad puts a full cup of water in the car, and tells him not to spill it. So he learns to be smooth. And because he's bored, and wants to get home, he learns to be quick.",
+     "spoken": "His dad puts a full cup of water in the car, and tells him not to spill it. So he learns to be smooth. And because he's bored, and wants to get home, he learns to be quick.",
+     "seed": 7,
+     "start": 25.163,
+     "duration": 9.786
+    },
+    {
+     "text": "Then a street racer turns up on his mountain, in a proper sports car. And the tofu boy goes past him, downhill, in his dad's delivery car.",
+     "spoken": "Then a street racer turns up on his mountain, in a proper sports car. And the tofu boy goes past him, downhill, in his dad's delivery car.",
+     "seed": 7,
+     "start": 35.4,
+     "duration": 8.067
+    },
+    {
+     "text": "That's the whole idea. He keeps turning up in an old, slow car, and beating people who spent a lot more. It ran for eighteen years, it became an anime, and there are more than fifty five million copies out there.",
+     "spoken": "That's the whole idea. He keeps turning up in an old, slow car, and beating people who spent a lot more. It ran for eighteen years, it became an anime, and there are more than fifty five million copies out there.",
+     "seed": 7,
+     "start": 43.917,
+     "duration": 12.354
+    }
+   ]
+  },
+  {
+   "scene": "03-the-real-car",
+   "file": "03-the-real-car.flac",
+   "start": 80.547,
+   "duration": 40.654,
+   "sha256": "7504ae5c485e9b015df149487c2e7f8fe4b6537c222567ccc000186513e59266",
+   "take": "e9db1bdbc378d0ad64d13faf6d4e63259d9ac5a7a6c5148e8e09ba3702c8120e",
+   "paragraphs": [
+    {
+     "text": "The car's real. It's a Toyota Sprinter Trueno, and everyone calls it by its code, AE86. In Japan they just say eight six. Hachi roku.",
+     "spoken": "The car's real. It's a Toyota Sprinter Troo-eh-no, and everyone calls it by its code, ay ee eighty six. In Japan they just say eight six. Hah-chee roh-koo.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.959
+    },
+    {
+     "text": "What made it interesting was something Toyota had nearly stopped doing. Most small cars were switching to front wheel drive. This one still pushed from the back, and it only weighed about nine hundred and forty kilos. So it was light, simple, and it would slide.",
+     "spoken": "What made it interesting was something Toyota had nearly stopped doing. Most small cars were switching to front wheel drive. This one still pushed from the back, and it only weighed about nine hundred and forty kilos. So it was light, simple, and it would slide.",
+     "seed": 7,
+     "start": 9.409,
+     "duration": 15.434
+    },
+    {
+     "text": "It wasn't exotic. You could buy one new for somewhere between one point three and one point six million yen. A few years later, they were just old cars. Somebody who was there remembers used car yards trying to get rid of them for about two hundred thousand.",
+     "spoken": "It wasn't exotic. You could buy one new for somewhere between one point three and one point six million yen. A few years later, they were just old cars. Somebody who was there remembers used car yards trying to get rid of them for about two hundred thousand.",
+     "seed": 7,
+     "start": 25.294,
+     "duration": 15.36
+    }
+   ]
+  },
+  {
+   "scene": "04-the-real-driver",
+   "file": "04-the-real-driver.flac",
+   "start": 122.001,
+   "duration": 33.597,
+   "sha256": "38bf79b0e92947248c868386d5e2d08914db7abe2004709762e5fd510263e8f4",
+   "take": "6edaef63378fae12b3ac81eb41830b183abe6572cb8fea97dd5ad021ac87a6ab",
+   "paragraphs": [
+    {
+     "text": "The driving was real, too. There was a racing driver called Keiichi Tsuchiya, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.",
+     "spoken": "The driving was real, too. There was a racing driver called Kay-ee-chee Tsoo-chee-yah, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.259
+    },
+    {
+     "text": "When they turned the comic into an anime, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.",
+     "spoken": "When they turned the comic into an anime, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.",
+     "seed": 7,
+     "start": 12.709,
+     "duration": 10.639
+    },
+    {
+     "text": "And then it came back the other way. In 2002, a man called Katsuhiro Ueo won Japan's professional drifting title. He did it in an eight six.",
+     "spoken": "And then it came back the other way. In 2002, a man called Kah-tsoo-hee-roh Oo-eh-oh won Japan's professional drifting title. He did it in an eight six.",
+     "seed": 7,
+     "start": 23.798,
+     "duration": 9.799
+    }
+   ]
+  },
+  {
+   "scene": "05-the-twin",
+   "file": "05-the-twin.flac",
+   "start": 156.398,
+   "duration": 82.776,
+   "sha256": "85d5a4235221c04505b72b92b2ec12482e6868425b5e7510eeb71a216b183a68",
+   "take": "8e980fa5f4a9eeec5b99e2b651958bb2a8f10b6c90229bc9feb06932393acaaa",
+   "paragraphs": [
+    {
+     "text": "But here's the good part. Toyota sold this car in two versions. The one in the comic is the Trueno. The other one's called the Levin.",
+     "spoken": "But here's the good part. Toyota sold this car in two versions. The one in the comic is the Troo-eh-no. The other one's called the Levvin.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.996
+    },
+    {
+     "text": "Underneath, they're the same car, and you could have the same engine. The big difference is the face. The Trueno has headlights that pop up. The Levin has normal ones.",
+     "spoken": "Underneath, they're the same car, and you could have the same engine. The big difference is the face. The Troo-eh-no has headlights that pop up. The Levvin has normal ones.",
+     "seed": 7,
+     "start": 8.446,
+     "duration": 10.154
+    },
+    {
+     "text": "And when they were new, people wanted the Levin. It sold about sixty six thousand. The Trueno sold about thirty five. Nearly two to one. Pop-up lights were a bit odd on a cheap car.",
+     "spoken": "And when they were new, people wanted the Levvin. It sold about sixty six thousand. The Troo-eh-no sold about thirty five. Nearly two to one. Pop-up lights were a bit odd on a cheap car.",
+     "seed": 7,
+     "start": 19.05,
+     "duration": 10.856
+    },
+    {
+     "text": "Then, eight years after they'd stopped making it, the comic came out. And it didn't use the popular one. It used the other one.",
+     "spoken": "Then, eight years after they'd stopped making it, the comic came out. And it didn't use the popular one. It used the other one.",
+     "seed": 7,
+     "start": 30.356,
+     "duration": 7.281
+    },
+    {
+     "text": "And it flipped. By January 2021, a three-door Levin in Japan was advertised for about two point two million yen, on average. A three-door Trueno, the one in the comic, was nearly two point nine. That's about thirty per cent more, for the same car with a different nose.",
+     "spoken": "And it flipped. By January 2021, a three-door Levvin in Japan was advertised for about two point two million yen, on average. A three-door Troo-eh-no, the one in the comic, was nearly two point nine. That's about thirty per cent more, for the same car with a different nose.",
+     "seed": 7,
+     "start": 38.087,
+     "duration": 16.867
+    },
+    {
+     "text": "And here's the bit I like. They also made both cars as a two-door, which isn't the one in the comic. There, the gap was only about seven per cent.",
+     "spoken": "And here's the bit I like. They also made both cars as a two-door, which isn't the one in the comic. There, the gap was only about seven per cent.",
+     "seed": 7,
+     "start": 55.403,
+     "duration": 8.327
+    },
+    {
+     "text": "People even take a Levin, and put a Trueno's face on it. You can find them for sale.",
+     "spoken": "People even take a Levvin, and put a Troo-eh-no's face on it. You can find them for sale.",
+     "seed": 7,
+     "start": 64.18,
+     "duration": 4.998
+    },
+    {
+     "text": "Those are averages, not two identical cars side by side, so don't treat it like a laboratory. But if people only wanted a light little car that slides, any of them would do. They're paying most for the exact one the boy drove.",
+     "spoken": "Those are averages, not two identical cars side by side, so don't treat it like a laboratory. But if people only wanted a light little car that slides, any of them would do. They're paying most for the exact one the boy drove.",
+     "seed": 7,
+     "start": 69.628,
+     "duration": 13.148
+    }
+   ]
+  },
+  {
+   "scene": "06-the-tax",
+   "file": "06-the-tax.flac",
+   "start": 239.974,
+   "duration": 58.61,
+   "sha256": "e2aaded80c3d7a5cc52a7d52422aac091a38a63159e3043d9348cfdd8f99a84b",
+   "take": "a704ca1f560d07962599c7995846618452b0ee5bd82e4a79a9bbaca6ae3f965b",
+   "paragraphs": [
+    {
+     "text": "So that's the tax. Fans call it the Takumi tax.",
+     "spoken": "So that's the tax. Fans call it the Tah-koo-mee tax.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 2.933
+    },
+    {
+     "text": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.",
+     "spoken": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.",
+     "seed": 7,
+     "start": 3.383,
+     "duration": 21.703
+    },
+    {
+     "text": "A really clean one that nobody's messed with is worth more than fifty, according to Toyota Australia. One in Britain made over fifty thousand pounds.",
+     "spoken": "A really clean one that nobody's messed with is worth more than fifty, according to Toyota Australia. One in Britain made over fifty thousand pounds.",
+     "seed": 7,
+     "start": 25.536,
+     "duration": 9.06
+    },
+    {
+     "text": "And in 2026, a famous Toyota tuning company called TOM'S started selling finished ones. They take a car right back to the shell, rebuild it, and give it a stronger engine. Sixteen and a half million yen for the whole car. Thirteen point two, if you bring your own. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levin.",
+     "spoken": "And in 2026, a famous Toyota tuning company called Toms started selling finished ones. They take a car right back to the shell, rebuild it, and give it a stronger engine. Sixteen and a half million yen for the whole car. Thirteen point two, if you bring your own. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levvin.",
+     "seed": 7,
+     "start": 35.047,
+     "duration": 23.563
+    }
+   ]
+  },
+  {
+   "scene": "07-the-other-side",
+   "file": "07-the-other-side.flac",
+   "start": 299.384,
+   "duration": 32.201,
+   "sha256": "7bbeabc7d1d5618ef11c6efd4d9b99c334453529e8b01213759a996f4eba0cab",
+   "take": "c72eb2899ebee3e6937a4f176c420e764e71213053b41a9ac1c74099967c1a72",
+   "paragraphs": [
+    {
+     "text": "So no, it isn't all the anime. Everything from that time has gone up. They're good to drive. And nice ones are getting hard to find. I'd guess that being cheap, and easy to slide, wasn't great for a car's health.",
+     "spoken": "So no, it isn't all the anime. Everything from that time has gone up. They're good to drive. And nice ones are getting hard to find. I'd guess that being cheap, and easy to slide, wasn't great for a car's health.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.223
+    },
+    {
+     "text": "But even Toyota Australia says the show is seen as the main reason. And the twin backs that up.",
+     "spoken": "But even Toyota Australia says the show is seen as the main reason. And the twin backs that up.",
+     "seed": 7,
+     "start": 12.673,
+     "duration": 5.363
+    },
+    {
+     "text": "It travelled, too. In 2006, Hollywood made its own film about drifting in Japan, Tokyo Drift. One of the people doing the stunts was Tsuchiya. And if you look carefully, there's a fisherman in it. That's him as well.",
+     "spoken": "It travelled, too. In 2006, Hollywood made its own film about drifting in Japan, Tokyo Drift. One of the people doing the stunts was Tsoo-chee-yah. And if you look carefully, there's a fisherman in it. That's him as well.",
+     "seed": 7,
+     "start": 18.486,
+     "duration": 13.715
+    }
+   ]
+  },
+  {
+   "scene": "08-the-tofu-car",
+   "file": "08-the-tofu-car.flac",
+   "start": 332.385,
+   "duration": 39.707,
+   "sha256": "12ba814861255d616d9e62bc3281e4bd4dfb37097463704f03c0b2dfde0cb339",
+   "take": "4cadf783b849441c88564ebf9c932c766de52f844dafbe14edea6d61f22c295c",
+   "paragraphs": [
+    {
+     "text": "The mountain's based on a real one, too. It's called Haruna, and fans go and drive it, a lot slower than in the story. Please do it slower than in the story. The city nearby has used replicas of the car as taxis.",
+     "spoken": "The mountain's based on a real one, too. It's called Hah-roo-nah, and fans go and drive it, a lot slower than in the story. Please do it slower than in the story. The city nearby has used replicas of the car as taxis.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.527
+    },
+    {
+     "text": "Think about what people are actually paying for. Any new hot hatch would leave this behind. If you want to go fast for the money, it's a silly way to do it.",
+     "spoken": "Think about what people are actually paying for. Any new hot hatch would leave this behind. If you want to go fast for the money, it's a silly way to do it.",
+     "seed": 7,
+     "start": 12.977,
+     "duration": 9.013
+    },
+    {
+     "text": "But it was never a story about a fast car. It was about an ordinary one, and somebody who'd learned to drive it properly. And most people have got an ordinary car.",
+     "spoken": "But it was never a story about a fast car. It was about an ordinary one, and somebody who'd learned to drive it properly. And most people have got an ordinary car.",
+     "seed": 7,
+     "start": 22.44,
+     "duration": 9.524
+    },
+    {
+     "text": "So no, a hundred and thirty horsepower isn't much. But nobody's paying for the horsepower. They're paying for the drive home.",
+     "spoken": "So no, a hundred and thirty horsepower isn't much. But nobody's paying for the horsepower. They're paying for the drive home.",
+     "seed": 7,
+     "start": 32.415,
+     "duration": 7.292
+    }
+   ]
+  }
+ ]
+}
