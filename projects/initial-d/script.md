@@ -1,8 +1,8 @@
-# The Cartoon That Made a Cheap Toyota Expensive
+# The Anime That Made a Cheap Toyota Expensive
 
 ## 01-hook
 > 3D: a plain white and black 1980s hatchback, unbadged, on a dark road. Label: 130 PS (128 hp)
-This car has about a hundred and thirty horsepower. People pay extra for it, because of a cartoon.
+This car has about a hundred and thirty horsepower. People pay extra for it, because of an anime.
 
 > A price tag on the windscreen flips higher, and higher again
 It's an old Toyota. It was fairly cheap when it was new, and not that special. Now people call the extra money a tax, and they've named it after someone who isn't real.
@@ -24,7 +24,7 @@ His dad puts a full cup of water in the car, and tells him not to spill it. So h
 Then a street racer turns up on his mountain, in a proper sports car. And the tofu boy goes past him, downhill, in his dad's delivery car.
 
 > A stack of comics grows, seen from the spine only, no artwork. Counter: 55 million
-That's the whole idea. He keeps turning up in an old, slow car, and beating people who spent a lot more. It ran for eighteen years, it became a cartoon, and there are more than fifty five million copies out there.
+That's the whole idea. He keeps turning up in an old, slow car, and beating people who spent a lot more. It ran for eighteen years, it became an anime, and there are more than fifty five million copies out there.
 
 ## 03-the-real-car
 > The 3D car turns. Labels: Toyota Sprinter Trueno, 1983 to 1987
@@ -41,7 +41,7 @@ It wasn't exotic. You could buy one new for somewhere between one point three an
 The driving was real, too. There was a racing driver called Keiichi Tsuchiya, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.
 
 > A desk. A blank storyboard. A pencil corrects the angle of a wheel
-When they turned the comic into a cartoon, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.
+When they turned the comic into an anime, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.
 
 > A racetrack. The same shape of car, sideways, in smoke. Year: 2002
 And then it came back the other way. In 2002, a man called Katsuhiro Ueo won Japan's professional drifting title. He did it in an eight six.
@@ -86,7 +86,7 @@ And in 2026, a famous Toyota tuning company called TOM'S started selling finishe
 
 ## 07-the-other-side
 > Three weights on a scale: light and rear-drive, eighties Japanese cars, fewer left. Then a fourth: the comic
-So no, it isn't all the cartoon. Everything from that time has gone up. They're good to drive. And nice ones are getting hard to find. I'd guess that being cheap, and easy to slide, wasn't great for a car's health.
+So no, it isn't all the anime. Everything from that time has gone up. They're good to drive. And nice ones are getting hard to find. I'd guess that being cheap, and easy to slide, wasn't great for a car's health.
 
 > The scale tips as the comic lands
 But even Toyota Australia says the show is seen as the main reason. And the twin backs that up.
