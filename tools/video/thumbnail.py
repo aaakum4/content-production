@@ -2,7 +2,8 @@
 
     python3 tools/video/thumbnail.py toyota-hilux
 
-Reads projects/<name>/thumbnail.json and writes projects/<name>/thumbnail.jpg (1280 x 720):
+Reads projects/<name>/thumbnail.json and writes the picture (1280 x 720) beside it:
+    file    the picture's name, from the video's title, such as the-truck-that-refuses-to-die-thumbnail.jpg
     photo   file in media/
     words   two to four big words, <br> for a new line and <b> for the orange one
     label   the blue tag in the bottom left corner
@@ -51,8 +52,8 @@ def main():
         frames = sorted(shots.glob("frame-*.png"))
         if not frames:
             sys.exit(f"Failed:\n{result.stdout[-1500:]}{result.stderr[-500:]}")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", frames[-1], "-vf", "scale=1280:720", "-q:v", "2", source / "thumbnail.jpg"], check=True)
-        print(f"projects/{name}/thumbnail.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", frames[-1], "-vf", "scale=1280:720", "-q:v", "2", source / settings["file"]], check=True)
+        print(f"projects/{name}/{settings['file']}")
     finally:
         shutil.rmtree(project, ignore_errors=True)
         shutil.rmtree(ROOT / "build" / TEMP, ignore_errors=True)

@@ -41,7 +41,7 @@ sepang 2015, sepang clash, valentino rossi, marc marquez, rossi marquez, rossi k
 
 **Settings**
 - Video: `sepang-2015-with-race-clips.mp4`, kept out of this repo
-- Thumbnail: [thumbnail.jpg](thumbnail.jpg)
+- Thumbnail: [the-corner-that-ended-rossis-last-title-fight-thumbnail.jpg](the-corner-that-ended-rossis-last-title-fight-thumbnail.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload `sepang-2015.srt`
 - Made for kids: No

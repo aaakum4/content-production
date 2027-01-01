@@ -49,7 +49,7 @@ toyota hilux, hilux, indestructible truck, unbreakable hilux, toyota war, ladder
 
 **Settings**
 - Video: `toyota-hilux-final.mp4`, from the final download
-- Thumbnail: [thumbnail.jpg](thumbnail.jpg)
+- Thumbnail: [the-truck-that-refuses-to-die-thumbnail.jpg](the-truck-that-refuses-to-die-thumbnail.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No

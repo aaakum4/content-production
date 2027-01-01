@@ -36,7 +36,7 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 
 ## Every video
 A video is not finished until its project folder in this repository holds both of these:
-- `thumbnail.jpg`, 1280 x 720. Describe it in `thumbnail.json` and run `python3 tools/video/thumbnail.py <name>`.
+- `<video-title>-thumbnail.jpg`, 1280 x 720, named after the video's title so it is easy to recognise once downloaded. Never just `thumbnail.jpg`. Describe it in `thumbnail.json` and run `python3 tools/video/thumbnail.py <name>`.
 - `publish.md`, with the title, other titles, description with chapters and credits, tags, thumbnail link and settings.
 
 Make both without being asked, and send the owner the thumbnail along with the video.

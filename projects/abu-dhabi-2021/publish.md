@@ -42,7 +42,7 @@ abu dhabi 2021, f1 2021, hamilton vs verstappen, lewis hamilton, max verstappen,
 
 **Settings**
 - Video: `abu-dhabi-2021-with-race-clips.mp4`, kept out of this repo
-- Thumbnail: [thumbnail.jpg](thumbnail.jpg)
+- Thumbnail: [the-crash-that-decided-the-2021-f1-title-thumbnail.jpg](the-crash-that-decided-the-2021-f1-title-thumbnail.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload `abu-dhabi-2021.srt`
 - Made for kids: No
