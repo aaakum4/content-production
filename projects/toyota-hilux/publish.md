@@ -48,6 +48,8 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 toyota hilux, hilux, indestructible truck, unbreakable hilux, toyota war, ladder frame, body on frame, why is the hilux so reliable, pickup truck, ute, toyota reliability, chad libya 1987, arctic trucks, south pole hilux, hilux dpf, toyota documentary, car history, car documentary, hilux history, how trucks work
 
 **Settings**
+- Video: `toyota-hilux-final.mp4`, from the final download
+- Thumbnail: [thumbnail.jpg](thumbnail.jpg)
 - Altered or synthetic content: Yes
 - Captions: upload the `.srt` file from the final download
 - Made for kids: No

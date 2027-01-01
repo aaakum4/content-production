@@ -34,6 +34,13 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 - Treat repository documentation as the source of truth for project-specific decisions.
 - Do not assume that conversational context will persist between sessions.
 
+## Every video
+A video is not finished until its project folder in this repository holds both of these:
+- `thumbnail.jpg`, 1280 x 720. Describe it in `thumbnail.json` and run `python3 tools/video/thumbnail.py <name>`.
+- `publish.md`, with the title, other titles, description with chapters and credits, tags, thumbnail link and settings.
+
+Make both without being asked, and send the owner the thumbnail along with the video.
+
 ## Development approach
 - Work in stages and explain significant decisions.
 - Prefer testing a small example before implementing a large workflow.

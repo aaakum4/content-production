@@ -23,6 +23,8 @@ This is the season in one line, from Bahrain to the last lap in Abu Dhabi: Silve
 
 The narration uses an AI voice, used with permission.
 
+Race footage: Formula 1. Used in short clips for commentary.
+
 Photo credits (some are cropped)
 - Jen Ross, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2021_Silverstone_Win_%2851350286770%29.jpg, https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2021_Silverstone_Win_(51350286770).jpg, https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2021_Silverstone_Win_(51349264986).jpg, https://commons.wikimedia.org/wiki/File:Max_Verstappen_&_Sergio_Perez,_Silverstone_2021_(51349290866).jpg, https://commons.wikimedia.org/wiki/File:Silverstone,_British_GP_2021_(51350283850).jpg, https://commons.wikimedia.org/wiki/File:2021_British_Grand_Prix_(51349542048).jpg, https://commons.wikimedia.org/wiki/File:Silverstone,_British_GP_2021_(51350284010).jpg
 - Cesar I. Martins, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Sunset_at_Yas_Marina_circuit_-_Abu_Dhabi_2014.jpg
@@ -39,8 +41,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 abu dhabi 2021, f1 2021, hamilton vs verstappen, lewis hamilton, max verstappen, michael masi, safety car, latifi crash, lapped cars, f1 documentary, f1 explained, silverstone 2021, monza 2021, jeddah 2021, brazil 2021, f1 controversy, formula 1, red bull, mercedes, last lap abu dhabi
 
 **Settings**
+- Video: `abu-dhabi-2021-with-race-clips.mp4`, kept out of this repo
+- Thumbnail: [thumbnail.jpg](thumbnail.jpg)
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
+- Captions: upload `abu-dhabi-2021.srt`
 - Made for kids: No
 - Category: Sports
 - Upload as unlisted first, and check for copyright claims before making it public

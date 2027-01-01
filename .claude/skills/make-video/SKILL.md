@@ -22,6 +22,8 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 6. **Build scenes** to `timings.json`, then a preview. **Approval.**
 7. **Final render, then publishing details:** title, description with chapters, credits and
    three hashtags, tags (under 500 characters), thumbnail, and "AI use" set to Yes.
+   Always save them as `publish.md` and `thumbnail.jpg` in the project folder, and push both.
+   For a photo thumbnail, write `thumbnail.json` and run `tools/video/thumbnail.py`.
 
 ## Script
 
