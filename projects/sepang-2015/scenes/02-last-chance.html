@@ -1,0 +1,17 @@
+<!-- assets/media/lorenzo-leads.jpg --><!-- assets/media/lorenzo.jpg --><!-- assets/media/losail.jpg --><!-- assets/media/marquez-lean.jpg --><!-- assets/media/misano-pack.jpg --><!-- assets/media/phillip-island-crowd.jpg --><!-- assets/media/rossi-bike.jpg --><!-- assets/media/rossi-grid.jpg --><!-- assets/media/rossi-silverstone.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["Rossi already had nine", 1], ["Since then he'd broken", 1], ["Then in 2015", 1], ["He won the first race", 1], ["The problem was in the same", 1], ["won four races in a row", 1], ["Rossi was the steady one", 1], ["Then there was Márquez", 1], ["and by October he was", 1]], [
+{photo: P('rossi-grid.jpg'), zoom: [1.02, 1.1], over: d => { const y = [1997, 1999, 2001, 2002, 2003, 2004, 2005, 2008, 2009], g = [10, 11, 12, 13, 14]; return D.box(0, 840, 1920, 240, R2.N, {r: 0, o: .84}) + y.map((v, i) => { const o = d.k('nine world titles', 1.5) * 9 - i; return D.box(90 + i * 122, 880, 110, 84, R2.B, {o: clamp01(o)}) + D.text(v, 145 + i * 122, 936, {s: 38, c: '#fff', o: clamp01(o)}); }).join('') + g.map((v, i) => D.box(1200 + i * 122, 880, 110, 84, 'none', {line: '#8b96a0', o: d.k('the last one was', .5)}) + D.text('20' + v, 1255 + i * 122, 936, {s: 38, c: '#8b96a0', o: d.k('the last one was', .5)})).join('') + D.text('Nine world titles', 90, 1024, {s: 40, c: '#fff', a: 'start'}) + D.text('None since 2009', 1200, 1024, {s: 40, c: '#ffb066', a: 'start', o: d.k('the last one was', .5)}); }},
+{photo: P('rossi-bike.jpg'), zoom: [1.06, 1.16], origin: '50% 40%', say: [{t: 'A broken leg', at: 'broken a leg'}, {t: 'Two years at Ducati, no wins', at: 'spent two years'}, {t: 'Back to Yamaha', at: 'come back to'}]},
+{photo: P('losail.jpg'), zoom: [1.02, 1.14], origin: '40% 60%', title: '2015', small: 'It came back to him', titleAt: 'in 2015'},
+{photo: P('rossi-silverstone.jpg'), zoom: [1.02, 1.1], origin: '60% 80%', over: d => R2.strip([1, 3, 1, 3, 2, 3, 2, 1, 3, 3, 3, 1], R2.B, d.k('He won the first race', 3.6), 120) + R2.plate('Twelve races, always in the top three', 960, 350, {s: 54, o: d.k('top three', .4)})},
+{photo: P('lorenzo.jpg'), zoom: [1.02, 1.12], title: 'Jorge Lorenzo', small: 'Same team, same bike', titleAt: 'His teammate'},
+{photo: P('lorenzo-leads.jpg'), zoom: [1.02, 1.14], origin: '70% 70%', over: d => R2.strip([4, 4, 5, 1, 1, 1, 1, 3, 4, 2, 1], R2.O, d.k('four races in a row', 2.4)) + R2.lead('0', d.k('dead level on points', .4))},
+{photo: P('misano-pack.jpg'), zoom: [1.02, 1.12], origin: '30% 80%', say: [{t: 'Rossi: steady', at: 'the steady one'}, {t: 'Lorenzo: faster, on his day', at: 'on his day'}]},
+{photo: P('marquez-lean.jpg'), zoom: [1.02, 1.12], origin: '70% 60%', title: 'Champion in 2013 and 2014', titleAt: 'champion two years', over: d => R2.strip([5, 1, 0, 2, 4, 0, 0, 2, 1, 1, 2, 0, 1, 0, 4], R2.O, d.k('this year he kept', 2.6))},
+{photo: P('phillip-island-crowd.jpg'), zoom: [1.03, 1.14], origin: '55% 70%', title: 'Out of the title race', small: 'Nothing left to race for except wins', titleAt: 'mathematically out'}
+]);
+</script>

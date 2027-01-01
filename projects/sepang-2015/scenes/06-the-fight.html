@@ -1,0 +1,17 @@
+<!-- assets/media/marquez-sepang.jpg --><!-- assets/media/rossi-grid.jpg --><!-- assets/media/sepang-battle.jpg --><!-- assets/media/sepang-chase.jpg --><!-- assets/media/sepang-start.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["Sunday the twenty fifth", 1], ["Early on Márquez", 1], ["and that leaves Rossi", 1], ["Rossi passes", 1], ["They swap places", 1], ["And it's expensive", 1], ["Afterwards Rossi said", 1], ["Márquez said they were", 1], ["By lap seven", 1]], [
+{photo: P('sepang-start.jpg'), zoom: [1.02, 1.16], origin: '40% 65%', title: 'Sunday 25 October 2015', small: 'Pedrosa leads. Nobody catches him', over: d => R2.plate('Track 47 °C', 1780, 130, {s: 50, a: 'end', o: d.k('Dani Pedrosa', .4)})},
+{draw: d => { const k = clamp01(d.t / 3.4), m = R2.along([[300, 620], [800, 600], [1230, 470], [1500, 300], [1720, 220]], k), l = R2.along([[60, 700], [620, 690], [1120, 690], [1400, 620], [1700, 590]], k * 1.0); return D.box(0, 0, 1920, 1080, '#dfe7dd', {r: 0}) + R2.road('M-100,640 C700,640 1300,560 2050,360', 420) + R2.top(m[0], m[1], m[2], R2.O, 1.5) + R2.top(l[0], l[1], l[2], '#59636c', 1.5) + D.text('Márquez runs wide', m[0], m[1] - 70, {s: 40, c: '#d96400', o: d.k('runs wide', .3)}) + D.text('Lorenzo slips past', l[0], l[1] + 90, {s: 40, c: '#15191d', o: d.k('Lorenzo slips', .3)}); }, day: 1},
+{photo: P('sepang-chase.jpg'), zoom: [1.02, 1.2], origin: '75% 65%', title: 'Rossi and Márquez, for third', titleAt: 'fighting over third'},
+{draw: d => { const a = d.k('Rossi passes', 1), b = d.k('Márquez passes him', 1), x = 960 + 330 * (a - .5) * 2 - 660 * b, y = 960 - 330 * (a - .5) * 2 + 660 * b; return R2.road('M-100,620 H2040', 440, '#3b4650') + Array.from({length: 12}, (_, j) => D.path(`M${j * 180 - (d.t * 900) % 180},620 h80`, '#59636c', 6)).join('') + R2.moto(y, 560, 1.7, R2.O, {number: 93}) + R2.moto(x, 760, 1.7, R2.B, {number: 46}); }, bg: '#28313a', title: 'Third place', small: 'and it keeps changing hands'},
+{photo: P('sepang-battle.jpg'), zoom: [1.16, 1.34], origin: '46% 44%', title: 'Closer every time', titleAt: 'closer every time'},
+{draw: d => { const r = [['Lorenzo', 121.174, '#59636c'], ['Márquez', 122.107, R2.O], ['Rossi', 122.363, R2.B]], k = d.k('the fight costs', 1.6), f = v => `2:${(v - 120).toFixed(1).padStart(4, '0')}`; return r.map(([n, v, c], i) => { const w = 520 + (v - 121.174) * 480 * k, y = 380 + i * 190; return D.text(n, 440, y + 66, {s: 52, c: '#15191d', a: 'end'}) + D.box(480, y, w, 96, c, {r: 8}) + D.text(f(v), 510 + w, y + 68, {s: 60, c: '#15191d', a: 'start', w: 800, o: clamp01(k * 2)}); }).join('') + D.path('M1000,340 V900', '#15191d', 5, {dash: '4 14', o: k}) + D.text('about a second lost', 1040, 960, {s: 48, c: '#d96400', a: 'start', o: k}) + D.text('Bars stretched so the gap shows', 1780, 1030, {s: 30, c: '#59636c', a: 'end'}); }, day: 1, title: 'Lap five', titleAt: 'On lap five'},
+{photo: P('rossi-grid.jpg'), zoom: [1.1, 1.2], origin: '55% 50%', title: 'Rossi: “He was stopping in the corners”', titleAt: 'slowing down'},
+{photo: P('marquez-sepang.jpg'), zoom: [1.06, 1.18], origin: '60% 50%', title: 'Márquez: “We were in each other’s way”', titleAt: 'simply in'},
+{photo: P('sepang-battle.jpg'), zoom: [1.3, 1.5], origin: '78% 38%', title: 'Lap seven', titleAt: 'By lap seven'}
+]);
+</script>

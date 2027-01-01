@@ -1,0 +1,14 @@
+<!-- assets/media/marquez-sepang.jpg --><!-- assets/media/sepang-battle.jpg --><!-- assets/media/sepang-chase.jpg --><!-- assets/media/sepang-tower.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["One of these two riders", 1], ["On the blue bike", 1], ["On the orange one", 1], ["In a few seconds", 1], ["More than ten years later", 1], ["But this corner had been", 1]], [
+{photo: P('sepang-battle.jpg'), zoom: [1.02, 1.2], origin: '42% 40%', title: 'One of them is about to lose a championship', titleAt: 'about to lose'},
+{photo: P('sepang-chase.jpg'), zoom: [1.7, 1.86], origin: '86% 62%', title: 'Valentino Rossi', small: '36 years old. Six years without a title', over: d => R2.lead('11', d.k("he's leading", .4), '#7f9dff')},
+{photo: P('marquez-sepang.jpg'), zoom: [1.02, 1.14], origin: '60% 50%', title: 'Marc Márquez', small: '22 years old. Out of the title race', over: d => R2.plate('He will not let Rossi past', 1380, 940, {s: 56, o: d.k('he will not let', .4)})},
+{draw: d => { const k = Math.min(1, d.t / 2.6) * .86, e = d.since('one of them will fall'), a = R2.along([[120, 470], [560, 468], [900, 445], [1180, 430], [1400, 470], [1500, 600]], k), b = R2.along([[120, 300], [560, 298], [920, 296], [1220, 330], [1440, 430], [1540, 600]], k); return D.box(0, 0, 1920, 1080, '#0e1216', {r: 0}) + D.path('M-80,385 H960 Q1470,385 1470,900 V1160', '#28313a', 340) + R2.top(a[0], a[1], a[2], R2.B, 1.5) + R2.top(b[0], b[1], b[2], R2.O, 1.5) + D.circ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 90 + e * 130, 'none', {line: '#fff', lw: 6, o: e > 0 ? Math.max(0, 1 - e / 1.2) : 0}); }, title: 'Turn 14', titleAt: 'In a few seconds'},
+{photo: P('sepang-tower.jpg'), zoom: [1.02, 1.12], origin: '60% 60%', title: 'People still argue about what they saw', titleAt: 'people still argue'},
+{draw: d => { const M = ['March', 'April', 'May', 'June', 'July', 'August', 'September', 'October'], k = d.k('start at the beginning', 1.6), x = R2.mix(1690, 200, k); return D.path('M170,640 H1750', '#3b4650', 10) + M.map((m, i) => D.circ(200 + i * 213, 640, 13, '#59636c') + D.text(m, 200 + i * 213, 720, {s: 36, c: '#a8b3bd'})).join('') + D.path(`M1690,640 H${x}`, R2.B, 14) + D.circ(x, 640, 30, R2.B, {line: '#fff', lw: 6}) + D.text('Turn 14', 1690, 560, {s: 44, c: '#fff', o: 1 - k}) + D.text('The first race', 200, 560, {s: 44, c: '#fff', a: 'start', o: k}); }, title: 'Seven months earlier', titleAt: 'seven months'}
+]);
+</script>

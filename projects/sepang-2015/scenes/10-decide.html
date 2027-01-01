@@ -1,0 +1,15 @@
+<!-- assets/media/marquez-lean.jpg --><!-- assets/media/marquez-sepang.jpg --><!-- assets/media/rossi-bike.jpg --><!-- assets/media/rossi-grid.jpg --><!-- assets/media/sepang-battle.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["It changed the sport", 1], ["And Rossi raced", 1], ["Maybe Márquez was", 1], ["But nobody made Rossi", 1], ["He was so sure", 1], ["The rider who crashed", 1], ["The one who stayed", 1]], [
+{draw: d => { const k = d.k('away from the', .9), b = (x, y, t, c, o) => `<g opacity="${o}">` + D.box(x - 330, y - 90, 660, 180, c, {r: 18}) + D.text(t, x, y + 20, {s: 58, c: '#fff'}) + '</g>'; return D.arrow(760, 560, 760 + 260 * k, 560 - 190 * k, '#59636c', 14, k) + D.arrow(760, 560, 760 + 260 * k, 560 + 190 * k, '#59636c', 14, k) + b(430, 560, 'Race director', '#4c565f', 1) + b(1400, 350, 'Runs the race', '#4c565f', k) + b(1400, 770, 'Judges incidents', R2.B, d.k('a separate panel', .5)); }, day: 1, title: 'It changed the sport'},
+{photo: P('rossi-bike.jpg'), zoom: [1.02, 1.14], title: 'Six more years. Still nine titles', titleAt: 'without ever'},
+{photo: P('marquez-sepang.jpg'), zoom: [1.02, 1.12], origin: '60% 50%', title: 'Was he playing games?', small: 'The officials thought there was something in it', titleAt: 'playing games'},
+{photo: P('sepang-battle.jpg'), zoom: [1.02, 1.06], over: d => { const L = 2300, k = d.k('made Rossi run', 1.6); return D.path('M60,980 C760,980 1240,760 1860,200', R2.B, 22, {dash: `${L}`, off: L * (1 - k)}); }, title: 'But nobody made Rossi run wide', titleAt: 'But nobody'},
+{photo: P('rossi-grid.jpg'), zoom: [1.1, 1.26], origin: '56% 42%', title: 'For one corner, he forgot who he was racing', titleAt: 'for one corner'},
+{photo: P('marquez-lean.jpg'), zoom: [1.06, 1.16], origin: '70% 60%', title: 'One lost a race', titleAt: 'lost a race'},
+{photo: P('sepang-battle.jpg'), zoom: [1.2, 1.42], origin: '62% 36%', title: 'The other lost a championship', titleAt: 'lost a championship'}
+]);
+</script>

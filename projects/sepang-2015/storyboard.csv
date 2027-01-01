@@ -1,0 +1,40 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,6.2,clip,Full-screen photo: Márquez and Rossi side by side at Sepang 2015. Very slow push in,"Rossi, 36 / Márquez, 22"
+01-hook,2,14.1,photo,"Labels: Rossi, 36. Márquez, 22. Live number, top left: Rossi's lead, 11 points",Lead: 11
+01-hook,3,14.5,clip,"Turn 14 drawn as a clean line on black. A blue dot and an orange dot move towards it, then freeze. Rewind along a date line to March",Back seven months
+02-last-chance,1,13.9,photo,"Title counter: nine, years ticking 1997 to 2009, then six empty years",Nine titles. Then six years
+02-last-chance,2,8.9,photo,"Race results fill a grid, one square per race. The first twelve squares all light up","12 races, 12 podiums"
+02-last-chance,3,12.5,photo,A second row appears underneath: Lorenzo. Four wins in a row light up. The lead number falls to 0,Lead: 29 to 0
+02-last-chance,4,11.8,photo,Third row: Márquez. Gaps where he crashed. The row fades out in October,Out of the title race
+03-two-collisions,1,12.2,clip,"Track plan, Argentina. The orange dot leads. The blue one closes in. They touch, and orange spins off",Argentina
+03-two-collisions,2,14.9,clip,"Photo: Assen 2015. Then a plan of the last chicane. Orange dives inside, they bump, blue goes straight across the gravel","Assen, last corner"
+03-two-collisions,3,13.4,photo,Helicopter view as a simple drawing. The blue dot is ahead at every step. Stamp: racing incident,Racing incident
+04-phillip-island,1,7.1,photo,Photo: Márquez at Phillip Island. Lead number: 18. Label: three races left,Three races left
+04-phillip-island,2,17.6,clip,"Four dots packed together, swapping places. On the last lap orange goes from second to first. Lead number: 11",Lead: 18 to 11
+04-phillip-island,3,16.8,chart,"A lap time chart. Most of the line is level, then it drops and rises again. Two captions: ""cooling the tyre"" and ""slowing us down""","Cooling, or slowing?"
+04-phillip-island,4,14.7,photo,The result again. Lorenzo's points: 25 becomes 20,25 becomes 20
+05-thursday,1,14.7,clip,"Three chairs, seen from the front, drawn simply. Lorenzo, Rossi, Márquez",Four days later
+05-thursday,2,9.4,photo,"The chairs move slightly apart. A caption for each: the claim, the reply",The claim. The reply
+05-thursday,3,16.5,drawing,"A small balance scale: ""if he's right"" and ""if he's wrong""",Either way
+06-the-fight,1,14.0,photo,Aerial photo of Sepang. The track line draws itself on top. Track temperature: 47 degrees,47 °C track
+06-the-fight,2,6.5,clip,"The dots swap, and swap again. A counter clicks up with each pass. Two seconds with no narration, only engines",Passes: counting up
+06-the-fight,3,9.4,chart,"Two stopwatches beside Lorenzo's. Lap 5: Lorenzo 2:01.2, Márquez 2:02.1, Rossi 2:02.4",A second each
+06-the-fight,4,11.8,photo,"Split screen. Left, orange: ""We were in each other's way."" Right, blue: ""He was stopping in the corners.""",Two accounts
+07-turn-fourteen,1,5.5,drawing,"2D plan of the corner, pale background, very clean. Blue inside, orange outside. Slow motion",Turn 14
+07-turn-fourteen,2,9.3,drawing,The normal racing line glows. The blue dot leaves it and drifts wide,The normal line
+07-turn-fourteen,3,2.5,drawing,A dotted line of sight from the blue dot to the orange one. It blinks twice,He looks
+07-turn-fourteen,4,7.2,clip,"The dots touch. Freeze. A simple drawing: the orange rider leans into the blue one, a leg comes off the peg, the orange dot falls. No arrow, no word on who caused it",Contact
+07-turn-fourteen,5,12.2,drawing,"The same drawing again, tinted orange. Label: Honda's version. The brake lever flashes",Honda's version
+07-turn-fourteen,6,12.4,drawing,"The same drawing again, tinted blue. Label: Rossi's version. The leg moves after the fall begins",Rossi's version
+08-verdict,1,10.2,clip,Photo: Pedrosa leading at Sepang. Lead number: 11 becomes 7,Lead: 11 to 7
+08-verdict,2,16.7,drawing,"Findings appear one at a time, each with a small stamp",What they found
+08-verdict,3,10.1,drawing,Penalty points: 1 plus 3. The total turns orange at 4. A grid from above. The blue dot slides to the back,1 + 3 = 4
+08-verdict,4,17.6,chart,Lap chart: Rossi's laps against Lorenzo's after lap 7. The two lines never cross for long,One lap quicker
+09-valencia,1,13.0,photo,"Grid at Valencia. Lorenzo first, Rossi last. Two rules appear: Lorenzo wins, Rossi needs second",Lorenzo 1st: Rossi needs 2nd
+09-valencia,2,6.8,clip,"The blue dot slices through the pack. Position number spins down: 25, 15, 9, 4","25, 15, 9, 4"
+09-valencia,3,9.2,clip,"A long empty stretch of track. Three dots, far ahead. Gap at the line: 0.263 seconds",0.263 s
+09-valencia,4,7.3,drawing,"Split screen again. Blue: ""He was protecting him."" Orange: ""He couldn't get past.""",Never proved
+09-valencia,5,7.2,photo,"Final points: Lorenzo 330, Rossi 325. Win counter: Lorenzo 7, Rossi 4. The lead number goes to minus 5",330 to 325
+10-decide,1,12.9,drawing,"The race director's desk splits into two desks: one runs the race, one judges incidents",Two jobs now
+10-decide,2,14.1,photo+drawing,"Back to the opening photo, exactly as it was. The corner diagram ghosts over it, the blue line running wide",The line
+10-decide,3,4.5,photo,"The photo fills the frame. Slow push in on the two helmets, almost touching",No text

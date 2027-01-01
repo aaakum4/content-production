@@ -1,0 +1,15 @@
+<!-- assets/media/front-row.jpg --><!-- assets/media/indianapolis-podium.jpg --><!-- assets/media/misano-close.jpg --><!-- assets/media/rossi-grid.jpg --><!-- assets/media/sepang-battle.jpg --><!-- assets/media/sepang-tower.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["Four days later", 1], ["He sat down for", 1], ["Lorenzo had a new", 1], ["Some of the journalists", 1], ["Márquez said that if", 1], ["If Rossi was right", 1], ["Either way", 1]], [
+{photo: P('sepang-tower.jpg'), zoom: [1.02, 1.14], origin: '50% 50%', title: 'Sepang, Malaysia', small: 'Thursday, before the race', titleAt: 'in Malaysia', over: d => R2.lead('11', d.k('his first chance', .4), '#7f9dff')},
+{photo: P('front-row.jpg'), zoom: [1.02, 1.1], origin: '50% 30%', title: 'In front of everybody', titleAt: 'in front of everybody'},
+{photo: P('rossi-grid.jpg'), zoom: [1.14, 1.26], origin: '55% 45%', over: d => D.box(0, 700, 1920, 380, R2.N, {r: 0, o: .82}) + D.text('“Jorge has a new supporter,', 960, 850, {s: 96, c: '#fff', w: 780}) + D.text('that is Marc”', 960, 970, {s: 96, c: '#ffb066', w: 780, o: d.k('it was Marc', .3)})},
+{photo: P('indianapolis-podium.jpg'), zoom: [1.02, 1.1], origin: '60% 40%', title: 'Was he joking? He wasn’t', titleAt: "He wasn't"},
+{photo: P('misano-close.jpg'), zoom: [1.02, 1.14], origin: '50% 50%', title: '“If I wanted to help Lorenzo, I wouldn’t have passed him”', titleAt: 'wanted to help'},
+{draw: d => { const a = d.k('If Rossi was right', .8), b = d.k('If he was wrong', .8), s = D.scales(960, 330, -a * .8 + b * 1.6, '#4c565f'); return s.svg + `<g opacity="${a}">` + D.text('If he’s right', 480, 850, {s: 56, c: R2.B, w: 780}) + D.text('he’s warned everyone', 480, 915, {s: 42, c: '#15191d'}) + `</g><g opacity="${b}">` + D.text('If he’s wrong', 1440, 850, {s: 56, c: '#d96400', w: 780}) + D.text('he’s accused an innocent man', 1440, 915, {s: 42, c: '#15191d'}) + '</g>'; }, day: 1},
+{photo: P('sepang-battle.jpg'), zoom: [1.1, 1.24], origin: '45% 40%', title: 'Three days until the race', titleAt: 'forget it by'}
+]);
+</script>

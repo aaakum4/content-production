@@ -1,0 +1,17 @@
+<!-- assets/media/argentina-far.jpg --><!-- assets/media/argentina.jpg --><!-- assets/media/assen-battle.jpg --><!-- assets/media/assen-pack.jpg --><!-- assets/media/assen-stand.jpg --><!-- assets/media/assen-two.jpg --><!-- assets/media/assen.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["He and Rossi had already", 1], ["In Argentina", 1], ["and as they fought", 1], ["Then came the Netherlands", 1], ["Márquez dived up", 1], ["So he opened the", 1], ["Márquez thought he'd", 1], ["and called it a racing", 1], ["So that was two", 1]], [
+{photo: P('argentina.jpg'), zoom: [1.02, 1.14], origin: '50% 50%', title: 'They’d already hit each other. Twice', titleAt: 'hit each other'},
+{photo: P('argentina-far.jpg'), zoom: [1.02, 1.16], origin: '50% 60%', title: 'Argentina', small: 'Márquez leads. Rossi hunts him down'},
+{draw: d => { const k = Math.min(.98, d.t / 3.4), hit = d.since('ran into'), a = R2.along([[60, 820], [560, 800], [1000, 690], [1330, 470], [1560, 160], [1620, -140]], k), b0 = R2.along([[-150, 900], [420, 850], [900, 745], [1245, 540], [1480, 250], [1600, -60]], k), off = smooth(hit / 1.2), b = [b0[0] + 260 * off, b0[1] + 130 * off]; return D.box(0, 0, 1920, 1080, '#dfe7dd', {r: 0}) + R2.road('M-100,900 C700,860 1380,640 1560,-120', 300) + R2.top(b[0], b[1], b0[2] + 140 * off, R2.O, 1.5) + R2.top(a[0], a[1], a[2], R2.B, 1.5) + R2.plate('Front wheel into back wheel', 1290, 980, {s: 50, o: d.k('back wheel', .4)}); }, day: 1, title: 'Contact', titleAt: 'ran into'},
+{photo: P('assen-stand.jpg'), zoom: [1.02, 1.12], origin: '50% 70%', title: 'Assen, the Netherlands', small: 'Last corner of the last lap', titleAt: 'the Netherlands'},
+{photo: P('assen-battle.jpg'), zoom: [1.06, 1.2], origin: '62% 48%', say: [{t: 'Up the inside', at: 'dived up'}, {t: 'They bump', at: 'they bumped'}]},
+{draw: d => { const k = clamp01(d.t / 3.6), a = R2.along([[120, 790], [520, 770], [800, 700], [1120, 560], [1420, 420], [1800, 350]], k), b = R2.along([[60, 700], [420, 700], [640, 640], [760, 480], [960, 380], [1180, 360]], k * .9); return D.box(0, 0, 1920, 1080, '#dfe7dd', {r: 0}) + D.shape('M560,900 C900,930 1320,700 1620,450 L1000,450 C860,470 800,560 760,660 Z', '#e7d2a4') + R2.road('M-100,760 H460 Q690,760 720,560 Q750,360 980,360 H2040', 200) + D.text('gravel', 1040, 690, {s: 54, c: '#8c7440'}) + R2.top(b[0], b[1], b[2], R2.O, 1.35) + D.path('M120,790 C700,790 1000,600 1420,420', R2.B, 8, {dash: '4 22', o: .7}) + R2.top(a[0], a[1], a[2], R2.B, 1.35); }, day: 1, title: 'Straight across the gravel', titleAt: 'straight across'},
+{photo: P('assen-pack.jpg'), zoom: [1.02, 1.12], origin: '25% 75%', title: 'Rossi ahead all the way in', small: 'That’s what the officials decided', titleAt: 'decided Rossi'},
+{photo: P('assen-two.jpg'), zoom: [1.04, 1.14], over: d => R2.stamp('RACING INCIDENT', 960, 560, d.k('a racing incident', .35))},
+{photo: P('assen.jpg'), zoom: [1.02, 1.14], origin: '45% 70%', say: [{t: 'Two collisions', at: 'two collisions'}, {t: 'No penalties', at: 'no penalties'}, {t: 'Two wins for Rossi', at: 'two wins'}]}
+]);
+</script>
