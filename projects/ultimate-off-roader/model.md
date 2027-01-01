@@ -1,6 +1,6 @@
 # 79 Series dual cab model sheet
 
-Unbadged. Build the chassis first, then hang everything from it.
+Unbadged. 2025 GXL dual cab with the 4.5 litre V8 and five-speed manual. Dimensions below are from the 2.8 litre GXL, which has the same body. Build the chassis first, then hang everything from it.
 
 | Part | Size | Source |
 | --- | --- | --- |
@@ -11,39 +11,48 @@ Unbadged. Build the chassis first, then hang everything from it.
 | Clearance | 316 mm | [carsales](https://www.carsales.com.au/research/toyota/landcruiser/2026/gxl/5012eb8e-3ee9-4f87-ac9d-58982c6152ad/) |
 | Approach and departure | 33 and 27 degrees | Same |
 | Standard tyre | 265/70R16: 777 mm tall, 265 wide, on 16x7 | Same |
-| New tyre | 285/75R16: 834 mm tall, 285 wide | Worked out from the size |
-| Canopy base and canopy | 1,740 mm deck, 191 kg and 205 kg | [Norweld booklet](https://s3-ap-southeast-2.amazonaws.com/img-admin.exponews.com.au/exhibitors/a/1norweld-booklet-3_e-book_17031636.pdf), [weights list](https://www.fitout3d.com.au/blog/how-much-does-a-ute-canopy-weigh) |
-| Axle limits | 1,480 front, 2,300 rear. 1,540 and 2,420 with a 3,950 kg kit | [Pedders figures](https://www.4x4australia.com.au/gear/pedders-upgrades-landcruiser-79) |
+| New tyre | 315/70R17: 873 mm tall, 315 wide | Worked out from the size |
+| New wheel | Method, 17x8.5, 0 offset, 5x150. Our own 12-window design, no logo | [Method MR305](https://www.prestigetyreandauto.com.au/~37434) |
+| Tray and canopy | 1,765 mm tray, 1,500 mm canopy, 401 kg | [ARB](https://www.arb.com.au/product/tcp24ab1aa-1-mits-alloy-evo2-tray-and-canopy-toyota-landcruiser-79-series) |
+| Axle limits | 2,300 rear from the factory. New housing rated to 3,150 | [Kit page](https://www.4x4modsaustralia.com.au/Superior-Engineering-SUP-79VCCB-FED3KIT20-Wide-Legal-Bolt-In-Coil-Conversion-3-Inch-Lift-Suits-33-34-Inch-Tyres-Track-Corrected-Chromoly-Diamond-Diff-42T-GVM-Dual-Cab-VSC-Models-LandCruiser-) |
 | Bull bar | 1,950 wide, 760 deep, 670 high | [TJM](https://tjm.com.au/tjm-outback-bar-black-steel-070st13o69j) |
 
 Still to find: frame rail depth and spacing, leaf count and length, cab and bonnet dimensions. Use Toyota's body-builder drawings if they can be found.
 
 ## Must be right
-- Live axle and coils at the front, live axle and leaf springs at the back.
+- Live axle and coils at the front, live axle and leaf springs at the back. After the swap: coils, four links and a sway bar at the back.
 - Use the 2023-on face, with round headlights. Match every photo to that year before copying a detail.
 - Rear wheels sit 47.5 mm further in on each side until the axle is swapped.
-- Tyres raise the axles by 28 mm. Springs raise the body by 50 mm and leave the axles alone.
-- The snorkel runs up the windscreen pillar and into the airbox. Check which side from photos.
+- Tyres raise the axles by 48 mm. Springs raise the body by 75 mm and leave the axles alone.
+- The snorkel is swapped for a bigger one. It runs up the windscreen pillar and into the airbox. Check which side from photos.
 - The winch sits inside the bar, bolted to a plate, rope out through the fairlead.
 - Turn the front wheels to full lock and push each axle to full travel. No tyre may pass through a guard.
 - Each mod is its own part that can be added, removed and lit blue.
+- Engine: V8 with its real turbo layout. Turbo, injectors, front-mount intercooler, airbox, 4 inch pipe, clutch and filter-back exhaust are separate parts. Find reference photos of the engine bay before building it.
+- Front brakes: six-piston calipers, seen through the wheel.
+- Cab: 11 inch screen, full-length console, UHF handset. Needs its own close-up model.
+- 180 litre tank, slim battery behind the rear seat, twin compressor.
 
 ## Running numbers
 | After | Cost of parts | Payload left |
 | --- | --- | --- |
-| Bare | $0 | 1,325 |
-| Tyres | $2,600 | not counted |
-| Wide axle | $7,950 | not counted |
-| Bar | $11,600 | 1,269 |
-| Winch | $13,880 | 1,236 |
-| Recovery gear | $14,780 | 1,191 |
-| Base and canopy | $41,560 | 790 |
-| Drawers and fridge | $46,300 | 650 |
-| Roof rack | $47,730 | 605 |
-| Water | $47,730 | 525 |
-| Four people | $47,730 | 225 |
-| Bags and food | $47,730 | 125 |
-| Van on the ball | $47,730 | -175 |
-| New springs, higher limit | $53,230 | 265, less the weight of the kit |
+| Bare | $0 | 1,295 |
+| Wheels and tyres | $5,475 | 1,295 (weight not counted) |
+| Coil kit, wider axle, 3 inch lift | $38,925 | 1,295 (weight not counted) |
+| Bar | $42,575 | 1,239 |
+| Winch | $44,855 | 1,206 |
+| Recovery gear | $45,755 | 1,161 |
+| Engine package, snorkel, exhaust, tune | $71,980 | 1,161 (weight not counted) |
+| Front brakes | $76,840 | 1,161 (weight not counted) |
+| Base and canopy | $103,620 | 760 |
+| Drawers and fridge | $108,360 | 620 |
+| Roof rack | $109,790 | 575 |
+| Water | $109,790 | 495 |
+| Screen, console, UHF | $113,540 | 495 (weight not counted) |
+| Tank, battery, compressor (cab parts included in weight) | $118,790 | 395 |
+| Four people | $118,790 | 95 |
+| Bags and food | $118,790 | -5 |
+| Van on the ball | $118,790 | -305 |
+| Engineer approves 4,200 kg | $118,790 | 385 |
 
-Say on screen: “Tyre and axle weight not counted.”
+Say on screen: “Tyre, axle and engine weight not counted.”

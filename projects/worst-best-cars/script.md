@@ -11,8 +11,8 @@ I don't mean they're badly made. They're some of the best made things on the pla
 So let's do that. Let's take the keys to one, live with it, and add up what that last bit of speed really costs.
 
 ## 02-the-number
-> A graph climbs. 2005, Bugatti Veyron, 408 km/h. 2010, Veyron Super Sport, 431
-First, what are they all chasing? In 2005, a Bugatti did four hundred and eight kilometres an hour. Five years later, a faster one did four hundred and thirty one.
+> A graph climbs. 2005, Bugatti Veyron, 407 km/h. 2010, Veyron Super Sport, 431
+First, what are they all chasing? In 2005, a Bugatti did four hundred and seven kilometres an hour. Five years later, a faster one did four hundred and thirty one.
 
 > 2017, Koenigsegg Agera RS, 447. 2021, SSC Tuatara, 455. Small arrows pointing both ways
 Then a Swedish car did four hundred and forty seven, and an American one did four hundred and fifty five. Those are averages. You drive it one way, then you turn round and drive it back, so that the wind and the slope can't help you.

@@ -5,120 +5,125 @@
 I'm going to build the ultimate off-roader, one part at a time. And every part I add is going to make it better at something, and worse at something else.
 
 > The finished truck flashes up for a second, loaded, towing. The payload counter drops below zero and turns orange
-By the end it'll go almost anywhere, it'll have cost more than a hundred and fifty thousand dollars, and there'll be a good chance it's illegal to drive.
+By the end it'll go almost anywhere, it'll have cost nearly two hundred and forty thousand dollars, and there'll be a good chance it's illegal to drive.
 
 > Back to the bare truck. The counters reset
 Keep an eye on the number on the right. That's how much weight it can still legally carry. That's the one that catches people.
 
 ## 02-the-starting-point
-> The truck turns slowly. Label: LandCruiser 79 Series, GXL dual cab, automatic, 2026
-This is a LandCruiser 79 Series. It's the GXL dual cab, with the automatic, and every number from here on is for that one. It costs just under ninety eight thousand dollars, on the road, before we touch it. And when you buy it, there's nothing on the back.
+> The truck turns slowly. Label: LandCruiser 79 Series, GXL dual cab, 4.5 litre V8, five-speed manual, 2025
+This is a LandCruiser 79 Series. It's the dual cab, and it's got the V8 diesel, because that's the one that people build. Toyota stopped making it in 2025. So this one's nearly new, but it's second-hand, and that's about a hundred and twenty thousand dollars. Remember the second-hand bit. And there's nothing on the back.
 
 > The cab and panels lift away. Two steel rails, two solid axles, springs
-Take the body off, and you can see why people start here. Two long steel rails. A solid axle at each end, which is one strong beam from wheel to wheel. Coil springs at the front, and leaf springs at the back, like a cart. It's about as simple as a modern ute gets.
+Take the body off, and you can see why people start here. Two long steel rails. A solid axle at each end, which is one strong beam from wheel to wheel. Coil springs at the front, and leaf springs at the back, like a cart.
 
-> Two parts glow blue: the snorkel, then both differentials
-It also comes with two things that most people have to buy. The first is a raised air intake, or snorkel. The second is diff locks, front and rear, on this version.
+> One wheel lifts off the ground and spins. Then both differentials glow blue, a collar slides across, and the wheels turn together
+It already has diff locks, front and rear. Normally, if one wheel's in the air, it just spins, and the one on the ground gets almost nothing. Lock them, and they have to turn together. The price is that it doesn't want to steer, so you only use it when you need it.
 
-> One wheel lifts off the ground and spins. Two equal arrows, both tiny. Then a collar slides across, the wheels turn together, and the grounded arrow grows
-Here's what those do. Normally, an axle shares its effort equally between its two wheels. Which sounds fair, until one's in the air. It takes almost nothing to spin that wheel, so almost nothing is all the other one gets. Lock them, and they have to turn together. The one on the ground drags you out. The price is that it doesn't want to steer, so you only use it when you need it.
+> The counters fill in: A$120,000. Payload: 1,295 kg
+It weighs about two point two tonnes. It's allowed to weigh three and a half. So we've got one thousand, two hundred and ninety five kilos to play with. That sounds like loads.
 
-> The counters fill in: A$97,951. Payload: 1,325 kg
-It weighs about two point two tonnes. It's allowed to weigh three and a half. So we've got one thousand, three hundred and twenty five kilos to play with. That sounds like loads.
+## 03-tyres-and-wheels
+> The standard wheels come off. Wider alloy wheels and taller, chunkier tyres go on. Labels: Method 17 x 8.5, 315/70R17. Cost: A$5,475
+First, wheels and tyres. Five of each, one for the spare. Method wheels, and mud tyres that are nearly thirty five inches tall. About five and a half thousand dollars.
 
-## 03-tyres
-> The standard tyres come off. Taller, chunkier ones go on. Cost: A$2,600
-First, tyres. If you only ever do one thing, do this. Five mud tyres, one for the spare, come to about two thousand, six hundred dollars.
-
-> Side view. The gap under the axle grows by 28 mm. A rock that used to hit now passes underneath
-They're the only thing on this whole list that lifts the axles. Everything else lifts the body. These are fifty six millimetres taller, and half of that ends up underneath you. So, twenty eight millimetres.
+> Side view. The gap under the axle grows by 48 mm. A rock that used to hit now passes underneath
+They're the only thing on this whole list that lifts the axles. Everything else lifts the body. These are ninety five millimetres taller, and half of that ends up underneath you.
 
 > Close on the tread biting mud. Then the same tyre on a wet road, braking line longer
-Off-road, those big blocks dig in. On a wet road, there's less rubber touching the ground, so it takes longer to stop. They're louder, and they use more fuel.
+Off-road, those big blocks dig in. On a wet road, there's less rubber touching the ground, so it takes longer to stop. They're louder, they're heavier, and they use more fuel.
 
-## 04-the-back-axle
+## 04-the-springs
 > Top view. Lines drawn through the front and rear wheels. They don't match. Label: 95 mm
-Now look at it from above. The back wheels don't line up with the front ones. They're ninety five millimetres closer together. Toyota widened the front years ago to fit a V8, and left the back alone.
+Now look at it from above. The back wheels are ninety five millimetres closer together than the front ones. Toyota widened the front years ago, to fit this V8, and left the back alone. So in soft sand, the back wheels have to push out their own tracks.
 
-> The truck drives through sand, leaving four ruts instead of two. Then the same from behind, leaning
-In soft sand, the back wheels have to push out their own tracks, instead of rolling along in the ones the front made. And with a load up high, it's less stable.
+> The narrow axle and the leaf springs drop out. Cut lines glow on the two rails. New brackets are fixed on. Four arms, two coils and a wider axle rise into place
+So this is the big one. The leaf springs go in the bin. The old mounts come off, new brackets go onto the frame, and the back gets coil springs, four arms to hold them, and a wider axle that lines up with the front.
 
-> The narrow axle drops out. A wider one bolts in. The ruts line up. Cost: A$5,350
-So people buy a whole wider axle housing. That's five thousand, three hundred and fifty dollars, before anyone fits it, to fix something that you'd think would be right from the factory.
+> One back wheel climbs a rock while the other stays on the ground. Before and after, side by side
+It rides better, and it bends a lot further, so the tyres stay on the ground. The front gets new springs and shocks to match, and the whole body goes up three inches.
+
+> The kit laid out in pieces. Cost: A$33,450. Label: our estimate, kit plus fitting
+The kit comes from an Australian company, Superior Engineering. I couldn't find a price for the three inch version, so I've gone off the two and the four. With fitting, allow about thirty three and a half thousand dollars. For springs.
 
 ## 05-the-front
 > The bumper comes off. A steel bar bolts straight to the two rails. Cost: A$3,650. Added: 56 kg
-Next, the front. A steel bull bar bolts straight onto those two rails. It's there for the kangaroo you don't see in time, and it gives you somewhere to mount a winch. About three thousand, six hundred and fifty dollars, fitted, and fifty six kilos heavier than the bumper it replaced.
+Next, the front. A steel bull bar, for the kangaroo you don't see in time. About three thousand, six hundred and fifty dollars, fitted, and fifty six kilos heavier than the bumper it replaced.
 
 > The winch drops in behind the bar. The rope feeds out through the front. Cost: A$2,280. Added: 33 kg
 The winch goes inside it. That's a motor, some gears, and a rope. Another two thousand, three hundred or so, and another thirty three kilos.
 
-> The truck sinks in mud. The rope goes out to a tree strap and tightens. The truck crawls free
-It's the best thing here if you travel on your own. But it only works if there's something to pull on. And all that weight is hanging off the nose, so the front springs are now doing a job they weren't built for.
+> The truck sinks in mud. The rope goes out to a tree strap and tightens. The truck crawls free. Then the straps, shackles, boards and gloves, laid out. Cost: A$900. Added: 45 kg
+It's the best thing here if you travel on your own, as long as there's something to pull on. Add the gear to use it safely. That's nine hundred dollars, and forty five kilos.
 
-> Shackles, strap, boards, gloves, laid out neatly. Cost: A$900. Added: 45 kg
-Add the gear you need to use it safely. That's nine hundred dollars, and another forty five kilos.
+## 06-the-engine
+> The bonnet goes see-through. The V8 glows blue. Label: 151 kW and 430 Nm, at the engine
+Now the fun part. From the factory, this V8 makes a hundred and fifty one kilowatts. For an engine this big, that's nothing.
 
-## 06-the-water
-> Cutaway: the truck drives into a river. Air travels down the snorkel, through the filter, into the engine
-Quick word on water, because that snorkel fools people. It brings air in from roof height. An engine that swallows water can destroy itself, so that's worth having.
+> Parts fly in one at a time and light up: turbo, injectors, intercooler, airbox, 4 inch intake pipe, snorkel, clutch
+So, a much bigger turbo, the G four hundred Titanium, from GTurbo. Injectors that flow more fuel. A bigger intercooler, airbox and snorkel, and four inch pipe to feed it. And a much stronger clutch, because the standard one wouldn't cope.
 
-> The water keeps rising. It reaches the axles, the gearbox, the door seals. Each one glows orange
-But it only protects the air. The axles are still under there. So are the gearbox, the electrics, and your feet. The snorkel doesn't make it a boat. It makes it a ute with a tall nose.
+> A 4 inch exhaust slides in from the back, and stops at a fat metal can. The can stays grey. Label: filter stays
+Then a four inch exhaust, from the filter back. The filter itself stays, because taking it out isn't legal on the road. And a tune, to get it all working together.
 
-> A hot axle hits cold water. A small breather tube carries on up above the waterline
-The axles have a fix. They're hot, the river's cold, and as they cool down they suck air in. If the breather is under water, they suck that in instead. So you run a cheap bit of hose up to somewhere high. Nobody will ever compliment you on it.
+> Cost: A$26,225. Label: includes our estimate of A$5,000 for fitting. Then: 300 kW and 1,000 Nm at the wheels, seller's figures
+That's about twenty six thousand dollars, including my guess for the labour. The people who sell it say three hundred kilowatts, and a thousand newton metres, at the wheels. So that's double the power, and more than double the twist. And the gearbox behind it is still the one it came with.
 
-## 07-the-canopy
+> Bigger discs and six-piston calipers bolt on at the front. Cost: A$4,860
+Which means it needs brakes. Bigger discs, and bigger calipers at the front. Nearly five thousand dollars more. Nobody ever posts a photo of that bit.
+
+## 07-the-water
+> Cutaway: the truck drives into a river. Air travels down the snorkel into the engine. The water reaches the axles, the gearbox, the door seals. Each one glows orange
+Quick word on that snorkel, because it fools people. It brings air in from roof height, so the engine doesn't swallow water. But it only protects the air. The axles are still under there. So are the gearbox, the electrics, and your feet. It doesn't make it a boat. It makes it a ute with a tall nose.
+
+## 08-the-canopy
 > The bare chassis. An aluminium base lowers on, then the canopy. Cost jumps by A$26,780, fitted. Added: 401 kg
 Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair is nearly twenty seven thousand dollars, fitted. And even in aluminium, it's four hundred kilos. Empty.
 
 > Drawers slide in, then a fridge on a slide. Cost: A$4,740. Added: 140 kg
 Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's nearly five thousand dollars, and a hundred and forty kilos.
 
-> A roof rack goes on. The truck's centre of weight is a glowing dot, and it creeps upwards. Cost: A$1,430. Added: 45 kg
-A roof rack. It's fourteen hundred dollars, and forty five kilos in the worst possible place. Watch the dot. That's the middle of all the weight. The higher it goes, the easier it is to tip over.
+> A roof rack goes on. The truck's centre of weight is a glowing dot, and it creeps upwards. Cost: A$1,430. Added: 45 kg. Then a tank fills with water. Added: 80 kg
+A roof rack. Fourteen hundred dollars, and forty five kilos in the worst possible place. Watch the dot. That's the middle of all the weight. The higher it goes, the easier it is to tip over. And eighty litres of water, which weighs exactly what you'd think.
 
-> A tank fills with water. Added: 80 kg
-And eighty litres of water. It weighs exactly what you'd think. Eighty kilos.
+## 09-the-nice-stuff
+> Inside the cab. An 11 inch screen, a full-length centre console and a UHF radio drop into place. Cost: A$3,750
+Now the inside, because you've still got to live in it. A bigger screen. A proper centre console, with somewhere to put your arm. And a UHF radio, for when there's no phone signal. Three thousand, seven hundred and fifty dollars.
 
-> The counters hold. Payload left: 525 kg
-It looks finished. We've used up well over half of what it can carry. And we haven't got in yet.
+> The truck goes see-through. Three things light up: a 180 litre fuel tank, a slim battery behind the seat, an air compressor. Cost: A$5,250. Added with the cab: about 100 kg, our estimate
+Then three things you'd miss in the desert. A hundred and eighty litre fuel tank, instead of a hundred and thirty. A second battery, so the fridge doesn't flatten the first one. And a compressor, to pump the tyres back up after sand. Another five thousand, two hundred and fifty. And with the full tank, I'd call all of that a hundred kilos.
 
-## 08-the-number
-> Four people get in, one at a time. The counter drops with each one
-So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. We're down to a hundred and twenty five.
+> The counters hold. Payload left: 395 kg
+It looks finished. And we haven't got in yet.
 
-> A caravan rolls up behind. Its front end settles onto the tow ball. The rear springs sag
-Now hook up the caravan. It can tow three and a half tonnes, so a three tonne van should be easy. But about a tenth of a van's weight normally sits on the tow ball. That's three hundred kilos, and it counts as part of the ute's load.
+## 10-the-number
+> Four people get in, one at a time. Then bags. The counter drops with each one. It passes zero. Minus 5 kg. It turns orange
+So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. And we're over. By five kilos. We haven't even hitched up the caravan.
 
-> The counter passes zero. Minus 175 kg. It turns orange
-And we're over. By a hundred and seventy five kilos. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
+> A caravan rolls up behind. Its front end settles onto the tow ball. The rear springs sag. Minus 305 kg
+So hitch it up. About a tenth of a van's weight normally sits on the tow ball. With a three tonne van, that's three hundred kilos, and it counts as part of the ute's load. Now we're over by three hundred and five.
 
-> Side view. The ball pushes down behind the back wheels. The ute tips like a see-saw. Label: rear axle limit, 2,300 kg
-And that's only the limit people know about. Each axle has one of its own. The canopy, the fridge and the water are all sitting near the back one, and the caravan's pushing down behind it, like a see-saw. So you can be fine on the total, and still be over at the back. The only way to know is to put it on a weighbridge, one axle at a time.
+> The total holds on screen. Small label: tyre, axle and engine weight not counted
+And I've been generous. I haven't counted the bigger tyres, the new axle, or anything I did to the engine. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
 
-## 09-the-fix
-> Springs, shocks and a small metal plate. Limit: 3,510 becomes 3,950. Rear axle: 2,300 becomes 2,420. Cost: A$5,500
-There's a fix, and it's mostly springs. You can buy a suspension kit that's been tested and approved for this exact ute, with a plate to prove it. The one we're using raises the limit by four hundred and forty kilos. Allow about five and a half thousand.
+## 11-the-signature
+> The coils and the wider axle glow blue again. A small metal plate floats beside them, blank. Limit: 3,510. A dotted line above it: 4,200
+Here's the strange part. We've already bought the fix. Those springs and that axle can be approved to carry four point two tonnes. That's nearly seven hundred kilos more. But bolting them on doesn't change the limit. The paperwork does.
 
-> A calendar. A tick before the number plate goes on. Then one wrong part swaps in, and the plate fades
-It's simplest before the ute's first registered, because that approval counts in every state. Afterwards, it's more paperwork. And the approval's for the whole kit. Swap a part for a different one, and you can lose it.
+> A calendar. Two paths split at a number plate. Before it: one approval, every state. After it: an engineer with a clipboard
+If the ute's brand new, and the kit goes on before it's first registered, one approval covers the whole country. But ours is second-hand. So now it needs an engineer, in your state, to inspect it and sign for it, and the rules aren't the same everywhere. So ask them before you spend anything. And show them the turbo while you're at it.
 
-> The body rises 50 mm on its springs. The axles stay where they are. Two bars stack up: 50 and 28. A dotted line at 75
-It lifts the body about fifty millimetres as well. That doesn't put any more room under the axles. Only the tyres did that. But it all counts towards your height. Fifty, plus twenty eight, is seventy eight. In New South Wales, Victoria and Queensland, seventy five is about where you need an engineer.
+> The plate fills in. The counter climbs back above zero: 385 kg left. Label: if it's approved at 4,200 kg
+If they say yes to the full amount, the same ute, with the same people and the same van, is three hundred and eighty five kilos under. Not one bolt has changed.
 
-> The line wobbles. Three question marks: which tyre, which kit, which state
-I say about, because it isn't that neat. It depends which of Toyota's own tyre sizes you measure from, and some kits come approved with bigger tyres already. Some other states are stricter. So ask whoever has to sign it, before you spend anything.
+> A scale. As the ute's weight goes up, the trailer's allowance comes down. 3,500 falls to 2,810
+But it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and this kit doesn't change that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about two point eight.
 
-> A scale. As the ute's weight goes up, the trailer's allowance comes down. 3,500 falls to 3,060
-And it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and this kit doesn't change that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about three.
+## 12-the-ultimate
+> The finished truck, slow and beautiful. Every part still visible. Total: A$238,800
+So there it is. Nearly a hundred and nineteen thousand dollars of parts, on a hundred and twenty thousand dollar ute. It'll cross a desert, it'll pull itself out of a river, and it'll probably embarrass somebody at the lights. It's also thirstier, taller, and a lot harder to park.
 
-## 10-the-ultimate
-> The finished truck, slow and beautiful. Every part still visible. Total: A$151,200
-So there it is. That's more than fifty three thousand dollars of parts on a ninety eight thousand dollar ute. It'll cross a desert, and pull itself out of a river. And it's slower, thirstier, taller, and harder to stop than the one we started with.
-
-> Parts come off again: roof rack, drawers, canopy. Tyres, winch and recovery gear stay. The payload number climbs
+> Parts come off again: roof rack, drawers, canopy, turbo. Tyres, winch and recovery gear stay. The payload number climbs
 If it was my money, I'd take half of it off again. I'd keep the tyres, the winch, and the gear to get unstuck. I'd leave the rest until I'd been somewhere that I actually needed it.
 
 > The bare truck again, with only tyres, bar and winch. The counter turns blue and stops
