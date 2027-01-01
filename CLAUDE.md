@@ -34,6 +34,9 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 - Treat repository documentation as the source of truth for project-specific decisions.
 - Do not assume that conversational context will persist between sessions.
 
+## Next videos
+`projects/UPCOMING.md` lists researched ideas. Start from a video's `research.md` and re-check what it says to re-check.
+
 ## Every video
 A video is not finished until its project folder in this repository holds both of these:
 - `<video-title>-thumbnail.jpg`, 1280 x 720, named after the video's title so it is easy to recognise once downloaded. Never just `thumbnail.jpg`. Describe it in `thumbnail.json` and run `python3 tools/video/thumbnail.py <name>`.
