@@ -28,10 +28,10 @@ Hang on to that bike. Because all over Japan, other kids were about to do the sa
 The ones who scared everybody were the bōsōzoku. It means something like the reckless driving tribe. They were teenagers on motorbikes, who'd ride around in huge packs, in the middle of the night, as slowly and as loudly as they could.
 
 > A bar climbs to 42,510. Year: 1982. Then it falls: 9,064
-In 1982, the police counted more than forty two thousand of them. By 2010, there were about nine thousand. New laws did some of that. But the police gave another reason.
+In 1982, the police counted more than forty two thousand of them. By 2010, there were about nine thousand. New laws did some of that, and there were fewer teenagers to go around. But the police gave another reason.
 
 > A pyramid of figures. The ones at the bottom walk away
-They said young people didn't want to be bossed around by the older members. They'd joined up to get away from rules, and it turned out to be full of them.
+They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They'd joined up to get away from all that, and it turned out to be full of it.
 
 ## 04-the-racers
 > Left: a 1970s racing car with huge arches. Right: a plain saloon. Parts copy across, and grow on the way
@@ -40,8 +40,8 @@ Some kids didn't want a gang. They wanted a racing car. They'd go to Fuji Speedw
 > Photo: the Skyline C110. Then a drawing: the exhaust grows, bends upward, and keeps going
 They're called kaido racers, which means road racers. And nobody stopped at copying. If the race car's exhaust was big, yours went up past the roof. It didn't make you faster. It meant that everyone in the car park came over to have a look.
 
-> A packed car park beside a nearly empty grandstand. Then a sign: no modified cars
-In the end, more people were turning up for the car park than for the race. The neighbours had had enough, and the speedway banned them.
+> A packed car park, engines revving, circles in the dirt. Then a sign: no modified cars
+In the end, the car park turned into an event of its own. The roads jammed up, the neighbours had had enough, and the speedway stopped letting them in.
 
 ## 05-ten-friends
 > A dark motorway. One truck, one set of headlights. A cinema sign comes up. Year: 1975
@@ -54,33 +54,39 @@ It was called Torakku Yarō. It means something like truck guys. It's a comedy a
 Drivers in the north had been doing it already. The salt and the snow rusted their trucks, so they patched them up with shiny steel, and the patches got fancier. But now, everybody wanted one.
 
 > Ten dots in a row outside a door. One of them hesitates, then they all go in together
-The film had its own club, for the drivers who helped make it. Tajima wanted to join. And in 1978, he did. But he brought ten friends, because he thought that turning up on his own would look bad.
+There was a club, called Utamaro-kai. It had been set up to find trucks and drivers for the films. Tajima wanted to join. And in 1978, he did. But he brought ten friends, because he thought that turning up on his own would look bad.
 
 > The boy with the bicycle, small, at the back of the group
-He was about thirty. He drove a truck for a living. And he still didn't want to be the new kid.
+He was about thirty. He drove a truck for a living. And he still didn't want to be the new kid. He says that the members who were already in it looked down on people like him, from the country.
 
 ## 06-the-gangsters
 > A black European saloon under a spotlight. Then a black Toyota beside it, in the dark, sinking to the ground
 Now, the gangsters. By the nineties, there was a style called VIP. You take a big, expensive, boring Japanese saloon, drop it until it almost scrapes, and never look like you're in a hurry. The story goes that it came from the yakuza, trying not to be noticed.
 
+> Inside the car. Curtains, black glass, a thick knotted tassel hanging from the mirror
+Inside, there are curtains. The windows are black. There's often a big silk knot hanging off the mirror, and that one tells you whose parts are on it, if you know what you're looking at. You can't see who's in the back. You're meant to wonder.
+
 > The word: disputed
-It's a great story, and it might not be true. Other people say it was street racers in Osaka, who worked out that the police don't look twice at a dull car. Nobody's ever proved it either way.
+So it's a great story. It might not be true. Other people say it was street racers in Osaka, who worked out that the police don't look twice at a dull car. Nobody's ever proved it either way.
 
 > A street at night. People step back from the black car as it passes
-But look at what it does. The bikers were loud, so that you had to look. This is quiet, so that you wonder whether you should.
+But either way, it's doing the same job as the bikes. The bikers were loud, so that you had to look. This is quiet, so that you wonder whether you should.
 
 ## 07-the-club
 > The film set, packed away. Lights go off one at a time. Year: 1979
-In 1979, the films stopped. The film club broke up, because there was nothing left for it to do. And Tajima, who'd been in it for about a year, took it over.
+In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it.
+
+> A door, propped open. People walk in: a biker in a long coat, a racer, a kid with a black eye, a trucker
+The first thing he did was change the rules. Anybody could join. And look at who turned up. He reckons that about six in ten of them had gone off the rails, or used to be in a gang. So those teenagers on the motorbikes? Some of them grew up, and this is where they went.
 
 > The map. Dots appear in every region. Number: about 3,000. A few of them flash red and blue
-At one point it had about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times. Once, the police had to guard his house.
+It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.
 
 > Year: 1995. A city skyline, tilted, smoke. Trucks roll out at night with their lights on
-Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. So that same night, they filled them with food, and they left.
+Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.
 
 > A roadblock. A soldier looks at the truck, and waves it through
-They've been doing it ever since. They turn up so often that he says the police wave them through the roadblocks. After the tsunami in 2011, he reckons he went back about a hundred times.
+They've been doing it ever since. He says that the police know them by now, and wave them through the roadblocks. After the tsunami in 2011, by his own count, he went back about a hundred times.
 
 ## 08-the-fans
 > A crowd of identical commuters. One car covered in a cartoon heroine of our own design
@@ -94,7 +100,7 @@ They all started for different reasons. But think about that kid on his bike. Ev
 
 ## 09-the-truck
 > Photo or drawing: a film truck, faded, in a yard. Then light by light, it comes back. Cost: about 30 million yen
-In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. Fixing it cost about thirty million yen, and he says he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.
+In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He's said that it cost about thirty million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.
 
 > Close on the roof. Brush lettering. The translation appears under it
 There's a line painted across the roof. It says that a man's journey is a lonely one.

@@ -11,11 +11,11 @@ I've started the clock. It's a full tank, at four hundred and seven kilometres a
 And fuel's the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about five hundred. Some of them would stop it. A couple of them could kill you.
 
 ## 02-the-promise
-> Geneva, 2000. A stage, a spotlight, a car with nothing under its skin yet. Three numbers stamp down: 1,001 hp, 400 km/h, “comfortable enough for the opera”
-It started with a promise. In 2000, the boss of Volkswagen, Ferdinand Piëch, stood up at a motor show and told everyone what the new Bugatti would do. A thousand and one horsepower. Four hundred kilometres an hour. And you'd be able to drive it to the opera.
+> Geneva, 2000. A stage, a spotlight, a car with nothing under its skin yet. Three numbers stamp down: 1,001 PS (987 hp), 400 km/h, “comfortable enough for the opera”
+It started with a promise. In 2000, the boss of Volkswagen, Ferdinand Piëch, stood up at a motor show and told everyone what the new Bugatti would do. A thousand and one horsepower, in metric. Four hundred kilometres an hour. And you'd be able to drive it to the opera.
 
-> The engine bay. An 18-cylinder outline reads 555. It's crossed out
-Nobody had built it yet. The engine they had at the time made about half that.
+> The engine bay of the show car. Label: 1999 concept, 18 cylinders, 555 PS. It's crossed out. A new outline: 16 cylinders, 4 turbos
+They'd already shown a car. What they didn't have was the engine. The one in the show car made a bit over half that. They'd need a completely different one.
 
 > August 2003. A racetrack from above, a crowd along the fence. The dot goes round, and round again, on the spot
 By the summer of 2003, they had a car that ran. They took it to America, to show it off in front of a crowd. And it spun.
@@ -56,8 +56,8 @@ Third problem, and this one doesn't go away. Put your hand out of a car window. 
 > Streaks of air thicken as the speed climbs. A bar of power grows eight times longer
 And you're running into it twice as often. So going twice as fast takes eight times the power.
 
-> The power dial from the dashboard. At 250 km/h: 270 hp. Then the needle swings to 1,001
-There's a dial in this car that shows it. At two hundred and fifty kilometres an hour, it's using about two hundred and seventy horsepower. The other seven hundred and thirty are for what comes after that. Most of a Veyron only exists to push wind out of the way.
+> The power dial from the dashboard. At 250 km/h: 270 PS. Then the needle swings to 1,001 PS
+There's a dial in this car that shows how much power you're using. A journalist who drove one early on said that two hundred and fifty kilometres an hour only took about two hundred and seventy. The other seven hundred and thirty are for what comes after that. Most of a Veyron only exists to push wind out of the way.
 
 ## 06-problem-four-it-wants-to-fly
 > Problem 4: it wants to fly. Side view. Air runs over the curved roof. The wheels go light, and the arrows under the car turn orange
@@ -92,8 +92,8 @@ So they needed a very long straight line. Volkswagen owns one, in a forest in Ge
 > April 2005. Over the shoulder, in 3D. The speedometer: 300, 350, 375. It hesitates. The picture goes quiet
 In April 2005, they turned the key, and sent one down it. Three hundred. Three fifty. Three seventy five, where it used to stop.
 
-> It keeps going. 390. 400. 408
-And it kept going. Past four hundred. The inspectors wrote down four hundred and eight. No production car had ever done that.
+> It keeps going. 390. 400. Then a stamp: 407 km/h, official
+And it kept going. Past four hundred. Inspectors measured it in both directions, and the official number is four hundred and seven. No production car had ever done that.
 
 > Problem 4 crossed out. The list scrolls by, all of it crossed out. Except one line
 So that's the list. Except for one thing that they couldn't really fix.
@@ -103,7 +103,7 @@ So that's the list. Except for one thing that they couldn't really fix.
 The tyres. At this speed, every wheel goes round about fifty times a second, and the rubber's trying to tear itself off. They had special ones made, and tested them on equipment that's meant for jet engines.
 
 > Two clocks side by side. Fuel: 12 minutes. Tyres: “about 15”, “about 30”, with a question mark
-In normal driving, they're fine. But held at the very top, they get softer, and softer. James May, who drove one for Top Gear, said about fifteen minutes. An American reporter put it at about half an hour. Whichever it is, there's a limit, and you really don't want to be the one who finds it.
+In normal driving, they're fine. But held at the very top, they heat up, and the strain keeps building. James May, who drove one for Top Gear, said about fifteen minutes. An American reporter put it at about half an hour. They're both estimates, because it's not something you'd want to find out.
 
 > Your own gauge fills the screen. Distance from Sydney, live. About half the tank is gone
 So look at yours. You've been flat out since this video started. About half the tank's gone, and you've never lifted.
