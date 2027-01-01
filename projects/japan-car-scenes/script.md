@@ -1,101 +1,119 @@
 # Why Japan's Gangsters, Truckers and Teenagers All Modify Cars
 
 ## 01-hook
-> Dekotora film, night. Chrome, neon, paintings. The label: this is a working truck
-This is a truck. It carries things, for a living. And somebody has spent years, and a small fortune, covering it in lights.
+> A riverbank at night. Row after row of trucks, covered in chrome, paintings and coloured light. Fireworks. Label: New Year's Eve, 2023
+Every New Year's Eve, about five hundred trucks turn up on a riverbank north of Tokyo, and light up. They're covered in chrome, and paintings, and thousands of bulbs. Some of them took ten years to build.
 
-> Quick cuts: a saloon scraping the road, a car with exhausts taller than its roof, a hatchback covered in cartoon characters
-Japan is full of this. There are gangsters' cars, lowered until they scrape. There are cars with exhausts taller than the roof. There are cars covered from end to end in cartoon girls.
+> A small noodle shop, the next afternoon. Twenty people at long tables. Every phone on the tables lights up at once
+The next afternoon, twenty of the drivers were in a noodle shop, just finishing up. And then all of their phones went off at the same time. It was an earthquake warning.
 
-> Everything stops on one plain white saloon
-They look like they've got nothing in common, and they didn't all start for the same reason. But I think they all end up in the same place. Let me take one boring car around the country, and show you.
+> An older man at the head of the table, drawn from behind. He puts his bowl down
+At the head of the table was a man in his seventies, called Junichi Tajima. He didn't know how bad it was yet. But he looked at the others, and told them they'd have to go.
 
-## 02-the-teenagers
-> Map of Japan. The white car drives in. Photo: bōsōzoku riders in Kobe
-We'll start with the teenagers, because they scared everybody. They were called the bōsōzoku. It means something like the reckless driving tribe. And mostly, they weren't in cars at all. They were on motorbikes.
+> The trucks again. A question mark over the map of Japan
+So who takes a truck covered in fairy lights to a disaster? To explain that, I have to explain why half of Japan started ruining perfectly good vehicles. And it starts with a boy who didn't have any friends.
 
-> Bikes fill a road, side to side, crawling. Noise rings pulse out
-They'd ride in huge packs, in the middle of the night, as slowly and as loudly as they could. The idea was that nobody could ignore them.
+## 02-the-boy
+> A hospital window, drawn. A small bed. Seasons change outside
+When Tajima had just started school, he got tuberculosis. He spent about a year in hospital. By the time he came back, everybody already knew each other. He was the outsider, and they made sure he knew it.
 
-> A bar climbs to 42,510. Year: 1982
-In 1982, the police counted forty two thousand, five hundred and ten of them. They had uniforms, and ranks, and rules about who you had to answer to.
+> A plain bicycle. A painted pattern appears on the frame. Then one light. Then another
+But he loved trucks. He was too young to have one. So he took his bike, and painted patterns on it, and covered it in lights.
 
-> The bar falls: 9,064 in 2010, 6,771 in 2015
-Then it collapsed. By 2010, there were about nine thousand. New laws let the police arrest whole groups at once, and that did a lot of it. But the police themselves gave another reason, and I think it's a better one.
+> The bike rides off down a dark lane, glowing
+Hang on to that bike. Because all over Japan, other kids were about to do the same sort of thing.
+
+## 03-the-teenagers
+> Photo: bōsōzoku riders in Kobe. Then a drawing: a road packed side to side, crawling. Noise rings pulse out
+The ones who scared everybody were the bōsōzoku. It means something like the reckless driving tribe. They were teenagers on motorbikes, who'd ride around in huge packs, in the middle of the night, as slowly and as loudly as they could.
+
+> A bar climbs to 42,510. Year: 1982. Then it falls: 9,064
+In 1982, the police counted more than forty two thousand of them. By 2010, there were about nine thousand. New laws did some of that. But the police gave another reason.
 
 > A pyramid of figures. The ones at the bottom walk away
-They said young people didn't want to be told what to do by the older members. They'd joined a gang to get away from rules, and it turned out to be full of them.
+They said young people didn't want to be bossed around by the older members. They'd joined up to get away from rules, and it turned out to be full of them.
 
-## 03-the-racers
-> Map moves to Fuji. Race cars with huge wings and flared arches, as line drawings
-But not everyone wanted a gang. Some of them just wanted a racing car.
+## 04-the-racers
+> Left: a 1970s racing car with huge arches. Right: a plain saloon. Parts copy across, and grow on the way
+Some kids didn't want a gang. They wanted a racing car. They'd go to Fuji Speedway, see these things with giant wings and arches, and then go home and build one out of whatever they had.
 
-> Left: a 1970s silhouette racer. Right: the white car. Parts copy across one by one
-In the seventies, there was a race series at Fuji Speedway, and the cars were enormous. They had wide arches, giant wings, and a nose like a snow plough. And kids who couldn't afford one went home, and built it out of whatever they had.
+> Photo: the Skyline C110. Then a drawing: the exhaust grows, bends upward, and keeps going
+They're called kaido racers, which means road racers. And nobody stopped at copying. If the race car's exhaust was big, yours went up past the roof. It didn't make you faster. It meant that everyone in the car park came over to have a look.
 
-> The white car is now a kaido racer. Photo: the Skyline C110
-They're called kaido racers, which means road racers. In 1975, a car magazine started printing photos that readers sent in of their own. And everybody tried to outdo the last one.
+> A packed car park beside a nearly empty grandstand. Then a sign: no modified cars
+In the end, more people were turning up for the car park than for the race. The neighbours had had enough, and the speedway banned them.
 
-> The exhaust grows, bends upward, and keeps going
-Race cars had a big wing, so yours got a bigger one. They had a loud exhaust, so yours went up past the roof. It didn't make them faster. Most of it made them slower. That was never the point.
+## 05-ten-friends
+> A dark motorway. One truck, one set of headlights. A cinema sign comes up. Year: 1975
+Tajima got his truck. He started driving in his early twenties, all over the country. It's a lonely job, and he says that everybody looked down on truck drivers. Then, in 1975, a film came out.
 
-> A car park, packed, with circles in the dirt. Then an entrance gate. A sign goes up: no modified cars
-It got so popular that more people came to Fuji for the car park than for the race. They jammed the roads, and the neighbours had had enough. By about 1983, the speedway stopped letting modified cars in.
+> A cinema screen. A truck covered in lights drives out of it. Ten tickets fan out
+It was called Torakku Yarō. It means something like truck guys. It's a comedy about two drivers with the most ridiculous trucks you've ever seen. People went mad for it. They made ten of them in about four years.
 
-## 04-the-truckers
-> Map moves north-east. Fish crates, snow, a plain truck before dawn
-Further north, it was starting with people who had real jobs. Truck drivers, hauling fish, through the night.
+> Salt-rusted trucks in the north, patched with steel. The patches become patterns
+Drivers in the north had been doing it already. The salt and the snow rusted their trucks, so they patched them up with shiny steel, and the patches got fancier. But now, everybody wanted one.
 
-> Bulbs, chrome and a painted wave appear on the truck
-They were on their own for hours at a time, and the truck was basically where they lived. So they decorated it. You couldn't just buy parts for that, so they used whatever they could find. Bits of old buses. Even scrap from the American military.
+> Ten dots in a row outside a door. One of them hesitates, then they all go in together
+The film had its own club, for the drivers who helped make it. Tajima wanted to join. And in 1978, he did. But he brought ten friends, because he thought that turning up on his own would look bad.
 
-> A cinema screen. The truck drives out of it. Year: 1975. Ten tickets fan out
-For years it stayed up there. Then, in 1975, a film studio made a comedy about two truckers and their decorated trucks. It was called Torakku Yarō, which means something like truck guys, and it was a huge hit. They made ten of them in about four years.
+> The boy with the bicycle, small, at the back of the group
+He was about thirty. He drove a truck for a living. And he still didn't want to be the new kid.
 
-> The map lights up from north to south
-The trucks were already out there. But suddenly, everybody wanted one. They're called dekotora. It's just decoration truck, squashed together.
-
-> An inspection checklist beside the truck. Lights, width, bodywork. Some lines tick, some get a question mark
-There's a catch, though. Japan inspects its vehicles regularly, and it's strict. Some of this is fine, and some of it isn't. It depends on the truck, and on what you've bolted to it. So the wilder you go, the harder it is to keep it on the road.
-
-> The map lights go out, a few at a time. A handful stay on
-Then the economy crashed in the nineties, the rules got tighter, and most of them went. But there are still clubs, and they still get together.
-
-## 05-the-gangsters
-> Map moves to Osaka. The white car turns black, and sinks to the ground
-Now, the gangsters. This one's called VIP style. You take a big, expensive, boring Japanese saloon. You lower it until it nearly touches the road. You put huge wheels on it. And you never, ever look like you're in a hurry.
-
-> A black European saloon under a spotlight. Then a black Toyota beside it, in the dark
-The story goes that it came from the yakuza. They used to drive big German cars, and the police knew it. So they switched to Japanese ones, which blended in.
+## 06-the-gangsters
+> A black European saloon under a spotlight. Then a black Toyota beside it, in the dark, sinking to the ground
+Now, the gangsters. By the nineties, there was a style called VIP. You take a big, expensive, boring Japanese saloon, drop it until it almost scrapes, and never look like you're in a hurry. The story goes that it came from the yakuza, trying not to be noticed.
 
 > The word: disputed
-It's a great story. It's also disputed. Another version says it was street racers in Osaka, in the early nineties, who picked big dull saloons because the police didn't look at them twice. Nobody's really proved either one.
+It's a great story, and it might not be true. Other people say it was street racers in Osaka, who worked out that the police don't look twice at a dull car. Nobody's ever proved it either way.
 
-> A businessman-style silhouette steps out of the back door
-What we do know is that a man called Taketomi built his first in 1993, and went on to start a company selling the parts. So maybe the gangsters invented it. Or maybe people just wanted a car that made you wonder.
+> A street at night. People step back from the black car as it passes
+But look at what it does. The bikers were loud, so that you had to look. This is quiet, so that you wonder whether you should.
 
-## 06-the-fans
-> Map moves to Tokyo. The black car turns white. A cartoon heroine of our own design wraps across its doors
-And then there are the last people you'd expect. Anime fans. They take a normal car, and cover it in their favourite character.
+## 07-the-club
+> The film set, packed away. Lights go off one at a time. Year: 1979
+In 1979, the films stopped. The film club broke up, because there was nothing left for it to do. And Tajima, who'd been in it for about a year, took it over.
+
+> The map. Dots appear in every region. Number: about 3,000. A few of them flash red and blue
+At one point it had about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times. Once, the police had to guard his house.
+
+> Year: 1995. A city skyline, tilted, smoke. Trucks roll out at night with their lights on
+Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. So that same night, they filled them with food, and they left.
+
+> A roadblock. A soldier looks at the truck, and waves it through
+They've been doing it ever since. They turn up so often that he says the police wave them through the roadblocks. After the tsunami in 2011, he reckons he went back about a hundred times.
+
+## 08-the-fans
+> A crowd of identical commuters. One car covered in a cartoon heroine of our own design
+There's one more lot, and they're the last people you'd expect. Anime fans. They take a normal car, and cover it in their favourite character, from end to end.
 
 > Photo: rows of itasha, wide and brief
-They call them itasha. It means, roughly, painful car. Painful to look at, and painful to pay for. And it's the owners who say that, not everyone else.
+They call them itasha. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.
 
-> A crowd of identical commuters. One bright car in the middle
-Think about how brave that is. If you liked that stuff, you were supposed to keep it quiet. These people put it on the bonnet, and drove it to work.
+> The bike, the biker, the racer, the truck, the black car and the anime car, in a row. Above each one, a small word: look at me, look at me, look at me
+They all started for different reasons. But think about that kid on his bike. Every one of these is somebody who didn't fit in, and turned the lights up, to see who'd come over.
 
-## 07-the-reason
-> The white car stands in the middle. All five versions of it park around it
-So, teenagers, racers, truckers, maybe gangsters, and fans. They didn't want the same thing. One wanted to be noticed. One wanted a racing car. One was on his own all night. But every one of them took something ordinary, and made it say who they were.
+## 09-the-truck
+> Photo or drawing: a film truck, faded, in a yard. Then light by light, it comes back. Cost: about 30 million yen
+In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. Fixing it cost about thirty million yen, and he says he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.
 
-> Each car's details fade until only a plain shape is left, then return
-And hardly any of it makes the car better. It's slower, or louder, or it scrapes, or it gets you pulled over. If you just wanted a good car, you'd leave it alone.
+> Close on the roof. Brush lettering. The translation appears under it
+There's a line painted across the roof. It says that a man's journey is a lonely one.
 
-> A meet at night. Headlights face inward. People stand between the cars, talking
-But park one of these in the right place, and the right people come over. They know what you've copied, and what it cost you, and how long it took. You don't have to explain yourself.
+## 10-new-years-day
+> Back to the noodle shop. The phones. A television: the coast, a red circle. Label: 1 January 2024, Noto Peninsula
+So, New Year's Day, 2024. Back in that noodle shop. Tajima goes home, puts the television on, and rings a man he knows up there. The man's all right. His house is gone.
 
-> The dekotora at night again, lights coming on one row at a time
-That trucker in the north wasn't decorating it for the inspector. He was alone in the dark for ten hours. And then another truck comes the other way, lit up like his, and flashes its lights.
+> A kitchen table becomes a loading list: noodles, pork, hotplates. A truck door closes. 10 pm, 6 January
+Five days later, at ten o'clock at night, they set off. They drove until morning.
 
-> Two rows of light pass each other. Cut to black
-It was never about the car. It's how you find your people.
+> A school, grey and cold, no lights in the streets around it. 7 am. Headlights turn in at the gate
+At seven, they pulled up at a primary school that was full of people with nowhere else to go. And they got the hotplates out, and started cooking. Fried noodles, and pork soup.
+
+> The trucks are mostly gone from the map now. A few hundred dots left. Then they all light up
+They kept going back, month after month. And there aren't many of them left to do it. There used to be thousands of these trucks. Now it's a few hundred. The rules got stricter, and it costs a fortune.
+
+> A coast road at dawn. Headlights, then coloured lights, one truck after another after another. Label: September 2025
+But in September 2025, about a hundred of them drove through the night, back to that same bit of coast. They parked up, all together, and turned everything on. Just to give people something good to look at.
+
+> The roof lettering again. Then the camera pulls back. There are trucks on both sides of it
+The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey. But he's spent about fifty years making sure that it isn't.

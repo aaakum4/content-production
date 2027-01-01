@@ -43,8 +43,8 @@ Now look at it from above. The back wheels don't line up with the front ones. Th
 > The truck drives through sand, leaving four ruts instead of two. Then the same from behind, leaning
 In soft sand, the back wheels have to push out their own tracks, instead of rolling along in the ones the front made. And with a load up high, it's less stable.
 
-> The narrow axle drops out. A wider one bolts in. The ruts line up. Cost: A$4,950
-So people buy a whole wider axle housing. That's four thousand, nine hundred and fifty dollars, before anyone fits it, to fix something that you'd think would be right from the factory.
+> The narrow axle drops out. A wider one bolts in. The ruts line up. Cost: A$5,350
+So people buy a whole wider axle housing. That's five thousand, three hundred and fifty dollars, before anyone fits it, to fix something that you'd think would be right from the factory.
 
 ## 05-the-front
 > The bumper comes off. A steel bar bolts straight to the two rails. Cost: A$3,650. Added: 56 kg
@@ -115,8 +115,8 @@ I say about, because it isn't that neat. It depends which of Toyota's own tyre s
 And it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and this kit doesn't change that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about three.
 
 ## 10-the-ultimate
-> The finished truck, slow and beautiful. Every part still visible. Total: A$142,400
-So there it is. That's around forty four thousand dollars of parts on a ninety eight thousand dollar ute. It'll cross a desert, and pull itself out of a river. And it's slower, thirstier, taller, and harder to stop than the one we started with.
+> The finished truck, slow and beautiful. Every part still visible. Total: A$142,800
+So there it is. That's around forty five thousand dollars of parts on a ninety eight thousand dollar ute. It'll cross a desert, and pull itself out of a river. And it's slower, thirstier, taller, and harder to stop than the one we started with.
 
 > Parts come off again: roof rack, drawers, canopy. Tyres, winch and recovery gear stay. The payload number climbs
 If it was my money, I'd take half of it off again. I'd keep the tyres, the winch, and the gear to get unstuck. I'd leave the rest until I'd been somewhere that I actually needed it.

@@ -86,7 +86,7 @@ But the long one never shut. And that old rule from 1927 still held. When there 
 This year, a lap costs thirty euros from Monday to Thursday, and forty from Friday to Sunday, or on a public holiday. You need a road-legal car and a licence. You don't need to have ever been on a racetrack.
 
 > Rules appear beside an animated lap: overtake on the left, no racing, no timing. A motorbike turns off towards the Grand Prix circuit
-It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get their own sessions, on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.
+It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get a few guided training days here, and their own sessions on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.
 
 ## 08-the-clock
 > Night. Five dots line up at the start of the ribbon, one colour each
