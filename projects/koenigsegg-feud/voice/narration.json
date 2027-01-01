@@ -1,0 +1,328 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 391.233,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 29.535,
+   "sha256": "2919a78ffe86e202557bba5606f36bffa85d62417cf91a9e3f10f0095b055e29",
+   "take": "c308fc0d5115ebc3e422f9938bc5a676f371b24636f6c4014f7e9ee71760c574",
+   "paragraphs": [
+    {
+     "text": "This man bought a car, for a reported two point two million US dollars, so that somebody could break it.",
+     "spoken": "This man bought a car, for a reported two point two million US dollars, so that somebody could break it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.044
+    },
+    {
+     "text": "They hit it with a mallet, about eighty times. They took a saw to it, they launched it over a giant speed bump, and the back of it caught fire. And the man who'd bought it stood there and watched, because it was his idea.",
+     "spoken": "They hit it with a mallet, about eighty times. They took a saw to it, they launched it over a giant speed bump, and the back of it caught fire. And the man who'd bought it stood there and watched, because it was his idea.",
+     "seed": 7,
+     "start": 6.494,
+     "duration": 12.593
+    },
+    {
+     "text": "It looks like revenge. He'd been arguing with the company that made it for a year. But I've gone through both sides, and I don't think that's what it is. So let's keep score.",
+     "spoken": "It looks like revenge. He'd been arguing with the company that made it for a year. But I've gone through both sides, and I don't think that's what it is. So let's keep score.",
+     "seed": 7,
+     "start": 19.537,
+     "duration": 9.998
+    }
+   ]
+  },
+  {
+   "scene": "02-the-first-car",
+   "file": "02-the-first-car.flac",
+   "start": 30.335,
+   "duration": 36.967,
+   "sha256": "7a52427373cf58847989389c4cfbcae8ea392f9d44f6cb642350a8c20db71189",
+   "take": "161aba3e03d1992d72d1361257864cf29494fbdde564f69f1dc7ec594112debf",
+   "paragraphs": [
+    {
+     "text": "The thing most people miss is that there are two cars. His name's Steve Hamilton, he collects supercars, and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old, and second-hand.",
+     "spoken": "The thing most people miss is that there are two cars. His name's Steve Hamilton, he collects supercars, and he films all of it. In 2024, he bought his first Kur-nig-seg Reh-yeh-ra. It was five years old, and second-hand.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.73
+    },
+    {
+     "text": "It's a strange and brilliant thing. It's Swedish, they only made about eighty, and it's got no gearbox. There's a huge V8 and three electric motors, and together they make about fifteen hundred horsepower.",
+     "spoken": "It's a strange and brilliant thing. It's Swedish, they only made about eighty, and it's got no gearbox. There's a huge V8 and three electric motors, and together they make about fifteen hundred horsepower.",
+     "seed": 7,
+     "start": 14.18,
+     "duration": 12.209
+    },
+    {
+     "text": "For a while, he says, it was his favourite car. Then it went in for a service, and the days turned into weeks. He says that in nearly two years, it worked for about two months.",
+     "spoken": "For a while, he says, it was his favourite car. Then it went in for a service, and the days turned into weeks. He says that in nearly two years, it worked for about two months.",
+     "seed": 7,
+     "start": 26.839,
+     "duration": 10.128
+    }
+   ]
+  },
+  {
+   "scene": "03-the-argument",
+   "file": "03-the-argument.flac",
+   "start": 68.102,
+   "duration": 54.893,
+   "sha256": "91e2488b429184b8641da6723bc41112322d00b6545fb260476a5039cbe18c53",
+   "take": "60be4ebeb6ef344b81b368f4c961a9c26607a8e4e4e99a585ac1a8d4eff47308",
+   "paragraphs": [
+    {
+     "text": "In November 2025, he went public. He called the Regera a crapshow. He said other owners were telling him the same thing. He'd also ordered a newer model, a Jesko, and it was late, and he wanted it.",
+     "spoken": "In November 2025, he went public. He called the Reh-yeh-ra a crapshow. He said other owners were telling him the same thing. He'd also ordered a newer model, a Yes-ko, and it was late, and he wanted it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.584
+    },
+    {
+     "text": "The boss answered him, himself, on video. His name's Christian von Koenigsegg. He said the car had come from another dealer, it had gone three years without a service, and it was missing important updates. He said his team had flown out and done them, for free.",
+     "spoken": "The boss answered him, himself, on video. His name's Christian von Kur-nig-seg. He said the car had come from another dealer, it had gone three years without a service, and it was missing important updates. He said his team had flown out and done them, for free.",
+     "seed": 7,
+     "start": 13.034,
+     "duration": 15.275
+    },
+    {
+     "text": "Hamilton said it had been stuck at the dealer for two months. The company said it had only just got there. The company said the Jesko wasn't fully paid for. Hamilton said the last payment wasn't due until it was ready to ship.",
+     "spoken": "Hamilton said it had been stuck at the dealer for two months. The company said it had only just got there. The company said the Yes-ko wasn't fully paid for. Hamilton said the last payment wasn't due until it was ready to ship.",
+     "seed": 7,
+     "start": 28.759,
+     "duration": 13.368
+    },
+    {
+     "text": "You see the problem. They might both be telling the truth. You can have a car that's been neglected, and have it fixed for nothing, and still be sick of it. And I haven't seen the paperwork from either of them.",
+     "spoken": "You see the problem. They might both be telling the truth. You can have a car that's been neglected, and have it fixed for nothing, and still be sick of it. And I haven't seen the paperwork from either of them.",
+     "seed": 7,
+     "start": 42.577,
+     "duration": 12.316
+    }
+   ]
+  },
+  {
+   "scene": "04-it-gets-better",
+   "file": "04-it-gets-better.flac",
+   "start": 123.795,
+   "duration": 43.094,
+   "sha256": "bc647cd8c31ee039e0db543d71c5157c554a8ff9a1f85983da035e50779af114",
+   "take": "5a5531c61d6f4b84c71557fa807da5a19ef980ad491ede93e2bca96c2541ae55",
+   "paragraphs": [
+    {
+     "text": "Then that December, he took the Regera to his own Christmas event. It went about four miles, and stopped. In the end, he sold it.",
+     "spoken": "Then that December, he took the Reh-yeh-ra to his own Christmas event. It went about four miles, and stopped. In the end, he sold it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.597
+    },
+    {
+     "text": "But the other car turned up, the Jesko. And he likes it. He says it had a few hiccups, and since then he's put more than two thousand miles on it, and it's been pretty reliable. So that's a point to the company, and he's the one who gave it to them. It's one good car, though. It doesn't settle anything about the other one.",
+     "spoken": "But the other car turned up, the Yes-ko. And he likes it. He says it had a few hiccups, and since then he's put more than two thousand miles on it, and it's been pretty reliable. So that's a point to the company, and he's the one who gave it to them. It's one good car, though. It doesn't settle anything about the other one.",
+     "seed": 7,
+     "start": 8.047,
+     "duration": 18.597
+    },
+    {
+     "text": "The two of them even sat down and talked. He reckoned things went from nought per cent, to five. But he said it took a big man to turn up, and that the Regera was a masterpiece, with a few things wrong with it.",
+     "spoken": "The two of them even sat down and talked. He reckoned things went from nought per cent, to five. But he said it took a big man to turn up, and that the Reh-yeh-ra was a masterpiece, with a few things wrong with it.",
+     "seed": 7,
+     "start": 27.094,
+     "duration": 12.301
+    },
+    {
+     "text": "So, in October 2026, he bought another one.",
+     "spoken": "So, in October 2026, he bought another one.",
+     "seed": 7,
+     "start": 39.845,
+     "duration": 3.249
+    }
+   ]
+  },
+  {
+   "scene": "05-the-second-car",
+   "file": "05-the-second-car.flac",
+   "start": 167.689,
+   "duration": 70.95,
+   "sha256": "233aebf44154f625f585c8a2cd20de9247f74689949f6b5816d57e2c2132556d",
+   "take": "9fe0984d7ef0dafd30cf58e3aba1e3d620ede78ce7a9f8d2eeee872bc78a662a",
+   "paragraphs": [
+    {
+     "text": "This one was from 2021. You'll hear two prices for it. Three million US dollars is roughly what people ask for one, and it's the number in the videos. Two point two is what he says he actually paid. And he said straight away that he was going to destroy it, and then rebuild it the way he thinks it should have been made.",
+     "spoken": "This one was from 2021. You'll hear two prices for it. Three million US dollars is roughly what people ask for one, and it's the number in the videos. Two point two is what he says he actually paid. And he said straight away that he was going to destroy it, and then rebuild it the way he thinks it should have been made.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 19.383
+    },
+    {
+     "text": "He handed it over to a YouTuber called WhistlinDiesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him, for two days.",
+     "spoken": "He handed it over to a YouTuber called Whistling Diesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him, for two days.",
+     "seed": 7,
+     "start": 19.833,
+     "duration": 10.915
+    },
+    {
+     "text": "There were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because they said that's forty thousand dollars.",
+     "spoken": "There were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because they said that's forty thousand dollars.",
+     "seed": 7,
+     "start": 31.197,
+     "duration": 11.388
+    },
+    {
+     "text": "Then they took it into a field. It overheated, because the vents filled up with grass. They drove it over a giant speed bump, in both directions, and wrecked the front suspension. They ran it flat out on stands, until the exhaust caught fire.",
+     "spoken": "Then they took it into a field. It overheated, because the vents filled up with grass. They drove it over a giant speed bump, in both directions, and wrecked the front suspension. They ran it flat out on stands, until the exhaust caught fire.",
+     "seed": 7,
+     "start": 43.035,
+     "duration": 14.27
+    },
+    {
+     "text": "They hit the rear wing about eighty times, and cut it with a saw. And then somebody pressed the button, and it folded itself away.",
+     "spoken": "They hit the rear wing about eighty times, and cut it with a saw. And then somebody pressed the button, and it folded itself away.",
+     "seed": 7,
+     "start": 57.755,
+     "duration": 7.683
+    },
+    {
+     "text": "The windscreen didn't make it. Somebody tried to roll over the bonnet, and landed on it.",
+     "spoken": "The windscreen didn't make it. Somebody tried to roll over the bonnet, and landed on it.",
+     "seed": 7,
+     "start": 65.888,
+     "duration": 5.062
+    }
+   ]
+  },
+  {
+   "scene": "06-what-it-proved",
+   "file": "06-what-it-proved.flac",
+   "start": 239.439,
+   "duration": 38.092,
+   "sha256": "6eed196a20e5977067f96bf0182560b3e6e85db8af07ba6ff961aaf2e185a589",
+   "take": "8dda0f33132712800e49613857de068e45a32569823e050ce4481acad1b51673",
+   "paragraphs": [
+    {
+     "text": "So who won? By their own count, it cut out about a dozen times. They gave it three out of ten. That's a point to Hamilton. But he put the damage at more than a million dollars, and the car still started, and it still drove. That's a point to the company.",
+     "spoken": "So who won? By their own count, it cut out about a dozen times. They gave it three out of ten. That's a point to Hamilton. But he put the damage at more than a million dollars, and the car still started, and it still drove. That's a point to the company.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.653
+    },
+    {
+     "text": "But it wasn't a test, was it? No owner's ever going to do that. A car that cuts out after you've driven it through a field doesn't tell you much about one that's been driven to work. It was a stunt, by two people who make videos.",
+     "spoken": "But it wasn't a test, was it? No owner's ever going to do that. A car that cuts out after you've driven it through a field doesn't tell you much about one that's been driven to work. It was a stunt, by two people who make videos.",
+     "seed": 7,
+     "start": 15.103,
+     "duration": 12.989
+    },
+    {
+     "text": "I also looked for an answer from Koenigsegg about all of this. I couldn't find one. There's a clip of the boss in the video, but it isn't him replying to any of this.",
+     "spoken": "I also looked for an answer from Kur-nig-seg about all of this. I couldn't find one. There's a clip of the boss in the video, but it isn't him replying to any of this.",
+     "seed": 7,
+     "start": 28.543,
+     "duration": 9.549
+    }
+   ]
+  },
+  {
+   "scene": "07-taking-it-apart",
+   "file": "07-taking-it-apart.flac",
+   "start": 278.331,
+   "duration": 35.612,
+   "sha256": "94fdb365a4ea0bbf9e0bf9fa3cf9c4412552fe1a1eaf4eb04a6a641c202d263c",
+   "take": "7f520d602df529bb368ba33f2da22e357269619466cd4f78f3026318bfa49767",
+   "paragraphs": [
+    {
+     "text": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Regeras for a living.",
+     "spoken": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Kur-nig-seg trained him. The other used to work on Regeras for a living.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.66
+    },
+    {
+     "text": "They had to make it safe first, because there's an eight hundred volt battery in the middle of it. And one of them said he was surprised how well it had held up.",
+     "spoken": "They had to make it safe first, because there's an eight hundred volt battery in the middle of it. And one of them said he was surprised how well it had held up.",
+     "seed": 7,
+     "start": 14.11,
+     "duration": 9.267
+    },
+    {
+     "text": "The reports say the tub's intact, so that rule held. But it's been sent away for carbon repairs, so we'll see. The plan is a bigger engine, two thousand horsepower, and a normal gearbox, with a clutch.",
+     "spoken": "The reports say the tub's intact, so that rule held. But it's been sent away for carbon repairs, so we'll see. The plan is a bigger engine, two thousand horsepower, and a normal gearbox, with a clutch.",
+     "seed": 7,
+     "start": 23.827,
+     "duration": 11.785
+    }
+   ]
+  },
+  {
+   "scene": "08-the-miata",
+   "file": "08-the-miata.flac",
+   "start": 314.743,
+   "duration": 45.749,
+   "sha256": "aad48f0ff480e3f746ae565472f70236dbc21219b6555a6e2b0e8c569dd36bf0",
+   "take": "d5ad87300cac49039cd1e7ee74f4c86c63083369f566200ff242d80e62383221",
+   "paragraphs": [
+    {
+     "text": "Which leaves him with a spare engine, and he says it's worth about half a million dollars.",
+     "spoken": "Which leaves him with a spare engine, and he says it's worth about half a million dollars.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.349
+    },
+    {
+     "text": "So he asked people what to put it in. Three quarters of them said a Mazda Miata. In Australia, we call it an MX-5. It's about the smallest, friendliest sports car there is.",
+     "spoken": "So he asked people what to put it in. Three quarters of them said a Mazda Mee-ah-ta. In Australia, we call it an em ex five. It's about the smallest, friendliest sports car there is.",
+     "seed": 7,
+     "start": 5.799,
+     "duration": 10.556
+    },
+    {
+     "text": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
+     "spoken": "And there's a reason that's funny. Christian von Kur-nig-seg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
+     "seed": 7,
+     "start": 16.805,
+     "duration": 14.465
+    },
+    {
+     "text": "So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It isn't finished, and it hasn't run. But it does fit, just.",
+     "spoken": "So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It isn't finished, and it hasn't run. But it does fit, just.",
+     "seed": 7,
+     "start": 31.72,
+     "duration": 14.029
+    }
+   ]
+  },
+  {
+   "scene": "09-the-score",
+   "file": "09-the-score.flac",
+   "start": 361.292,
+   "duration": 29.941,
+   "sha256": "e2da6766968644d181dc8b89ee9340b911eaefee570a041bc6b5eef85e360ced",
+   "take": "4f39e6b5218f23182660868e6fc3b944b2980a08730daf689d6098ab30835c21",
+   "paragraphs": [
+    {
+     "text": "So that's the score. He's shown that he had a bad time with one car. He hasn't shown that they're all like that. The company's shown that they'll answer, and turn up, and build one he enjoys. They haven't shown why his first one spent so long being fixed.",
+     "spoken": "So that's the score. He's shown that he had a bad time with one car. He hasn't shown that they're all like that. The company's shown that they'll answer, and turn up, and build one he enjoys. They haven't shown why his first one spent so long being fixed.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.854
+    },
+    {
+     "text": "And look at what he's actually doing with his anger. He's rebuilding one of their cars, and copying the boss's favourite one.",
+     "spoken": "And look at what he's actually doing with his anger. He's rebuilding one of their cars, and copying the boss's favourite one.",
+     "seed": 7,
+     "start": 15.304,
+     "duration": 7.493
+    },
+    {
+     "text": "So yes, he bought a two million dollar car to break it. But you don't go to this much trouble over something you hate.",
+     "spoken": "So yes, he bought a two million dollar car to break it. But you don't go to this much trouble over something you hate.",
+     "seed": 7,
+     "start": 23.246,
+     "duration": 6.695
+    }
+   ]
+  }
+ ]
+}
