@@ -1,0 +1,356 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 330.68,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 25.086,
+   "sha256": "ea7623c0ed4ab217319595a8d582c3b160fc896cb72db95f8c27ad24208094ac",
+   "take": "84a2376afdae26f44218f40a64538ea2031243f1b53ac3577f04103d471c211e",
+   "paragraphs": [
+    {
+     "text": "In September 2000, Michael Schumacher won the Italian Grand Prix, sat down for the press conference, and was asked about a number.",
+     "spoken": "In September 2000, Michael Shoe-macker won the Italian Grand Prix, sat down for the press conference, and was asked about a number.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.407
+    },
+    {
+     "text": "It was his forty first win. He tried to answer, and he couldn't. He put his head down and cried.",
+     "spoken": "It was his forty first win. He tried to answer, and he couldn't. He put his head down and cried.",
+     "seed": 7,
+     "start": 8.857,
+     "duration": 5.4
+    },
+    {
+     "text": "People had called him a machine for years. But forty one was how many races Ayrton Senna had won. And to understand why that got to him, you have to know how badly those two got on.",
+     "spoken": "People had called him a machine for years. But forty one was how many races Ayrton Senna had won. And to understand why that got to him, you have to know how badly those two got on.",
+     "seed": 7,
+     "start": 14.707,
+     "duration": 10.379
+    }
+   ]
+  },
+  {
+   "scene": "02-the-new-kid",
+   "file": "02-the-new-kid.flac",
+   "start": 25.886,
+   "duration": 25.619,
+   "sha256": "02f5f0a37f714ae67c2e4ea366e41899af2e4e459ac5faf10a7aa7416240c376",
+   "take": "21857f23b3b160ecb271c7a5f3d36639a90463d90ed94f6c9661d83ae895af91",
+   "paragraphs": [
+    {
+     "text": "Go back to 1992. Senna's a three-time world champion, and for a lot of people he's the best there's ever been. Schumacher's twenty three. It's his first full season.",
+     "spoken": "Go back to 1992. Senna's a three-time world champion, and for a lot of people he's the best there's ever been. Shoe-macker's twenty three. It's his first full season.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.376
+    },
+    {
+     "text": "In Brazil, Senna's car is misfiring, and Schumacher's stuck behind him for lap after lap. Afterwards, he doesn't say bad luck. He tells people that Senna was playing a game.",
+     "spoken": "In Brazil, Senna's car is misfiring, and Shoe-macker's stuck behind him for lap after lap. Afterwards, he doesn't say bad luck. He tells people that Senna was playing a game.",
+     "seed": 7,
+     "start": 10.826,
+     "duration": 10.229
+    },
+    {
+     "text": "Young drivers didn't talk about Ayrton Senna like that. But this one did.",
+     "spoken": "Young drivers didn't talk about Ayrton Senna like that. But this one did.",
+     "seed": 7,
+     "start": 21.505,
+     "duration": 4.114
+    }
+   ]
+  },
+  {
+   "scene": "03-the-finger",
+   "file": "03-the-finger.flac",
+   "start": 52.305,
+   "duration": 42.966,
+   "sha256": "810a799cc4f5578afe91f44d98f307509d20a69909310bb38098f148be7e5a23",
+   "take": "8bf0e8324f0d7e6cc4cb2b7ff44d8c1ad9a1d4a67bbfecc2e1133408acdddccf",
+   "paragraphs": [
+    {
+     "text": "Three months later, in France, on the first lap, Schumacher dives for a gap at a slow corner, and takes Senna out.",
+     "spoken": "Three months later, in France, on the first lap, Shoe-macker dives for a gap at a slow corner, and takes Senna out.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.753
+    },
+    {
+     "text": "Then the race is stopped for rain. And while everyone's waiting to restart, Senna comes walking down the grid. He's out of his car, and he's out of the race. He waves the cameras away.",
+     "spoken": "Then the race is stopped for rain. And while everyone's waiting to restart, Senna comes walking down the grid. He's out of his car, and he's out of the race. He waves the cameras away.",
+     "seed": 7,
+     "start": 7.203,
+     "duration": 10.586
+    },
+    {
+     "text": "He tells Schumacher exactly what he thinks, with a finger almost on his chest. Schumacher doesn't say a word.",
+     "spoken": "He tells Shoe-macker exactly what he thinks, with a finger almost on his chest. Shoe-macker doesn't say a word.",
+     "seed": 7,
+     "start": 18.239,
+     "duration": 6.609
+    },
+    {
+     "text": "A couple of weeks after that, they're both testing in Germany. Senna thinks he's been blocked on a fast lap. So he walks into the other team's garage, and gets hold of him. Mechanics have to pull them apart.",
+     "spoken": "A couple of weeks after that, they're both testing in Germany. Senna thinks he's been blocked on a fast lap. So he walks into the other team's garage, and gets hold of him. Mechanics have to pull them apart.",
+     "seed": 7,
+     "start": 25.298,
+     "duration": 11.847
+    },
+    {
+     "text": "Schumacher made a joke of it afterwards. He said that Senna had been massaging his neck.",
+     "spoken": "Shoe-macker made a joke of it afterwards. He said that Senna had been massaging his neck.",
+     "seed": 7,
+     "start": 37.595,
+     "duration": 5.371
+    }
+   ]
+  },
+  {
+   "scene": "04-nineteen-ninety-three",
+   "file": "04-nineteen-ninety-three.flac",
+   "start": 96.071,
+   "duration": 27.577,
+   "sha256": "330261ad436fbccb4b15d44ccd2bfcdb3b9b918f8a13b16d75380413c17d91fd",
+   "take": "c9a6b3d5ffb31b969ae58199fb1c76329afe8f64ea7268cba78c86a8565bfb24",
+   "paragraphs": [
+    {
+     "text": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Schumacher was fourth.",
+     "spoken": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Shoe-macker was fourth.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.298
+    },
+    {
+     "text": "In races, it wasn't close. Senna won five, and Schumacher won one. But look at qualifying, which is one lap, as fast as you can go. Over the season, it was eight each.",
+     "spoken": "In races, it wasn't close. Senna won five, and Shoe-macker won one. But look at qualifying, which is one lap, as fast as you can go. Over the season, it was eight each.",
+     "seed": 7,
+     "start": 8.748,
+     "duration": 9.48
+    },
+    {
+     "text": "So they weren't equals. Not yet. Senna was still the best there was. But you could see who was coming next. All they needed was the chance to sort it out.",
+     "spoken": "So they weren't equals. Not yet. Senna was still the best there was. But you could see who was coming next. All they needed was the chance to sort it out.",
+     "seed": 7,
+     "start": 18.678,
+     "duration": 8.899
+    }
+   ]
+  },
+  {
+   "scene": "05-twenty-nil",
+   "file": "05-twenty-nil.flac",
+   "start": 124.448,
+   "duration": 38.269,
+   "sha256": "b413e81deb9db48e2c69e138901939fcad1a718f63292d0db52b4c235c7791c8",
+   "take": "b4d582cdefae3b511927261cc98472b99af7abb33a5c4b79adc628964ed49c4b",
+   "paragraphs": [
+    {
+     "text": "For 1994, Senna finally got the car he wanted. He joined Williams, the team that had won the last two championships. Everyone thought it would be easy.",
+     "spoken": "For 1994, Senna finally got the car he wanted. He joined Williams, the team that had won the last two championships. Everyone thought it would be easy.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.653
+    },
+    {
+     "text": "But the rules had changed. Most of the electronics that made the Williams so good were now banned. And the new car was nervous and hard to drive.",
+     "spoken": "But the rules had changed. Most of the electronics that made the Williams so good were now banned. And the new car was nervous and hard to drive.",
+     "seed": 7,
+     "start": 10.103,
+     "duration": 8.34
+    },
+    {
+     "text": "In Brazil, his home race, he starts first. Schumacher gets past him in the pit stops. Senna's chasing, in front of his own crowd, and he spins. He said later that he'd been trying too hard to catch him.",
+     "spoken": "In Brazil, his home race, he starts first. Shoe-macker gets past him in the pit stops. Senna's chasing, in front of his own crowd, and he spins. He said later that he'd been trying too hard to catch him.",
+     "seed": 7,
+     "start": 18.893,
+     "duration": 11.836
+    },
+    {
+     "text": "Next race, in Japan. He starts first again, and he's hit at the very first corner.",
+     "spoken": "Next race, in Japan. He starts first again, and he's hit at the very first corner.",
+     "seed": 7,
+     "start": 31.179,
+     "duration": 4.685
+    },
+    {
+     "text": "Two races. Twenty points to nil.",
+     "spoken": "Two races. Twenty points to nil.",
+     "seed": 7,
+     "start": 36.314,
+     "duration": 1.955
+    }
+   ]
+  },
+  {
+   "scene": "06-what-he-heard",
+   "file": "06-what-he-heard.flac",
+   "start": 163.517,
+   "duration": 42.732,
+   "sha256": "2b0d28513d3bb40819ceeed12e3ea4a0263fe21cce991fb352da05305178e842",
+   "take": "58a7bedcc13df136ff5e2543aa6f45dfe20f88f3c6d09a9965470478c658397c",
+   "paragraphs": [
+    {
+     "text": "After that crash, Senna didn't go straight back to the garage. He stood at the side of the track, and listened to Schumacher's Benetton go past, lap after lap. And he came away more suspicious than before.",
+     "spoken": "After that crash, Senna didn't go straight back to the garage. He stood at the side of the track, and listened to Shoe-macker's Benetton go past, lap after lap. And he came away more suspicious than before.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.184
+    },
+    {
+     "text": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
+     "spoken": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
+     "seed": 7,
+     "start": 12.634,
+     "duration": 14.564
+    },
+    {
+     "text": "Benetton said it was only for testing. And the official finding was that, on the best evidence they had, it hadn't been used in the race they checked. So there was something there, and nobody ever showed that it was used. And he never got to hear any of it.",
+     "spoken": "Benetton said it was only for testing. And the official finding was that, on the best evidence they had, it hadn't been used in the race they checked. So there was something there, and nobody ever showed that it was used. And he never got to hear any of it.",
+     "seed": 7,
+     "start": 27.648,
+     "duration": 15.084
+    }
+   ]
+  },
+  {
+   "scene": "07-imola",
+   "file": "07-imola.flac",
+   "start": 207.049,
+   "duration": 47.123,
+   "sha256": "59cea9af6441af8b7dadda4e513a5ece36be9a07772d01a8410c66d34cc22475",
+   "take": "f852090bc8a61fc69cac05a85d4522091491e40cc2a2b717e48b30a4713289bb",
+   "paragraphs": [
+    {
+     "text": "Because the next race was Imola.",
+     "spoken": "Because the next race was Imola.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 1.928
+    },
+    {
+     "text": "On Friday, Rubens Barrichello hit a wall so hard that he was knocked out. He lived. He was a friend of Senna's, and a fellow Brazilian.",
+     "spoken": "On Friday, Rubens Barry-kello hit a wall so hard that he was knocked out. He lived. He was a friend of Senna's, and a fellow Brazilian.",
+     "seed": 7,
+     "start": 2.378,
+     "duration": 7.798
+    },
+    {
+     "text": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sport's doctor, Sid Watkins, said that Senna cried on his shoulder.",
+     "spoken": "On Saturday, an Austrian driver called Roland Rats-en-berger was killed in qualifying. It was only his third Grand Prix weekend. The sport's doctor, Sid Watkins, said that Senna cried on his shoulder.",
+     "seed": 7,
+     "start": 10.626,
+     "duration": 11.765
+    },
+    {
+     "text": "The next day, Senna got into his car with an Austrian flag tucked inside. He was going to hold it up after the race, for Roland.",
+     "spoken": "The next day, Senna got into his car with an Austrian flag tucked inside. He was going to hold it up after the race, for Roland.",
+     "seed": 7,
+     "start": 22.841,
+     "duration": 7.435
+    },
+    {
+     "text": "On Sunday, they're first and second. Senna's leading, and Schumacher's right behind him. It's the fight that everybody had been waiting for.",
+     "spoken": "On Sunday, they're first and second. Senna's leading, and Shoe-macker's right behind him. It's the fight that everybody had been waiting for.",
+     "seed": 7,
+     "start": 30.725,
+     "duration": 8.368
+    },
+    {
+     "text": "On lap seven, at a corner called Tamburello, Senna's car went straight on, and hit the wall. He died that day. He was thirty four.",
+     "spoken": "On lap seven, at a corner called Tambur-ello, Senna's car went straight on, and hit the wall. He died that day. He was thirty four.",
+     "seed": 7,
+     "start": 39.543,
+     "duration": 7.58
+    }
+   ]
+  },
+  {
+   "scene": "08-what-was-left",
+   "file": "08-what-was-left.flac",
+   "start": 254.972,
+   "duration": 22.772,
+   "sha256": "9c896e61cff40d26afe6552964c66f406dc408eebf4b092fd6862c1d7ad37bc2",
+   "take": "98c9bc6e530abb7177644cffa84b5e8f57b3ed4655b35f1bc4967ebed9d50bcb",
+   "paragraphs": [
+    {
+     "text": "Schumacher won that race. Then he won the championship. He said that Senna would have been the champion, and he dedicated the title to him.",
+     "spoken": "Shoe-macker won that race. Then he won the championship. He said that Senna would have been the champion, and he dedicated the title to him.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.348
+    },
+    {
+     "text": "He hadn't gone to the funeral. Two years later, he went to the grave on his own, and didn't make a show of it.",
+     "spoken": "He hadn't gone to the funeral. Two years later, he went to the grave on his own, and didn't make a show of it.",
+     "seed": 7,
+     "start": 8.798,
+     "duration": 6.021
+    },
+    {
+     "text": "And then he just kept winning. People argued about whether he'd have beaten Senna. He'd never be able to settle it. Nobody would.",
+     "spoken": "And then he just kept winning. People argued about whether he'd have beaten Senna. He'd never be able to settle it. Nobody would.",
+     "seed": 7,
+     "start": 15.268,
+     "duration": 7.504
+    }
+   ]
+  },
+  {
+   "scene": "09-forty-one",
+   "file": "09-forty-one.flac",
+   "start": 278.544,
+   "duration": 52.136,
+   "sha256": "2eccb1c4a8db0e033a2077305732853a72e8923f3235cd54f1777dbae9d7c205",
+   "take": "d0b76eb428bb6640be0c37cfea72dd0330fee6b78dc45fc392bd1814b7a46eaa",
+   "paragraphs": [
+    {
+     "text": "So now go back to that room at Monza, and the question about forty one.",
+     "spoken": "So now go back to that room at Monza, and the question about forty one.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 4.038
+    },
+    {
+     "text": "He'd finally drawn level with a man he could never race again.",
+     "spoken": "He'd finally drawn level with a man he could never race again.",
+     "seed": 7,
+     "start": 4.488,
+     "duration": 3.699
+    },
+    {
+     "text": "He breaks down. Mika Häkkinen, the man he's fighting for the title, is sitting next to him. He puts an arm around him, and asks everyone for a break.",
+     "spoken": "He breaks down. Mika Hackinen, the man he's fighting for the title, is sitting next to him. He puts an arm around him, and asks everyone for a break.",
+     "seed": 7,
+     "start": 8.637,
+     "duration": 8.605
+    },
+    {
+     "text": "People had all sorts of theories about it. A couple of weeks later, he explained it himself. He was happy. He'd won for Ferrari, in Italy, in front of their own fans. And at the same time, he was thinking about Senna, and about Imola. He couldn't carry both.",
+     "spoken": "People had all sorts of theories about it. A couple of weeks later, he explained it himself. He was happy. He'd won for Ferrari, in Italy, in front of their own fans. And at the same time, he was thinking about Senna, and about Imola. He couldn't carry both.",
+     "seed": 7,
+     "start": 17.692,
+     "duration": 15.002
+    },
+    {
+     "text": "There was more bad news that day, and he hadn't been told yet. A fire marshal had been killed in a crash on the first lap. He found that out afterwards.",
+     "spoken": "There was more bad news that day, and he hadn't been told yet. A fire marshal had been killed in a crash on the first lap. He found that out afterwards.",
+     "seed": 7,
+     "start": 33.144,
+     "duration": 8.51
+    },
+    {
+     "text": "But I don't think you cry like that over a statistic. Senna was the one he'd chased from the start. They were on the same lap, one behind the other, and it never got finished.",
+     "spoken": "But I don't think you cry like that over a statistic. Senna was the one he'd chased from the start. They were on the same lap, one behind the other, and it never got finished.",
+     "seed": 7,
+     "start": 42.105,
+     "duration": 10.031
+    }
+   ]
+  }
+ ]
+}
