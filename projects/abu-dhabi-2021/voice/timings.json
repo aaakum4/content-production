@@ -1,6 +1,121 @@
 {
  "duration": 468.38,
- "review": [],
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-hook.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“in” heard as “and”"
+   ],
+   "script": "It was a car in a fight for fifteenth place. Five laps from the end of the last race of the year, he hit the wall. Until that moment, it was over. Lewis Hamilton was about to win more championships than anyone in history.",
+   "heard": "It was a car in a fight for 15th place. Five laps from the end of the last race of the year, he hit the wall. Until that moment, it was over. Lewis Hamilton was about to win more championships than anyone in history.",
+   "heard_again": "It was a car and a fight for 15th place. Five laps from the end of the last race of the year, he hit the wall. Until that moment, it was over. Lewis Hamilton was about to win more championships than anyone in history."
+  },
+  {
+   "paragraph": "02-the-line.4",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“verstappen” heard as “for stappen”"
+   ],
+   "script": "Then Azerbaijan. Verstappen's leading comfortably when a tyre fails at full speed and puts him in the wall. It's a gift for Hamilton, and at the restart he makes a mistake of his own and scores nothing either.",
+   "heard": "Then, Azerbaijan. For Stappen's leading comfortably when a tire fails at full speed and puts him in the wall. It's a gift for Hamilton, and at the restart, he makes a mistake of his own and scores nothing either.",
+   "heard_again": "Then, Azerbaijan. Verstappen's leading comfortably when a tire fails at full speed and puts him in the wall. It's a gift for Hamilton, and at the restart, he makes a mistake of his own and scores nothing either."
+  },
+  {
+   "paragraph": "03-contact.3",
+   "level": "fix",
+   "fix": [
+    "“102nd” heard as “12nd”"
+   ],
+   "listen": [],
+   "script": "The stewards put most of the blame on Hamilton, because there was room on the inside that he hadn't used. Most, but not all. He gets a ten second penalty, and wins the race anyway. Red Bull are furious. In one afternoon, thirty three points becomes eight.",
+   "heard": "The stewards put most of the blame on Hamilton because there was room on the inside that he hadn't used. Most, but not all. He gets a 10 second penalty and wins the race anyway. Red Bull are furious. In one afternoon, 33 points becomes eight.",
+   "heard_again": "The stewards put most of the blame on Hamilton, because there was room on the inside that he hadn't used. Most, but not all. He gets a 10-second penalty and wins the race anyway. Red Bull are furious. In one afternoon, 33 points becomes 8."
+  },
+  {
+   "paragraph": "03-contact.4",
+   "level": "fix",
+   "fix": [
+    "“brakes” heard as “breaks”"
+   ],
+   "listen": [],
+   "script": "At the next race, Hamilton's teammate brakes too late, causes a pile-up, and Verstappen limps home in a damaged car. Now Hamilton's ahead. Nobody at Red Bull is feeling charitable.",
+   "heard": "At the next race, Hamilton's teammate breaks too late, causes a pile up, and Verstappen limps home in a damaged car. Now Hamilton's ahead. Nobody at Red Bull is feeling charitable.",
+   "heard_again": "At the next race, Hamilton's teammate breaks too late, causes a pileup, and Verstappen limps home in a damaged car. Now Hamilton's ahead. Nobody at Red Bull is feeling charitable."
+  },
+  {
+   "paragraph": "04-comeback.2",
+   "level": "fix",
+   "fix": [
+    "“on” heard as “onto”",
+    "“millimeters” heard as “nothing”"
+   ],
+   "listen": [],
+   "script": "On the back of the car there's a flap that opens on the straights, so the air slips through instead of dragging. The slot can't be wider than eighty five millimetres, and the officials check it by pushing a gauge into it, like testing a gap under a door. In the middle, the gauge stops. At the outer edge, it goes through.",
+   "heard": "On the back of the car, there's a flap that opens onto the straights, so the air slips through instead of dragging. The slot can't be wider than 85 mm, and the officials check it by pushing a gauge into it, like testing a gap under a door. In the middle, the gauge stops. At the outer edge, it goes through.",
+   "heard_again": "On the back of the car, there's a flap that opens onto the straights, so the air slips through instead of dragging. The slot can't be wider than 85mm, and the officials check it by pushing a gauge into it, like testing a gap under a door. In the middle, the gauge stops. At the outer edge, it goes through."
+  },
+  {
+   "paragraph": "05-jeddah.3",
+   "level": "fix",
+   "fix": [
+    "“brakes” heard as “breaks”",
+    "“braking” heard as “breaking”"
+   ],
+   "listen": [],
+   "script": "Then Verstappen brakes hard, and Hamilton drives into the back of him. The stewards say Hamilton could have gone past earlier. But they decide the sudden braking was the main cause, and that's another penalty for Verstappen.",
+   "heard": "Then Verstappen breaks hard, and Hamilton drives into the back of him. The stewards say Hamilton could have gone past earlier. But they decide the sudden breaking was the main cause. And that's another penalty for Verstappen.",
+   "heard_again": "Then Verstappen breaks hard, and Hamilton drives into the back of him. The stewards say Hamilton could have gone past earlier. But they decide the sudden breaking was the main cause. And that's another penalty for Verstappen."
+  },
+  {
+   "paragraph": "06-the-trap.4",
+   "level": "fix",
+   "fix": [
+    "“new” heard as “nothing”"
+   ],
+   "listen": [],
+   "script": "Now look at the trap he's in. If he stops for new tyres, Verstappen stays out and takes the lead, and the race might never restart. If he stays out, Verstappen stops instead. Whatever Hamilton does, Verstappen can do the opposite.",
+   "heard": "Now look at the trap he's in. If he stops for tires, Verstappen stays out and takes the lead, and the race might never restart. If he stays out, Verstappen stops instead. Whatever Hamilton does, Verstappen can do the opposite.",
+   "heard_again": "Now look at the trap he's in. If he stops for tires, Verstappen stays out and takes the lead, and the race might never restart. If he stays out, Verstappen stops instead. Whatever Hamilton does, Verstappen can do the opposite."
+  },
+  {
+   "paragraph": "07-five-cars.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“wreck is” heard as “wrecks”"
+   ],
+   "script": "Normally, slower cars are waved past so they're out of the way. Then the safety car stays out for one more lap, and comes in. But by the time the wreck's cleared, there isn't one more lap to spare. Do it that way, and the race finishes behind the safety car, and Hamilton's champion.",
+   "heard": "Normally, slower cars are waved past so they're out of the way. Then the safety car stays out for one more lap and comes in. But by the time the wrecks cleared, there isn't one more lap to spare. Do it that way, and the race finishes behind the safety car and Hamilton's champion.",
+   "heard_again": "Normally, slower cars are waved past so they're out of the way. Then the safety car stays out for one more lap and comes in. But by the time the wreck's cleared, there isn't one more lap to spare. Do it that way and the race finishes behind the safety car and Hamilton's champion."
+  },
+  {
+   "paragraph": "09-verdict.1",
+   "level": "fix",
+   "fix": [
+    "“race” heard as “nothing”",
+    "“is” heard as “nothing”"
+   ],
+   "listen": [],
+   "script": "Mercedes protested that night, and lost. The stewards pointed to another rule, which gives the race director control of the safety car. Once he's said it's coming in, they decided, it comes in.",
+   "heard": "Mercedes protested that night and lost. The stewards pointed to another rule, which gives the director control of the safety car. Once he said it's coming in, they decided it comes in.",
+   "heard_again": "Mercedes protested that night and lost. The stewards pointed to another rule, which gives the director control of the safety car. Once he said it's coming in, they decided it comes in."
+  },
+  {
+   "paragraph": "09-verdict.2",
+   "level": "fix",
+   "fix": [
+    "“sport is” heard as “sports”"
+   ],
+   "listen": [],
+   "script": "Three months later, the sport's own report was less comfortable. It said that leaving three cars behind was human error. It said the rules could be read more than one way. It also said the race director, Michael Masi, had acted in good faith, under enormous pressure, and that the result would stand.",
+   "heard": "Three months later, the sports' own report was less comfortable. It said that leaving three cars behind was human error. It said the rules could be read more than one way. It also said the race director, Michael Massey, had acted in good faith under enormous pressure and that the result would stand.",
+   "heard_again": "Three months later, the sports-owned report was less comfortable. It said that leaving three cars behind was human error. It said the rules could be read more than one way. It also said the race director, Michael Massey, had acted in good faith, under enormous pressure, and that the result would stand."
+  }
+ ],
  "scenes": [
   {
    "scene": "01-hook",
