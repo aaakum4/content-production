@@ -1,0 +1,711 @@
+{
+ "duration": 43.631,
+ "checks": 2,
+ "review": [],
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "sha256": "a6199137d3347075dce517baa5eb27a0c7d923444e39c77400aa771182033f06",
+   "start": 0.0,
+   "duration": 43.631,
+   "words": [
+    {
+     "word": "You've",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "seen",
+     "start": 0.22,
+     "end": 0.4
+    },
+    {
+     "word": "thousands",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "word": "of",
+     "start": 0.8,
+     "end": 1.08
+    },
+    {
+     "word": "pigeons.",
+     "start": 1.08,
+     "end": 1.58
+    },
+    {
+     "word": "So",
+     "start": 2.34,
+     "end": 2.42
+    },
+    {
+     "word": "when",
+     "start": 2.42,
+     "end": 2.56
+    },
+    {
+     "word": "did",
+     "start": 2.56,
+     "end": 2.68
+    },
+    {
+     "word": "you",
+     "start": 2.68,
+     "end": 2.78
+    },
+    {
+     "word": "last",
+     "start": 2.78,
+     "end": 2.98
+    },
+    {
+     "word": "see",
+     "start": 2.98,
+     "end": 3.18
+    },
+    {
+     "word": "a",
+     "start": 3.18,
+     "end": 3.26
+    },
+    {
+     "word": "baby",
+     "start": 3.26,
+     "end": 3.46
+    },
+    {
+     "word": "one?",
+     "start": 3.46,
+     "end": 3.72
+    },
+    {
+     "word": "They're",
+     "start": 4.451,
+     "end": 4.631
+    },
+    {
+     "word": "up",
+     "start": 4.631,
+     "end": 4.731
+    },
+    {
+     "word": "there.",
+     "start": 4.731,
+     "end": 5.031
+    },
+    {
+     "word": "City",
+     "start": 5.511,
+     "end": 5.591
+    },
+    {
+     "word": "pigeons",
+     "start": 5.591,
+     "end": 6.051
+    },
+    {
+     "word": "used",
+     "start": 6.051,
+     "end": 6.231
+    },
+    {
+     "word": "to",
+     "start": 6.231,
+     "end": 6.371
+    },
+    {
+     "word": "be",
+     "start": 6.371,
+     "end": 6.531
+    },
+    {
+     "word": "cliff",
+     "start": 6.531,
+     "end": 6.791
+    },
+    {
+     "word": "birds,",
+     "start": 6.791,
+     "end": 7.211
+    },
+    {
+     "word": "so",
+     "start": 7.471,
+     "end": 7.671
+    },
+    {
+     "word": "they",
+     "start": 7.671,
+     "end": 7.811
+    },
+    {
+     "word": "nest",
+     "start": 7.811,
+     "end": 8.051
+    },
+    {
+     "word": "on",
+     "start": 8.051,
+     "end": 8.271
+    },
+    {
+     "word": "anything",
+     "start": 8.271,
+     "end": 8.631
+    },
+    {
+     "word": "that",
+     "start": 8.631,
+     "end": 8.911
+    },
+    {
+     "word": "feels",
+     "start": 8.911,
+     "end": 9.151
+    },
+    {
+     "word": "like",
+     "start": 9.151,
+     "end": 9.411
+    },
+    {
+     "word": "a",
+     "start": 9.411,
+     "end": 9.551
+    },
+    {
+     "word": "cliff.",
+     "start": 9.551,
+     "end": 9.811
+    },
+    {
+     "word": "Ledges,",
+     "start": 10.391,
+     "end": 10.611
+    },
+    {
+     "word": "bridges,",
+     "start": 10.791,
+     "end": 11.011
+    },
+    {
+     "word": "the",
+     "start": 11.431,
+     "end": 11.491
+    },
+    {
+     "word": "back",
+     "start": 11.491,
+     "end": 11.691
+    },
+    {
+     "word": "of",
+     "start": 11.691,
+     "end": 11.851
+    },
+    {
+     "word": "a",
+     "start": 11.851,
+     "end": 12.011
+    },
+    {
+     "word": "sign.",
+     "start": 12.011,
+     "end": 12.271
+    },
+    {
+     "word": "Most",
+     "start": 13.073,
+     "end": 13.373
+    },
+    {
+     "word": "garden",
+     "start": 13.373,
+     "end": 13.673
+    },
+    {
+     "word": "birds",
+     "start": 13.673,
+     "end": 14.033
+    },
+    {
+     "word": "leave",
+     "start": 14.033,
+     "end": 14.353
+    },
+    {
+     "word": "the",
+     "start": 14.353,
+     "end": 14.513
+    },
+    {
+     "word": "nest",
+     "start": 14.513,
+     "end": 14.753
+    },
+    {
+     "word": "after",
+     "start": 14.753,
+     "end": 14.993
+    },
+    {
+     "word": "a",
+     "start": 14.993,
+     "end": 15.133
+    },
+    {
+     "word": "couple",
+     "start": 15.133,
+     "end": 15.293
+    },
+    {
+     "word": "of",
+     "start": 15.293,
+     "end": 15.433
+    },
+    {
+     "word": "weeks.",
+     "start": 15.433,
+     "end": 15.693
+    },
+    {
+     "word": "Pigeons",
+     "start": 16.333,
+     "end": 16.593
+    },
+    {
+     "word": "stay",
+     "start": 16.593,
+     "end": 16.913
+    },
+    {
+     "word": "in",
+     "start": 16.913,
+     "end": 17.053
+    },
+    {
+     "word": "the",
+     "start": 17.053,
+     "end": 17.133
+    },
+    {
+     "word": "nest",
+     "start": 17.133,
+     "end": 17.353
+    },
+    {
+     "word": "for",
+     "start": 17.353,
+     "end": 17.533
+    },
+    {
+     "word": "about",
+     "start": 17.533,
+     "end": 17.713
+    },
+    {
+     "word": "four.",
+     "start": 17.713,
+     "end": 18.093
+    },
+    {
+     "word": "Sometimes",
+     "start": 18.513,
+     "end": 18.873
+    },
+    {
+     "word": "six.",
+     "start": 18.873,
+     "end": 19.333
+    },
+    {
+     "word": "Which",
+     "start": 20.175,
+     "end": 20.375
+    },
+    {
+     "word": "might",
+     "start": 20.375,
+     "end": 20.575
+    },
+    {
+     "word": "be",
+     "start": 20.575,
+     "end": 20.795
+    },
+    {
+     "word": "for",
+     "start": 20.795,
+     "end": 20.975
+    },
+    {
+     "word": "the",
+     "start": 20.975,
+     "end": 21.135
+    },
+    {
+     "word": "best.",
+     "start": 21.135,
+     "end": 21.495
+    },
+    {
+     "word": "Because",
+     "start": 21.815,
+     "end": 22.215
+    },
+    {
+     "word": "this",
+     "start": 22.215,
+     "end": 22.475
+    },
+    {
+     "word": "is",
+     "start": 22.475,
+     "end": 22.615
+    },
+    {
+     "word": "what",
+     "start": 22.615,
+     "end": 22.815
+    },
+    {
+     "word": "they",
+     "start": 22.815,
+     "end": 22.975
+    },
+    {
+     "word": "look",
+     "start": 22.975,
+     "end": 23.215
+    },
+    {
+     "word": "like.",
+     "start": 23.215,
+     "end": 23.535
+    },
+    {
+     "word": "By",
+     "start": 24.268,
+     "end": 24.468
+    },
+    {
+     "word": "the",
+     "start": 24.468,
+     "end": 24.608
+    },
+    {
+     "word": "time",
+     "start": 24.608,
+     "end": 24.808
+    },
+    {
+     "word": "one",
+     "start": 24.808,
+     "end": 24.968
+    },
+    {
+     "word": "comes",
+     "start": 24.968,
+     "end": 25.208
+    },
+    {
+     "word": "out,",
+     "start": 25.208,
+     "end": 25.548
+    },
+    {
+     "word": "it's",
+     "start": 25.788,
+     "end": 25.928
+    },
+    {
+     "word": "nearly",
+     "start": 25.928,
+     "end": 26.188
+    },
+    {
+     "word": "full",
+     "start": 26.188,
+     "end": 26.508
+    },
+    {
+     "word": "size.",
+     "start": 26.508,
+     "end": 26.848
+    },
+    {
+     "word": "So",
+     "start": 27.488,
+     "end": 27.748
+    },
+    {
+     "word": "it",
+     "start": 27.748,
+     "end": 27.868
+    },
+    {
+     "word": "doesn't",
+     "start": 27.868,
+     "end": 28.068
+    },
+    {
+     "word": "look",
+     "start": 28.068,
+     "end": 28.188
+    },
+    {
+     "word": "like",
+     "start": 28.188,
+     "end": 28.328
+    },
+    {
+     "word": "a",
+     "start": 28.328,
+     "end": 28.428
+    },
+    {
+     "word": "baby.",
+     "start": 28.428,
+     "end": 28.608
+    },
+    {
+     "word": "It",
+     "start": 29.128,
+     "end": 29.228
+    },
+    {
+     "word": "looks",
+     "start": 29.228,
+     "end": 29.388
+    },
+    {
+     "word": "like",
+     "start": 29.388,
+     "end": 29.588
+    },
+    {
+     "word": "a",
+     "start": 29.588,
+     "end": 29.708
+    },
+    {
+     "word": "pigeon.",
+     "start": 29.708,
+     "end": 29.928
+    },
+    {
+     "word": "But",
+     "start": 30.72,
+     "end": 30.86
+    },
+    {
+     "word": "you",
+     "start": 30.86,
+     "end": 30.96
+    },
+    {
+     "word": "can",
+     "start": 30.96,
+     "end": 31.12
+    },
+    {
+     "word": "tell.",
+     "start": 31.12,
+     "end": 31.38
+    },
+    {
+     "word": "An",
+     "start": 31.74,
+     "end": 31.88
+    },
+    {
+     "word": "adult",
+     "start": 31.88,
+     "end": 32.12
+    },
+    {
+     "word": "has",
+     "start": 32.12,
+     "end": 32.32
+    },
+    {
+     "word": "a",
+     "start": 32.32,
+     "end": 32.52
+    },
+    {
+     "word": "shiny",
+     "start": 32.52,
+     "end": 32.72
+    },
+    {
+     "word": "green",
+     "start": 32.72,
+     "end": 33.12
+    },
+    {
+     "word": "and",
+     "start": 33.12,
+     "end": 33.32
+    },
+    {
+     "word": "purple",
+     "start": 33.32,
+     "end": 33.62
+    },
+    {
+     "word": "neck,",
+     "start": 33.62,
+     "end": 33.94
+    },
+    {
+     "word": "and",
+     "start": 33.94,
+     "end": 34.38
+    },
+    {
+     "word": "orange",
+     "start": 34.38,
+     "end": 34.66
+    },
+    {
+     "word": "eyes.",
+     "start": 34.66,
+     "end": 35.02
+    },
+    {
+     "word": "A",
+     "start": 35.44,
+     "end": 35.52
+    },
+    {
+     "word": "young",
+     "start": 35.52,
+     "end": 35.68
+    },
+    {
+     "word": "one",
+     "start": 35.68,
+     "end": 35.82
+    },
+    {
+     "word": "is",
+     "start": 35.82,
+     "end": 35.98
+    },
+    {
+     "word": "duller,",
+     "start": 35.98,
+     "end": 36.38
+    },
+    {
+     "word": "with",
+     "start": 36.38,
+     "end": 36.58
+    },
+    {
+     "word": "hardly",
+     "start": 36.58,
+     "end": 36.88
+    },
+    {
+     "word": "any",
+     "start": 36.88,
+     "end": 37.18
+    },
+    {
+     "word": "shine,",
+     "start": 37.18,
+     "end": 37.56
+    },
+    {
+     "word": "and",
+     "start": 37.56,
+     "end": 37.98
+    },
+    {
+     "word": "its",
+     "start": 37.98,
+     "end": 38.12
+    },
+    {
+     "word": "eyes",
+     "start": 38.12,
+     "end": 38.4
+    },
+    {
+     "word": "are",
+     "start": 38.4,
+     "end": 38.58
+    },
+    {
+     "word": "brown.",
+     "start": 38.58,
+     "end": 38.84
+    },
+    {
+     "word": "So",
+     "start": 39.656,
+     "end": 39.876
+    },
+    {
+     "word": "look",
+     "start": 39.876,
+     "end": 40.116
+    },
+    {
+     "word": "again",
+     "start": 40.116,
+     "end": 40.436
+    },
+    {
+     "word": "tomorrow.",
+     "start": 40.436,
+     "end": 40.836
+    },
+    {
+     "word": "There's",
+     "start": 41.496,
+     "end": 41.696
+    },
+    {
+     "word": "probably",
+     "start": 41.696,
+     "end": 41.956
+    },
+    {
+     "word": "one",
+     "start": 41.956,
+     "end": 42.436
+    },
+    {
+     "word": "right",
+     "start": 42.436,
+     "end": 42.776
+    },
+    {
+     "word": "in",
+     "start": 42.776,
+     "end": 42.936
+    },
+    {
+     "word": "front",
+     "start": 42.936,
+     "end": 43.076
+    },
+    {
+     "word": "of",
+     "start": 43.076,
+     "end": 43.216
+    },
+    {
+     "word": "you.",
+     "start": 43.216,
+     "end": 43.396
+    }
+   ]
+  }
+ ]
+}

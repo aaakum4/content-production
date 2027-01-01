@@ -1,0 +1,778 @@
+{
+ "duration": 49.922,
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-reel.4",
+   "level": "fix",
+   "fix": [
+    "“wait it” heard as “weighted”"
+   ],
+   "listen": [],
+   "script": "Ordinary house flies do it differently. Where it's properly cold, most of them wait it out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
+   "heard": "Ordinary house flies do it differently, where it's properly cold, most of them weighted out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
+   "heard_again": "Ordinary house flies do it differently. Where it's properly cold, most of them weighted out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure."
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "sha256": "5aa943019e86b32a27b00556ec77a5e0e7d891f4817c58645d4839fde0912042",
+   "start": 0.0,
+   "duration": 49.922,
+   "words": [
+    {
+     "word": "There",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "might",
+     "start": 0.34,
+     "end": 0.58
+    },
+    {
+     "word": "be",
+     "start": 0.58,
+     "end": 0.76
+    },
+    {
+     "word": "flies",
+     "start": 0.76,
+     "end": 1.06
+    },
+    {
+     "word": "asleep",
+     "start": 1.06,
+     "end": 1.44
+    },
+    {
+     "word": "in",
+     "start": 1.44,
+     "end": 1.64
+    },
+    {
+     "word": "your",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "word": "roof",
+     "start": 1.78,
+     "end": 2.04
+    },
+    {
+     "word": "right",
+     "start": 2.04,
+     "end": 2.26
+    },
+    {
+     "word": "now.",
+     "start": 2.26,
+     "end": 2.56
+    },
+    {
+     "word": "They're",
+     "start": 3.234,
+     "end": 3.454
+    },
+    {
+     "word": "called",
+     "start": 3.454,
+     "end": 3.694
+    },
+    {
+     "word": "cluster",
+     "start": 3.694,
+     "end": 4.154
+    },
+    {
+     "word": "flies.",
+     "start": 4.154,
+     "end": 4.534
+    },
+    {
+     "word": "When",
+     "start": 5.254,
+     "end": 5.314
+    },
+    {
+     "word": "it",
+     "start": 5.314,
+     "end": 5.414
+    },
+    {
+     "word": "gets",
+     "start": 5.414,
+     "end": 5.574
+    },
+    {
+     "word": "cold,",
+     "start": 5.574,
+     "end": 5.974
+    },
+    {
+     "word": "they",
+     "start": 6.234,
+     "end": 6.274
+    },
+    {
+     "word": "crawl",
+     "start": 6.274,
+     "end": 6.614
+    },
+    {
+     "word": "into",
+     "start": 6.614,
+     "end": 6.994
+    },
+    {
+     "word": "roofs",
+     "start": 6.994,
+     "end": 7.314
+    },
+    {
+     "word": "and",
+     "start": 7.314,
+     "end": 7.514
+    },
+    {
+     "word": "walls,",
+     "start": 7.514,
+     "end": 7.834
+    },
+    {
+     "word": "and",
+     "start": 7.834,
+     "end": 8.154
+    },
+    {
+     "word": "shut",
+     "start": 8.154,
+     "end": 8.414
+    },
+    {
+     "word": "down",
+     "start": 8.414,
+     "end": 8.674
+    },
+    {
+     "word": "until",
+     "start": 8.674,
+     "end": 8.954
+    },
+    {
+     "word": "spring.",
+     "start": 8.954,
+     "end": 9.294
+    },
+    {
+     "word": "Then",
+     "start": 10.096,
+     "end": 10.276
+    },
+    {
+     "word": "you",
+     "start": 10.276,
+     "end": 10.396
+    },
+    {
+     "word": "get",
+     "start": 10.396,
+     "end": 10.556
+    },
+    {
+     "word": "one",
+     "start": 10.556,
+     "end": 10.916
+    },
+    {
+     "word": "warm",
+     "start": 10.916,
+     "end": 11.216
+    },
+    {
+     "word": "day,",
+     "start": 11.216,
+     "end": 11.536
+    },
+    {
+     "word": "and",
+     "start": 11.536,
+     "end": 11.956
+    },
+    {
+     "word": "they",
+     "start": 11.956,
+     "end": 12.076
+    },
+    {
+     "word": "wake",
+     "start": 12.076,
+     "end": 12.236
+    },
+    {
+     "word": "up.",
+     "start": 12.236,
+     "end": 12.536
+    },
+    {
+     "word": "They",
+     "start": 13.176,
+     "end": 13.296
+    },
+    {
+     "word": "think",
+     "start": 13.296,
+     "end": 13.476
+    },
+    {
+     "word": "it's",
+     "start": 13.476,
+     "end": 13.756
+    },
+    {
+     "word": "spring,",
+     "start": 13.756,
+     "end": 14.076
+    },
+    {
+     "word": "and",
+     "start": 14.076,
+     "end": 14.256
+    },
+    {
+     "word": "they're",
+     "start": 14.256,
+     "end": 14.496
+    },
+    {
+     "word": "trying",
+     "start": 14.496,
+     "end": 14.916
+    },
+    {
+     "word": "to",
+     "start": 14.916,
+     "end": 15.056
+    },
+    {
+     "word": "get",
+     "start": 15.056,
+     "end": 15.156
+    },
+    {
+     "word": "out.",
+     "start": 15.156,
+     "end": 15.416
+    },
+    {
+     "word": "That's",
+     "start": 16.516,
+     "end": 16.796
+    },
+    {
+     "word": "why",
+     "start": 16.796,
+     "end": 16.936
+    },
+    {
+     "word": "you'll",
+     "start": 16.936,
+     "end": 17.176
+    },
+    {
+     "word": "find",
+     "start": 17.176,
+     "end": 17.356
+    },
+    {
+     "word": "them",
+     "start": 17.356,
+     "end": 17.516
+    },
+    {
+     "word": "at",
+     "start": 17.516,
+     "end": 17.636
+    },
+    {
+     "word": "the",
+     "start": 17.636,
+     "end": 17.756
+    },
+    {
+     "word": "window,",
+     "start": 17.756,
+     "end": 18.056
+    },
+    {
+     "word": "in",
+     "start": 18.056,
+     "end": 18.336
+    },
+    {
+     "word": "the",
+     "start": 18.336,
+     "end": 18.456
+    },
+    {
+     "word": "middle",
+     "start": 18.456,
+     "end": 18.656
+    },
+    {
+     "word": "of",
+     "start": 18.656,
+     "end": 18.856
+    },
+    {
+     "word": "winter,",
+     "start": 18.856,
+     "end": 19.176
+    },
+    {
+     "word": "looking",
+     "start": 19.176,
+     "end": 19.756
+    },
+    {
+     "word": "confused.",
+     "start": 19.756,
+     "end": 20.256
+    },
+    {
+     "word": "Ordinary",
+     "start": 21.113,
+     "end": 21.533
+    },
+    {
+     "word": "house",
+     "start": 21.533,
+     "end": 21.793
+    },
+    {
+     "word": "flies",
+     "start": 21.793,
+     "end": 22.133
+    },
+    {
+     "word": "do",
+     "start": 22.133,
+     "end": 22.413
+    },
+    {
+     "word": "it",
+     "start": 22.413,
+     "end": 22.533
+    },
+    {
+     "word": "differently.",
+     "start": 22.533,
+     "end": 22.853
+    },
+    {
+     "word": "Where",
+     "start": 23.173,
+     "end": 23.313
+    },
+    {
+     "word": "it's",
+     "start": 23.313,
+     "end": 23.533
+    },
+    {
+     "word": "properly",
+     "start": 23.533,
+     "end": 23.913
+    },
+    {
+     "word": "cold,",
+     "start": 23.913,
+     "end": 24.353
+    },
+    {
+     "word": "most",
+     "start": 24.573,
+     "end": 24.753
+    },
+    {
+     "word": "of",
+     "start": 24.753,
+     "end": 24.933
+    },
+    {
+     "word": "them",
+     "start": 24.933,
+     "end": 25.153
+    },
+    {
+     "word": "wait",
+     "start": 25.153,
+     "end": 25.303
+    },
+    {
+     "word": "it",
+     "start": 25.303,
+     "end": 25.453
+    },
+    {
+     "word": "out",
+     "start": 25.453,
+     "end": 25.713
+    },
+    {
+     "word": "as",
+     "start": 25.713,
+     "end": 25.873
+    },
+    {
+     "word": "maggots,",
+     "start": 25.873,
+     "end": 26.353
+    },
+    {
+     "word": "or",
+     "start": 26.673,
+     "end": 26.773
+    },
+    {
+     "word": "as",
+     "start": 26.773,
+     "end": 26.933
+    },
+    {
+     "word": "a",
+     "start": 26.933,
+     "end": 27.033
+    },
+    {
+     "word": "sealed",
+     "start": 27.033,
+     "end": 27.453
+    },
+    {
+     "word": "brown",
+     "start": 27.453,
+     "end": 27.793
+    },
+    {
+     "word": "case,",
+     "start": 27.793,
+     "end": 28.173
+    },
+    {
+     "word": "in",
+     "start": 28.473,
+     "end": 28.633
+    },
+    {
+     "word": "something",
+     "start": 28.633,
+     "end": 28.973
+    },
+    {
+     "word": "warm",
+     "start": 28.973,
+     "end": 29.353
+    },
+    {
+     "word": "and",
+     "start": 29.353,
+     "end": 29.553
+    },
+    {
+     "word": "rotten.",
+     "start": 29.553,
+     "end": 29.853
+    },
+    {
+     "word": "Usually",
+     "start": 30.493,
+     "end": 30.753
+    },
+    {
+     "word": "manure.",
+     "start": 30.753,
+     "end": 31.133
+    },
+    {
+     "word": "And",
+     "start": 31.949,
+     "end": 32.109
+    },
+    {
+     "word": "some",
+     "start": 32.109,
+     "end": 32.369
+    },
+    {
+     "word": "don't",
+     "start": 32.369,
+     "end": 32.609
+    },
+    {
+     "word": "hide",
+     "start": 32.609,
+     "end": 32.829
+    },
+    {
+     "word": "at",
+     "start": 32.829,
+     "end": 32.969
+    },
+    {
+     "word": "all.",
+     "start": 32.969,
+     "end": 33.269
+    },
+    {
+     "word": "In",
+     "start": 33.829,
+     "end": 33.929
+    },
+    {
+     "word": "the",
+     "start": 33.929,
+     "end": 34.049
+    },
+    {
+     "word": "south-west",
+     "start": 34.049,
+     "end": 34.329
+    },
+    {
+     "word": "of",
+     "start": 34.329,
+     "end": 34.569
+    },
+    {
+     "word": "Australia,",
+     "start": 34.569,
+     "end": 35.109
+    },
+    {
+     "word": "bush",
+     "start": 35.529,
+     "end": 35.649
+    },
+    {
+     "word": "flies",
+     "start": 35.649,
+     "end": 35.969
+    },
+    {
+     "word": "just",
+     "start": 35.969,
+     "end": 36.249
+    },
+    {
+     "word": "die",
+     "start": 36.249,
+     "end": 36.529
+    },
+    {
+     "word": "out",
+     "start": 36.529,
+     "end": 36.809
+    },
+    {
+     "word": "over",
+     "start": 36.809,
+     "end": 37.049
+    },
+    {
+     "word": "winter.",
+     "start": 37.049,
+     "end": 37.449
+    },
+    {
+     "word": "Then",
+     "start": 38.049,
+     "end": 38.209
+    },
+    {
+     "word": "in",
+     "start": 38.209,
+     "end": 38.369
+    },
+    {
+     "word": "spring,",
+     "start": 38.369,
+     "end": 38.709
+    },
+    {
+     "word": "new",
+     "start": 38.909,
+     "end": 39.049
+    },
+    {
+     "word": "ones",
+     "start": 39.049,
+     "end": 39.309
+    },
+    {
+     "word": "blow",
+     "start": 39.309,
+     "end": 39.549
+    },
+    {
+     "word": "in",
+     "start": 39.549,
+     "end": 39.729
+    },
+    {
+     "word": "on",
+     "start": 39.729,
+     "end": 39.849
+    },
+    {
+     "word": "the",
+     "start": 39.849,
+     "end": 39.949
+    },
+    {
+     "word": "wind.",
+     "start": 39.949,
+     "end": 40.189
+    },
+    {
+     "word": "It",
+     "start": 40.629,
+     "end": 40.749
+    },
+    {
+     "word": "can",
+     "start": 40.749,
+     "end": 40.889
+    },
+    {
+     "word": "carry",
+     "start": 40.889,
+     "end": 41.169
+    },
+    {
+     "word": "them",
+     "start": 41.169,
+     "end": 41.349
+    },
+    {
+     "word": "three",
+     "start": 41.349,
+     "end": 41.662
+    },
+    {
+     "word": "hundred",
+     "start": 41.662,
+     "end": 41.976
+    },
+    {
+     "word": "kilometres",
+     "start": 41.976,
+     "end": 42.289
+    },
+    {
+     "word": "in",
+     "start": 42.289,
+     "end": 42.569
+    },
+    {
+     "word": "a",
+     "start": 42.569,
+     "end": 42.689
+    },
+    {
+     "word": "day.",
+     "start": 42.689,
+     "end": 42.889
+    },
+    {
+     "word": "And",
+     "start": 43.672,
+     "end": 43.852
+    },
+    {
+     "word": "cluster",
+     "start": 43.852,
+     "end": 44.172
+    },
+    {
+     "word": "flies?",
+     "start": 44.172,
+     "end": 44.552
+    },
+    {
+     "word": "They",
+     "start": 45.272,
+     "end": 45.512
+    },
+    {
+     "word": "didn't",
+     "start": 45.512,
+     "end": 45.712
+    },
+    {
+     "word": "come",
+     "start": 45.712,
+     "end": 45.852
+    },
+    {
+     "word": "from",
+     "start": 45.852,
+     "end": 46.012
+    },
+    {
+     "word": "your",
+     "start": 46.012,
+     "end": 46.132
+    },
+    {
+     "word": "bin.",
+     "start": 46.132,
+     "end": 46.352
+    },
+    {
+     "word": "They",
+     "start": 46.832,
+     "end": 46.912
+    },
+    {
+     "word": "grew",
+     "start": 46.912,
+     "end": 47.052
+    },
+    {
+     "word": "up",
+     "start": 47.052,
+     "end": 47.272
+    },
+    {
+     "word": "inside",
+     "start": 47.272,
+     "end": 47.672
+    },
+    {
+     "word": "an",
+     "start": 47.672,
+     "end": 47.872
+    },
+    {
+     "word": "earthworm.",
+     "start": 47.872,
+     "end": 48.252
+    },
+    {
+     "word": "Sleep",
+     "start": 49.042,
+     "end": 49.462
+    },
+    {
+     "word": "well.",
+     "start": 49.462,
+     "end": 49.702
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,910 @@
+{
+ "duration": 55.085,
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-reel.5",
+   "level": "fix",
+   "fix": [
+    "“1921” heard as “1921s”",
+    "“wrote” heard as “rode”",
+    "“morning” heard as “morse thing”"
+   ],
+   "listen": [],
+   "script": "In 1921, a scientist wrote about one in the jungle that was nearly four hundred metres round. One lap took an ant two and a half hours. By the second morning they were still going, and dropping what they carried.",
+   "heard": "In 1921s, a scientist rode about one in the jungle that was nearly 400 meters round. One lap took an ant two and a half hours. By the second morse thing, they were still going and dropping what they carried.",
+   "heard_again": "In 1921s, a scientist rode about one in the jungle that was nearly 400 meters round. One lap took an ant two and a half hours. By the second morcing, they were still going and dropping what they carried."
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "sha256": "86d9f1a98e659f2499606e245fbd68ef58ca3f80c4e6e1825664eb059a29619a",
+   "start": 0.0,
+   "duration": 55.085,
+   "words": [
+    {
+     "word": "These",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "ants",
+     "start": 0.24,
+     "end": 0.46
+    },
+    {
+     "word": "are",
+     "start": 0.46,
+     "end": 0.6
+    },
+    {
+     "word": "lost,",
+     "start": 0.6,
+     "end": 0.96
+    },
+    {
+     "word": "and",
+     "start": 1.36,
+     "end": 1.46
+    },
+    {
+     "word": "they",
+     "start": 1.46,
+     "end": 1.58
+    },
+    {
+     "word": "don't",
+     "start": 1.58,
+     "end": 1.82
+    },
+    {
+     "word": "know",
+     "start": 1.82,
+     "end": 1.96
+    },
+    {
+     "word": "it.",
+     "start": 1.96,
+     "end": 2.16
+    },
+    {
+     "word": "Normally,",
+     "start": 2.811,
+     "end": 3.251
+    },
+    {
+     "word": "this",
+     "start": 3.431,
+     "end": 3.511
+    },
+    {
+     "word": "works",
+     "start": 3.511,
+     "end": 3.691
+    },
+    {
+     "word": "really",
+     "start": 3.691,
+     "end": 4.091
+    },
+    {
+     "word": "well.",
+     "start": 4.091,
+     "end": 4.451
+    },
+    {
+     "word": "An",
+     "start": 4.771,
+     "end": 4.831
+    },
+    {
+     "word": "ant",
+     "start": 4.831,
+     "end": 5.031
+    },
+    {
+     "word": "finds",
+     "start": 5.031,
+     "end": 5.391
+    },
+    {
+     "word": "food,",
+     "start": 5.391,
+     "end": 5.771
+    },
+    {
+     "word": "and",
+     "start": 5.771,
+     "end": 6.111
+    },
+    {
+     "word": "leaves",
+     "start": 6.111,
+     "end": 6.311
+    },
+    {
+     "word": "a",
+     "start": 6.311,
+     "end": 6.491
+    },
+    {
+     "word": "trail",
+     "start": 6.491,
+     "end": 6.751
+    },
+    {
+     "word": "of",
+     "start": 6.751,
+     "end": 6.951
+    },
+    {
+     "word": "scent",
+     "start": 6.951,
+     "end": 7.171
+    },
+    {
+     "word": "on",
+     "start": 7.171,
+     "end": 7.351
+    },
+    {
+     "word": "the",
+     "start": 7.351,
+     "end": 7.431
+    },
+    {
+     "word": "way",
+     "start": 7.431,
+     "end": 7.551
+    },
+    {
+     "word": "home.",
+     "start": 7.551,
+     "end": 7.871
+    },
+    {
+     "word": "Others",
+     "start": 8.571,
+     "end": 8.571
+    },
+    {
+     "word": "follow",
+     "start": 8.571,
+     "end": 8.871
+    },
+    {
+     "word": "it,",
+     "start": 8.871,
+     "end": 9.111
+    },
+    {
+     "word": "and",
+     "start": 9.111,
+     "end": 9.451
+    },
+    {
+     "word": "add",
+     "start": 9.451,
+     "end": 9.691
+    },
+    {
+     "word": "to",
+     "start": 9.691,
+     "end": 9.871
+    },
+    {
+     "word": "it.",
+     "start": 9.871,
+     "end": 10.051
+    },
+    {
+     "word": "Army",
+     "start": 10.739,
+     "end": 11.359
+    },
+    {
+     "word": "ants",
+     "start": 11.359,
+     "end": 11.619
+    },
+    {
+     "word": "depend",
+     "start": 11.619,
+     "end": 12.019
+    },
+    {
+     "word": "on",
+     "start": 12.019,
+     "end": 12.239
+    },
+    {
+     "word": "that",
+     "start": 12.239,
+     "end": 12.419
+    },
+    {
+     "word": "more",
+     "start": 12.419,
+     "end": 12.639
+    },
+    {
+     "word": "than",
+     "start": 12.639,
+     "end": 12.819
+    },
+    {
+     "word": "most,",
+     "start": 12.819,
+     "end": 13.219
+    },
+    {
+     "word": "because",
+     "start": 13.559,
+     "end": 13.859
+    },
+    {
+     "word": "a",
+     "start": 13.859,
+     "end": 14.019
+    },
+    {
+     "word": "lot",
+     "start": 14.019,
+     "end": 14.179
+    },
+    {
+     "word": "of",
+     "start": 14.179,
+     "end": 14.299
+    },
+    {
+     "word": "them",
+     "start": 14.299,
+     "end": 14.419
+    },
+    {
+     "word": "are",
+     "start": 14.419,
+     "end": 14.599
+    },
+    {
+     "word": "practically",
+     "start": 14.599,
+     "end": 15.119
+    },
+    {
+     "word": "blind.",
+     "start": 15.119,
+     "end": 15.619
+    },
+    {
+     "word": "They",
+     "start": 16.179,
+     "end": 16.299
+    },
+    {
+     "word": "just",
+     "start": 16.299,
+     "end": 16.519
+    },
+    {
+     "word": "follow",
+     "start": 16.519,
+     "end": 16.839
+    },
+    {
+     "word": "the",
+     "start": 16.839,
+     "end": 16.979
+    },
+    {
+     "word": "one",
+     "start": 16.979,
+     "end": 17.119
+    },
+    {
+     "word": "in",
+     "start": 17.119,
+     "end": 17.259
+    },
+    {
+     "word": "front.",
+     "start": 17.259,
+     "end": 17.499
+    },
+    {
+     "word": "So",
+     "start": 18.301,
+     "end": 18.541
+    },
+    {
+     "word": "if",
+     "start": 18.621,
+     "end": 18.741
+    },
+    {
+     "word": "a",
+     "start": 18.741,
+     "end": 18.881
+    },
+    {
+     "word": "group",
+     "start": 18.881,
+     "end": 19.081
+    },
+    {
+     "word": "gets",
+     "start": 19.081,
+     "end": 19.321
+    },
+    {
+     "word": "cut",
+     "start": 19.321,
+     "end": 19.581
+    },
+    {
+     "word": "off,",
+     "start": 19.581,
+     "end": 19.841
+    },
+    {
+     "word": "and",
+     "start": 20.281,
+     "end": 20.501
+    },
+    {
+     "word": "the",
+     "start": 20.501,
+     "end": 20.641
+    },
+    {
+     "word": "front",
+     "start": 20.641,
+     "end": 20.821
+    },
+    {
+     "word": "of",
+     "start": 20.821,
+     "end": 20.941
+    },
+    {
+     "word": "the",
+     "start": 20.941,
+     "end": 21.041
+    },
+    {
+     "word": "line",
+     "start": 21.041,
+     "end": 21.261
+    },
+    {
+     "word": "runs",
+     "start": 21.261,
+     "end": 21.521
+    },
+    {
+     "word": "into",
+     "start": 21.521,
+     "end": 21.741
+    },
+    {
+     "word": "the",
+     "start": 21.741,
+     "end": 21.881
+    },
+    {
+     "word": "back",
+     "start": 21.881,
+     "end": 22.101
+    },
+    {
+     "word": "of",
+     "start": 22.101,
+     "end": 22.241
+    },
+    {
+     "word": "it,",
+     "start": 22.241,
+     "end": 22.421
+    },
+    {
+     "word": "that's",
+     "start": 22.761,
+     "end": 23.041
+    },
+    {
+     "word": "it.",
+     "start": 23.041,
+     "end": 23.201
+    },
+    {
+     "word": "Everybody's",
+     "start": 23.721,
+     "end": 24.161
+    },
+    {
+     "word": "following",
+     "start": 24.161,
+     "end": 24.421
+    },
+    {
+     "word": "somebody.",
+     "start": 24.421,
+     "end": 24.901
+    },
+    {
+     "word": "It's",
+     "start": 25.301,
+     "end": 25.501
+    },
+    {
+     "word": "a",
+     "start": 25.501,
+     "end": 25.621
+    },
+    {
+     "word": "circle.",
+     "start": 25.621,
+     "end": 25.841
+    },
+    {
+     "word": "In",
+     "start": 26.612,
+     "end": 27.172
+    },
+    {
+     "word": "1921,",
+     "start": 27.172,
+     "end": 28.252
+    },
+    {
+     "word": "a",
+     "start": 28.252,
+     "end": 28.392
+    },
+    {
+     "word": "scientist",
+     "start": 28.392,
+     "end": 28.772
+    },
+    {
+     "word": "wrote",
+     "start": 28.772,
+     "end": 29.092
+    },
+    {
+     "word": "about",
+     "start": 29.092,
+     "end": 29.332
+    },
+    {
+     "word": "one",
+     "start": 29.332,
+     "end": 29.592
+    },
+    {
+     "word": "in",
+     "start": 29.592,
+     "end": 29.712
+    },
+    {
+     "word": "the",
+     "start": 29.712,
+     "end": 29.812
+    },
+    {
+     "word": "jungle",
+     "start": 29.812,
+     "end": 30.112
+    },
+    {
+     "word": "that",
+     "start": 30.112,
+     "end": 30.352
+    },
+    {
+     "word": "was",
+     "start": 30.352,
+     "end": 30.512
+    },
+    {
+     "word": "nearly",
+     "start": 30.512,
+     "end": 30.852
+    },
+    {
+     "word": "four",
+     "start": 30.852,
+     "end": 31.212
+    },
+    {
+     "word": "hundred",
+     "start": 31.212,
+     "end": 31.572
+    },
+    {
+     "word": "metres",
+     "start": 31.572,
+     "end": 31.932
+    },
+    {
+     "word": "round.",
+     "start": 31.932,
+     "end": 32.412
+    },
+    {
+     "word": "One",
+     "start": 33.472,
+     "end": 33.692
+    },
+    {
+     "word": "lap",
+     "start": 33.692,
+     "end": 33.912
+    },
+    {
+     "word": "took",
+     "start": 33.912,
+     "end": 34.112
+    },
+    {
+     "word": "an",
+     "start": 34.112,
+     "end": 34.252
+    },
+    {
+     "word": "ant",
+     "start": 34.252,
+     "end": 34.472
+    },
+    {
+     "word": "two",
+     "start": 34.472,
+     "end": 34.752
+    },
+    {
+     "word": "and",
+     "start": 34.752,
+     "end": 34.912
+    },
+    {
+     "word": "a",
+     "start": 34.912,
+     "end": 34.952
+    },
+    {
+     "word": "half",
+     "start": 34.952,
+     "end": 35.152
+    },
+    {
+     "word": "hours.",
+     "start": 35.152,
+     "end": 35.512
+    },
+    {
+     "word": "By",
+     "start": 35.832,
+     "end": 35.932
+    },
+    {
+     "word": "the",
+     "start": 35.932,
+     "end": 36.072
+    },
+    {
+     "word": "second",
+     "start": 36.072,
+     "end": 36.352
+    },
+    {
+     "word": "morning",
+     "start": 36.352,
+     "end": 36.892
+    },
+    {
+     "word": "they",
+     "start": 36.892,
+     "end": 36.992
+    },
+    {
+     "word": "were",
+     "start": 36.992,
+     "end": 37.112
+    },
+    {
+     "word": "still",
+     "start": 37.112,
+     "end": 37.352
+    },
+    {
+     "word": "going,",
+     "start": 37.352,
+     "end": 37.712
+    },
+    {
+     "word": "and",
+     "start": 37.712,
+     "end": 38.492
+    },
+    {
+     "word": "dropping",
+     "start": 38.492,
+     "end": 38.792
+    },
+    {
+     "word": "what",
+     "start": 38.792,
+     "end": 39.032
+    },
+    {
+     "word": "they",
+     "start": 39.032,
+     "end": 39.172
+    },
+    {
+     "word": "carried.",
+     "start": 39.172,
+     "end": 39.472
+    },
+    {
+     "word": "They",
+     "start": 40.276,
+     "end": 40.456
+    },
+    {
+     "word": "can",
+     "start": 40.456,
+     "end": 40.596
+    },
+    {
+     "word": "keep",
+     "start": 40.596,
+     "end": 40.796
+    },
+    {
+     "word": "walking",
+     "start": 40.796,
+     "end": 41.176
+    },
+    {
+     "word": "until",
+     "start": 41.176,
+     "end": 41.516
+    },
+    {
+     "word": "they",
+     "start": 41.516,
+     "end": 41.696
+    },
+    {
+     "word": "die.",
+     "start": 41.696,
+     "end": 41.936
+    },
+    {
+     "word": "What",
+     "start": 42.516,
+     "end": 42.776
+    },
+    {
+     "word": "saved",
+     "start": 42.776,
+     "end": 43.036
+    },
+    {
+     "word": "that",
+     "start": 43.036,
+     "end": 43.336
+    },
+    {
+     "word": "lot",
+     "start": 43.336,
+     "end": 43.576
+    },
+    {
+     "word": "was",
+     "start": 43.576,
+     "end": 44.016
+    },
+    {
+     "word": "one",
+     "start": 44.016,
+     "end": 44.276
+    },
+    {
+     "word": "worn",
+     "start": 44.276,
+     "end": 44.496
+    },
+    {
+     "word": "out",
+     "start": 44.496,
+     "end": 44.696
+    },
+    {
+     "word": "ant,",
+     "start": 44.696,
+     "end": 44.976
+    },
+    {
+     "word": "who",
+     "start": 44.976,
+     "end": 45.196
+    },
+    {
+     "word": "wandered",
+     "start": 45.196,
+     "end": 45.416
+    },
+    {
+     "word": "off",
+     "start": 45.416,
+     "end": 45.716
+    },
+    {
+     "word": "the",
+     "start": 45.716,
+     "end": 45.936
+    },
+    {
+     "word": "wrong",
+     "start": 45.936,
+     "end": 46.136
+    },
+    {
+     "word": "way.",
+     "start": 46.136,
+     "end": 46.456
+    },
+    {
+     "word": "The",
+     "start": 46.936,
+     "end": 47.056
+    },
+    {
+     "word": "rest",
+     "start": 47.056,
+     "end": 47.316
+    },
+    {
+     "word": "just",
+     "start": 47.316,
+     "end": 47.616
+    },
+    {
+     "word": "followed",
+     "start": 47.616,
+     "end": 48.016
+    },
+    {
+     "word": "it",
+     "start": 48.016,
+     "end": 48.176
+    },
+    {
+     "word": "out.",
+     "start": 48.176,
+     "end": 48.396
+    },
+    {
+     "word": "The",
+     "start": 49.153,
+     "end": 49.313
+    },
+    {
+     "word": "ones",
+     "start": 49.313,
+     "end": 49.453
+    },
+    {
+     "word": "in",
+     "start": 49.453,
+     "end": 49.613
+    },
+    {
+     "word": "your",
+     "start": 49.613,
+     "end": 49.733
+    },
+    {
+     "word": "kitchen",
+     "start": 49.733,
+     "end": 49.993
+    },
+    {
+     "word": "are",
+     "start": 49.993,
+     "end": 50.213
+    },
+    {
+     "word": "fine,",
+     "start": 50.213,
+     "end": 50.533
+    },
+    {
+     "word": "by",
+     "start": 50.633,
+     "end": 50.753
+    },
+    {
+     "word": "the",
+     "start": 50.753,
+     "end": 50.873
+    },
+    {
+     "word": "way.",
+     "start": 50.873,
+     "end": 51.073
+    },
+    {
+     "word": "It's",
+     "start": 51.473,
+     "end": 51.653
+    },
+    {
+     "word": "mostly",
+     "start": 51.653,
+     "end": 52.033
+    },
+    {
+     "word": "army",
+     "start": 52.033,
+     "end": 52.433
+    },
+    {
+     "word": "ants.",
+     "start": 52.433,
+     "end": 52.713
+    },
+    {
+     "word": "And",
+     "start": 53.173,
+     "end": 53.333
+    },
+    {
+     "word": "not",
+     "start": 53.333,
+     "end": 53.513
+    },
+    {
+     "word": "one",
+     "start": 53.513,
+     "end": 53.733
+    },
+    {
+     "word": "of",
+     "start": 53.733,
+     "end": 53.813
+    },
+    {
+     "word": "them",
+     "start": 53.813,
+     "end": 53.973
+    },
+    {
+     "word": "knew",
+     "start": 53.973,
+     "end": 54.133
+    },
+    {
+     "word": "it",
+     "start": 54.133,
+     "end": 54.293
+    },
+    {
+     "word": "was",
+     "start": 54.293,
+     "end": 54.413
+    },
+    {
+     "word": "lost.",
+     "start": 54.413,
+     "end": 54.693
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "duration": 39.172,
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-reel.5",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "4.8 words a second"
+   ],
+   "script": "So this is me. And this is what I'd sound like to me.",
+   "heard": "So this is me, and this is what I'd sound like to me.",
+   "heard_again": "So this is me, and this is what I'd sound like to me."
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "sha256": "5b59c553389820eb0d04bb8fe911e06ce6be564b8bffc0419c19d32984faeb77",
+   "start": 0.0,
+   "duration": 39.172,
+   "words": [
+    {
+     "word": "Everyone",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "word": "you",
+     "start": 0.38,
+     "end": 0.54
+    },
+    {
+     "word": "know",
+     "start": 0.54,
+     "end": 0.78
+    },
+    {
+     "word": "has",
+     "start": 0.78,
+     "end": 1.14
+    },
+    {
+     "word": "heard",
+     "start": 1.14,
+     "end": 1.5
+    },
+    {
+     "word": "your",
+     "start": 1.5,
+     "end": 1.72
+    },
+    {
+     "word": "real",
+     "start": 1.72,
+     "end": 1.92
+    },
+    {
+     "word": "voice.",
+     "start": 1.92,
+     "end": 2.26
+    },
+    {
+     "word": "You",
+     "start": 2.66,
+     "end": 2.76
+    },
+    {
+     "word": "haven't.",
+     "start": 2.76,
+     "end": 3.2
+    },
+    {
+     "word": "When",
+     "start": 3.848,
+     "end": 4.008
+    },
+    {
+     "word": "you",
+     "start": 4.008,
+     "end": 4.148
+    },
+    {
+     "word": "talk,",
+     "start": 4.148,
+     "end": 4.468
+    },
+    {
+     "word": "sound",
+     "start": 4.968,
+     "end": 5.128
+    },
+    {
+     "word": "comes",
+     "start": 5.128,
+     "end": 5.368
+    },
+    {
+     "word": "out",
+     "start": 5.368,
+     "end": 5.568
+    },
+    {
+     "word": "of",
+     "start": 5.568,
+     "end": 5.648
+    },
+    {
+     "word": "your",
+     "start": 5.648,
+     "end": 5.788
+    },
+    {
+     "word": "mouth,",
+     "start": 5.788,
+     "end": 6.108
+    },
+    {
+     "word": "goes",
+     "start": 6.368,
+     "end": 6.568
+    },
+    {
+     "word": "through",
+     "start": 6.568,
+     "end": 6.748
+    },
+    {
+     "word": "the",
+     "start": 6.748,
+     "end": 6.888
+    },
+    {
+     "word": "air,",
+     "start": 6.888,
+     "end": 7.228
+    },
+    {
+     "word": "and",
+     "start": 7.508,
+     "end": 7.688
+    },
+    {
+     "word": "into",
+     "start": 7.688,
+     "end": 8.028
+    },
+    {
+     "word": "your",
+     "start": 8.028,
+     "end": 8.208
+    },
+    {
+     "word": "ear.",
+     "start": 8.208,
+     "end": 8.548
+    },
+    {
+     "word": "That's",
+     "start": 8.908,
+     "end": 9.128
+    },
+    {
+     "word": "the",
+     "start": 9.128,
+     "end": 9.288
+    },
+    {
+     "word": "voice",
+     "start": 9.288,
+     "end": 9.528
+    },
+    {
+     "word": "everyone",
+     "start": 9.528,
+     "end": 9.948
+    },
+    {
+     "word": "else",
+     "start": 9.948,
+     "end": 10.248
+    },
+    {
+     "word": "gets.",
+     "start": 10.248,
+     "end": 10.548
+    },
+    {
+     "word": "But",
+     "start": 11.365,
+     "end": 11.505
+    },
+    {
+     "word": "you",
+     "start": 11.505,
+     "end": 11.625
+    },
+    {
+     "word": "get",
+     "start": 11.625,
+     "end": 11.765
+    },
+    {
+     "word": "a",
+     "start": 11.765,
+     "end": 11.925
+    },
+    {
+     "word": "second",
+     "start": 11.925,
+     "end": 12.165
+    },
+    {
+     "word": "one.",
+     "start": 12.165,
+     "end": 12.505
+    },
+    {
+     "word": "Your",
+     "start": 12.905,
+     "end": 13.025
+    },
+    {
+     "word": "voice",
+     "start": 13.025,
+     "end": 13.305
+    },
+    {
+     "word": "also",
+     "start": 13.305,
+     "end": 13.665
+    },
+    {
+     "word": "shakes",
+     "start": 13.665,
+     "end": 13.965
+    },
+    {
+     "word": "your",
+     "start": 13.965,
+     "end": 14.165
+    },
+    {
+     "word": "skull,",
+     "start": 14.165,
+     "end": 14.525
+    },
+    {
+     "word": "and",
+     "start": 14.885,
+     "end": 15.085
+    },
+    {
+     "word": "that",
+     "start": 15.085,
+     "end": 15.245
+    },
+    {
+     "word": "goes",
+     "start": 15.245,
+     "end": 15.445
+    },
+    {
+     "word": "straight",
+     "start": 15.445,
+     "end": 16.005
+    },
+    {
+     "word": "to",
+     "start": 16.005,
+     "end": 16.245
+    },
+    {
+     "word": "your",
+     "start": 16.245,
+     "end": 16.365
+    },
+    {
+     "word": "inner",
+     "start": 16.365,
+     "end": 16.645
+    },
+    {
+     "word": "ear.",
+     "start": 16.645,
+     "end": 16.965
+    },
+    {
+     "word": "Bone",
+     "start": 17.734,
+     "end": 18.034
+    },
+    {
+     "word": "is",
+     "start": 18.034,
+     "end": 18.234
+    },
+    {
+     "word": "good",
+     "start": 18.234,
+     "end": 18.454
+    },
+    {
+     "word": "at",
+     "start": 18.454,
+     "end": 18.614
+    },
+    {
+     "word": "carrying",
+     "start": 18.614,
+     "end": 18.954
+    },
+    {
+     "word": "low",
+     "start": 18.954,
+     "end": 19.234
+    },
+    {
+     "word": "sounds.",
+     "start": 19.234,
+     "end": 19.694
+    },
+    {
+     "word": "So",
+     "start": 20.054,
+     "end": 20.294
+    },
+    {
+     "word": "your",
+     "start": 20.294,
+     "end": 20.454
+    },
+    {
+     "word": "own",
+     "start": 20.454,
+     "end": 20.674
+    },
+    {
+     "word": "voice",
+     "start": 20.674,
+     "end": 21.014
+    },
+    {
+     "word": "always",
+     "start": 21.014,
+     "end": 21.374
+    },
+    {
+     "word": "sounds",
+     "start": 21.374,
+     "end": 21.694
+    },
+    {
+     "word": "deeper",
+     "start": 21.694,
+     "end": 21.954
+    },
+    {
+     "word": "to",
+     "start": 21.954,
+     "end": 22.214
+    },
+    {
+     "word": "you",
+     "start": 22.214,
+     "end": 22.394
+    },
+    {
+     "word": "than",
+     "start": 22.394,
+     "end": 22.534
+    },
+    {
+     "word": "it",
+     "start": 22.534,
+     "end": 22.654
+    },
+    {
+     "word": "really",
+     "start": 22.654,
+     "end": 22.854
+    },
+    {
+     "word": "is.",
+     "start": 22.854,
+     "end": 23.274
+    },
+    {
+     "word": "So",
+     "start": 24.013,
+     "end": 24.193
+    },
+    {
+     "word": "this",
+     "start": 24.193,
+     "end": 24.353
+    },
+    {
+     "word": "is",
+     "start": 24.353,
+     "end": 24.513
+    },
+    {
+     "word": "me.",
+     "start": 24.513,
+     "end": 24.753
+    },
+    {
+     "word": "And",
+     "start": 25.253,
+     "end": 25.393
+    },
+    {
+     "word": "this",
+     "start": 25.393,
+     "end": 25.533
+    },
+    {
+     "word": "is",
+     "start": 25.533,
+     "end": 25.673
+    },
+    {
+     "word": "what",
+     "start": 25.673,
+     "end": 25.833
+    },
+    {
+     "word": "I'd",
+     "start": 25.833,
+     "end": 26.053
+    },
+    {
+     "word": "sound",
+     "start": 26.053,
+     "end": 26.233
+    },
+    {
+     "word": "like",
+     "start": 26.233,
+     "end": 26.413
+    },
+    {
+     "word": "to",
+     "start": 26.413,
+     "end": 26.533
+    },
+    {
+     "word": "me.",
+     "start": 26.533,
+     "end": 26.673
+    },
+    {
+     "word": "A",
+     "start": 27.358,
+     "end": 27.518
+    },
+    {
+     "word": "recording",
+     "start": 27.518,
+     "end": 27.878
+    },
+    {
+     "word": "only",
+     "start": 27.878,
+     "end": 28.298
+    },
+    {
+     "word": "catches",
+     "start": 28.298,
+     "end": 28.658
+    },
+    {
+     "word": "the",
+     "start": 28.658,
+     "end": 28.898
+    },
+    {
+     "word": "part",
+     "start": 28.898,
+     "end": 29.058
+    },
+    {
+     "word": "in",
+     "start": 29.058,
+     "end": 29.218
+    },
+    {
+     "word": "the",
+     "start": 29.218,
+     "end": 29.318
+    },
+    {
+     "word": "air.",
+     "start": 29.318,
+     "end": 29.538
+    },
+    {
+     "word": "It",
+     "start": 30.038,
+     "end": 30.118
+    },
+    {
+     "word": "isn't",
+     "start": 30.118,
+     "end": 30.378
+    },
+    {
+     "word": "making",
+     "start": 30.378,
+     "end": 30.578
+    },
+    {
+     "word": "you",
+     "start": 30.578,
+     "end": 30.838
+    },
+    {
+     "word": "sound",
+     "start": 30.838,
+     "end": 31.098
+    },
+    {
+     "word": "worse.",
+     "start": 31.098,
+     "end": 31.478
+    },
+    {
+     "word": "It's",
+     "start": 31.978,
+     "end": 32.158
+    },
+    {
+     "word": "just",
+     "start": 32.158,
+     "end": 32.298
+    },
+    {
+     "word": "missing",
+     "start": 32.298,
+     "end": 32.598
+    },
+    {
+     "word": "your",
+     "start": 32.598,
+     "end": 32.838
+    },
+    {
+     "word": "skull.",
+     "start": 32.838,
+     "end": 33.138
+    },
+    {
+     "word": "And",
+     "start": 33.906,
+     "end": 34.086
+    },
+    {
+     "word": "that",
+     "start": 34.086,
+     "end": 34.286
+    },
+    {
+     "word": "voice",
+     "start": 34.286,
+     "end": 34.546
+    },
+    {
+     "word": "you",
+     "start": 34.546,
+     "end": 34.766
+    },
+    {
+     "word": "hate?",
+     "start": 34.766,
+     "end": 35.026
+    },
+    {
+     "word": "It's",
+     "start": 35.446,
+     "end": 35.726
+    },
+    {
+     "word": "the",
+     "start": 35.726,
+     "end": 35.846
+    },
+    {
+     "word": "only",
+     "start": 35.846,
+     "end": 36.026
+    },
+    {
+     "word": "one",
+     "start": 36.026,
+     "end": 36.226
+    },
+    {
+     "word": "your",
+     "start": 36.226,
+     "end": 36.386
+    },
+    {
+     "word": "friends",
+     "start": 36.386,
+     "end": 36.606
+    },
+    {
+     "word": "have",
+     "start": 36.606,
+     "end": 36.806
+    },
+    {
+     "word": "ever",
+     "start": 36.806,
+     "end": 37.066
+    },
+    {
+     "word": "known.",
+     "start": 37.066,
+     "end": 37.386
+    },
+    {
+     "word": "They",
+     "start": 37.966,
+     "end": 38.086
+    },
+    {
+     "word": "like",
+     "start": 38.086,
+     "end": 38.286
+    },
+    {
+     "word": "it",
+     "start": 38.286,
+     "end": 38.466
+    },
+    {
+     "word": "fine.",
+     "start": 38.466,
+     "end": 38.806
+    }
+   ]
+  }
+ ]
+}

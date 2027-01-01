@@ -1,0 +1,636 @@
+{
+ "duration": 40.681,
+ "checks": 2,
+ "review": [],
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "sha256": "fd05aa111d6357bee61410015238981a68e4c02ef83a773b3f6a53b6bc9aaa9d",
+   "start": 0.0,
+   "duration": 40.681,
+   "words": [
+    {
+     "word": "Count",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "this",
+     "start": 0.28,
+     "end": 0.5
+    },
+    {
+     "word": "sound",
+     "start": 0.5,
+     "end": 0.76
+    },
+    {
+     "word": "for",
+     "start": 0.76,
+     "end": 1.0
+    },
+    {
+     "word": "fifteen",
+     "start": 1.0,
+     "end": 1.48
+    },
+    {
+     "word": "seconds,",
+     "start": 1.48,
+     "end": 1.92
+    },
+    {
+     "word": "and",
+     "start": 1.92,
+     "end": 2.64
+    },
+    {
+     "word": "you've",
+     "start": 2.64,
+     "end": 2.98
+    },
+    {
+     "word": "got",
+     "start": 2.98,
+     "end": 3.14
+    },
+    {
+     "word": "a",
+     "start": 3.14,
+     "end": 3.26
+    },
+    {
+     "word": "thermometer.",
+     "start": 3.26,
+     "end": 3.68
+    },
+    {
+     "word": "That's",
+     "start": 4.421,
+     "end": 4.701
+    },
+    {
+     "word": "a",
+     "start": 4.701,
+     "end": 4.801
+    },
+    {
+     "word": "male",
+     "start": 4.801,
+     "end": 5.061
+    },
+    {
+     "word": "cricket,",
+     "start": 5.061,
+     "end": 5.421
+    },
+    {
+     "word": "and",
+     "start": 5.821,
+     "end": 5.921
+    },
+    {
+     "word": "he's",
+     "start": 5.921,
+     "end": 6.141
+    },
+    {
+     "word": "rubbing",
+     "start": 6.141,
+     "end": 6.501
+    },
+    {
+     "word": "his",
+     "start": 6.501,
+     "end": 6.741
+    },
+    {
+     "word": "wings",
+     "start": 6.741,
+     "end": 6.941
+    },
+    {
+     "word": "together.",
+     "start": 6.941,
+     "end": 7.381
+    },
+    {
+     "word": "He's",
+     "start": 8.001,
+     "end": 8.221
+    },
+    {
+     "word": "trying",
+     "start": 8.221,
+     "end": 8.461
+    },
+    {
+     "word": "to",
+     "start": 8.461,
+     "end": 8.681
+    },
+    {
+     "word": "impress",
+     "start": 8.681,
+     "end": 9.101
+    },
+    {
+     "word": "somebody.",
+     "start": 9.101,
+     "end": 9.521
+    },
+    {
+     "word": "But",
+     "start": 10.35,
+     "end": 10.47
+    },
+    {
+     "word": "he",
+     "start": 10.47,
+     "end": 10.57
+    },
+    {
+     "word": "can't",
+     "start": 10.57,
+     "end": 10.87
+    },
+    {
+     "word": "control",
+     "start": 10.87,
+     "end": 11.19
+    },
+    {
+     "word": "how",
+     "start": 11.19,
+     "end": 11.47
+    },
+    {
+     "word": "fast",
+     "start": 11.47,
+     "end": 11.71
+    },
+    {
+     "word": "he",
+     "start": 11.71,
+     "end": 11.91
+    },
+    {
+     "word": "does",
+     "start": 11.91,
+     "end": 12.07
+    },
+    {
+     "word": "it.",
+     "start": 12.07,
+     "end": 12.51
+    },
+    {
+     "word": "Crickets",
+     "start": 12.91,
+     "end": 13.13
+    },
+    {
+     "word": "don't",
+     "start": 13.13,
+     "end": 13.47
+    },
+    {
+     "word": "make",
+     "start": 13.47,
+     "end": 13.63
+    },
+    {
+     "word": "their",
+     "start": 13.63,
+     "end": 13.81
+    },
+    {
+     "word": "own",
+     "start": 13.81,
+     "end": 13.99
+    },
+    {
+     "word": "heat.",
+     "start": 13.99,
+     "end": 14.35
+    },
+    {
+     "word": "So",
+     "start": 14.63,
+     "end": 14.81
+    },
+    {
+     "word": "when",
+     "start": 14.81,
+     "end": 14.91
+    },
+    {
+     "word": "it's",
+     "start": 14.91,
+     "end": 15.05
+    },
+    {
+     "word": "warm,",
+     "start": 15.05,
+     "end": 15.33
+    },
+    {
+     "word": "his",
+     "start": 15.47,
+     "end": 15.55
+    },
+    {
+     "word": "body",
+     "start": 15.55,
+     "end": 15.71
+    },
+    {
+     "word": "works",
+     "start": 15.71,
+     "end": 15.93
+    },
+    {
+     "word": "faster,",
+     "start": 15.93,
+     "end": 16.37
+    },
+    {
+     "word": "and",
+     "start": 16.67,
+     "end": 16.93
+    },
+    {
+     "word": "so",
+     "start": 16.93,
+     "end": 17.17
+    },
+    {
+     "word": "does",
+     "start": 17.17,
+     "end": 17.57
+    },
+    {
+     "word": "the",
+     "start": 17.57,
+     "end": 17.93
+    },
+    {
+     "word": "song.",
+     "start": 17.93,
+     "end": 18.17
+    },
+    {
+     "word": "So",
+     "start": 18.903,
+     "end": 19.103
+    },
+    {
+     "word": "here's",
+     "start": 19.103,
+     "end": 19.363
+    },
+    {
+     "word": "the",
+     "start": 19.363,
+     "end": 19.483
+    },
+    {
+     "word": "trick.",
+     "start": 19.483,
+     "end": 19.743
+    },
+    {
+     "word": "Count",
+     "start": 20.343,
+     "end": 20.343
+    },
+    {
+     "word": "the",
+     "start": 20.343,
+     "end": 20.483
+    },
+    {
+     "word": "chirps",
+     "start": 20.483,
+     "end": 20.783
+    },
+    {
+     "word": "in",
+     "start": 20.783,
+     "end": 21.043
+    },
+    {
+     "word": "fifteen",
+     "start": 21.043,
+     "end": 21.323
+    },
+    {
+     "word": "seconds.",
+     "start": 21.323,
+     "end": 21.723
+    },
+    {
+     "word": "Say",
+     "start": 22.083,
+     "end": 22.183
+    },
+    {
+     "word": "it's",
+     "start": 22.183,
+     "end": 22.363
+    },
+    {
+     "word": "thirty",
+     "start": 22.363,
+     "end": 22.783
+    },
+    {
+     "word": "seven.",
+     "start": 22.783,
+     "end": 23.203
+    },
+    {
+     "word": "Add",
+     "start": 23.203,
+     "end": 23.343
+    },
+    {
+     "word": "eight.",
+     "start": 23.343,
+     "end": 24.043
+    },
+    {
+     "word": "Times",
+     "start": 24.043,
+     "end": 24.263
+    },
+    {
+     "word": "it",
+     "start": 24.263,
+     "end": 24.383
+    },
+    {
+     "word": "by",
+     "start": 24.383,
+     "end": 24.523
+    },
+    {
+     "word": "five.",
+     "start": 24.523,
+     "end": 25.243
+    },
+    {
+     "word": "Divide",
+     "start": 25.243,
+     "end": 25.443
+    },
+    {
+     "word": "by",
+     "start": 25.443,
+     "end": 25.663
+    },
+    {
+     "word": "nine.",
+     "start": 25.663,
+     "end": 26.003
+    },
+    {
+     "word": "Twenty",
+     "start": 26.003,
+     "end": 26.343
+    },
+    {
+     "word": "five",
+     "start": 26.343,
+     "end": 26.683
+    },
+    {
+     "word": "degrees.",
+     "start": 26.683,
+     "end": 27.003
+    },
+    {
+     "word": "It",
+     "start": 27.914,
+     "end": 28.074
+    },
+    {
+     "word": "works",
+     "start": 28.074,
+     "end": 28.334
+    },
+    {
+     "word": "best",
+     "start": 28.334,
+     "end": 28.594
+    },
+    {
+     "word": "on",
+     "start": 28.594,
+     "end": 28.894
+    },
+    {
+     "word": "one",
+     "start": 28.894,
+     "end": 29.154
+    },
+    {
+     "word": "kind,",
+     "start": 29.154,
+     "end": 29.454
+    },
+    {
+     "word": "a",
+     "start": 29.674,
+     "end": 29.674
+    },
+    {
+     "word": "tree",
+     "start": 29.674,
+     "end": 29.894
+    },
+    {
+     "word": "cricket",
+     "start": 29.894,
+     "end": 30.174
+    },
+    {
+     "word": "from",
+     "start": 30.174,
+     "end": 30.414
+    },
+    {
+     "word": "North",
+     "start": 30.414,
+     "end": 30.614
+    },
+    {
+     "word": "America.",
+     "start": 30.614,
+     "end": 31.054
+    },
+    {
+     "word": "So",
+     "start": 31.494,
+     "end": 31.754
+    },
+    {
+     "word": "where",
+     "start": 31.754,
+     "end": 31.934
+    },
+    {
+     "word": "you",
+     "start": 31.934,
+     "end": 32.154
+    },
+    {
+     "word": "live,",
+     "start": 32.154,
+     "end": 32.394
+    },
+    {
+     "word": "it's",
+     "start": 32.634,
+     "end": 32.794
+    },
+    {
+     "word": "more",
+     "start": 32.794,
+     "end": 32.954
+    },
+    {
+     "word": "of",
+     "start": 32.954,
+     "end": 33.074
+    },
+    {
+     "word": "a",
+     "start": 33.074,
+     "end": 33.194
+    },
+    {
+     "word": "party",
+     "start": 33.194,
+     "end": 33.434
+    },
+    {
+     "word": "trick.",
+     "start": 33.434,
+     "end": 33.714
+    },
+    {
+     "word": "But",
+     "start": 34.466,
+     "end": 34.606
+    },
+    {
+     "word": "try",
+     "start": 34.606,
+     "end": 34.806
+    },
+    {
+     "word": "it",
+     "start": 34.806,
+     "end": 34.946
+    },
+    {
+     "word": "tonight,",
+     "start": 34.946,
+     "end": 35.226
+    },
+    {
+     "word": "and",
+     "start": 35.586,
+     "end": 35.786
+    },
+    {
+     "word": "then",
+     "start": 35.786,
+     "end": 35.906
+    },
+    {
+     "word": "go",
+     "start": 35.906,
+     "end": 36.066
+    },
+    {
+     "word": "and",
+     "start": 36.066,
+     "end": 36.206
+    },
+    {
+     "word": "check.",
+     "start": 36.206,
+     "end": 36.466
+    },
+    {
+     "word": "And",
+     "start": 37.166,
+     "end": 37.246
+    },
+    {
+     "word": "if",
+     "start": 37.246,
+     "end": 37.366
+    },
+    {
+     "word": "it",
+     "start": 37.366,
+     "end": 37.506
+    },
+    {
+     "word": "suddenly",
+     "start": 37.506,
+     "end": 37.766
+    },
+    {
+     "word": "goes",
+     "start": 37.766,
+     "end": 38.126
+    },
+    {
+     "word": "quiet,",
+     "start": 38.126,
+     "end": 38.546
+    },
+    {
+     "word": "it",
+     "start": 38.786,
+     "end": 38.866
+    },
+    {
+     "word": "isn't",
+     "start": 38.866,
+     "end": 39.126
+    },
+    {
+     "word": "the",
+     "start": 39.126,
+     "end": 39.226
+    },
+    {
+     "word": "weather.",
+     "start": 39.226,
+     "end": 39.446
+    },
+    {
+     "word": "He's",
+     "start": 39.826,
+     "end": 39.986
+    },
+    {
+     "word": "heard",
+     "start": 39.986,
+     "end": 40.206
+    },
+    {
+     "word": "you.",
+     "start": 40.206,
+     "end": 40.446
+    }
+   ]
+  }
+ ]
+}
