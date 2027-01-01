@@ -1,0 +1,373 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 456.776,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 45.477,
+   "sha256": "c98c3102ec2db341ef189a19629993b308490b5a7131a2160fa62ab7565afa9c",
+   "take": "d2b49436f5a77b5c6f5bc090163f549f75ea33f091f927005fba6f0716f52349",
+   "paragraphs": [
+    {
+     "text": "Every New Year's Eve, about five hundred trucks turn up on a riverbank north of Tokyo, and light up. They're covered in chrome, and paintings, and thousands of bulbs. Some of them took ten years to build.",
+     "spoken": "Every New Year's Eve, about five hundred trucks turn up on a riverbank north of Tokyo, and light up. They're covered in chrome, and paintings, and thousands of bulbs. Some of them took ten years to build.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.948
+    },
+    {
+     "text": "The next afternoon, twenty of the drivers were in a noodle shop, just finishing up. And then all of their phones went off at the same time. It was an earthquake warning.",
+     "spoken": "The next afternoon, twenty of the drivers were in a noodle shop, just finishing up. And then all of their phones went off at the same time. It was an earthquake warning.",
+     "seed": 7,
+     "start": 12.398,
+     "duration": 9.588
+    },
+    {
+     "text": "At the head of the table was a man in his seventies, called Junichi Tajima. He didn't know how bad it was yet. But he looked at the others, and told them they'd have to go.",
+     "spoken": "At the head of the table was a man in his seventies, called Joo-nee-chee Tah-jee-mah. He didn't know how bad it was yet. But he looked at the others, and told them they'd have to go.",
+     "seed": 7,
+     "start": 22.437,
+     "duration": 10.323
+    },
+    {
+     "text": "So who takes a truck covered in fairy lights to a disaster? To explain that, I have to explain why half of Japan started ruining perfectly good vehicles. And it starts with a boy who didn't have any friends.",
+     "spoken": "So who takes a truck covered in fairy lights to a disaster? To explain that, I have to explain why half of Japan started ruining perfectly good vehicles. And it starts with a boy who didn't have any friends.",
+     "seed": 7,
+     "start": 33.209,
+     "duration": 12.268
+    }
+   ]
+  },
+  {
+   "scene": "02-the-boy",
+   "file": "02-the-boy.flac",
+   "start": 46.277,
+   "duration": 25.789,
+   "sha256": "ba22b73a6213c7b7b3bfe5effa5d4401c1e2e168bbd2c897662638c412898a1d",
+   "take": "776c80f8d6d5fa927dfad8f19dea5d961770c23507cfdb32174280430fbf39ce",
+   "paragraphs": [
+    {
+     "text": "When Tajima had just started school, he got tuberculosis. He spent about a year in hospital. By the time he came back, everybody already knew each other. He was the outsider, and they made sure he knew it.",
+     "spoken": "When Tah-jee-mah had just started school, he got tuberculosis. He spent about a year in hospital. By the time he came back, everybody already knew each other. He was the outsider, and they made sure he knew it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.296
+    },
+    {
+     "text": "But he loved trucks. He was too young to have one. So he took his bike, and painted patterns on it, and covered it in lights.",
+     "spoken": "But he loved trucks. He was too young to have one. So he took his bike, and painted patterns on it, and covered it in lights.",
+     "seed": 7,
+     "start": 12.746,
+     "duration": 6.993
+    },
+    {
+     "text": "Hang on to that bike. Because all over Japan, other kids were about to do the same sort of thing.",
+     "spoken": "Hang on to that bike. Because all over Japan, other kids were about to do the same sort of thing.",
+     "seed": 7,
+     "start": 20.188,
+     "duration": 5.601
+    }
+   ]
+  },
+  {
+   "scene": "03-the-teenagers",
+   "file": "03-the-teenagers.flac",
+   "start": 72.866,
+   "duration": 39.918,
+   "sha256": "17daca339f18141197d4094fa4634c9ffab3aee94e161f34cd88369e37a24966",
+   "take": "3a6e1b64d36fbdf21358f7bf9847ed8b3beca7ae9341b9d7c7bbd8b95ff3f1a3",
+   "paragraphs": [
+    {
+     "text": "The ones who scared everybody were the bōsōzoku. It means something like the reckless driving tribe. They were teenagers on motorbikes, who'd ride around in huge packs, in the middle of the night, as slowly and as loudly as they could.",
+     "spoken": "The ones who scared everybody were the boh-soh-zoh-koo. It means something like the reckless driving tribe. They were teenagers on motorbikes, who'd ride around in huge packs, in the middle of the night, as slowly and as loudly as they could.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.173
+    },
+    {
+     "text": "In 1982, the police counted more than forty two thousand of them. By 2010, there were about nine thousand. New laws did some of that, and there were fewer teenagers to go around. But the police gave another reason.",
+     "spoken": "In 1982, the police counted more than forty two thousand of them. By 2010, there were about nine thousand. New laws did some of that, and there were fewer teenagers to go around. But the police gave another reason.",
+     "seed": 7,
+     "start": 14.623,
+     "duration": 14.016
+    },
+    {
+     "text": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They'd joined up to get away from all that, and it turned out to be full of it.",
+     "spoken": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They'd joined up to get away from all that, and it turned out to be full of it.",
+     "seed": 7,
+     "start": 29.089,
+     "duration": 10.829
+    }
+   ]
+  },
+  {
+   "scene": "04-the-racers",
+   "file": "04-the-racers.flac",
+   "start": 113.584,
+   "duration": 34.385,
+   "sha256": "39faea9f0b5da61b3540d3bfe4968870e625b4dee5cf303416fe0e7ab88b1e8a",
+   "take": "7a9dc2b9d944316532aa283a09a4ba51c95e67f97722f1047ca8031810a61f09",
+   "paragraphs": [
+    {
+     "text": "Some kids didn't want a gang. They wanted a racing car. They'd go to Fuji Speedway, see these things with giant wings and arches, and then go home and build one out of whatever they had.",
+     "spoken": "Some kids didn't want a gang. They wanted a racing car. They'd go to Fuji Speedway, see these things with giant wings and arches, and then go home and build one out of whatever they had.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.798
+    },
+    {
+     "text": "They're called kaido racers, which means road racers. And nobody stopped at copying. If the race car's exhaust was big, yours went up past the roof. It didn't make you faster. It meant that everyone in the car park came over to have a look.",
+     "spoken": "They're called kye-doh racers, which means road racers. And nobody stopped at copying. If the race car's exhaust was big, yours went up past the roof. It didn't make you faster. It meant that everyone in the car park came over to have a look.",
+     "seed": 7,
+     "start": 11.248,
+     "duration": 14.052
+    },
+    {
+     "text": "In the end, the car park turned into an event of its own. The roads jammed up, the neighbours had had enough, and the speedway stopped letting them in.",
+     "spoken": "In the end, the car park turned into an event of its own. The roads jammed up, the neighbours had had enough, and the speedway stopped letting them in.",
+     "seed": 7,
+     "start": 25.75,
+     "duration": 8.635
+    }
+   ]
+  },
+  {
+   "scene": "05-ten-friends",
+   "file": "05-ten-friends.flac",
+   "start": 148.769,
+   "duration": 65.077,
+   "sha256": "2094f29fee912cac6b050fa980b020bf7b472c105e426a3a22d2712dcfd2b3c0",
+   "take": "5647a8ccce1c884b5f4c9c80b071ea6f63faf19dabdb663d286d8063d0c91ac9",
+   "paragraphs": [
+    {
+     "text": "Tajima got his truck. He started driving in his early twenties, all over the country. It's a lonely job, and he says that everybody looked down on truck drivers. Then, in 1975, a film came out.",
+     "spoken": "Tah-jee-mah got his truck. He started driving in his early twenties, all over the country. It's a lonely job, and he says that everybody looked down on truck drivers. Then, in 1975, a film came out.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.639
+    },
+    {
+     "text": "It was called Torakku Yarō. It means something like truck guys. It's a comedy about two drivers with the most ridiculous trucks you've ever seen. People went mad for it. They made ten of them in about four years.",
+     "spoken": "It was called Toh-rah-koo Yah-roh. It means something like truck guys. It's a comedy about two drivers with the most ridiculous trucks you've ever seen. People went mad for it. They made ten of them in about four years.",
+     "seed": 7,
+     "start": 13.089,
+     "duration": 12.925
+    },
+    {
+     "text": "Drivers in the north had been doing it already. The salt and the snow rusted their trucks, so they patched them up with shiny steel, and the patches got fancier. But now, everybody wanted one.",
+     "spoken": "Drivers in the north had been doing it already. The salt and the snow rusted their trucks, so they patched them up with shiny steel, and the patches got fancier. But now, everybody wanted one.",
+     "seed": 7,
+     "start": 26.464,
+     "duration": 11.299
+    },
+    {
+     "text": "There was a club, called Utamaro-kai. It had been set up to find trucks and drivers for the films. Tajima wanted to join. And in 1978, he did. But he brought ten friends, because he thought that turning up on his own would look bad.",
+     "spoken": "There was a club, called Oo-tah-mah-roh kye. It had been set up to find trucks and drivers for the films. Tah-jee-mah wanted to join. And in 1978, he did. But he brought ten friends, because he thought that turning up on his own would look bad.",
+     "seed": 7,
+     "start": 38.212,
+     "duration": 15.411
+    },
+    {
+     "text": "He was about thirty. He drove a truck for a living. And he still didn't want to be the new kid. He says that the members who were already in it looked down on people like him, from the country.",
+     "spoken": "He was about thirty. He drove a truck for a living. And he still didn't want to be the new kid. He says that the members who were already in it looked down on people like him, from the country.",
+     "seed": 7,
+     "start": 54.073,
+     "duration": 11.004
+    }
+   ]
+  },
+  {
+   "scene": "06-the-gangsters",
+   "file": "06-the-gangsters.flac",
+   "start": 214.646,
+   "duration": 50.529,
+   "sha256": "1c1ed515af888d7ba74b96cdebb96738944e8dd2c11d5897bc2efcb0237587ad",
+   "take": "1ac44037f6b73efbc03b7d77a79b2f60b01472cf518fd17f11c757fd0b7d898f",
+   "paragraphs": [
+    {
+     "text": "Now, the gangsters. By the nineties, there was a style called VIP. You take a big, expensive, boring Japanese saloon, drop it until it almost scrapes, and never look like you're in a hurry. The story goes that it came from the yakuza, trying not to be noticed.",
+     "spoken": "Now, the gangsters. By the nineties, there was a style called VIP. You take a big, expensive, boring Japanese saloon, drop it until it almost scrapes, and never look like you're in a hurry. The story goes that it came from the yah-koo-zah, trying not to be noticed.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 15.345
+    },
+    {
+     "text": "Inside, there are curtains. The windows are black. There's often a big silk knot hanging off the mirror, and that one tells you whose parts are on it, if you know what you're looking at. You can't see who's in the back. You're meant to wonder.",
+     "spoken": "Inside, there are curtains. The windows are black. There's often a big silk knot hanging off the mirror, and that one tells you whose parts are on it, if you know what you're looking at. You can't see who's in the back. You're meant to wonder.",
+     "seed": 7,
+     "start": 15.795,
+     "duration": 14.024
+    },
+    {
+     "text": "So it's a great story. It might not be true. Other people say it was street racers in Osaka, who worked out that the police don't look twice at a dull car. Nobody's ever proved it either way.",
+     "spoken": "So it's a great story. It might not be true. Other people say it was street racers in Osaka, who worked out that the police don't look twice at a dull car. Nobody's ever proved it either way.",
+     "seed": 7,
+     "start": 30.268,
+     "duration": 10.968
+    },
+    {
+     "text": "But either way, it's doing the same job as the bikes. The bikers were loud, so that you had to look. This is quiet, so that you wonder whether you should.",
+     "spoken": "But either way, it's doing the same job as the bikes. The bikers were loud, so that you had to look. This is quiet, so that you wonder whether you should.",
+     "seed": 7,
+     "start": 41.686,
+     "duration": 8.843
+    }
+   ]
+  },
+  {
+   "scene": "07-the-club",
+   "file": "07-the-club.flac",
+   "start": 265.975,
+   "duration": 66.537,
+   "sha256": "df3160f02f6a5531828e3a742dc7c9f14fffaf04ac5b4184e4e03a8f83f096a1",
+   "take": "9c226163c1cc4256e7f5e1828e8ca38cb4fa7180c237ce51ac10d40e9ce8136f",
+   "paragraphs": [
+    {
+     "text": "In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it.",
+     "spoken": "In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tah-jee-mah stuck around. And a couple of years later, he was running it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.754
+    },
+    {
+     "text": "The first thing he did was change the rules. Anybody could join. And look at who turned up. He reckons that about six in ten of them had gone off the rails, or used to be in a gang. So those teenagers on the motorbikes? Some of them grew up, and this is where they went.",
+     "spoken": "The first thing he did was change the rules. Anybody could join. And look at who turned up. He reckons that about six in ten of them had gone off the rails, or used to be in a gang. So those teenagers on the motorbikes? Some of them grew up, and this is where they went.",
+     "seed": 7,
+     "start": 12.204,
+     "duration": 15.626
+    },
+    {
+     "text": "It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
+     "spoken": "It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
+     "seed": 7,
+     "start": 28.28,
+     "duration": 12.066
+    },
+    {
+     "text": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.",
+     "spoken": "Then, in January 1995, an earthquake hit Koh-bay. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.",
+     "seed": 7,
+     "start": 40.796,
+     "duration": 13.394
+    },
+    {
+     "text": "They've been doing it ever since. He says that the police know them by now, and wave them through the roadblocks. After the tsunami in 2011, by his own count, he went back about a hundred times.",
+     "spoken": "They've been doing it ever since. He says that the police know them by now, and wave them through the roadblocks. After the tsunami in 2011, by his own count, he went back about a hundred times.",
+     "seed": 7,
+     "start": 54.64,
+     "duration": 11.897
+    }
+   ]
+  },
+  {
+   "scene": "08-the-fans",
+   "file": "08-the-fans.flac",
+   "start": 333.312,
+   "duration": 33.839,
+   "sha256": "39d3796d165106174159238e513948c2e9943f716a5bcb809c747dab63b0e24e",
+   "take": "bb197fd42766127c92c29e9b5b1e684f5c93bfed6c03d11f06ee2378442f7e05",
+   "paragraphs": [
+    {
+     "text": "There's one more lot, and they're the last people you'd expect. Anime fans. They take a normal car, and cover it in their favourite character, from end to end.",
+     "spoken": "There's one more lot, and they're the last people you'd expect. Anime fans. They take a normal car, and cover it in their favourite character, from end to end.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.171
+    },
+    {
+     "text": "They call them itasha. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
+     "spoken": "They call them ee-tah-shah. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
+     "seed": 7,
+     "start": 9.621,
+     "duration": 13.561
+    },
+    {
+     "text": "They all started for different reasons. But think about that kid on his bike. Every one of these is somebody who didn't fit in, and turned the lights up, to see who'd come over.",
+     "spoken": "They all started for different reasons. But think about that kid on his bike. Every one of these is somebody who didn't fit in, and turned the lights up, to see who'd come over.",
+     "seed": 7,
+     "start": 23.632,
+     "duration": 10.207
+    }
+   ]
+  },
+  {
+   "scene": "09-the-truck",
+   "file": "09-the-truck.flac",
+   "start": 367.951,
+   "duration": 24.795,
+   "sha256": "343d0b7c131fd058165e4d726513babfd86e1ce988df159af917b4bd8c48248d",
+   "take": "6cec4e1b2a236c87dd1bf6d32dddee6b02ed3548f2820c262cf54121370e4e07",
+   "paragraphs": [
+    {
+     "text": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He's said that it cost about thirty million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.",
+     "spoken": "In 2014, Tah-jee-mah managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He's said that it cost about thirty million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 19.605
+    },
+    {
+     "text": "There's a line painted across the roof. It says that a man's journey is a lonely one.",
+     "spoken": "There's a line painted across the roof. It says that a man's journey is a lonely one.",
+     "seed": 7,
+     "start": 20.055,
+     "duration": 4.74
+    }
+   ]
+  },
+  {
+   "scene": "10-new-years-day",
+   "file": "10-new-years-day.flac",
+   "start": 393.546,
+   "duration": 63.23,
+   "sha256": "46f3e925da2644b3074bba846def585da54a7fe42fd65985661c2bba6939a64d",
+   "take": "7738c55afb0af6085c6f7f3e0bacc29e057a05ed236808395447146dc81c9636",
+   "paragraphs": [
+    {
+     "text": "So, New Year's Day, 2024. Back in that noodle shop. Tajima goes home, puts the television on, and rings a man he knows up there. The man's all right. His house is gone.",
+     "spoken": "So, New Year's Day, 2024. Back in that noodle shop. Tah-jee-mah goes home, puts the television on, and rings a man he knows up there. The man's all right. His house is gone.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.862
+    },
+    {
+     "text": "Five days later, at ten o'clock at night, they set off. They drove until morning.",
+     "spoken": "Five days later, at ten o'clock at night, they set off. They drove until morning.",
+     "seed": 7,
+     "start": 11.312,
+     "duration": 4.733
+    },
+    {
+     "text": "At seven, they pulled up at a primary school that was full of people with nowhere else to go. And they got the hotplates out, and started cooking. Fried noodles, and pork soup.",
+     "spoken": "At seven, they pulled up at a primary school that was full of people with nowhere else to go. And they got the hotplates out, and started cooking. Fried noodles, and pork soup.",
+     "seed": 7,
+     "start": 16.494,
+     "duration": 10.175
+    },
+    {
+     "text": "They kept going back, month after month. And there aren't many of them left to do it. There used to be thousands of these trucks. Now it's a few hundred. The rules got stricter, and it costs a fortune.",
+     "spoken": "They kept going back, month after month. And there aren't many of them left to do it. There used to be thousands of these trucks. Now it's a few hundred. The rules got stricter, and it costs a fortune.",
+     "seed": 7,
+     "start": 27.119,
+     "duration": 11.411
+    },
+    {
+     "text": "But in September 2025, about a hundred of them drove through the night, back to that same bit of coast. They parked up, all together, and turned everything on. Just to give people something good to look at.",
+     "spoken": "But in September 2025, about a hundred of them drove through the night, back to that same bit of coast. They parked up, all together, and turned everything on. Just to give people something good to look at.",
+     "seed": 7,
+     "start": 38.98,
+     "duration": 12.837
+    },
+    {
+     "text": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey. But he's spent about fifty years making sure that it isn't.",
+     "spoken": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey. But he's spent about fifty years making sure that it isn't.",
+     "seed": 7,
+     "start": 52.267,
+     "duration": 10.963
+    }
+   ]
+  }
+ ]
+}
