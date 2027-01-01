@@ -1,0 +1,25 @@
+
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const CARS = ['4', '14', '31', '16', '5'], BACK = ['3', '18', '47'];
+const lane = (c = '#2b343c') => R2.road('M-100,620 H2040', 330, c);
+const dash = (d, v = 500) => Array.from({length: 12}, (_, j) => D.path(`M${j * 180 - (d.t * v) % 180},735 h80`, '#59636c', 5)).join('');
+const row = (d, o = {}) => R2.f1(1700, 620, 0, R2.O, 1, '44') + CARS.map((n, i) => { const g = o.go ? clamp01(o.go * 1.6 - i * .15) : 0; return R2.f1(1470 - i * 200 + 1500 * g, 620 - 112 * Math.min(1, g * 5), 0, '#8b96a0', .86, n); }).join('') + R2.f1(470 + (o.close || 0) * 960, 620, 0, R2.B, 1, '33') + BACK.map((n, i) => R2.f1(260 - i * 190, 620, 0, '#59636c', .86, n)).join('');
+
+Film([["There's still something", 1], ["Five of them are", 1], ["Normally slower cars", 1], ["Then the safety car stays", 1], ["But by the time", 1], ["First race control", 1], ["That gets the race", 1], ["Then on the second", 1], ["Five cars are told", 1], ["The other three", 1], ["And the safety car", 1], ["That leaves one lap", 1]], [
+{draw: d => lane() + dash(d, 300) + row(d) + D.text('1st', 1700, 415, {s: 44, c: '#ffb066'}) + D.text('2nd', 470, 415, {s: 44, c: '#8fabff'}), title: 'Eight slower cars in the queue', titleAt: 'Eight slower cars'},
+{draw: d => { const k = d.k('Five of them', .5); return lane() + dash(d, 300) + row(d) + `<g opacity="${k}">` + D.path('M590,820 V860 H1560 V820', '#ffd34d', 8) + D.text('five cars between first and second', 1075, 940, {s: 56, c: '#ffd34d', w: 760}) + '</g>'; }},
+{draw: d => lane() + dash(d, 300) + row(d, {go: d.k('are waved past', 2.4)}), title: 'Normally: let them past', titleAt: 'waved past'},
+{draw: d => { const k = d.k('for one more lap', 2); return D.path('M600,340 H1320 A240,240 0 0 1 1320,820 H600 A240,240 0 0 1 600,340', '#3b4650', 60) + D.path('M600,340 H1320 A240,240 0 0 1 1320,820 H600 A240,240 0 0 1 600,340', '#ffd34d', 22, {dash: '2960', off: 2960 * (1 - k)}) + D.text('one more lap', 960, 600, {s: 100, c: '#fff', w: 820}); }, title: 'Then one more lap, to be safe', titleAt: 'for one more'},
+{draw: d => { const k = d.k("there isn't one", .5); return D.text('Laps left', 960, 330, {s: 56, c: '#a8b3bd'}) + D.text('1', 960, 760, {s: 480, c: '#fff', w: 850}) + D.text('needed: 2', 1400, 620, {s: 72, c: R2.O, a: 'start', w: 780, o: k}) + R2.plate('Finish like this and Hamilton’s champion', 960, 960, {s: 54, bg: '#b34f00', o: d.k("Hamilton's champion", .4)}); }, title: 'No time', titleAt: "there isn't one"},
+{draw: d => D.box(260, 150, 1400, 190, '#ffd34d', {r: 18, o: d.k('have to stay put', .3)}) + D.text('LAPPED CARS WILL NOT OVERTAKE', 960, 268, {s: 66, c: '#0e1216', w: 820, o: d.k('have to stay put', .3)}) + lane() + dash(d, 300) + row(d)},
+{draw: d => lane() + dash(d, 300) + row(d) + Array.from({length: 5}, (_, i) => D.text('×', 670 + i * 200, 415, {s: 90, c: '#8fabff', w: 850, o: clamp01(d.k('fight past all', 1.4) * 5 - i)})).join(''), title: 'Five cars in Verstappen’s way', titleAt: 'would have to'},
+{draw: d => D.text('Laps left', 960, 330, {s: 56, c: '#a8b3bd'}) + D.text('2', 960, 760, {s: 480, c: '#fff', w: 850}), title: 'Then it changes', titleAt: 'it changes'},
+{draw: d => CARS.map((n, i) => { const k = clamp01(d.k('Five cars are', 1.3) * 5 - i); return `<g opacity="${k}">` + D.box(260 + i * 290, 330, 250, 250, 'none', {r: 26, line: '#ffd34d', lw: 9}) + D.text(n, 385 + i * 290, 500, {s: 130, c: '#ffd34d', w: 840}) + '</g>'; }).join('') + D.text('told to go', 960, 720, {s: 76, c: '#ffd34d', w: 800, o: d.k('told to go', .3)}), title: 'Five cars'},
+{draw: d => BACK.map((n, i) => { const k = d.k('The other three', .4); return `<g opacity="${k}">` + D.box(550 + i * 290, 330, 250, 250, 'none', {r: 26, line: '#59636c', lw: 9}) + D.text(n, 675 + i * 290, 500, {s: 130, c: '#8b96a0', w: 840}) + '</g>'; }).join('') + D.text('left where they are', 960, 720, {s: 76, c: '#c3cbd1', w: 800, o: d.k('left where they', .3)}), title: 'Three cars'},
+{draw: d => { const k = d.k('comes in straight', 1.4); return lane() + dash(d, 500) + `<g transform="translate(${1500 + 260 * k} ${620 + 420 * k}) rotate(${40 * k})">` + D.box(-95, -44, 190, 88, '#ffd34d', {r: 24}) + D.box(-40, -34, 70, 68, '#14181c', {r: 10}) + '</g>' + R2.f1(1180, 620, 0, R2.O, 1.1, '44') + R2.f1(880, 620, 0, R2.B, 1.1, '33'); }, title: 'The extra lap is skipped', titleAt: 'without the extra'},
+{draw: d => { const o = d.k('old tyres in', .4), n = d.k('new tyres right', .4); return R2.road('M-100,620 H2040', 360, '#3b4650') + dash(d, 900) + R2.f1(1290, 620, 0, R2.O, 2, '44') + R2.f1(700, 620, 0, R2.B, 2, '33') + D.text('old tyres', 1290, 400, {s: 64, c: '#ffb066', w: 780, o}) + D.text('new tyres', 700, 400, {s: 64, c: '#8fabff', w: 780, o: n}); }, title: 'One lap', titleAt: 'one lap of'}
+]);
+</script>

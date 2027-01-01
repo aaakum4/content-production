@@ -1,0 +1,18 @@
+<!-- assets/media/austin-redbull.jpg --><!-- assets/media/austin-verstappen.jpg --><!-- assets/media/hamilton-flag.jpg --><!-- assets/media/verstappen-walk.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["This line is the", 1], ["When it's up", 1], ["Down here it's", 1], ["Hamilton had seven", 1], ["Verstappen was twenty", 1], ["For once there was", 1], ["Then Azerbaijan", 1], ["It's a gift", 1], ["Verstappen shrugs", 1], ["He's thirty two", 1]], [
+{draw: d => R2.season(d, d.p * .9, {label: 0}), title: 'The points gap'},
+{draw: d => R2.season(d, .9, {label: 0}) + D.box(0, 250, 1920, 340, R2.B, {r: 0, o: .28 * d.k("When it's up", .4)}) + D.text('Verstappen leads', 960, 440, {s: 92, c: '#fff', w: 800})},
+{draw: d => R2.season(d, .9, {label: 0}) + D.box(0, 590, 1920, 340, R2.O, {r: 0, o: .28}) + D.text('Hamilton leads', 960, 790, {s: 92, c: '#fff', w: 800})},
+{photo: P('hamilton-flag.jpg'), zoom: [1.02, 1.12], title: 'Lewis Hamilton', small: 'Seven titles. One more and he stands alone', over: d => D.box(0, 850, 1920, 230, R2.N, {r: 0, o: .82}) + Array.from({length: 8}, (_, i) => D.circ(430 + i * 150, 965, 52, i < 7 ? R2.O : 'none', {line: i < 7 ? R2.O : '#fff', lw: 6, o: i < 7 ? clamp01(d.k('seven titles', 1.2) * 7 - i) : d.k('One more', .4)})).join('')},
+{photo: P('verstappen-walk.jpg'), zoom: [1.1, 1.24], origin: '45% 45%', title: 'Max Verstappen', small: '23 years old. No titles yet'},
+{draw: d => R2.season(d, 1 * d.k('wins the first race', .8) + 1 * d.k('Verstappen wins the second', .8) + 3 * d.k('and after five', 1.5))},
+{photo: P('austin-redbull.jpg'), zoom: [1.1, 1.24], origin: '55% 65%', title: 'Azerbaijan', small: 'A tyre fails at full speed', titleAt: 'when a tyre', over: d => R2.stamp('INTO THE WALL', 960, 600, d.k('in the wall', .3))},
+{draw: d => R2.season(d, 5 + d.k('scores nothing', 1)) + R2.plate('0 points each', 1420, 420, {s: 72, o: d.k('scores nothing', .4)}), title: 'A gift, wasted', titleAt: 'a mistake of'},
+{draw: d => R2.season(d, 6 + 3 * d.k('wins the next three', 2.4)), title: 'Three in a row', titleAt: 'the next three'},
+{photo: P('austin-verstappen.jpg'), zoom: [1.02, 1.12], title: '32 points clear', small: 'More than a whole race win', titleAt: 'points clear'}
+]);
+</script>

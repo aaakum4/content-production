@@ -1,0 +1,17 @@
+<!-- assets/media/austin-battle.jpg --><!-- assets/media/hamilton-crowd.jpg --><!-- assets/media/hamilton-flag.jpg --><!-- assets/media/yas-night.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+Film([["This is the crash", 1], ["And neither of the men", 1], ["It was a car in", 1], ["Five laps from", 1], ["Until that moment", 1], ["Lewis Hamilton was about", 1], ["Minutes later he'd", 1], ["and the rule book", 1], ["To see how one lap", 1]], [
+{draw: d => { const k = clamp01(d.t / 2.2), h = clamp01((d.t - 2.0) / .5), x = R2.mix(200, 1290, k), y = R2.mix(820, 560, k * k), q = d.t > 2 ? 7 * Math.exp(-(d.t - 2) * 3) * Math.sin(d.t * 60) : 0; return `<g transform="translate(${q} ${q})">` + D.path('M1400,80 L1480,1000', '#59636c', 34) + R2.f1(x, y, -14 + 46 * h, '#8b96a0', 1.9, '6') + Array.from({length: 9}, (_, i) => D.circ(1360 - 190 * h * Math.cos(i * 1.3) * (i % 3 + 1) * .5, 560 + 210 * h * Math.sin(i * 2.1), 9 + i % 4 * 3, '#dfe4e8', {o: h * (1 - clamp01((d.t - 2.6) / 2) * .6)})).join('') + '</g>'; }, title: 'The crash that decided it', titleAt: 'decided the 2021'},
+{photo: P('austin-battle.jpg'), zoom: [1.02, 1.14], origin: '50% 70%', title: 'Neither of these two was involved', small: 'Hamilton and Verstappen, 2021'},
+{draw: d => { const P0 = [[1380, 920], [900, 920], [420, 920], [260, 780], [420, 640], [1000, 650], [1180, 520], [1120, 330], [620, 300], [500, 200]], e = clamp01(d.k('fifteenth place', .5)); return D.path('M1480,920 H420 Q240,920 240,780 Q240,640 420,640 H1000 Q1190,640 1180,500 Q1170,330 1000,325 H700 Q500,320 520,210 Q540,120 720,120 H1500 Q1720,120 1720,330 V720 Q1720,920 1480,920', '#3b4650', 46) + D.circ(1560, 122, 25, R2.O) + D.text('1st', 1560, 70, {s: 40, c: '#ffb066'}) + D.circ(1390, 120, 25, R2.B) + D.text('2nd', 1390, 70, {s: 40, c: '#8fabff'}) + D.circ(1000 - 50 * d.t, 922, 25, '#c3cbd1') + D.text('15th', 1000 - 50 * d.t, 1012, {s: 64, c: '#fff', w: 800, o: .4 + .6 * e}); }},
+{photo: P('yas-night.jpg'), zoom: [1.02, 1.12], origin: '45% 80%', title: 'Five laps to go', small: 'The last race of the year'},
+{photo: P('hamilton-crowd.jpg'), zoom: [1.02, 1.14], origin: '70% 80%', title: 'Until then, it was over', titleAt: 'it was over'},
+{photo: P('hamilton-flag.jpg'), zoom: [1.02, 1.12], origin: '50% 50%', title: 'More titles than anyone in history', titleAt: 'more championships'},
+{draw: d => { const a = d.k("he'd lost it", .4), b = d.k('was replaced', .4); return R2.stamp('TITLE LOST', 960, 380, a) + R2.stamp('RACE DIRECTOR OUT', 960, 690, b, '#59636c'); }},
+{draw: d => { const k = d.k('was changed', .5); return D.box(560, 130, 800, 820, '#fff', {r: 18, line: '#c3cbd1'}) + Array.from({length: 11}, (_, i) => D.box(650, 220 + i * 62, 620 - (i * 97) % 190, 20, '#d5dbe0', {r: 6})).join('') + D.path('M640,540 H1290', R2.O, 14, {o: k}) + D.path('M640,602 H1180', R2.O, 14, {o: k}); }, day: 1, title: 'Rules rewritten', titleAt: 'was changed'},
+{draw: d => R2.season(d, d.p * 22, {label: 0}), title: 'Nearly nine months earlier', titleAt: 'nearly nine months'}
+]);
+</script>
