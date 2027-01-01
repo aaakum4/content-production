@@ -1,0 +1,66 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 47.979,
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "start": 0.0,
+   "duration": 47.979,
+   "sha256": "f5bb10caf8e3cc0dbde6b773e04862d5fe054752a85e99bab04ea2f822d1ad97",
+   "take": "ce4fab940593698e03376788244c876fd53c8eded10e97c623b0cb8526d9a40f",
+   "paragraphs": [
+    {
+     "text": "That smell when it rains? It isn't the rain. A lot of it's bacteria.",
+     "spoken": "That smell when it rains? It isn't the rain. A lot of it's bacteria.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.906
+    },
+    {
+     "text": "There are bacteria living in the soil, and they make a chemical called geosmin. That's the earthy bit of the smell. You just can't smell much of it while it's stuck in the ground.",
+     "spoken": "There are bacteria living in the soil, and they make a chemical called jee-oz-min. That's the earthy bit of the smell. You just can't smell much of it while it's stuck in the ground.",
+     "seed": 7,
+     "start": 4.356,
+     "duration": 10.636
+    },
+    {
+     "text": "Then a raindrop lands. It traps tiny bubbles of air underneath it. They shoot up through the drop, and pop, like a fizzy drink. And they throw the smell into the air.",
+     "spoken": "Then a raindrop lands. It traps tiny bubbles of air underneath it. They shoot up through the drop, and pop, like a fizzy drink. And they throw the smell into the air.",
+     "seed": 7,
+     "start": 15.442,
+     "duration": 9.783
+    },
+    {
+     "text": "It works best when the rain's light. Heavy rain hits too hard to make the bubbles.",
+     "spoken": "It works best when the rain's light. Heavy rain hits too hard to make the bubbles.",
+     "seed": 7,
+     "start": 25.675,
+     "duration": 4.677
+    },
+    {
+     "text": "And your nose is ridiculously good at it. You can pick it up at less than one part in a billion.",
+     "spoken": "And your nose is ridiculously good at it. You can pick it up at less than one part in a billion.",
+     "seed": 7,
+     "start": 30.803,
+     "duration": 5.572
+    },
+    {
+     "text": "Two Australian scientists gave the smell a name, in 1964. Petrichor.",
+     "spoken": "Two Australian scientists gave the smell a name, in 1964. Petri-core.",
+     "seed": 7,
+     "start": 36.825,
+     "duration": 4.964
+    },
+    {
+     "text": "So next time somebody says they can smell rain, they're right. They're smelling what it just dug up.",
+     "spoken": "So next time somebody says they can smell rain, they're right. They're smelling what it just dug up.",
+     "seed": 7,
+     "start": 42.238,
+     "duration": 5.741
+    }
+   ]
+  }
+ ]
+}
