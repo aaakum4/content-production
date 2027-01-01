@@ -1,0 +1,37 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,7.7,photo,"Nose on. A 100-litre counter starts draining on the first word, in real time","A Bugatti Veyron photo, nose on. A fuel gauge and a 100-litre counter start draining in the corner on the first word, in real time"
+01-hook,2,9.4,drawing,The counter drops. A line creeps north out of Sydney,"The counter drops. In the other corner, a line creeps north out of Sydney"
+01-hook,3,15.0,drawing,A list slides in and runs off the bottom of the screen. The number stamps down,"The map fades down. A list slides in, and keeps going off the bottom of the screen. Number: 500"
+02-the-promise,1,16.9,drawing,A spotlight on an empty stage. Three promises stamp down,"Geneva, 2000. A stage, a spotlight, a car with nothing under its skin yet. Three numbers stamp down: 1,001 PS (987 hp), 400 km/h, “comfortable enough for the opera”"
+02-the-promise,2,10.3,drawing,The show car's engine is crossed out. A new outline draws in its place,"The engine bay of the show car. Label: 1999 concept, 18 cylinders, 555 PS. It's crossed out. A new outline: 16 cylinders, 4 turbos"
+02-the-promise,3,9.7,drawing,"Racetrack from above, a full fence of people. The dot goes round, and round on the spot","August 2003. A racetrack from above, a crowd along the fence. The dot goes round, and round again, on the spot"
+02-the-promise,4,9.0,drawing,The list lands on a desk in front of one man,"A desk. The list lands on it. Name: Wolfgang Schreiber, chief engineer"
+03-problem-one-feed-it,1,8.4,photo,"The real engine, then our model: two narrow V8s slide onto one crankshaft","Problem 1: feed it. 3D: two narrow V8s slide together onto one crankshaft. Label: 16 cylinders, 8 litres, 4 turbos"
+03-problem-one-feed-it,2,11.0,drawing,"A water bottle drops into the engine every four seconds, in time with the counter","A bottle of water drops into the engine every four seconds, in time with the gauge"
+03-problem-one-feed-it,3,15.3,drawing,"New pumps click in. Problem one is crossed out. The counter jumps, then settles","New pumps click in. Problem 1 is crossed out. The gauge in the corner drops faster, as a joke, then settles back"
+03-problem-one-feed-it,4,8.0,drawing,An empty public road with a red cross over it,"A public road, empty. A red cross over it"
+04-problem-two-cool-it,1,6.4,3d,The engine runs. One thin slice of fuel turns blue. The rest glows orange,Problem 2: cool it. The engine runs. A thin slice of the fuel turns blue for movement. The rest glows orange
+04-problem-two-cool-it,2,12.6,drawing,"The engine on a stand in a test room. Fans strain, walls glow","A test room. The engine on a stand, extractor fans straining, the walls glowing. Label: new test room needed"
+04-problem-two-cool-it,3,19.6,3d,"The bodywork goes see-through. Ten radiators light up, one by one","The bodywork goes see-through. Ten radiators light up, one by one"
+04-problem-two-cool-it,4,2.8,drawing,Problem two crossed out. The counter takes over the frame,"Problem 2 crossed out. The gauge: how much is left, live"
+05-problem-three-the-air,1,11.7,drawing,"A hand out of a car window, pushed back harder as the speed doubles",Problem 3: the air. A hand out of a car window at 50 km/h. Then at 100. The hand is pushed back harder
+05-problem-three-the-air,2,6.4,drawing,Streaks of air thicken. A power bar grows eight times longer,Streaks of air thicken as the speed climbs. A bar of power grows eight times longer
+05-problem-three-the-air,3,20.6,photo,"The real dashboard, then our dial: the needle sits low, then swings right round","The power dial from the dashboard. At 250 km/h: 270 PS. Then the needle swings to 1,001 PS"
+06-problem-four-it-wants-to-fly,1,12.6,3d,Side view. Air runs over the roof. The wheels go light and the arrows under it turn orange,"Problem 4: it wants to fly. Side view. Air runs over the curved roof. The wheels go light, and the arrows under the car turn orange"
+06-problem-four-it-wants-to-fly,2,9.7,photo,The wing rises. Heavy blue arrows press down on it,The wing rises. Heavy blue arrows press the car down. 350 kg
+06-problem-four-it-wants-to-fly,3,10.3,drawing,"Same wing from the front. The needle climbs, slows and stops short","The same wing, from the front. The speedometer climbs, slows, and stops at 375"
+06-problem-four-it-wants-to-fly,4,13.3,drawing,"A calendar, and two arrows pulling against each other","A calendar: March 2005. Two arrows pull against each other: grip, speed"
+07-the-key,1,3.4,3d,Extreme close-up. A key slides into a lock on the floor by the seat,Close on a key. It slides into a lock on the floor beside the seat
+07-the-key,2,11.7,drawing,"A checklist ticks down. Tyre pressures blink orange, then pass","The car checks itself: a list ticks down. Tyre pressures blink orange, then pass"
+07-the-key,3,11.7,3d,"The body sinks, the wing folds, flaps close. The 350 drains away",Side view. The body sinks: 125 mm becomes 65 mm. The wing folds nearly flat. Flaps close underneath. The 350 drains to almost zero
+07-the-key,4,13.0,3d,"Arrows gone. Just the car, the road and the wind","The blue arrows are gone. Just the car, the road, and the wind"
+08-the-run,1,7.0,drawing,A forest from above with one dead-straight side,Map: a test track in a German forest. One side is dead straight. Label: Ehra-Lessien
+08-the-run,2,8.4,3d,"Over the driver's shoulder. 300, 350, 375. It hesitates. The sound drops out","April 2005. Over the shoulder, in 3D. The speedometer: 300, 350, 375. It hesitates. The picture goes quiet"
+08-the-run,3,10.0,drawing,"It keeps going. 390, 400, then the stamp lands","It keeps going. 390. 400. Then a stamp: 407 km/h, official"
+08-the-run,4,4.7,drawing,The whole list scrolls by crossed out. One line isn't,"Problem 4 crossed out. The list scrolls by, all of it crossed out. Except one line"
+09-the-last-problem,1,12.6,photo,"Real wheel first, then our tyre spins until the spokes vanish and the tread pulls outwards",Slow 3D wheel. It spins up until the spokes vanish. The tread is pulled outwards
+09-the-last-problem,2,17.9,drawing,"Two clocks side by side, one of them with a question mark","Two clocks side by side. Fuel: 12 minutes. Tyres: “about 15”, “about 30”, with a question mark"
+09-the-last-problem,3,7.4,drawing,"Your own gauge fills the screen. Distance from Sydney, live","Your own gauge fills the screen. Distance from Sydney, live. About half the tank is gone"
+09-the-last-problem,4,14.6,3d,The clock fast-forwards and says so. Needle on empty. The car coasts in silence,"The clock fast-forwards, and says so. The needle hits empty. The engine cuts. The Veyron coasts in silence"
+09-the-last-problem,5,7.7,drawing,"The tyre clock is still running. Then it stops, with time left on it",The tyre clock is still running. It has minutes left. It stops
+09-the-last-problem,6,2.4,drawing,Black. Two small words in the middle,"Black. Two words, small, in the middle: safety feature"

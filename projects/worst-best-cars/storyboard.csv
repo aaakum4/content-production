@@ -1,0 +1,31 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,3.7,drawing,A blue dot flies along an endless straight. The speed climbs fast,A record car as a blue dot on a long straight road. The speed climbs: 503 km/h
+01-hook,2,12.0,photo,"Hard cut. The real car stuck in a narrow street, bin truck drawn in front","Hard cut. A Bugatti Chiron photo, in a narrow street, behind a bin truck drawn in the same style. Speed: 6 km/h"
+01-hook,3,8.4,drawing,A blank receipt prints down the right edge. It stays for the whole video,A blank receipt starts to print down the right of the screen. It stays there for the whole video
+02-the-number,1,10.3,drawing,A line climbs year by year. Each new car steps it up,"A graph climbs. 2005, Bugatti Veyron, 407 km/h. 2010, Veyron Super Sport, 431"
+02-the-number,2,15.6,photo,The line carries on over the real car. Small arrows point both ways to show an average,"2017, Koenigsegg Agera RS, 447. 2021, SSC Tuatara, 455. Small arrows pointing both ways"
+02-the-number,3,20.9,drawing,"Two dotted bars, one way only, rise past the solid ones","A dotted line for one-way runs. 2019, Bugatti Chiron prototype, 490. 2026, Yangwang U9 Xtreme, 503"
+02-the-number,4,6.4,drawing,"The gap between first and last fills in, slowly",The gap between the first bar and the last one fills in: about 95 km/h
+03-a-normal-week,1,10.3,photo,Labels land on their words. A day planner opens beside the car,"Photo: a Bugatti Chiron. Label: 1,500 PS (1,479 hp). A day planner opens beside it"
+03-a-normal-week,2,15.0,3d,The nose opens. A cabin bag drops in and fits. A second bag bounces out,A cabin bag slides into the nose. It fits. A second shopping bag arrives and doesn't. Label: 44 litres
+03-a-normal-week,3,11.0,drawing,City traffic from above. Two fuel bars drop at very different speeds,"City traffic from above. A fuel bar fills in beside a small hatchback's. Labels: 44.6 L per 100 km, low-speed part of the official test. Small car, about 7"
+03-a-normal-week,4,14.0,drawing,The nose creeps up to a speed bump and stops. First line prints on the receipt,A driveway. The car's nose meets the slope. Label: nearly 2 tonnes. The receipt gets its first line: fuel
+04-the-bill,1,7.7,drawing,The receipt jerks down and starts printing for real,"The receipt prints faster. Label at the top: prices reported in 2023, in US dollars"
+04-the-bill,2,13.0,drawing,"Three lines print, one per sentence","Lines print: yearly service 11,500. Four-year service 34,000. Brakes 47,400"
+04-the-bill,3,5.7,drawing,"A key drops, skitters across the floor and under a sofa","A small key drops on the floor and skitters under a sofa. The receipt: 13,547"
+04-the-bill,4,11.0,drawing,Two huge lines print. Hold on the last digit,"Two big lines print: gearbox 185,000. Engine 856,406"
+04-the-bill,5,15.3,drawing,One line gets a question mark. The big number is crossed out,"One line on the receipt gets a question mark. Label: headlights, in euros. 150,000 crossed out, 25,000 each written in"
+05-the-tyres,1,7.4,photo,Everything else fades. Slow push in on one tyre,Slow push in on a tyre. Everything else fades
+05-the-tyres,2,13.3,drawing,The needle sweeps to 420 and hits a wall,The speedometer reaches 420 and hits a wall. Label: limited
+05-the-tyres,3,15.9,drawing,The valve on a kitchen scale. The wheel spins up and the scale swings round,A tiny metal tyre valve on a kitchen scale: 18 g. The wheel spins up. The scale swings to 55 kg
+05-the-tyres,4,10.3,3d,A huge machine with a spinning drum. A tyre presses on it,"A huge machine with a spinning drum. Label: source, Michelin"
+05-the-tyres,5,19.9,drawing,"Three limits on one line, and one that exists only on a computer","The 490 km/h prototype. Then the version you could buy, with the limiter at 440"
+06-who-buys-them,1,12.0,drawing,"Garages from above, row after row, pulling back until they fill the screen","A row of garages, seen from above. They keep going. 84 doors"
+06-who-buys-them,2,15.6,3d,One door rolls up. The car is inside. It rolls down again,One garage door opens. The Chiron is inside. It closes again
+07-the-electric-one,1,7.7,photo,"Real car, labelled as the standard one","A Yangwang U9 photo. Label: the standard car, not the record one"
+07-the-electric-one,2,17.3,drawing,"A closed desert highway, straight to the horizon. The dot runs along it",A closed highway in the desert. The dot runs along it. Label: 30 cars
+08-the-one-that-was-used,1,11.0,drawing,The receipt reaches the floor and stops. Total hidden,The receipt reaches the floor and stops. Total: hidden
+08-the-one-that-was-used,2,12.0,drawing,The odometer spins up while a tiny car circles the globe four times,"An odometer spins up: 175,797 km. Label: reported January 2026. Small car circling the globe more than four times"
+08-the-one-that-was-used,3,14.0,photo,"The same car, graded dusty. Label fades up",The car is dusty. Label: reported to be Bugatti's own test car
+08-the-one-that-was-used,4,13.3,drawing,"The climbing line comes back. Under it, a tyre, a brake and a fan light up","The climbing graph returns. Under it, smaller things light up: a tyre, a brake, a cooling fan"
+08-the-one-that-was-used,5,7.7,photo,Back behind the bin truck. It turns off. Clear road. The light goes red,"The Chiron, back behind the bin truck. The bin truck turns off. The road ahead is clear. The light goes red"

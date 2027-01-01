@@ -1,0 +1,35 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,12.3,photo,Full-screen painted map. The camera dives in and follows the red road,"The 1927 painted map, full screen. The camera drops into it and follows the road"
+01-hook,2,1.8,drawing,Shadows of raised hands on a wall. Most go up against him,"A show of hands, drawn in shadow. Most go up against him"
+01-hook,3,12.3,photo,"Same map, further in. One corner, far round the back, glows orange","The map again. One corner, far round the back, glows orange"
+02-why-it-exists,1,15.0,drawing,"Empty hills. One road draws itself over them, curling back on itself","Empty German hills. A road draws itself, curling back and forth. Label: 1925"
+02-why-it-exists,2,10.0,drawing,"Period-style drawing: a car, people on the grass, trees at the edge","Period-style drawing: cars, spectators on the grass, trees at the edge"
+02-why-it-exists,3,8.7,drawing,The gate lifts and an ordinary family car rolls in,A gate opens. An ordinary family car drives in
+03-one-lap,1,8.4,3d,"A ribbon of track hangs in the dark, rising and falling. One dot sets off","3D ribbon of the track, hung in space. It rises and falls. A dot sets off"
+03-one-lap,2,9.4,3d,The ribbon tilts until the drop is obvious,The ribbon tilts to show the drop. Label: about 300 m
+03-one-lap,3,12.0,3d,"Two counters follow the dot. One stops at 73, one runs on past 150",Corners count up as the dot passes: 73. Then a second counter runs on past 150
+03-one-lap,4,10.3,3d,The far side goes dark and wet while the near side stays sunny,The far side of the ribbon goes dark and wet. The near side stays sunny
+03-one-lap,5,8.0,photo,Real car at Brünnchen. Fog rolls in until it fills the frame,Photo: a car at Brünnchen. Then fog fills the frame
+04-the-man-who-mastered-it,1,11.3,photo,"Hold on him, then the clock runs up in the corner","Photo: Niki Lauda, 1975. Clock runs to 6:58.6"
+04-the-man-who-mastered-it,2,5.7,3d,The dot runs the whole lap in one go. Speed sits in the corner,The dot runs the lap. Average speed: 196 km/h
+04-the-man-who-mastered-it,3,26.5,drawing,"The map flattens into a long strip. Marshal dots, with big dark gaps between them","Lauda's photo dims. A long map of the track. Small dots for marshals, with big dark gaps between them"
+05-the-vote,1,9.4,drawing,"Five names fade up, one under another. Silence under them","Names appear quietly, one under another"
+05-the-vote,2,11.0,drawing,The track empties. Barriers rise and bumps flatten,"Year: 1970. The track empties. Barriers go up, bumps flatten"
+05-the-vote,3,11.0,drawing,"A plain room. Five chairs. Three hands go one way, two the other","A plain room. Five chairs. Three hands one way, two the other"
+05-the-vote,4,5.4,drawing,"The same five chairs, empty. Hold","The five chairs, empty"
+06-first-of-august,1,6.1,drawing,"Tarmac changes under the dot: wet, dry, wet","Wet tarmac, then dry, then wet. A map of the lap with patches of blue"
+06-first-of-august,2,9.7,drawing,"The dot reaches the glowing corner on lap two and stops. No crash, no sound",The dot is on its second lap. It reaches the glowing corner and stops. No crash is shown
+06-first-of-august,3,12.0,drawing,Four dots stop beside it. Four names appear,"Four small dots stop beside it. Names: Edwards, Lunger, Ertl, Merzario"
+06-first-of-august,4,18.9,drawing,"Just the empty road, quiet, held still",Quiet. The empty road
+06-first-of-august,5,7.0,drawing,A calendar flips through six weeks and lands on Monza,A calendar turns. Six weeks. Monza. Finishing position: 4th
+07-it-should-have-closed,1,17.6,drawing,"A small group walks the empty track, seen from behind",A small group walks the empty track. Label: March 1977
+07-it-should-have-closed,2,9.4,photo,"Real queue, seen in a mirror. Cut along hatchbacks, vans and sports cars","The gate from 1927 again. A modern queue: hatchbacks, vans, sports cars"
+07-it-should-have-closed,3,13.6,drawing,A ticket prints with two prices,A ticket prints. 2027: €30 Monday to Thursday. €40 Friday to Sunday and public holidays
+07-it-should-have-closed,4,20.6,drawing,Rules appear beside an animated lap. A motorbike turns off to the other circuit,"Rules appear beside an animated lap: overtake on the left, no racing, no timing. A motorbike turns off towards the Grand Prix circuit"
+08-the-clock,1,12.0,3d,"Night. Five dots line up at the start, one colour each","Night. Five dots line up at the start of the ribbon, one colour each"
+08-the-clock,2,21.9,3d,"They set off together, each with its time and what kind of car it is","The dots set off together. Each one has two labels, its time and its type. AMG One 6:29, road car. Ford GT Mk IV 6:15, track only, in the prototype class. Porsche 956 6:11, race car, 1983. VW ID.R 6:05, electric prototype. Porsche 919 Evo 5:19, prototype"
+08-the-clock,3,13.0,3d,One dot pulls clear on its own. The clock stops,The leading dot pulls away on its own. Clock stops: 5:19.546
+08-the-clock,4,8.4,3d,"A sixth dot, a small hatchback with no clock, is still on its first climb",A sixth dot starts. It's a small hatchback. No clock on it. It's still on its first climb as the others finish
+09-he-was-right,1,13.0,photo,"Back to him, then the corner near Bergwerk today, quiet","Lauda's photo again. Then the corner near Bergwerk, today, quiet"
+09-he-was-right,2,14.3,3d,The ribbon turns slowly in the dark with tiny headlights moving along it,"The ribbon turns slowly in the dark, tiny headlights moving along it"
+09-he-was-right,3,4.1,drawing,A hand passes a ticket through a car window. The barrier lifts. Cut to black,A hand passes a ticket through a car window. The barrier lifts. Cut to black

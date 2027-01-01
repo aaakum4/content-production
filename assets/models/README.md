@@ -30,6 +30,9 @@ Made for the gearbox to wheels episodes. Speeds come from the teeth or the geome
 
 | File | Shows |
 | --- | --- |
+| `studio.js` | Adds soft studio light, real shadows and metal, paint, rubber and glass to `stage.js`. `shoot()` renders a still |
+| `ls2.js` | LS2 V8, inside and out, turned by `S.turn`. First pass, needs `studio.js` |
+| `ute79.js` | 79 Series dual cab, standard or fully built. First pass, needs `studio.js` |
 | `stage.js` | The shared 3D camera, light, blue highlights, labels and gear teeth. The four models below need it |
 | `gearbox.js` | Six-speed manual with tooth counts that match the Supra's ratios to 0.1%. Reverse is left out |
 | `joint.js` | `Joint`: a driveshaft with one or two universal joints and the real speed wobble. `BallJoint`: a constant velocity joint with a boot |

@@ -16,7 +16,20 @@ Build the engine from these numbers. Anything not listed comes from the referenc
 | Cam sensor | In the front timing cover | [Street Machine](https://www.streetmachine.com.au/?p=11094) |
 | Throttle | Electronic, no cable | Street Machine |
 
-Still to find: cam lift, rocker ratio, pushrod length, lifter size, overall length, width and height.
+| Bank offset | 24.1 mm, left bank forward | As built |
+| Block | 519 mm long, 460 mm wide | As built |
+| Head height | 120.2 mm | As built |
+| Valve angle, rocker ratio | 15 degrees, 1.7 | As built |
+| Pushrod, lifter | 7.385 in long, 0.842 in wide | As built |
+| Cam to crank | 4.914 in | As built |
+| Main and rod journals | 2.559 and 2.100 in | As built |
+
+"As built" rows came from parts makers' pages and owner lists. Confirm each against a second source before the final.
+
+## Built so far
+`assets/models/ls2.js`, a first pass. Everything turns from one number, `S.turn`. Not yet compared with real photos, and not yet approved by the owner. Simplified: casting marks, wiring loom, sensor plugs, hoses, and the exact shape of the covers and manifold.
+
+Still to find: cam lift, overall length, width and height.
 
 ## Must be right
 - The left and right banks are offset along the crank, because rods share a journal in pairs.

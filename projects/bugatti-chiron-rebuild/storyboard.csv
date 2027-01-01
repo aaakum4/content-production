@@ -1,0 +1,35 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,8.7,3d,"Purple, unbadged, nose crushed. Slow push in through hanging airbags","3D: a purple hypercar, unbadged, nose crushed, airbags hanging. Label: one of 60"
+01-hook,2,11.0,drawing,"Split screen: a small workshop in Miami, a white factory in France, a thin line between","Split screen. Left, a workshop in Miami. Right, a factory in France. A thin line between them"
+01-hook,3,11.7,3d,"Hundreds of parts drift off the outline. Most stay grey, a few turn blue",The purple car's outline. Hundreds of parts float away from it. Most are grey. A few turn blue
+02-the-wreck,1,8.7,photo,"Another Pur Sport, labelled. Then ours appears with the damage fading on. No crash shown","The car whole again for a second, then the crash damage appears part by part. No crash is shown"
+02-the-wreck,2,11.7,3d,Labels land on the damage as it's named,"Labels land on the damage: nose, every airbag, gearbox housing"
+02-the-wreck,3,10.3,drawing,"A cheque, then an auction paddle goes up with the price on it","A cheque, then an auction paddle. Price: about US$1.9 million"
+02-the-wreck,4,15.9,drawing,A phone rings out. A padlock closes over the car's number,A phone with no answer. A padlock closes over the car's number. Label: reported
+03-the-other-side,1,8.4,drawing,Plain silhouette. The factory side of the screen lights up,"Photo or plain silhouette: Bugatti's boss, Mate Rimac. The factory side of the screen lights up"
+03-the-other-side,2,17.3,3d,The car turns to glass. The carbon middle glows orange,The car goes see-through. The carbon middle glows orange. Label: possible damage
+03-the-other-side,3,17.3,3d,A dashboard at −20 °C. The airbag pushes up under stiff leather and is slowed,"A dashboard at minus 20. An airbag pushes up under stiff leather, and is slowed down"
+03-the-other-side,4,25.2,drawing,"Two estimates, then a plane to France. Neither is a bill","Two price tags: US$1.7 million, then US$600,000 to US$700,000. Label: reported. A plane to France"
+04-cut-in-half,1,9.4,3d,The car on an ordinary lift. A dotted line drops in behind the seats,The purple car on an ordinary two-post lift. A dotted line appears right behind the seats
+04-cut-in-half,2,4.7,drawing,A world map with two dots on it,World map. Two dots. Label: two places
+04-cut-in-half,3,9.0,3d,A bin's wheeled base rolls in and the back half of the car settles on it,The wheeled base of a rubbish bin rolls in from the side. The back half of the car settles onto it
+05-the-parts,1,9.0,drawing,A parts board. Each part slides into a slot with where it came from,"A parts board. Each part slides into a slot, with a label for where it came from"
+05-the-parts,2,11.0,drawing,"Three slots fill, one per sentence","Three slots fill: bonnet latch, Volkswagen Touran. Cooling fan motor, Audi A3. Grille mesh, Amazon"
+05-the-parts,3,23.2,drawing,An airbag slides to its slot and stops short. A question mark,An airbag slides towards its slot and stops. A question mark. Label: same part number
+05-the-parts,4,11.7,3d,"Body panels fly in from every side and lock on. Paint sweeps over, front to back","The body panels fly in, all at once. Label: reported, US$700,000. The car turns purple"
+06-the-windscreen,1,8.7,3d,"Finished, apart from a hole where the windscreen should be. Wind noise","The finished car, with a hole where the glass should be. Wind noise"
+06-the-windscreen,2,13.0,drawing,"Five sheets in a rack. Four crack, one after another. One doesn't",A rack of glass. Four screens crack. One doesn't
+06-the-windscreen,3,12.3,3d,"A scanner line sweeps the hole, then a sheet of glass bends over a mould",A scanner sweeps over the hole. A sheet of glass bends over a mould
+06-the-windscreen,4,1.8,3d,The new screen lowers in and drops home with a soft click,The new screen lowers in. It drops into place with a soft click
+07-the-misfire,1,7.7,3d,"It pulls away beautifully. The revs climb, an orange light flashes, and the sound falls flat","The purple car pulls onto a road. The revs climb. At the top, an orange light flashes and the sound goes flat"
+07-the-misfire,2,22.9,3d,"Sixteen cylinders from above. Three, four and eleven glow orange","The engine from above. Sixteen cylinders. Three glow orange: 3, 4 and 11"
+07-the-misfire,3,8.7,drawing,Sixteen plugs come out one by one and line up. Several are black and wet,"Sixteen spark plugs come out, one by one, and line up on a bench. Several are black and wet"
+07-the-misfire,4,12.6,drawing,"An engine starts, stops, starts, stops. Black creeps up the tip each time","An engine starts, and stops. Again. Again. Black builds up on the tip of a plug"
+07-the-misfire,5,9.4,drawing,An unbranded counter. Sixteen small boxes. One price,"A parts counter, unbranded. Sixteen small boxes. Price: US$729"
+07-the-misfire,6,8.4,3d,"The rev counter climbs, passes the point where it failed, and keeps going","The rev counter climbs, passes the point where it failed, and keeps going"
+08-who-owns-it,1,8.0,drawing,"A house key, a phone, a car key. A padlock closes over each in turn","A house key, a phone and a car key on a pale table. A padlock closes over each one in turn"
+08-who-owns-it,2,12.0,drawing,"Workshop side, then factory side. Equal size, equal time on screen","The workshop side lights up. Then the factory side. Equal size, equal time"
+08-who-owns-it,3,11.3,drawing,A grey second figure walks up to the car holding keys,"A second figure, in grey, walks up to the car with a set of keys"
+09-the-answer,1,7.4,3d,The keys drop into an open hand. The car rolls out into the sun,The keys drop into an open hand. The purple car rolls out into the sun
+09-the-answer,2,11.7,drawing,"A long empty runway. The number stays grey, not lit","A long empty runway. The number 200 mph, in grey, not yet lit. Label: as of 1 January 2027"
+09-the-answer,3,12.0,3d,"Start of the runway, engine ticking over, nobody in it. Cut to black","The car at the start of the runway, engine ticking over. Nobody in it yet. Cut to black"
