@@ -1,0 +1,66 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 43.631,
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "start": 0.0,
+   "duration": 43.631,
+   "sha256": "a6199137d3347075dce517baa5eb27a0c7d923444e39c77400aa771182033f06",
+   "take": "0ff10aab603687d9b289d6442f05fa1578815f2856d922c5231f553c2c78c3c3",
+   "paragraphs": [
+    {
+     "text": "You've seen thousands of pigeons. So when did you last see a baby one?",
+     "spoken": "You've seen thousands of pigeons. So when did you last see a baby one?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 4.001
+    },
+    {
+     "text": "They're up there. City pigeons used to be cliff birds, so they nest on anything that feels like a cliff. Ledges, bridges, the back of a sign.",
+     "spoken": "They're up there. City pigeons used to be cliff birds, so they nest on anything that feels like a cliff. Ledges, bridges, the back of a sign.",
+     "seed": 7,
+     "start": 4.451,
+     "duration": 8.172
+    },
+    {
+     "text": "Most garden birds leave the nest after a couple of weeks. Pigeons stay in the nest for about four. Sometimes six.",
+     "spoken": "Most garden birds leave the nest after a couple of weeks. Pigeons stay in the nest for about four. Sometimes six.",
+     "seed": 7,
+     "start": 13.073,
+     "duration": 6.652
+    },
+    {
+     "text": "Which might be for the best. Because this is what they look like.",
+     "spoken": "Which might be for the best. Because this is what they look like.",
+     "seed": 7,
+     "start": 20.175,
+     "duration": 3.643
+    },
+    {
+     "text": "By the time one comes out, it's nearly full size. So it doesn't look like a baby. It looks like a pigeon.",
+     "spoken": "By the time one comes out, it's nearly full size. So it doesn't look like a baby. It looks like a pigeon.",
+     "seed": 7,
+     "start": 24.268,
+     "duration": 6.001
+    },
+    {
+     "text": "But you can tell. An adult has a shiny green and purple neck, and orange eyes. A young one is duller, with hardly any shine, and its eyes are brown.",
+     "spoken": "But you can tell. An adult has a shiny green and purple neck, and orange eyes. A young one is duller, with hardly any shine, and its eyes are brown.",
+     "seed": 7,
+     "start": 30.72,
+     "duration": 8.486
+    },
+    {
+     "text": "So look again tomorrow. There's probably one right in front of you.",
+     "spoken": "So look again tomorrow. There's probably one right in front of you.",
+     "seed": 7,
+     "start": 39.656,
+     "duration": 3.975
+    }
+   ]
+  }
+ ]
+}
