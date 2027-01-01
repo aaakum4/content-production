@@ -283,7 +283,6 @@ ants,commons,ants trail
 ants,commons-film,ants trail
 flies,commons,Pollenia
 flies,openverse,fly on window
-japan-car-scenes,commons,shakotan
 japan-car-scenes,commons,Nissan Skyline C110 custom
 japan-car-scenes,commons,Daikoku parking area cars
 vip-cars,commons,VIP style car Japan
@@ -312,7 +311,6 @@ ls-engine,commons,Chevrolet Corvette C5
 ls-engine,commons,Holden Commodore SS V8 engine
 ls-engine,openverse,ls1 engine bay
 recorded-voice,commons,human ear anatomy diagram
-recorded-voice,commons,cochlea
 recorded-voice,commons,microphone recording studio
 recorded-voice,commons,skull side view
 crickets,commons,tree cricket
@@ -323,3 +321,7 @@ ants,commons,ants walking in line
 flies,commons,Musca domestica
 flies,commons,cluster fly
 flies,commons,blow fly window
+recording-studio,commons,microphone recording studio
+recording-studio,commons,studio microphone
+recording-studio,openverse,recording microphone
+recording-studio,commons,skull side view
