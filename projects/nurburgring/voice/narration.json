@@ -1,0 +1,335 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 373.937,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 23.988,
+   "sha256": "51c6dccef66bef87a92364b69c3cc37f0da673186b8eb905e7ad744686bca738",
+   "take": "2e3dec2202337f10f2c06cb5311ffca39d5e8ac5fa06c3fc016adb1ce0a857bb",
+   "paragraphs": [
+    {
+     "text": "In 1975, one man drove a lap of this track faster than anyone thought was sensible. A year later, he stood up in front of the other drivers and asked them not to race on it.",
+     "spoken": "In 1975, one man drove a lap of this track faster than anyone thought was sensible. A year later, he stood up in front of the other drivers and asked them not to race on it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.832
+    },
+    {
+     "text": "They voted. He lost.",
+     "spoken": "They voted. He lost.",
+     "seed": 7,
+     "start": 11.282,
+     "duration": 1.708
+    },
+    {
+     "text": "What happened next nearly killed him, and Formula One never raced on it again. It should have finished the place off. So why can you turn up, this year, and drive it in your own car?",
+     "spoken": "What happened next nearly killed him, and Formula One never raced on it again. It should have finished the place off. So why can you turn up, this year, and drive it in your own car?",
+     "seed": 7,
+     "start": 13.44,
+     "duration": 10.548
+    }
+   ]
+  },
+  {
+   "scene": "02-why-it-exists",
+   "file": "02-why-it-exists.flac",
+   "start": 24.788,
+   "duration": 33.225,
+   "sha256": "4c9e9727af4eb262337f7476b076b6ce548031cc9a6f38d5621c2daf6e5a3741",
+   "take": "94a7b88d2e4863938ea7e4b6414da320c475316380e1ae7aad302b0ceb07fb67",
+   "paragraphs": [
+    {
+     "text": "In 1925, Germany wanted somewhere to show off its cars and its drivers. So they went up into the hills, and built a track twenty eight kilometres long. Most modern ones are about five. It went through the forest, and right around a castle.",
+     "spoken": "In 1925, Germany wanted somewhere to show off its cars and its drivers. So they went up into the hills, and built a track twenty eight kilometres long. Most modern ones are about five. It went through the forest, and right around a castle.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 15.262
+    },
+    {
+     "text": "It opened in June 1927, when nobody had worked out what a safe track looked like. So they didn't get it wrong. They just built it before anyone knew.",
+     "spoken": "It opened in June 1927, when nobody had worked out what a safe track looked like. So they didn't get it wrong. They just built it before anyone knew.",
+     "seed": 7,
+     "start": 15.712,
+     "duration": 9.75
+    },
+    {
+     "text": "One more thing, because it matters later. From the very start, when there wasn't a race on, the public could pay and have a go.",
+     "spoken": "One more thing, because it matters later. From the very start, when there wasn't a race on, the public could pay and have a go.",
+     "seed": 7,
+     "start": 25.912,
+     "duration": 7.313
+    }
+   ]
+  },
+  {
+   "scene": "03-one-lap",
+   "file": "03-one-lap.flac",
+   "start": 58.813,
+   "duration": 45.94,
+   "sha256": "bbb3b86d6deaab452cb832c0e30931467696caec4aa1b59694aee24d28180b2e",
+   "take": "17d77a5fe03713d00ff061f6250c54b1fb505c9d026e78a671002fbe3f23a70d",
+   "paragraphs": [
+    {
+     "text": "Here's why drivers are obsessed with it. This is the big northern loop, the Nordschleife, as it is today. Just under twenty one kilometres.",
+     "spoken": "Here's why drivers are obsessed with it. This is the big northern loop, the Nord-shlyfe-uh, as it is today. Just under twenty one kilometres.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.392
+    },
+    {
+     "text": "From the lowest point to the highest is about three hundred metres. That's roughly the Eiffel Tower. You drive up that, and back down it, every lap.",
+     "spoken": "From the lowest point to the highest is about three hundred metres. That's roughly the Eiffel Tower. You drive up that, and back down it, every lap.",
+     "seed": 7,
+     "start": 8.842,
+     "duration": 8.597
+    },
+    {
+     "text": "Officially, it has seventy three corners. Plenty of drivers will tell you it's over a hundred and fifty, and they're not wrong either. It depends where you think one stops and the next one starts.",
+     "spoken": "Officially, it has seventy three corners. Plenty of drivers will tell you it's over a hundred and fifty, and they're not wrong either. It depends where you think one stops and the next one starts.",
+     "seed": 7,
+     "start": 17.89,
+     "duration": 11.362
+    },
+    {
+     "text": "And it's so big that it can be raining on one side and dry on the other. You can come round a corner at full speed, and the weather's changed.",
+     "spoken": "And it's so big that it can be raining on one side and dry on the other. You can come round a corner at full speed, and the weather's changed.",
+     "seed": 7,
+     "start": 29.701,
+     "duration": 8.185
+    },
+    {
+     "text": "Jackie Stewart won here in 1968, in rain and thick fog. He's the one who called it the Green Hell. The name stuck.",
+     "spoken": "Jackie Stewart won here in 1968, in rain and thick fog. He's the one who called it the Green Hell. The name stuck.",
+     "seed": 7,
+     "start": 38.337,
+     "duration": 7.603
+    }
+   ]
+  },
+  {
+   "scene": "04-the-man-who-mastered-it",
+   "file": "04-the-man-who-mastered-it.flac",
+   "start": 105.553,
+   "duration": 39.745,
+   "sha256": "40b1520aac18bd800c58a6a53e9852ccbcdbc0ed048c376f44ff6f6e32e35b2a",
+   "take": "b41ce48a7c81b368c1f94cdcf652c2fa0564cf2aff82c8162dbc1cb6786bb533",
+   "paragraphs": [
+    {
+     "text": "So, Niki Lauda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
+     "spoken": "So, Niki Lowda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.613
+    },
+    {
+     "text": "He averaged a hundred and ninety six kilometres an hour. On a mountain road, with trees.",
+     "spoken": "He averaged a hundred and ninety six kilometres an hour. On a mountain road, with trees.",
+     "seed": 7,
+     "start": 12.063,
+     "duration": 5.117
+    },
+    {
+     "text": "And that's what makes the next part so strange. If anyone could say he wasn't scared of it, it was him. But he could see the problem. Every stretch of a track needs its own marshals, its own fire crew, and a quick way out for an ambulance. This one was so long that it needed about five times as many as a normal one. So if you crashed out at the back, there might be nobody near you.",
+     "spoken": "And that's what makes the next part so strange. If anyone could say he wasn't scared of it, it was him. But he could see the problem. Every stretch of a track needs its own marshals, its own fire crew, and a quick way out for an ambulance. This one was so long that it needed about five times as many as a normal one. So if you crashed out at the back, there might be nobody near you.",
+     "seed": 7,
+     "start": 17.63,
+     "duration": 22.115
+    }
+   ]
+  },
+  {
+   "scene": "05-the-vote",
+   "file": "05-the-vote.flac",
+   "start": 146.098,
+   "duration": 33.336,
+   "sha256": "3466c6ec46d4225c13fbf068b7bf67ae25cce888e7f04469a852c2e56f9d5a96",
+   "take": "ccc2dcd8031d6e6a5f57c2a977d1ac00050dd2515da6aa4a592366c9806a9fab",
+   "paragraphs": [
+    {
+     "text": "It wasn't a good time to be a racing driver. In just over three years before that race, five men had been killed in Formula One cars.",
+     "spoken": "It wasn't a good time to be a racing driver. In just over three years before that race, five men had been killed in Formula One cars.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.738
+    },
+    {
+     "text": "And the drivers had refused to race here before. In 1970 they said no, and it worked. The race went somewhere else, and the owners took out bumps and put up barriers.",
+     "spoken": "And the drivers had refused to race here before. In 1970 they said no, and it worked. The race went somewhere else, and the owners took out bumps and put up barriers.",
+     "seed": 7,
+     "start": 8.188,
+     "duration": 10.514
+    },
+    {
+     "text": "So in 1976, Lauda asked them to do it again. He talked about it years later. The way he remembered it, only five of them voted, and it was three against two.",
+     "spoken": "So in 1976, Lowda asked them to do it again. He talked about it years later. The way he remembered it, only five of them voted, and it was three against two.",
+     "seed": 7,
+     "start": 19.153,
+     "duration": 10.116
+    },
+    {
+     "text": "He'd lost, and he went along with it. So they raced, and so did he.",
+     "spoken": "He'd lost, and he went along with it. So they raced, and so did he.",
+     "seed": 7,
+     "start": 29.719,
+     "duration": 3.617
+    }
+   ]
+  },
+  {
+   "scene": "06-first-of-august",
+   "file": "06-first-of-august.flac",
+   "start": 180.234,
+   "duration": 50.357,
+   "sha256": "06baadd3c0b15f63da634c581f68554b1a3d6beeff4819595330c4d9974a591b",
+   "take": "fe02d07a5b31c3a4137f8e8baa119db66eda5ebdc4a5613726b7252e10c07e51",
+   "paragraphs": [
+    {
+     "text": "The first of August 1976. It had rained before the start, but only on some of it.",
+     "spoken": "The first of August 1976. It had rained before the start, but only on some of it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.584
+    },
+    {
+     "text": "On the second lap, far out near a corner called Bergwerk, Lauda's Ferrari went off the road, hit the bank, and came back across the track on fire.",
+     "spoken": "On the second lap, far out near a corner called Bairg-vairk, Lowda's Ferrari went off the road, hit the bank, and came back across the track on fire.",
+     "seed": 7,
+     "start": 6.034,
+     "duration": 8.762
+    },
+    {
+     "text": "Two cars hit it. And the people who got him out weren't marshals. They were other drivers. Guy Edwards, Brett Lunger, Harald Ertl and Arturo Merzario stopped their own races, and went into the fire.",
+     "spoken": "Two cars hit it. And the people who got him out weren't marshals. They were other drivers. Guy Edwards, Brett Lunger, Harald Airtl and Arturo Mert-zahrio stopped their own races, and went into the fire.",
+     "seed": 7,
+     "start": 15.246,
+     "duration": 11.952
+    },
+    {
+     "text": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving round the rest of the lap would have taken far too long.",
+     "spoken": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving round the rest of the lap would have taken far too long.",
+     "seed": 7,
+     "start": 27.649,
+     "duration": 16.021
+    },
+    {
+     "text": "He was so badly burned that people thought he'd die. Six weeks later, he raced at Monza, and finished fourth.",
+     "spoken": "He was so badly burned that people thought he'd die. Six weeks later, he raced at Monza, and finished fourth.",
+     "seed": 7,
+     "start": 44.12,
+     "duration": 6.237
+    }
+   ]
+  },
+  {
+   "scene": "07-it-should-have-closed",
+   "file": "07-it-should-have-closed.flac",
+   "start": 231.391,
+   "duration": 60.716,
+   "sha256": "9f9f765f78d7666c5c0d336f34c74b4ebf2b229a4149b030174ba21fc3e2fa60",
+   "take": "7b1bef467f7bee27e90933e9a067961ee45e353bdc419ce9b40082753cb34d98",
+   "paragraphs": [
+    {
+     "text": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lauda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
+     "spoken": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lowda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 18.675
+    },
+    {
+     "text": "But the long one never shut. And that old rule from 1927 still held. When there isn't a race on, you can pay and have a go.",
+     "spoken": "But the long one never shut. And that old rule from 1927 still held. When there isn't a race on, you can pay and have a go.",
+     "seed": 7,
+     "start": 19.125,
+     "duration": 8.112
+    },
+    {
+     "text": "This year, a lap costs thirty euros from Monday to Thursday, and forty from Friday to Sunday, or on a public holiday. You need a road-legal car and a licence. You don't need to have ever been on a racetrack.",
+     "spoken": "This year, a lap costs thirty euros from Monday to Thursday, and forty from Friday to Sunday, or on a public holiday. You need a road-legal car and a licence. You don't need to have ever been on a racetrack.",
+     "seed": 7,
+     "start": 27.687,
+     "duration": 12.012
+    },
+    {
+     "text": "It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get a few guided training days here, and their own sessions on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.",
+     "spoken": "It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get a few guided training days here, and their own sessions on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.",
+     "seed": 7,
+     "start": 40.149,
+     "duration": 20.567
+    }
+   ]
+  },
+  {
+   "scene": "08-the-clock",
+   "file": "08-the-clock.flac",
+   "start": 292.907,
+   "duration": 53.49,
+   "sha256": "0a7b3f75525e2176dad670479affa6b230fd45c4d524d257b41b29d7fc76ae18",
+   "take": "00130ab65e0640a88e7eeb07c0f61fecb73e86d06beff29ec7f6969da6dfb2dd",
+   "paragraphs": [
+    {
+     "text": "Meanwhile, the car companies worked out that one lap here is the best advert there is. So let's line some of them up. It isn't a fair fight, because they're completely different kinds of car.",
+     "spoken": "Meanwhile, the car companies worked out that one lap here is the best advert there is. So let's line some of them up. It isn't a fair fight, because they're completely different kinds of car.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.215
+    },
+    {
+     "text": "The Mercedes AMG One is a road car, and it's the fastest one that's been round here. Six twenty nine. This Ford did six fifteen in 2026, but you can't drive it on the road. The one at six eleven is a proper racing car, from 1983, and nobody beat it for thirty five years. And that's an electric Volkswagen, built just for setting records.",
+     "spoken": "The Mercedes AMG One is a road car, and it's the fastest one that's been round here. Six twenty nine. This Ford did six fifteen in 2026, but you can't drive it on the road. The one at six eleven is a proper racing car, from 1983, and nobody beat it for thirty five years. And that's an electric Volkswagen, built just for setting records.",
+     "seed": 7,
+     "start": 11.665,
+     "duration": 21.698
+    },
+    {
+     "text": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything the regulations had forced on them. Five minutes and nineteen seconds. It averaged two hundred and thirty five.",
+     "spoken": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything the regulations had forced on them. Five minutes and nineteen seconds. It averaged two hundred and thirty five.",
+     "seed": 7,
+     "start": 33.813,
+     "duration": 12.081
+    },
+    {
+     "text": "And that's you, in a hatchback, for thirty euros. Nobody's timing you, and you've got a bus behind you. But it's the same road.",
+     "spoken": "And that's you, in a hatchback, for thirty euros. Nobody's timing you, and you've got a bus behind you. But it's the same road.",
+     "seed": 7,
+     "start": 46.344,
+     "duration": 7.146
+    }
+   ]
+  },
+  {
+   "scene": "09-he-was-right",
+   "file": "09-he-was-right.flac",
+   "start": 347.197,
+   "duration": 26.74,
+   "sha256": "77766b7c8d9141c7fb69e80f8d7fa0197c4d27d69afc76907342b31151b01419",
+   "take": "59b2301603e343a2dd368ad32448330f9a69203c5f853f525dc390f09ee3a298",
+   "paragraphs": [
+    {
+     "text": "So was Lauda wrong about this place? No. He was right that you couldn't look after a Formula One race here. It was too long, and too far from help, and it nearly killed him to prove it.",
+     "spoken": "So was Lowda wrong about this place? No. He was right that you couldn't look after a Formula One race here. It was too long, and too far from help, and it nearly killed him to prove it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.618
+    },
+    {
+     "text": "But that's also the answer. Every other track got shorter, and flatter, and safer, and they were right to. This one's too big to fix. It's the last place left where you can find out what they were all so scared of.",
+     "spoken": "But that's also the answer. Every other track got shorter, and flatter, and safer, and they were right to. This one's too big to fix. It's the last place left where you can find out what they were all so scared of.",
+     "seed": 7,
+     "start": 11.068,
+     "duration": 12.271
+    },
+    {
+     "text": "He asked everyone not to race on it. Now they queue.",
+     "spoken": "He asked everyone not to race on it. Now they queue.",
+     "seed": 7,
+     "start": 23.788,
+     "duration": 2.952
+    }
+   ]
+  }
+ ]
+}
