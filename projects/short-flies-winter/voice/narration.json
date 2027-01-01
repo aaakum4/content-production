@@ -1,0 +1,66 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 49.922,
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "start": 0.0,
+   "duration": 49.922,
+   "sha256": "5aa943019e86b32a27b00556ec77a5e0e7d891f4817c58645d4839fde0912042",
+   "take": "1acf05ab9f4e0e93ef1c0f4cbaec23774b22747a1e82aabf02d6d5b04144ad00",
+   "paragraphs": [
+    {
+     "text": "There might be flies asleep in your roof right now.",
+     "spoken": "There might be flies asleep in your roof right now.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 2.784
+    },
+    {
+     "text": "They're called cluster flies. When it gets cold, they crawl into roofs and walls, and shut down until spring.",
+     "spoken": "They're called cluster flies. When it gets cold, they crawl into roofs and walls, and shut down until spring.",
+     "seed": 7,
+     "start": 3.234,
+     "duration": 6.412
+    },
+    {
+     "text": "Then you get one warm day, and they wake up. They think it's spring, and they're trying to get out. That's why you'll find them at the window, in the middle of winter, looking confused.",
+     "spoken": "Then you get one warm day, and they wake up. They think it's spring, and they're trying to get out. That's why you'll find them at the window, in the middle of winter, looking confused.",
+     "seed": 7,
+     "start": 10.096,
+     "duration": 10.567
+    },
+    {
+     "text": "Ordinary house flies do it differently. Where it's properly cold, most of them wait it out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
+     "spoken": "Ordinary house flies do it differently. Where it's properly cold, most of them wait it out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
+     "seed": 7,
+     "start": 21.113,
+     "duration": 10.386
+    },
+    {
+     "text": "And some don't hide at all. In the south-west of Australia, bush flies just die out over winter. Then in spring, new ones blow in on the wind. It can carry them three hundred kilometres in a day.",
+     "spoken": "And some don't hide at all. In the south-west of Australia, bush flies just die out over winter. Then in spring, new ones blow in on the wind. It can carry them three hundred kilometres in a day.",
+     "seed": 7,
+     "start": 31.949,
+     "duration": 11.272
+    },
+    {
+     "text": "And cluster flies? They didn't come from your bin. They grew up inside an earthworm.",
+     "spoken": "And cluster flies? They didn't come from your bin. They grew up inside an earthworm.",
+     "seed": 7,
+     "start": 43.672,
+     "duration": 4.921
+    },
+    {
+     "text": "Sleep well.",
+     "spoken": "Sleep well.",
+     "seed": 7,
+     "start": 49.042,
+     "duration": 0.88
+    }
+   ]
+  }
+ ]
+}
