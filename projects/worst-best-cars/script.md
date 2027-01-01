@@ -18,20 +18,20 @@ First, what are they all chasing? In 2005, a Bugatti did four hundred and eight 
 Then a Swedish car did four hundred and forty seven, and an American one did four hundred and fifty five. Those are averages. You drive it one way, then you turn round and drive it back, so that the wind and the slope can't help you.
 
 > A dotted line for one-way runs. 2019, Bugatti Chiron prototype, 490. 2026, Yangwang U9 Xtreme, 503
-And some have gone faster, but only in one direction. A Bugatti prototype did four ninety. Then, in November 2026, an electric car from China did five hundred and three. So who's the fastest depends on who's counting.
+And some have gone faster, but only in one direction. In 2019, a Bugatti did four ninety. That was a prototype, not one you could buy. Then, in November 2026, an electric car from China did five hundred and three. That's an official record, but it's the record for going one way. So who's the fastest depends on which one you're counting.
 
 > The gap between the first bar and the last one fills in: about 95 km/h
 That's about ninety five kilometres an hour, in twenty one years. That's what all of this is for.
 
 ## 03-a-normal-week
-> Photo: a Bugatti Chiron. Label: about 1,500 hp. A day planner opens beside it
-We'll take a Bugatti Chiron, because we know the most about owning one. About fifteen hundred horsepower, two seats, and around three million US dollars when it was new.
+> Photo: a Bugatti Chiron. Label: 1,500 PS (1,479 hp). A day planner opens beside it
+We'll take a Bugatti Chiron, because we know the most about owning one. Just under fifteen hundred horsepower, two seats, and around three million US dollars when it was new.
 
 > A cabin bag slides into the nose. It fits. A second shopping bag arrives and doesn't. Label: 44 litres
 On Monday, you go to the shops. The boot's in the front, and it's forty four litres. That's one cabin bag. Bugatti was proud of it, because it was the first time you could fit a suitcase in one of their cars at all.
 
-> City traffic from above. A fuel bar fills in beside a small hatchback's. Labels: 40 L per 100 km, about 7
-On Tuesday, you sit in traffic. In the slow, stop-start part of the official test, a Chiron Super Sport drinks forty litres for every hundred kilometres. A small family car might use seven.
+> City traffic from above. A fuel bar fills in beside a small hatchback's. Labels: 44.6 L per 100 km, low-speed part of the official test. Small car, about 7
+On Tuesday, you sit in traffic. In the low-speed part of the official test, a Chiron drinks nearly forty five litres for every hundred kilometres. A small family car might use seven.
 
 > A driveway. The car's nose meets the slope. Label: nearly 2 tonnes. The receipt gets its first line: fuel
 On Wednesday, you meet a speed bump. Your car's two metres wide, it weighs two tonnes, and it sits very low. The speed bump wins. By Thursday, you're taking the other car. You do have another car. We'll come to that.
@@ -49,8 +49,8 @@ Lose the key, and that's thirteen and a half thousand. He knows, because he lost
 > Two big lines print: gearbox 185,000. Engine 856,406
 And if something really goes wrong, a gearbox is a hundred and eighty five thousand. An engine is eight hundred and fifty six thousand, four hundred and six. I like the six.
 
-> One line on the receipt gets a question mark. Label: headlights. 150,000 crossed out, about 50,000 euros written in
-To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost a hundred and fifty thousand. He says it's more like fifty. Which is the only time that's ever been good news.
+> One line on the receipt gets a question mark. Label: headlights, in euros. 150,000 crossed out, 25,000 each written in
+To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost a hundred and fifty thousand euros. He says they're twenty five thousand each. Which is the only time that's ever been good news.
 
 ## 05-the-tyres
 > Slow push in on a tyre. Everything else fades
@@ -62,15 +62,15 @@ The normal Chiron's held back by its own computer, at four hundred and twenty. N
 > A tiny metal tyre valve on a kitchen scale: 18 g. The wheel spins up. The scale swings to 55 kg
 Look at the little valve that you put the air in through. It weighs about eighteen grams. At that speed, the wheel's flinging it outwards so hard that it weighs as much as a person. Fifty five kilos. Every part of the tyre's being pulled like that.
 
-> A huge machine with a spinning drum. Label: built for Space Shuttle tyres
-So when Bugatti wanted to go faster, Michelin had to test the tyres on a machine that was built for the Space Shuttle.
+> A huge machine with a spinning drum. Label: source, Michelin
+So when Bugatti wanted to go faster, Michelin tested the tyres on a machine in America. Michelin says it was originally built to test the tyres for the Space Shuttle.
 
 > The 490 km/h prototype. Then the version you could buy, with the limiter at 440
-And it worked. They did four hundred and ninety. Then they sold thirty cars to celebrate, and limited those to four forty. Koenigsegg thinks it's got a car that could do five hundred and thirty. It's still looking for the tyres.
+And it worked. That's how the prototype did four hundred and ninety. Then they sold thirty cars to celebrate, and limited those to four forty. Koenigsegg's computers say that one of its cars could do five hundred and thirty. In November 2026, the boss said he still wants to try, once they've got a tyre that can take it.
 
 ## 06-who-buys-them
 > A row of garages, seen from above. They keep going. 84 doors
-So who'd live with that? Nobody, really. In 2014, the man running Bugatti said that his average customer had about eighty four cars. And three jets, and a yacht.
+So who'd live with that? Nobody, really. In 2014, before this car even came out, the man running Bugatti said that his average customer had about eighty four cars. And three jets, and a yacht.
 
 > One garage door opens. The Chiron is inside. It closes again
 That explains a lot. It doesn't need a boot, because it's never going shopping. It doesn't matter if it's a pain to use, because I'd guess it only has to be a car a few days a year. There are eighty three others for the rest.
@@ -86,11 +86,11 @@ But they're only building thirty of the fast version. It ran on special tyres, o
 > The receipt reaches the floor and stops. Total: hidden
 So as cars, I think they're terrible. They're thirsty, they're awkward, they cost a fortune to keep, and there's almost nowhere you're allowed to do the one thing you bought them for.
 
-> An odometer spins up: 175,797 km. Small car circling the globe more than four times
-But there's one Chiron I can't argue with. Somebody spotted it in 2025, with a hundred and seventy five thousand kilometres on the clock. That's more than four times around the world.
+> An odometer spins up: 175,797 km. Label: reported January 2026. Small car circling the globe more than four times
+But there's one Chiron I can't argue with. Pictures of it went round in January 2026, with a hundred and seventy five thousand kilometres on the clock. That's more than four times around the world.
 
 > The car is dusty. Label: reported to be Bugatti's own test car
-It wasn't an owner's. It's reported to be Bugatti's own test car. So the most used one that anybody's found was being driven by the people trying to find out what would break.
+It doesn't seem to be an owner's. It's believed to be one of Bugatti's own test cars. So if that's right, the most used one that anybody's found was being driven by the people trying to find out what would break.
 
 > The climbing graph returns. Under it, smaller things light up: a tyre, a brake, a cooling fan
 And that's when they make sense to me. It's an experiment, that happens to have number plates. Somebody had to find out how you hold a tyre together at that speed, and somebody else had to pay for it.

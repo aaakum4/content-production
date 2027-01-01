@@ -1,11 +1,11 @@
 # The Cartoon That Made a Cheap Toyota Expensive
 
 ## 01-hook
-> 3D: a plain white and black 1980s hatchback, unbadged, on a dark road. Label: about 130 hp
+> 3D: a plain white and black 1980s hatchback, unbadged, on a dark road. Label: 130 PS (128 hp)
 This car has about a hundred and thirty horsepower. People pay extra for it, because of a cartoon.
 
 > A price tag on the windscreen flips higher, and higher again
-It's an old Toyota. It was cheap when it was new, and not that special. Now people call the extra money a tax, and they've named it after someone who isn't real.
+It's an old Toyota. It was fairly cheap when it was new, and not that special. Now people call the extra money a tax, and they've named it after someone who isn't real.
 
 > Two near-identical cars side by side. One turns blue, the other stays grey
 Lots of old cars got expensive, so normally that'd be hard to prove. But this one had a twin. And that lets us check.
@@ -34,11 +34,11 @@ The car's real. It's a Toyota Sprinter Trueno, and everyone calls it by its code
 What made it interesting was something Toyota had nearly stopped doing. Most small cars were switching to front wheel drive. This one still pushed from the back, and it only weighed about nine hundred and forty kilos. So it was light, simple, and it would slide.
 
 > A price label: 1.3 to 1.6 million yen, new
-It wasn't exotic. You could buy one new for somewhere between one point three and one point six million yen. After a few years they were used cars, and young people thrashed them.
+It wasn't exotic. You could buy one new for somewhere between one point three and one point six million yen. A few years later, they were just old cars. Somebody who was there remembers used car yards trying to get rid of them for about two hundred thousand.
 
 ## 04-the-real-driver
-> Photo: a Japanese mountain pass. Year: 1987. Headlights on a dark road
-The driving was real, too. In the eighties there was a racing driver called Keiichi Tsuchiya, who slid his own eight six down mountain passes. It was against the law. He did it on video, and it made him famous.
+> Photo: a Japanese mountain pass, used nowhere else. Year: 1987
+The driving was real, too. There was a racing driver called Keiichi Tsuchiya, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.
 
 > A desk. A blank storyboard. A pencil corrects the angle of a wheel
 When they turned the comic into a cartoon, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.
@@ -53,30 +53,36 @@ But here's the good part. Toyota sold this car in two versions. The one in the c
 > The two cars overlap and match. Only the noses differ. One has lights that pop up
 Underneath, they're the same car, and you could have the same engine. The big difference is the face. The Trueno has headlights that pop up. The Levin has normal ones.
 
-> Two stacks grow: Levin, about 66,000. Trueno, about 35,000
+> Two stacks grow: Levin, about 66,000. Trueno, about 35,000. Label: figures from the Japanese motoring press
 And when they were new, people wanted the Levin. It sold about sixty six thousand. The Trueno sold about thirty five. Nearly two to one. Pop-up lights were a bit odd on a cheap car.
 
 > A comic page with no artwork, only a blue glow, lands between them. Year: 1995
 Then, eight years after they'd stopped making it, the comic came out. And it didn't use the popular one. It used the other one.
 
-> The Trueno's price line crosses over the Levin's
-And it flipped. People went looking for used Truenos, and they passed the Levin. Good ones have tended to cost a bit more ever since.
+> Two price bars, same body style. Three-door Levin: 2.20 million yen. Three-door Trueno: 2.88 million. Label: average asking prices, Japan, reported January 2021
+And it flipped. By January 2021, a three-door Levin in Japan was advertised for about two point two million yen, on average. A three-door Trueno, the one in the comic, was nearly two point nine. That's about thirty per cent more, for the same car with a different nose.
+
+> Two more bars, the two-door versions. 2.06 million, 2.20 million. Almost level
+And here's the bit I like. They also made both cars as a two-door, which isn't the one in the comic. There, the gap was only about seven per cent.
+
+> A Levin's nose unbolts. A Trueno's nose bolts on. The price tag flickers
+People even take a Levin, and put a Trueno's face on it. You can find them for sale.
 
 > Both cars fade to one outline. Only the headlights differ
-That's what makes this such a good test. If people only wanted a light little car that slides, either one would do. The Trueno had a nose that most people hadn't wanted, and a boy with some tofu.
+Those are averages, not two identical cars side by side, so don't treat it like a laboratory. But if people only wanted a light little car that slides, any of them would do. They're paying most for the exact one the boy drove.
 
 ## 06-the-tax
 > A receipt prints on a plain background. Top line: the Takumi tax
 So that's the tax. Fans call it the Takumi tax.
 
-> Import price, late 2026: typical car landed in NSW, about A$26,000. Listed nicer ones: A$36,000 to A$42,000
-Let's do real money. At the end of 2026, one importer worked out that a typical one from a Japanese auction would cost you about twenty six thousand Australian dollars by the time it got here. That's before you fix anything. Better ones were listed at around forty.
+> Labels: one importer's estimate, sales from September to December 2026. Landed in NSW, about A$26,000. Same importer's listings, December 2026: A$36,000 to A$42,000
+Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.
 
 > Label: clean and unmodified, more than A$50,000. Then the UK: £50,625
 A really clean one that nobody's messed with is worth more than fifty, according to Toyota Australia. One in Britain made over fifty thousand pounds.
 
-> A restored Levin on a turntable. Price: 16.5 million yen. Beside it, small: 1.6 million, new
-And in 2026, a famous Toyota tuning company offered to rebuild one from the bare shell. Sixteen and a half million yen, with the car. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levin.
+> A restored Levin on a turntable. Labels: complete car, 16.5 million yen. Your own car, 13.2 million. Beside it, small: 1.6 million, new
+And in 2026, a famous Toyota tuning company called TOM'S started selling finished ones. They take a car right back to the shell, rebuild it, and give it a stronger engine. Sixteen and a half million yen for the whole car. Thirteen point two, if you bring your own. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levin.
 
 ## 07-the-other-side
 > Three weights on a scale: light and rear-drive, eighties Japanese cars, fewer left. Then a fourth: the comic

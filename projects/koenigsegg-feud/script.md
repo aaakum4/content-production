@@ -5,7 +5,7 @@
 This man bought a car, for a reported two point two million US dollars, so that somebody could break it.
 
 > Quick drawn cuts: a speed bump, a saw, a fire extinguisher. One small figure stands at the side, smiling
-They hit it with a mallet, about eighty times. They took a saw to it, they launched it over a giant speed bump, and the back of it caught fire. And the owner stood there and watched, because he'd asked them to.
+They hit it with a mallet, about eighty times. They took a saw to it, they launched it over a giant speed bump, and the back of it caught fire. And the man who'd bought it stood there and watched, because it was his idea.
 
 > Split screen. Left: owner. Right: company. A scoreboard underneath, empty
 It looks like revenge. He'd been arguing with the company that made it for a year. But I've gone through both sides, and I don't think that's what it is. So let's keep score.
@@ -38,7 +38,7 @@ You see the problem. They might both be telling the truth. You can have a car th
 Then that December, he took the Regera to his own Christmas event. It went about four miles, and stopped. In the end, he sold it.
 
 > An orange outline arrives: the Jesko. Odometer: more than 2,000 miles. A tick on the right side of the board
-But the other car turned up, the Jesko. And he likes it. He says it had a few hiccups, and since then he's put more than two thousand miles on it, and it's been pretty reliable. So that's a point to the company, and he's the one who gave it to them.
+But the other car turned up, the Jesko. And he likes it. He says it had a few hiccups, and since then he's put more than two thousand miles on it, and it's been pretty reliable. So that's a point to the company, and he's the one who gave it to them. It's one good car, though. It doesn't settle anything about the other one.
 
 > Two chairs face each other. The label between them goes from 0% to 5%
 The two of them even sat down and talked. He reckoned things went from nought per cent, to five. But he said it took a big man to turn up, and that the Regera was a masterpiece, with a few things wrong with it.
@@ -47,11 +47,14 @@ The two of them even sat down and talked. He reckoned things went from nought pe
 So, in October 2026, he bought another one.
 
 ## 05-the-second-car
-> The pale blue car. Price tags: US$2.2 million reported, US$3 million in his videos
-This one was from 2021. He says he got it for two point two million US dollars, when they were being advertised for three. And he said straight away that he was going to destroy it, and then rebuild it the way he thinks it should have been made.
+> The pale blue car. Two price tags: what he says he paid, US$2.2 million. What they're advertised for, about US$3 million
+This one was from 2021. You'll hear two prices for it. Three million US dollars is roughly what people ask for one, and it's the number in the videos. Two point two is what he says he actually paid. And he said straight away that he was going to destroy it, and then rebuild it the way he thinks it should have been made.
 
-> Two rules on a card: the carbon body, the windscreen. Label: US$40,000
-He gave it to a YouTuber called WhistlinDiesel, who breaks expensive things for a living. And there were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because it's forty thousand dollars.
+> A title document passes from one hand to another. Label: sold, for two days
+He handed it over to a YouTuber called WhistlinDiesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him, for two days.
+
+> Two rules on a card: the carbon body, the windscreen. Label: US$40,000, their figure
+There were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because they said that's forty thousand dollars.
 
 > Damage map on a drawn Regera. Spots light up as they're named: nose, suspension, air intakes, exhaust
 Then they took it into a field. It overheated, because the vents filled up with grass. They drove it over a giant speed bump, in both directions, and wrecked the front suspension. They ran it flat out on stands, until the exhaust caught fire.
@@ -93,7 +96,7 @@ So he asked people what to put it in. Three quarters of them said a Mazda Miata.
 And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.
 
 > A second black MX-5 parks beside it. They match. The V8 lowers in, with almost no room. Label: test fit only
-So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It hasn't run. But it does fit, just.
+So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It isn't finished, and it hasn't run. But it does fit, just.
 
 ## 09-the-score
 > The scoreboard, full. Ticks on both sides, and a lot of grey

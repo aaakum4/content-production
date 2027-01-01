@@ -8,7 +8,7 @@ In this sport, the fastest car can lose.
 I mean that literally. Two cars go out together, sideways, as close as they dare. And if the one in front just drives off and leaves the other one behind, the judges mark it down.
 
 > A stadium at night, drawn from above, packed. Then a hard cut to an empty mountain road
-In 2025, more than fifty thousand people filled a football stadium in Poland to watch this. But the man who made it famous did it on a public road, and it got his racing licence suspended.
+In 2025, more than fifty thousand people filled a football stadium in Poland to watch this. But the man who made it famous did it on a mountain road, and it nearly finished his career.
 
 > A line runs from a racetrack, up a mountain, and back down to a racetrack
 So how does something go from that, to that? It's a better story than you'd think. Because it didn't actually start on the street.
@@ -21,7 +21,7 @@ It starts with a motorbike racer. In 1961, Kunimitsu Takahashi became the first 
 Then he got badly hurt, and a couple of years later he'd moved to cars. And in the seventies, in races, on proper tracks, he started going round corners in a way that looked like a mistake.
 
 > Top view of one corner. A grey car slows and turns neatly. A blue car turns early, slides, and keeps its speed
-Normally, you slow down, turn, and speed up again. He'd come in fast, let the back of the car slide out before the middle of the corner, and hold it there with his foot down. He wasn't showing off. He was trying to carry more speed out of the other side.
+Normally, you slow down, turn, and speed up again. He'd come in fast, let the back of the car slide out before the middle of the corner, and hold it there with his foot down. He didn't invent sliding a car. Racing drivers had done it for decades. And he wasn't showing off. He was trying to carry more speed out of the other side.
 
 > Smoke pours off the tyres. Small drawn figures in the crowd stand up
 But it filled the air with tyre smoke, and the crowd loved it. One of the people it got to was a young driver called Keiichi Tsuchiya.
@@ -30,8 +30,8 @@ But it filled the air with tyre smoke, and the crowd loved it. One of the people
 > A plain 3D car from above, sliding round a bend. Everything else fades
 Quickly, here's what you're looking at. In a normal corner, the front wheels point where you want to go, and the back of the car follows.
 
-> The back steps out. The front wheels turn the other way. They go blue on "steer"
-In a drift, the back tyres have let go, so the car's trying to spin. You stop it by turning the front wheels the other way. You steer right, to go left.
+> The road bends left. The back swings out to the right, orange arrow. The front wheels turn right, blue. The car still travels left round the bend
+In a drift, the back tyres have let go. Say the road bends left. The back of the car swings out to the right, and it wants to keep going, and spin. So you turn the front wheels right, towards the slide, to catch it. The car's still going round to the left. But the wheels are pointing the other way.
 
 > The throttle glows orange. Too much, and the car spins. Too little, and it snaps straight
 And you keep it going with your right foot. Too much power, and you spin. Too little, and the tyres grip again and it snaps straight. So you're balancing it, all the way through.
@@ -43,28 +43,31 @@ Tsuchiya took that up into the mountains. Japan's full of narrow passes, one ben
 > An old video tape slides into a player. Label: 1987
 In 1987, a tuning shop filmed him doing it, and it was sold on tape through a car magazine. And that was it. People watched him throw a cheap little Toyota down a mountain, and they wanted to do the same.
 
-> A racing licence on a desk. A stamp comes down: suspended
-It was also evidence. It showed a racing driver breaking the law on a public road, and by most accounts it cost him his racing licence for a while. It also helped make him the Drift King.
+> A racing licence on a desk. A stamp hovers over it, and stops. Label: Japanese accounts
+It also got him in serious trouble. Here was a professional racing driver, making it look fun to slide about on a mountain road. The tape was pulled from sale, and he came close to losing his racing licence for good.
+
+> A second hand moves the stamp away. A pen signs a single line
+What saved him was a magazine editor, called Daijiro Inada, who got people to speak up for him. He kept his licence. But he's said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back.
 
 ## 05-the-cost
 > The music of the scene stops. One empty road, grey light. No cars
-I want to be straight about that bit. It was illegal then, and it's illegal now. And it kills people.
+I want to be straight about that bit. Doing this on an open road is illegal, and it kills people.
 
 > Still on the empty road. Plain text only: Hunter Valley, June 2025. No reconstruction
-In June 2025, in the Hunter Valley in New South Wales, a driver was sliding his car along a remote road, showing off to a group of people. He hit them. A man of fifty three died, and the driver went to jail.
+In June 2025, in the Hunter Valley in New South Wales, a driver was doing burnouts and sliding his car about on a remote road, with people watching. He hit three of them. A man of fifty three died. The driver pleaded guilty, and in December 2026 he was sentenced to up to three years and one month.
 
 > Map of Japan. One line of text: law changed, July 2026
-Japan's had enough too. Since July 2026, if you slide a car on purpose and somebody gets hurt, it can count as dangerous driving. That's up to fifteen years in prison, and that's if they live.
+Japan's had enough too. Since July 2026, if you slide a car on purpose and somebody gets hurt, it can count as dangerous driving. That's up to fifteen years in prison if they're injured, and up to twenty if they die.
 
 > A gate at the bottom of the mountain. Beyond it, a racetrack lights up
 On a mountain, there's no barrier, no doctor, and somebody else might just be driving home. So if this was ever going to be more than a crime, it had to get off the road.
 
 ## 06-three-thousand-people
 > Photo: drifting at Ebisu Circuit, cropped. Year: 2000
-Tsuchiya helped do that as well. There'd been small drifting contests since the eighties. Then, in October 2000, he and a magazine boss called Daijiro Inada ran the first round of a professional series, at a circuit called Ebisu.
+There'd been small drifting contests since the eighties. Then, in October 2000, two men ran the first round of a professional series, at a circuit called Ebisu. One was that magazine editor, Inada. The other was Tsuchiya.
 
 > A counter: 40 entries. Then a crowd counter: about 3,000
-Forty drivers entered, and about three thousand people turned up. One of the judges was the man who'd got in trouble for doing it.
+Forty drivers entered, and about three thousand people turned up. They went out one at a time, and were judged. And one of the judges was the man who'd nearly been thrown out for doing it.
 
 > Two headlights appear side by side on a start line
 From the second round, they brought in something from the mountains. On the passes, you'd settle it with two cars, one chasing the other. So they did that. And that's the sport you see today.
@@ -82,8 +85,8 @@ The chase car has to do exactly the same thing, at the same moment, as close as 
 > The cars swap places. The same lap again
 Then they swap, and do it again. The judges compare the two leads, and the two chases, and pick who was better. Spin, or stop sliding, and you can score nothing for that run.
 
-> A simple sensor on the car. Two bars fill on their own: line, angle. The third waits for a person: style
-It's getting more scientific. In America, sensors on the car now measure the line and the angle in qualifying. But a fifth of the score is still style. And that still takes a person.
+> One car alone. Label: qualifying, not the battle. Two bars fill on their own: line, angle. The third waits for a person: style
+It's getting more scientific. Before the battles, every driver does a run alone, to qualify. In America, sensors now work out the line and the angle for that, which is eighty per cent of the score. The last twenty is style. And style still takes a person. So do the battles.
 
 ## 08-the-stadium
 > Crowd counter climbs: 3,000. Then Irwindale, California, 2003: 10,000
