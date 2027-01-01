@@ -20,7 +20,7 @@ So you get a six litre V8 that'll squeeze into a Mazda.
 Then they put it in Commodores, and a mountain of ordinary trucks. So it's easy to find, and whatever breaks, somebody's already fixed it.
 
 > Power climbs to 1,305. The bottom half stays grey
-And it's tough. One worn out truck version got two turbos, and new parts on top. It made thirteen hundred horsepower. The crank, rods and pistons were original.
+And it's tough. One worn out truck version got two turbos, and new parts on top. It made thirteen hundred horsepower. The crank, rods and pistons were still the originals.
 
 > A camshaft bump grinds away. Cut before it finishes
 They're not all perfect. Some of the family can eat their own camshaft. Which ones? That's in the full video.

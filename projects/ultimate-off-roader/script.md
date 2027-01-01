@@ -5,7 +5,7 @@
 I'm going to build the ultimate off-roader, one part at a time. And every part I add is going to make it better at something, and worse at something else.
 
 > The finished truck flashes up for a second, loaded, towing. The payload counter drops below zero and turns orange
-By the end it'll go almost anywhere, it'll have cost more than a hundred and forty thousand dollars, and there'll be a good chance it's illegal to drive.
+By the end it'll go almost anywhere, it'll have cost more than a hundred and fifty thousand dollars, and there'll be a good chance it's illegal to drive.
 
 > Back to the bare truck. The counters reset
 Keep an eye on the number on the right. That's how much weight it can still legally carry. That's the one that catches people.
@@ -70,11 +70,11 @@ But it only protects the air. The axles are still under there. So are the gearbo
 The axles have a fix. They're hot, the river's cold, and as they cool down they suck air in. If the breather is under water, they suck that in instead. So you run a cheap bit of hose up to somewhere high. Nobody will ever compliment you on it.
 
 ## 07-the-canopy
-> The bare chassis. An aluminium base lowers on, then the canopy. Cost jumps by A$18,000. Added: 396 kg
-Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair starts at around eighteen thousand dollars. And even in aluminium, it's nearly four hundred kilos. Empty.
+> The bare chassis. An aluminium base lowers on, then the canopy. Cost jumps by A$26,780, fitted. Added: 401 kg
+Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair is nearly twenty seven thousand dollars, fitted. And even in aluminium, it's four hundred kilos. Empty.
 
-> Drawers slide in, then a fridge on a slide. Cost: A$5,130. Added: 140 kg
-Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's five thousand dollars, and a hundred and forty kilos.
+> Drawers slide in, then a fridge on a slide. Cost: A$4,740. Added: 140 kg
+Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's nearly five thousand dollars, and a hundred and forty kilos.
 
 > A roof rack goes on. The truck's centre of weight is a glowing dot, and it creeps upwards. Cost: A$1,430. Added: 45 kg
 A roof rack. It's fourteen hundred dollars, and forty five kilos in the worst possible place. Watch the dot. That's the middle of all the weight. The higher it goes, the easier it is to tip over.
@@ -82,18 +82,18 @@ A roof rack. It's fourteen hundred dollars, and forty five kilos in the worst po
 > A tank fills with water. Added: 80 kg
 And eighty litres of water. It weighs exactly what you'd think. Eighty kilos.
 
-> The counters hold. Payload left: 530 kg
+> The counters hold. Payload left: 525 kg
 It looks finished. We've used up well over half of what it can carry. And we haven't got in yet.
 
 ## 08-the-number
 > Four people get in, one at a time. The counter drops with each one
-So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. We're down to a hundred and thirty.
+So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. We're down to a hundred and twenty five.
 
 > A caravan rolls up behind. Its front end settles onto the tow ball. The rear springs sag
 Now hook up the caravan. It can tow three and a half tonnes, so a three tonne van should be easy. But about a tenth of a van's weight normally sits on the tow ball. That's three hundred kilos, and it counts as part of the ute's load.
 
-> The counter passes zero. Minus 170 kg. It turns orange
-And we're over. By a hundred and seventy kilos. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
+> The counter passes zero. Minus 175 kg. It turns orange
+And we're over. By a hundred and seventy five kilos. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
 
 > Side view. The ball pushes down behind the back wheels. The ute tips like a see-saw. Label: rear axle limit, 2,300 kg
 And that's only the limit people know about. Each axle has one of its own. The canopy, the fridge and the water are all sitting near the back one, and the caravan's pushing down behind it, like a see-saw. So you can be fine on the total, and still be over at the back. The only way to know is to put it on a weighbridge, one axle at a time.
@@ -115,8 +115,8 @@ I say about, because it isn't that neat. It depends which of Toyota's own tyre s
 And it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and this kit doesn't change that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about three.
 
 ## 10-the-ultimate
-> The finished truck, slow and beautiful. Every part still visible. Total: A$142,800
-So there it is. That's around forty five thousand dollars of parts on a ninety eight thousand dollar ute. It'll cross a desert, and pull itself out of a river. And it's slower, thirstier, taller, and harder to stop than the one we started with.
+> The finished truck, slow and beautiful. Every part still visible. Total: A$151,200
+So there it is. That's more than fifty three thousand dollars of parts on a ninety eight thousand dollar ute. It'll cross a desert, and pull itself out of a river. And it's slower, thirstier, taller, and harder to stop than the one we started with.
 
 > Parts come off again: roof rack, drawers, canopy. Tyres, winch and recovery gear stay. The payload number climbs
 If it was my money, I'd take half of it off again. I'd keep the tyres, the winch, and the gear to get unstuck. I'd leave the rest until I'd been somewhere that I actually needed it.

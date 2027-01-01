@@ -37,13 +37,13 @@ Still to find: frame rail depth and spacing, leaf count and length, cab and bonn
 | Bar | $11,600 | 1,269 |
 | Winch | $13,880 | 1,236 |
 | Recovery gear | $14,780 | 1,191 |
-| Base and canopy | $32,780 | 795 |
-| Drawers and fridge | $37,910 | 655 |
-| Roof rack | $39,340 | 610 |
-| Water | $39,340 | 530 |
-| Four people | $39,340 | 230 |
-| Bags and food | $39,340 | 130 |
-| Van on the ball | $39,340 | -170 |
-| New springs, higher limit | $44,840 | 270, less the weight of the kit |
+| Base and canopy | $41,560 | 790 |
+| Drawers and fridge | $46,300 | 650 |
+| Roof rack | $47,730 | 605 |
+| Water | $47,730 | 525 |
+| Four people | $47,730 | 225 |
+| Bags and food | $47,730 | 125 |
+| Van on the ball | $47,730 | -175 |
+| New springs, higher limit | $53,230 | 265, less the weight of the kit |
 
 Say on screen: “Tyre and axle weight not counted.”

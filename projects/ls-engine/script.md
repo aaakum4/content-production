@@ -69,7 +69,7 @@ This is the crankshaft. Every bang in every cylinder tries to shove it out of th
 Then it's bolted in. Each of these caps has four bolts coming up from underneath, and two more through the sides. Six bolts on every one.
 
 > The block goes onto a scale opposite an old iron one. The iron side sinks
-And the block is aluminium. The first LS weighed almost forty five kilos less than the iron V8 it replaced. That's two bags of cement, taken off the nose of the car.
+And the block is aluminium. On the first LS it weighed about forty nine kilos. The iron one it replaced was nearly double that. So that's a big lump of weight gone from the nose of the car.
 
 ## 06-everywhere
 > A Corvette. Then a pickup. Then a car park of pickups, stretching off

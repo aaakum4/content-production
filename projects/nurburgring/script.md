@@ -48,7 +48,7 @@ And that's what makes the next part so strange. If anyone could say he wasn't sc
 
 ## 05-the-vote
 > Names appear quietly, one under another
-It wasn't a good time to be a racing driver. In the three years before that race, five men had been killed in Formula One cars.
+It wasn't a good time to be a racing driver. In just over three years before that race, five men had been killed in Formula One cars.
 
 > Year: 1970. The track empties. Barriers go up, bumps flatten
 And the drivers had refused to race here before. In 1970 they said no, and it worked. The race went somewhere else, and the owners took out bumps and put up barriers.
@@ -92,7 +92,7 @@ It's not a race, and you're not allowed to treat it like one. You only pass on t
 > Night. Five dots line up at the start of the ribbon, one colour each
 Meanwhile, the car companies worked out that one lap here is the best advert there is. So let's line some of them up. It isn't a fair fight, because they're completely different kinds of car.
 
-> The dots set off together. Each one has two labels, its time and its type. AMG One 6:29, road car. Ford GT Mk IV 6:15, track only. Porsche 956 6:11, race car, 1983. VW ID.R 6:05, electric prototype. Porsche 919 Evo 5:19, prototype
+> The dots set off together. Each one has two labels, its time and its type. AMG One 6:29, road car. Ford GT Mk IV 6:15, track only, in the prototype class. Porsche 956 6:11, race car, 1983. VW ID.R 6:05, electric prototype. Porsche 919 Evo 5:19, prototype
 The Mercedes AMG One is a road car, and it's the fastest one that's been round here. Six twenty nine. This Ford did six fifteen in 2026, but you can't drive it on the road. The one at six eleven is a proper racing car, from 1983, and nobody beat it for thirty five years. And that's an electric Volkswagen, built just for setting records.
 
 > The leading dot pulls away on its own. Clock stops: 5:19.546
