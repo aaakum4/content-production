@@ -1,0 +1,38 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,7.7,drawing,"A table drawn in one line. Three chairs, three microphones, nobody there yet","A press conference table, drawn. Three chairs, three microphones. Label: Monza, September 2000"
+01-hook,2,7.0,drawing,The number fills the screen,The number 41 fills the screen
+01-hook,3,12.6,drawing,"Two plain helmets face each other, one yellow. Our own simple shapes, no sponsor marks","Two helmets in outline, facing each other. One is yellow"
+02-the-new-kid,1,10.0,photo,"Hold on Senna, then cut to Schumacher at Monaco on his word","Photo: Senna. Then photo: Schumacher at Monaco, 1992. Labels: three titles, first full season"
+02-the-new-kid,2,10.3,drawing,The circuit from above. A train of cars stuck behind one slow one,Interlagos from above. A train of cars stuck behind one slow one
+02-the-new-kid,3,4.7,drawing,A small figure stands in a much bigger shadow and doesn't step back,"A small figure, a much bigger shadow. The small one doesn't step back"
+03-the-finger,1,7.7,drawing,"Two dots, one braking corner. They touch. One spins away","Magny-Cours from above. Two dots, one braking corner. They touch. One spins off"
+03-the-finger,2,12.0,drawing,Rain. Cars line up again. A man in ordinary clothes walks down the grid,Rain. The cars line up again. A man in ordinary clothes walks along the grid
+03-the-finger,3,6.7,drawing,"Two figures, very close. One finger stops just short of a chest","Two figures, very close. One finger, nearly touching a chest"
+03-the-finger,4,13.3,drawing,Two garages from above. One dot marches across. Others rush in between,"Label: Hockenheim test, July 1992. The pit lane, top-down. Two garages. One dot marches from one to the other. Others rush in between"
+03-the-finger,5,5.7,drawing,The dots pull apart. A beat of nothing,The dots separate. A beat of silence
+04-nineteen-ninety-three,1,8.0,photo,The points table lands over it. Second and fourth,"Points table, 1993. Senna second, Schumacher fourth"
+04-nineteen-ninety-three,2,11.3,drawing,"Two columns fill, level on one line and miles apart on the other",Two columns fill. Wins: 5 and 1. Qualifying: 8 and 8
+04-nineteen-ninety-three,3,10.7,drawing,The columns settle level. The year flips over,The two columns level off. Year flips to 1994
+05-twenty-nil,1,9.4,photo,The real car. A tick and one word beside it,Photo: the 1994 Williams. A tick beside it. The word: favourite
+05-twenty-nil,2,9.7,drawing,"The car from above. Two systems fade out of it, labelled banned","Parts of the car fade out: active suspension, traction control. Label: banned"
+05-twenty-nil,3,13.3,drawing,Senna starts first. A stop. Schumacher comes out ahead. Senna's dot spins,Brazil. Senna starts first. A pit stop. Schumacher comes out in front. Senna's dot spins
+05-twenty-nil,4,5.7,drawing,Senna starts first again. Turn one. His dot stops,Aida. Senna starts first again. Turn one. His dot stops
+05-twenty-nil,5,2.4,drawing,Two numbers on a board. Nothing else,"Points board: Schumacher 20, Senna 0"
+06-what-he-heard,1,12.6,drawing,"Trackside, behind a fence. One figure stays still as a car goes by. Sound rings off it","Trackside, behind a fence. One figure stands still while a car goes by. Sound waves ripple from it"
+06-what-he-heard,2,14.3,photo,Real team computers. Then our drawn menu scrolls past its last line to number 13,"A computer menu, ten lines. It scrolls past the end. Line 13 glows: launch control"
+06-what-he-heard,3,16.9,drawing,The finding as plain text. No car and no face here,The FIA's finding as plain text: “the best evidence is that Benetton was not using launch control” at Imola. No picture of the car or Schumacher here
+07-imola,1,2.4,drawing,"The circuit, still and grey. Three blank cards","Imola, still and grey. Three days as three plain cards. No crash is shown at any point"
+07-imola,2,9.0,drawing,Card one turns over: Friday,Card one: Friday
+07-imola,3,11.0,drawing,Card two. A name and a thin red line. Silence,"Card two: Saturday. A name and a helmet-red line. Roland Ratzenberger, 1960 to 1994"
+07-imola,4,9.0,drawing,"An Austrian flag, folded small","An Austrian flag, folded small"
+07-imola,5,7.7,drawing,"Card three. Two dots on the map, one just ahead of the other","Card three: Sunday. Two dots on the map, one just ahead of the other"
+07-imola,6,8.7,drawing,The first dot goes out. The second carries on alone,The first dot goes out. The second carries on alone
+08-what-was-left,1,8.7,photo,"Real memorial at Imola. Slow, quiet, nothing on top of it",Photo: the Senna memorial. Quiet
+08-what-was-left,2,8.4,photo,"Real place, in São Paulo. Then our drawing: one figure on the path, back to us","A graveside path, drawn, one figure with his back to us"
+08-what-was-left,3,8.0,drawing,The seasons tick past. The win count climbs,"Six more seasons tick by. The win count climbs: 20, 30, 40"
+09-forty-one,1,5.4,drawing,The table from the start. This time the chairs are full,"The press conference table again. Three chairs, now three figures"
+09-forty-one,2,4.4,drawing,"The number appears twice, side by side. One in yellow","The number 41 again. It appears twice, side by side. One in yellow"
+09-forty-one,3,10.0,drawing,The middle figure's head goes down. The one beside him leans across,The figure's head goes down. The one beside him leans across
+09-forty-one,4,16.6,drawing,One word each side of the table,"Two words appear, one on each side of the table: Ferrari, Senna"
+09-forty-one,5,10.7,drawing,"One marshal's flag, lowered. Quiet","A single marshal's flag, lowered. Quiet"
+09-forty-one,6,12.0,drawing,"Two dots on an empty track, nose to tail, round and round. Fade to black","Two dots on an empty track, nose to tail, going round and round. Fade to black"

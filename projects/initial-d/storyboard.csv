@@ -1,0 +1,34 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,6.4,3d,"Dark road, one lamp. An unbadged white and black hatch, slow push in from the front corner","3D: a plain white and black 1980s hatchback, unbadged, on a dark road. Label: 130 PS (128 hp)"
+01-hook,2,11.3,3d,"Same shot. A tag on the windscreen flips higher, then higher again","A price tag on the windscreen flips higher, and higher again"
+01-hook,3,8.4,3d,"A second car slides out from behind the first. One turns blue, one stays grey","Two near-identical cars side by side. One turns blue, the other stays grey"
+02-a-boy-and-some-tofu,1,11.0,drawing,"Original art, no characters from the series. A small shop before dawn, a crate going in the boot",Original drawing: a small shop before dawn. A boy loads a wooden crate into the white car
+02-a-boy-and-some-tofu,2,15.6,drawing,"The car climbs slowly in the dark, then comes down fast as the sky turns pink","The car climbs a mountain road, slowly. Then it comes down, fast. The sky gets lighter"
+02-a-boy-and-some-tofu,3,13.0,drawing,"Close on the dash. The car leans, the water tips to the rim and stays in","A paper cup of water in the dashboard. The car leans. The water tilts to the rim, and stays in"
+02-a-boy-and-some-tofu,4,9.4,drawing,"A much newer, wider car fills the mirror, then shrinks corner by corner","A much newer, wider sports car appears in the mirror. It falls behind, corner by corner"
+02-a-boy-and-some-tofu,5,14.0,drawing,A stack of plain spines grows past the top of frame. No artwork on any of them,"A stack of comics grows, seen from the spine only, no artwork. Counter: 55 million"
+03-the-real-car,1,8.7,photo,"Real car. Slow move along the front, labels on their words","The 3D car turns. Labels: Toyota Sprinter Trueno, 1983 to 1987"
+03-the-real-car,2,15.6,3d,"Body turns to glass. Engine up front, one shaft runs back, rear wheels light up blue","The body goes see-through. The engine sits at the front. A shaft runs back, and the rear wheels turn blue"
+03-the-real-car,3,16.3,drawing,"A showroom price card. Years flick by, and the same car sits in a cheap yard","A price label: 1.3 to 1.6 million yen, new"
+04-the-real-driver,1,13.0,photo,"The empty pass again, colder grade. Year stamps on. Cards link to the drifting video here","Photo: a Japanese mountain pass, used nowhere else. Year: 1987"
+04-the-real-driver,2,14.0,drawing,A blank storyboard on a desk. A red pencil corrects the angle of one wheel,A desk. A blank storyboard. A pencil corrects the angle of a wheel
+04-the-real-driver,3,9.4,photo,"A real one at a track. Year stamps on, smoke added from our own drift model, not the photo","A racetrack. The same shape of car, sideways, in smoke. Year: 2002"
+05-the-twin,1,9.0,3d,"The white car turns. A second rolls in beside it, nose to nose","The white car. A second one rolls in beside it. Labels: Trueno, Levin"
+05-the-twin,2,10.3,3d,The two slide together until they match. Only the noses are left in colour,The two cars overlap and match. Only the noses differ. One has lights that pop up
+05-the-twin,3,12.0,drawing,"Two stacks grow side by side. Levin wins, nearly two to one","Two stacks grow: Levin, about 66,000. Trueno, about 35,000. Label: figures from the Japanese motoring press"
+05-the-twin,4,8.4,drawing,A plain comic page with a blue glow lands on the smaller stack,"A comic page with no artwork, only a blue glow, lands between them. Year: 1995"
+05-the-twin,5,16.6,drawing,The bars swap order. The gap is held on screen for two full seconds,"Two price bars, same body style. Three-door Levin: 2.20 million yen. Three-door Trueno: 2.88 million. Label: average asking prices, Japan, reported January 2021"
+05-the-twin,6,10.3,drawing,"Same chart, the two-door cars. Almost level","Two more bars, the two-door versions. 2.06 million, 2.20 million. Almost level"
+05-the-twin,7,6.4,3d,The Levin's nose unbolts and drifts off. A Trueno's nose bolts on. The tag flickers,A Levin's nose unbolts. A Trueno's nose bolts on. The price tag flickers
+05-the-twin,8,14.6,3d,Both fade to one outline. Two headlights are all that differ,Both cars fade to one outline. Only the headlights differ
+06-the-tax,1,3.7,drawing,A receipt prints on a plain background. One line on it,A receipt prints on a plain background. Top line: the Takumi tax
+06-the-tax,2,21.2,drawing,"Two prices, clearly marked as one importer's sums","Labels: one importer's estimate, sales from September to December 2026. Landed in NSW, about A$26,000. Same importer's listings, December 2026: A$36,000 to A$42,000"
+06-the-tax,3,8.7,photo,"Clean, standard car. Two prices land over it","Label: clean and unmodified, more than A$50,000. Then the UK: £50,625"
+06-the-tax,4,23.9,photo,"A tidy Levin, then the price card. The old sticker sits beside it, tiny","A restored Levin on a turntable. Labels: complete car, 16.5 million yen. Your own car, 13.2 million. Beside it, small: 1.6 million, new"
+07-the-other-side,1,14.0,drawing,Four weights hang on a scale. The comic drops last and the arm tips,"Three weights on a scale: light and rear-drive, eighties Japanese cars, fewer left. Then a fourth: the comic"
+07-the-other-side,2,6.7,drawing,The arm tips all the way. Hold,The scale tips as the comic lands
+07-the-other-side,3,13.3,drawing,"A clapperboard, then a dock at night and a man with a rod. Our own drawing","A film clapperboard, unbranded. Year: 2006. Original drawing: a man with a fishing rod at the edge of a dock"
+08-the-tofu-car,1,14.6,drawing,"Map, then the mountain glows and small white cars climb it, slowly",Map of Gunma. A mountain glows. Small white cars drive up it
+08-the-tofu-car,2,11.0,drawing,A traffic light. The modern car leaves. Nobody looks at it,A powerful modern car and the white hatchback at a traffic light. The modern one leaves. Nobody looks at it
+08-the-tofu-car,3,11.0,3d,"Dawn on the mountain. The cup on the dash, perfectly still","The white car on the mountain at dawn. The cup of water on the dash, perfectly still"
+08-the-tofu-car,4,7.4,3d,"The shop again. The crate goes in, the engine starts, lights on. Cut to black",The shop. The crate goes in the back. The engine starts. Cut to black

@@ -1,0 +1,34 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,3.1,photo,"Open mid-slide, full screen, tyre noise first. Blue bracket marks the gap to the car behind","Film: two cars sideways at dusk, nose to door, full screen. No logos. The gap between them is marked in blue"
+01-hook,2,12.0,drawing,"Straight down. Front car drives off, the blue gap stretches, and its score ticks down","Top-down drawing. The front car pulls away. A blue gap opens behind it, and its score drops"
+01-hook,3,12.0,drawing,"Packed stadium from above, lights sweeping. Hard cut to one dark mountain road","A stadium at night, drawn from above, packed. Then a hard cut to an empty mountain road"
+01-hook,4,8.4,drawing,"One line draws itself: racetrack, up a mountain, back to a racetrack","A line runs from a racetrack, up a mountain, and back down to a racetrack"
+02-the-bike-racer,1,9.0,drawing,Line drawing in period colours. The bike crosses the line and the flag drops,Year: 1961. A line drawing of a small racing motorbike crossing a finish line in Germany
+02-the-bike-racer,2,12.6,drawing,The bike fades out. A boxy seventies racing car rolls into its place,The bike fades. A boxy 1970s racing car takes its place. Label: circuit racing
+02-the-bike-racer,3,21.9,drawing,"Same corner, two cars. Grey slows and turns. Blue turns early, slides and keeps its speed","Top view of one corner. A grey car slows and turns neatly. A blue car turns early, slides, and keeps its speed"
+02-the-bike-racer,4,9.4,drawing,"Smoke rolls across the frame. Small figures in the crowd stand up, one stays still: Tsuchiya",Smoke pours off the tyres. Small drawn figures in the crowd stand up
+03-what-a-drift-is,1,9.0,3d,"A plain 3D coupe from above, everything else fades. Slow orbit as it slides","A plain 3D car from above, sliding round a bend. Everything else fades"
+03-what-a-drift-is,2,20.6,3d,"Freeze the slide. Orange arrow on the back, blue on the front wheels, then release","The road bends left. The back swings out to the right, orange arrow. The front wheels turn right, blue. The car still travels left round the bend"
+03-what-a-drift-is,3,11.7,3d,"Three takes of the same bend: too much throttle spins, too little snaps straight, one holds","The throttle glows orange. Too much, and the car spins. Too little, and it snaps straight"
+04-the-mountain,1,10.0,photo,"Slow push along a similar pass, labelled as not Usui. A blue line draws itself through the bends",Photo: a narrow Japanese mountain pass. A blue line draws itself down through the bends
+04-the-mountain,2,14.0,drawing,A tape slides into the player. The little screen flickers on,An old video tape slides into a player. Label: 1987
+04-the-mountain,3,14.0,drawing,"A stamp hangs over a licence, shaking, and stops an inch above it","A racing licence on a desk. A stamp hovers over it, and stops. Label: Japanese accounts"
+04-the-mountain,4,15.6,drawing,A second hand moves the stamp away. A pen signs one line,A second hand moves the stamp away. A pen signs a single line
+05-the-cost,1,7.0,drawing,"All sound drops out. One empty road, grey light, held still for a full four seconds","The music of the scene stops. One empty road, grey light. No cars"
+05-the-cost,2,19.6,drawing,"Same empty road. Plain white text only. No cars, no reconstruction","Still on the empty road. Plain text only: Hunter Valley, June 2025. No reconstruction"
+05-the-cost,3,14.0,drawing,"Map of Japan, one line of text, two numbers","Map of Japan. One line of text: law changed, July 2026"
+05-the-cost,4,12.0,drawing,"A gate at the foot of the mountain. Behind it, circuit lights click on in a row","A gate at the bottom of the mountain. Beyond it, a racetrack lights up"
+06-three-thousand-people,1,12.6,photo,Cut to the circuit at full noise. Year stamps on. Crop out the watermark,"Photo: drifting at Ebisu Circuit, cropped. Year: 2000"
+06-three-thousand-people,2,12.3,drawing,"Two counters run: forty entries, then the crowd","A counter: 40 entries. Then a crowd counter: about 3,000"
+06-three-thousand-people,3,12.0,drawing,"Two sets of headlights appear side by side at the line, then the cars behind them",Two headlights appear side by side on a start line
+07-how-you-win,1,6.7,drawing,"Top-down. Blue leads, grey chases, door to door through the bend","Top-down diagram. Blue car leads, grey car chases, nose to door"
+07-how-you-win,2,10.7,drawing,Painted zones on the track glow blue as the back bumper passes over each one,Painted zones light up on the track as the lead car's back bumper passes over them
+07-how-you-win,3,14.0,drawing,The chase car mirrors each move. The gap shrinks to almost nothing. Smoke covers the view,The grey car copies every move. The gap shrinks until it almost touches
+07-how-you-win,4,11.7,drawing,The cars swap places and the same lap runs again beside the first,The cars swap places. The same lap again
+07-how-you-win,5,17.3,drawing,One car alone. Two score bars fill by themselves. The third waits for a person,"One car alone. Label: qualifying, not the battle. Two bars fill on their own: line, angle. The third waits for a person: style"
+08-the-stadium,1,12.6,photo,Crowd counter climbs over real crowd shots,"Crowd counter climbs: 3,000. Then Irwindale, California, 2003: 10,000"
+08-the-stadium,2,10.3,drawing,Dots spread across Europe. Then one over Warsaw swells until it fills the map,"Map of Europe. Small dots, then one big one over Warsaw"
+08-the-stadium,3,7.4,drawing,The counter runs straight past fifty thousand and keeps rolling,"The crowd counter runs to 50,000 and keeps going. Label: September 2025, sold out"
+09-back-to-the-mountain,1,11.3,drawing,"Split screen. The same corner, once on a mountain, once painted on a stadium floor","The mountain road again. The same corner from section four. Beside it, the same corner drawn on the stadium floor"
+09-back-to-the-mountain,2,12.0,photo,"Quarter speed. Two cars almost touching, smoke curling off the tyres","The lead car and the chase car, slow motion, almost touching"
+09-back-to-the-mountain,3,4.7,drawing,"Both cars cross the line together, still sideways. No clock anywhere. Cut to black","Both cars cross the line together, still sideways. No clock on screen. Cut to black"

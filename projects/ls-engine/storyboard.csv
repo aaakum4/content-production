@@ -1,0 +1,41 @@
+scene,take,seconds,look,setup,on_screen
+01-hook,1,11.3,3d,"Four hard cuts, one per car. The same engine falls into each outline and settles on its mounts","Fast cuts, one bonnet after another: a drift car, an old Skyline, a tiny Mazda, a Land Rover. The same 3D engine drops into each outline"
+01-hook,2,13.3,3d,"Engine drops out of black onto the floor, then a slow quarter turn. Key light slides along the castings","The engine lands on black and turns slowly. Every casting, bolt and coil is there. Label: LS2, 6.0 litres"
+02-the-test-drive,1,14.3,drawing,Locked wide shot. Two black cars roll in from each side and stop level,Two identical black Corvettes on a huge empty test pad. Label: May 1992
+02-the-test-drive,2,13.3,drawing,Push in on car A as its body fades. Four camshafts light up one after another,The first car goes see-through. Four camshafts glow on top of its engine. Label: from the ZR-1
+02-the-test-drive,3,10.3,3d,"Same camera as the last shot, so the two engines compare directly. One shaft glows, low and central","The second car. One camshaft glows, deep in the middle. Label: an early version of the next standard V8"
+02-the-test-drive,4,11.3,drawing,"Side on, tracking with both cars. B jumps ahead. A's rev needle has to climb before it pulls level",Both cars pull away. The second jumps forward. The first one's revs have to climb before it catches up
+02-the-test-drive,5,14.0,drawing,Both engines fade to lines. One new outline draws over them in blue,"Both engines fade. A new outline is drawn in their place. Label: LS1, 1997"
+03-how-it-breathes,1,11.7,3d,"Slow push into one cylinder. Piston falls, intake valve opens, blue air pours past it","3D cutaway of one cylinder. The piston drops, the intake valve opens, blue air pours in"
+03-how-it-breathes,2,9.0,3d,Camera sinks between the two banks until it is level with the shaft,The camera sinks between the two rows of cylinders. One long shaft turns. Label: camshaft
+03-how-it-breathes,3,14.0,3d,Follow one bump's push upwards. Each part turns blue as it is named,"One bump turns blue. Follow the push up: lifter, pushrod, rocker, valve. Each label appears on its word"
+03-how-it-breathes,4,8.7,3d,"One spring snaps shut, then pull back as all sixteen valves run together",The bump passes. A spring snaps the valve shut. Then all sixteen run together
+03-how-it-breathes,5,20.9,3d,"Hold close on the rockers. They blur and turn orange as the needle climbs to 6,500 and stops","The lifter, rod and rocker glow orange as the revs climb. The needle stops at 6,500. Label: standard LS2"
+04-the-trick,1,4.7,3d,Dead flat front view. A blue outline traces the widest points,"Front view. The LS2, flat on. An outline traces around it"
+04-the-trick,2,13.3,drawing,"The taller engine slides in behind. Its outline swells past the blue one, up and out",A second V8 slides in behind it. Four camshafts on top. The outline swells up and out
+04-the-trick,3,7.7,drawing,"The bonnet line drops from above and stops. One engine fits, one pokes through",The Corvette bonnet line drops in. The pushrod engine fits. The tall one pokes through by 102 mm
+04-the-trick,4,14.3,drawing,Flat side by side. Two rulers grow outwards until they stop,"Front view, both engines. Labels: LS family crate engine, 58 cm. Ford 5.0 four-cam, 74 cm. Measured across the valve covers"
+04-the-trick,5,16.9,drawing,"Bottles fill in a row, tip together and pour into the eight bores below","Eight wine bottles fill, then tip into the eight cylinders. Label: the space inside"
+04-the-trick,6,13.6,drawing,The engine shrinks and hops from car to car. Each bonnet closes over it,"The small outline drops into car after car, with room to spare"
+05-the-bottom-end,1,4.7,3d,The whole engine rolls over. The sump lifts away and the crankshaft starts to turn,The engine rolls over. The sump lifts away. The crankshaft turns
+05-the-bottom-end,2,14.0,3d,"Snap to a flat side view. The block's sides turn blue, reaching below the crank line",A flat side view. The block's sides reach down past the crankshaft. They turn blue
+05-the-bottom-end,3,9.0,3d,"Close from below. Four bolts spin up, then one from each side. Six clicks","One cap. Four bolts from below, then two from the sides. They tighten one at a time"
+05-the-bottom-end,4,13.0,3d,"The block lands on a scale. The old iron one lands opposite, and that side sinks",The block goes onto a scale opposite an old iron one. The iron side sinks
+06-everywhere,1,10.3,photo,"Hard cut from the Corvette to one pickup, then to rows of them","A Corvette. Then a pickup. Then a car park of pickups, stretching off"
+06-everywhere,2,9.0,drawing,Camera rises over an endless car park of pickups. They fill to the horizon,"Production lines fill with trucks. Label: 5.3 litres, 1999 to 2007"
+06-everywhere,3,10.3,drawing,One bent pickup. The engine lifts straight out on a hoist and a price tag swings round,One crashed pickup. The engine lifts out. A price tag: US$500
+06-everywhere,4,13.3,3d,"Parts from different years drift in from the sides, line up and click together",Parts from different years slide together and fit
+07-australia,1,12.6,drawing,"Map to outline. The old iron V8 lifts out, the LS1 drops into the same space","Map of Australia. A Commodore outline. Year: 1999. An old iron V8 lifts out, an LS1 drops in"
+07-australia,2,10.7,3d,"The LS2 turns from behind, then the sedan outline wraps round it","The LS2 again, with an HSV-style outline. Label: 2005 to 2008"
+07-australia,3,19.9,drawing,"The crate's sides fall open. Price first, then four more labels stack up beside it","A crate opens. Price: A$10,000 to A$20,000. Then more labels stack up beside it"
+08-how-much,1,17.6,3d,"Dark dyno room, one light. Dust on the covers. The odometer rolls and stops","A dyno room in 3D. A dusty 5.3 litre truck engine. Odometer: 250,000"
+08-how-much,2,14.6,3d,New parts fly in and land in blue. The bottom half stays grey,"New parts bolt on, in blue: heads, cam, intake, two turbos. The ring gaps widen. The bottom stays grey"
+08-how-much,3,12.3,drawing,"The number climbs in four jumps, with a longer hold on each","The power number climbs: 503, 697, 1,015. It stops at 1,305"
+08-how-much,4,13.0,drawing,The big number shrinks into a corner. The bench and its cables are left on screen,"The number shrinks into a corner. Label: on a test bench, not in your driveway"
+09-what-breaks,1,17.6,3d,Straight down on the eight pistons. Four of them go dark,Eight cylinders from above. Four go dark. Label: to save fuel
+09-what-breaks,2,10.3,3d,"Inside one lifter. The pin slides out, the middle collapses and the valve stops moving","Inside one special lifter. A tiny pin slides out. The lifter squashes, and the valve stays shut"
+09-what-breaks,3,12.6,3d,"The pin jams halfway. The bump drags, sparks, and wears lower on every turn",The pin jams halfway. The camshaft bump grinds down. Orange sparks
+09-what-breaks,4,12.3,drawing,The family lines up. Orange marks land on some. The LS2 stays blue,The family lines up. A few engines are marked: has the system. The LS2 and an early Holden 6.0 are marked: doesn't
+10-why-it-won,1,8.0,drawing,Back to the two black cars from the start. Both bonnets lift,"The two black Corvettes again, bonnets up"
+10-why-it-won,2,10.3,3d,"Outline after outline flicks past round one still engine, faster until they blur","The engine drops into outline after outline, faster and faster, until they blur"
+10-why-it-won,3,6.1,3d,"Last slow turn. The body goes clear and one camshaft glows. Engine sound stops, cut to black",One last slow turn. The single camshaft glows in the middle. Cut to black on the engine stopping

@@ -56,3 +56,8 @@ Still to find: frame rail depth and spacing, leaf count and length, cab and bonn
 | Engineering, if 4,200 kg is approved | $126,250 | 360 |
 
 Say on screen: “Extra tyre, axle and engine weight not included. The real overload is greater.” Still to find: how much weight the coil kit adds.
+
+## Built so far
+`assets/models/ute79.js`, a first pass. `show('stock')` and `show('built')` switch the whole build; every mod is its own part. Snorkel is on the driver's side (right), from fitting guides. Not yet compared with real photos, and not yet approved by the owner.
+
+Guesses to confirm: which side each diff sits on, frame rail depth, cab and bonnet curves. Simplified: engine bay plumbing, door handles and seals, seats, dash buttons, brake lines.
