@@ -1,0 +1,349 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 354.697,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 28.095,
+   "sha256": "45e81f1afb2f2313d07506a34245dd992251913c237922e600c8c2f875affdbc",
+   "take": "2cb5807e0ccb00f3f44ccb6f0afe8331ee3a365a6e9570118fa382b8cb2dc2c5",
+   "paragraphs": [
+    {
+     "text": "Put your foot down in this car, keep it there, and you've got about twelve minutes. Then you've run out of fuel.",
+     "spoken": "Put your foot down in this car, keep it there, and you've got about twelve minutes. Then you've run out of fuel.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.213
+    },
+    {
+     "text": "I've started the clock. It's a full tank, at four hundred and seven kilometres an hour, in real time, from now until the end of this video.",
+     "spoken": "I've started the clock. It's a full tank, at four hundred and seven kilometres an hour, in real time, from now until the end of this video.",
+     "seed": 7,
+     "start": 6.663,
+     "duration": 8.115
+    },
+    {
+     "text": "And fuel's the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about five hundred. Some of them would stop it. A couple of them could kill you.",
+     "spoken": "And fuel's the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about five hundred. Some of them would stop it. A couple of them could kill you.",
+     "seed": 7,
+     "start": 15.228,
+     "duration": 12.867
+    }
+   ]
+  },
+  {
+   "scene": "02-the-promise",
+   "file": "02-the-promise.flac",
+   "start": 28.895,
+   "duration": 41.798,
+   "sha256": "886399c029ca310b7b324837973be6cec289e0dfc0954fe2c52d0bc36e576c7e",
+   "take": "d12dc01a6eaac9dc39366e8169d9f91d2d7cb0e8e27e12139428caad5eb6cf7d",
+   "paragraphs": [
+    {
+     "text": "It started with a promise. In 2000, the boss of Volkswagen, Ferdinand Piëch, stood up at a motor show and told everyone what the new Bugatti would do. A thousand and one horsepower, in metric. Four hundred kilometres an hour. And you'd be able to drive it to the opera.",
+     "spoken": "It started with a promise. In 2000, the boss of Volkswagen, Ferdinand Pee-ekh, stood up at a motor show and told everyone what the new Boo-gatti would do. A thousand and one horsepower, in metric. Four hundred kilometres an hour. And you'd be able to drive it to the opera.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 16.494
+    },
+    {
+     "text": "They'd already shown a car. What they didn't have was the engine. The one in the show car made a bit over half that. They'd need a completely different one.",
+     "spoken": "They'd already shown a car. What they didn't have was the engine. The one in the show car made a bit over half that. They'd need a completely different one.",
+     "seed": 7,
+     "start": 16.944,
+     "duration": 8.937
+    },
+    {
+     "text": "By the summer of 2003, they had a car that ran. They took it to America, to show it off in front of a crowd. And it spun.",
+     "spoken": "By the summer of 2003, they had a car that ran. They took it to America, to show it off in front of a crowd. And it spun.",
+     "seed": 7,
+     "start": 26.331,
+     "duration": 7.705
+    },
+    {
+     "text": "That was the year that Wolfgang Schreiber took over. So this is his list. Let's see if he can get through it before you run dry.",
+     "spoken": "That was the year that Wolfgang Shry-ber took over. So this is his list. Let's see if he can get through it before you run dry.",
+     "seed": 7,
+     "start": 34.486,
+     "duration": 7.312
+    }
+   ]
+  },
+  {
+   "scene": "03-problem-one-feed-it",
+   "file": "03-problem-one-feed-it.flac",
+   "start": 71.493,
+   "duration": 42.49,
+   "sha256": "12fd434c6981e2c2e61c108860d4316f5d63e077efd4ce5a749e44dd25800981",
+   "take": "7ead9e793a45001be45190cf9bdc6836f56410f729e9e756dbd5ff2eff8a3d14",
+   "paragraphs": [
+    {
+     "text": "First problem. Feeding it. The new engine is easiest to think of as two narrow V8s on one crankshaft. Sixteen cylinders, and four turbos.",
+     "spoken": "First problem. Feeding it. The new engine is easiest to think of as two narrow V8s on one crankshaft. Sixteen cylinders, and four turbos.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.402
+    },
+    {
+     "text": "Flat out, it drinks an ordinary bottle's worth of petrol every four seconds. And at first, the fuel pumps couldn't keep up. The car had a thousand horsepower, and it was starving.",
+     "spoken": "Flat out, it drinks an ordinary bottle's worth of petrol every four seconds. And at first, the fuel pumps couldn't keep up. The car had a thousand horsepower, and it was starving.",
+     "seed": 7,
+     "start": 8.852,
+     "duration": 10.57
+    },
+    {
+     "text": "So they fixed that. Which is why your gauge is dropping like it is. A hundred litres, and it burns about a hundred and twenty five every hundred kilometres. You do the sum, and it's eighty kilometres. At this speed, that's just under twelve minutes.",
+     "spoken": "So they fixed that. Which is why your gauge is dropping like it is. A hundred litres, and it burns about a hundred and twenty five every hundred kilometres. You do the sum, and it's eighty kilometres. At this speed, that's just under twelve minutes.",
+     "seed": 7,
+     "start": 19.873,
+     "duration": 14.654
+    },
+    {
+     "text": "Nobody really drives like that, by the way. There's almost nowhere on earth you could. This is what happens if you never lift.",
+     "spoken": "Nobody really drives like that, by the way. There's almost nowhere on earth you could. This is what happens if you never lift.",
+     "seed": 7,
+     "start": 34.977,
+     "duration": 7.513
+    }
+   ]
+  },
+  {
+   "scene": "04-problem-two-cool-it",
+   "file": "04-problem-two-cool-it.flac",
+   "start": 114.783,
+   "duration": 36.563,
+   "sha256": "9e75ef1ede40a286298f0960ed3bc45fb228aedb2981031285aa40a9e4dbe0dd",
+   "take": "a6afc5b642fd262bbca80eab0ea4c6723d20978ab6dce7ecf179b0fef040add5",
+   "paragraphs": [
+    {
+     "text": "Second problem. Most of the energy in that fuel never gets to the wheels. It turns into heat.",
+     "spoken": "Second problem. Most of the energy in that fuel never gets to the wheels. It turns into heat.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.471
+    },
+    {
+     "text": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new ones. And that's in a building. Now put it in a car, right behind two people's heads.",
+     "spoken": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new ones. And that's in a building. Now put it in a car, right behind two people's heads.",
+     "seed": 7,
+     "start": 5.921,
+     "duration": 11.005
+    },
+    {
+     "text": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through.",
+     "spoken": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Vay-ron is a hole for something to breathe through.",
+     "seed": 7,
+     "start": 17.376,
+     "duration": 16.654
+    },
+    {
+     "text": "Cross it off. And check your gauge.",
+     "spoken": "Cross it off. And check your gauge.",
+     "seed": 7,
+     "start": 34.48,
+     "duration": 2.083
+    }
+   ]
+  },
+  {
+   "scene": "05-problem-three-the-air",
+   "file": "05-problem-three-the-air.flac",
+   "start": 152.146,
+   "duration": 34.388,
+   "sha256": "7e18fa7f7e9c9aae308e9f57ed67b661dc6022f2cb43d7a0edba199ded7bda2f",
+   "take": "f808fbf8bcf65915ac3c8ca63de6cfdf8934b08f245fcf347773703eaf438ea3",
+   "paragraphs": [
+    {
+     "text": "Third problem, and this one doesn't go away. Put your hand out of a car window. Go twice as fast, and the air doesn't push twice as hard. It pushes four times as hard.",
+     "spoken": "Third problem, and this one doesn't go away. Put your hand out of a car window. Go twice as fast, and the air doesn't push twice as hard. It pushes four times as hard.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.659
+    },
+    {
+     "text": "And you're running into it twice as often. So going twice as fast takes eight times the power.",
+     "spoken": "And you're running into it twice as often. So going twice as fast takes eight times the power.",
+     "seed": 7,
+     "start": 10.109,
+     "duration": 5.403
+    },
+    {
+     "text": "There's a dial in this car that shows how much power you're using. A journalist who drove one early on said that two hundred and fifty kilometres an hour only took about two hundred and seventy. The other seven hundred and thirty are for what comes after that. Most of a Veyron only exists to push wind out of the way.",
+     "spoken": "There's a dial in this car that shows how much power you're using. A journalist who drove one early on said that two hundred and fifty kilometres an hour only took about two hundred and seventy. The other seven hundred and thirty are for what comes after that. Most of a Vay-ron only exists to push wind out of the way.",
+     "seed": 7,
+     "start": 15.962,
+     "duration": 18.426
+    }
+   ]
+  },
+  {
+   "scene": "06-problem-four-it-wants-to-fly",
+   "file": "06-problem-four-it-wants-to-fly.flac",
+   "start": 187.334,
+   "duration": 38.473,
+   "sha256": "6f4573f9fa5c8f156a0a61b593636e0390d7156a475211ceba37ed7eec64be07",
+   "take": "0ffdeca9eaa65d6e9afe1f54a731ca27a66cf287d4677c4147283454d4553fa3",
+   "paragraphs": [
+    {
+     "text": "Which brings us to number four. This was the big one. At that speed, air gets over the top of the car and tries to pick it up. And if the wheels go light, you can't steer.",
+     "spoken": "Which brings us to number four. This was the big one. At that speed, air gets over the top of the car and tries to pick it up. And if the wheels go light, you can't steer.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.615
+    },
+    {
+     "text": "So they gave it a wing, and that fixed it. At speed, it presses down with about three hundred and fifty kilos. The car sticks to the road.",
+     "spoken": "So they gave it a wing, and that fixed it. At speed, it presses down with about three hundred and fifty kilos. The car sticks to the road.",
+     "seed": 7,
+     "start": 10.065,
+     "duration": 8.08
+    },
+    {
+     "text": "But a wing is one more thing to push through the air. So now it was safe, and it was too slow. It ran out at about three seventy five.",
+     "spoken": "But a wing is one more thing to push through the air. So now it was safe, and it was too slow. It ran out at about three seventy five.",
+     "seed": 7,
+     "start": 18.595,
+     "duration": 7.704
+    },
+    {
+     "text": "Think about that. If you want the speed, you lose the grip. If you want the grip, you lose the speed. And by March 2005, with the car due to go on sale that year, they still weren't there.",
+     "spoken": "Think about that. If you want the speed, you lose the grip. If you want the grip, you lose the speed. And by March 2005, with the car due to go on sale that year, they still weren't there.",
+     "seed": 7,
+     "start": 26.749,
+     "duration": 11.724
+    }
+   ]
+  },
+  {
+   "scene": "07-the-key",
+   "file": "07-the-key.flac",
+   "start": 226.607,
+   "duration": 34.041,
+   "sha256": "a40b30788a59ceeb4e194620f393648796cb3322330dcff486e2d152f3cbf50a",
+   "take": "1777553e944d337bf26c10acb13ee87f0e373e2f5e8616c6cb11d888fbec0e1d",
+   "paragraphs": [
+    {
+     "text": "What they came up with was a second key.",
+     "spoken": "What they came up with was a second key.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 1.997
+    },
+    {
+     "text": "You have to stop the car to use it. There's a lock down beside the driver's seat. You turn it, and the car checks itself over. If one tyre's slightly flat, it says no.",
+     "spoken": "You have to stop the car to use it. There's a lock down beside the driver's seat. You turn it, and the car checks itself over. If one tyre's slightly flat, it says no.",
+     "seed": 7,
+     "start": 2.447,
+     "duration": 9.4
+    },
+    {
+     "text": "If it says yes, it sinks until the nose is sixty five millimetres off the ground. The flaps underneath close up. And the wing, the one that holds you on the road, folds away.",
+     "spoken": "If it says yes, it sinks until the nose is sixty five millimetres off the ground. The flaps underneath close up. And the wing, the one that holds you on the road, folds away.",
+     "seed": 7,
+     "start": 12.297,
+     "duration": 10.114
+    },
+    {
+     "text": "That's the answer. They took the grip off. All three hundred and fifty kilos of it, down to almost nothing. It's as slippery as they can make it. And it only makes sense in a dead straight line.",
+     "spoken": "That's the answer. They took the grip off. All three hundred and fifty kilos of it, down to almost nothing. It's as slippery as they can make it. And it only makes sense in a dead straight line.",
+     "seed": 7,
+     "start": 22.861,
+     "duration": 11.18
+    }
+   ]
+  },
+  {
+   "scene": "08-the-run",
+   "file": "08-the-run.flac",
+   "start": 261.448,
+   "duration": 30.926,
+   "sha256": "e2256206337b2c37125db5e2a197dc4fb919a33c069947f9b8cd0fe1717eeb16",
+   "take": "c00767ec0630e126e4b58c301b3e59e0d62d235a9a8cec068de03f613fab3d5c",
+   "paragraphs": [
+    {
+     "text": "So they needed a very long straight line. Volkswagen owns one, in a forest in Germany. It's nearly nine kilometres.",
+     "spoken": "So they needed a very long straight line. Volkswagen owns one, in a forest in Germany. It's nearly nine kilometres.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.837
+    },
+    {
+     "text": "In April 2005, they turned the key, and sent one down it. Three hundred. Three fifty. Three seventy five, where it used to stop.",
+     "spoken": "In April 2005, they turned the key, and sent one down it. Three hundred. Three fifty. Three seventy five, where it used to stop.",
+     "seed": 7,
+     "start": 7.287,
+     "duration": 8.578
+    },
+    {
+     "text": "And it kept going. Past four hundred. Inspectors measured it in both directions, and the official number is four hundred and seven. No production car had ever done that.",
+     "spoken": "And it kept going. Past four hundred. Inspectors measured it in both directions, and the official number is four hundred and seven. No production car had ever done that.",
+     "seed": 7,
+     "start": 16.314,
+     "duration": 10.157
+    },
+    {
+     "text": "So that's the list. Except for one thing that they couldn't really fix.",
+     "spoken": "So that's the list. Except for one thing that they couldn't really fix.",
+     "seed": 7,
+     "start": 26.922,
+     "duration": 4.004
+    }
+   ]
+  },
+  {
+   "scene": "09-the-last-problem",
+   "file": "09-the-last-problem.flac",
+   "start": 293.174,
+   "duration": 61.523,
+   "sha256": "1efc27f00ed86caf5498b14f37a8892c04f8d7ae942363c34db841e1293250cb",
+   "take": "cd70fbf9347261647fa4c903acb3d71e2d3087b1d0580134b3575f4fcc508efa",
+   "paragraphs": [
+    {
+     "text": "The tyres. At this speed, every wheel goes round about fifty times a second, and the rubber's trying to tear itself off. They had special ones made, and tested them on equipment that's meant for jet engines.",
+     "spoken": "The tyres. At this speed, every wheel goes round about fifty times a second, and the rubber's trying to tear itself off. They had special ones made, and tested them on equipment that's meant for jet engines.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.316
+    },
+    {
+     "text": "In normal driving, they're fine. But held at the very top, they heat up, and the strain keeps building. James May, who drove one for Top Gear, said about fifteen minutes. An American reporter put it at about half an hour. They're both estimates, because it's not something you'd want to find out.",
+     "spoken": "In normal driving, they're fine. But held at the very top, they heat up, and the strain keeps building. James May, who drove one for Top Gear, said about fifteen minutes. An American reporter put it at about half an hour. They're both estimates, because it's not something you'd want to find out.",
+     "seed": 7,
+     "start": 12.766,
+     "duration": 17.452
+    },
+    {
+     "text": "So look at yours. You've been flat out since this video started. About half the tank's gone, and you've never lifted.",
+     "spoken": "So look at yours. You've been flat out since this video started. About half the tank's gone, and you've never lifted.",
+     "seed": 7,
+     "start": 30.668,
+     "duration": 6.766
+    },
+    {
+     "text": "Let's skip to the end. Eighty kilometres from Sydney, somewhere on the Central Coast, the engine coughs, and you start to slow down. You've used a hundred litres of fuel, pushed a hole in the air, and it's already closed up behind you.",
+     "spoken": "Let's skip to the end. Eighty kilometres from Sydney, somewhere on the Central Coast, the engine coughs, and you start to slow down. You've used a hundred litres of fuel, pushed a hole in the air, and it's already closed up behind you.",
+     "seed": 7,
+     "start": 37.884,
+     "duration": 13.514
+    },
+    {
+     "text": "And your tyres are still on. Because the fuel always runs out first. Somebody asked Schreiber about that once, and he smiled.",
+     "spoken": "And your tyres are still on. Because the fuel always runs out first. Somebody asked Shry-ber about that once, and he smiled.",
+     "seed": 7,
+     "start": 51.848,
+     "duration": 7.415
+    },
+    {
+     "text": "He said, it's a safety feature.",
+     "spoken": "He said, it's a safety feature.",
+     "seed": 7,
+     "start": 59.713,
+     "duration": 1.81
+    }
+   ]
+  }
+ ]
+}
