@@ -1,0 +1,59 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 40.681,
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "start": 0.0,
+   "duration": 40.681,
+   "sha256": "fd05aa111d6357bee61410015238981a68e4c02ef83a773b3f6a53b6bc9aaa9d",
+   "take": "2b1889c99fc578902517779663cba864aed2a123960748f17b01e5ce49e22dfa",
+   "paragraphs": [
+    {
+     "text": "Count this sound for fifteen seconds, and you've got a thermometer.",
+     "spoken": "Count this sound for fifteen seconds, and you've got a thermometer.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.971
+    },
+    {
+     "text": "That's a male cricket, and he's rubbing his wings together. He's trying to impress somebody.",
+     "spoken": "That's a male cricket, and he's rubbing his wings together. He's trying to impress somebody.",
+     "seed": 7,
+     "start": 4.421,
+     "duration": 5.479
+    },
+    {
+     "text": "But he can't control how fast he does it. Crickets don't make their own heat. So when it's warm, his body works faster, and so does the song.",
+     "spoken": "But he can't control how fast he does it. Crickets don't make their own heat. So when it's warm, his body works faster, and so does the song.",
+     "seed": 7,
+     "start": 10.35,
+     "duration": 8.103
+    },
+    {
+     "text": "So here's the trick. Count the chirps in fifteen seconds. Say it's thirty seven. Add eight. Times it by five. Divide by nine. Twenty five degrees.",
+     "spoken": "So here's the trick. Count the chirps in fifteen seconds. Say it's thirty seven. Add eight. Times it by five. Divide by nine. Twenty five degrees.",
+     "seed": 7,
+     "start": 18.903,
+     "duration": 8.561
+    },
+    {
+     "text": "It works best on one kind, a tree cricket from North America. So where you live, it's more of a party trick.",
+     "spoken": "It works best on one kind, a tree cricket from North America. So where you live, it's more of a party trick.",
+     "seed": 7,
+     "start": 27.914,
+     "duration": 6.103
+    },
+    {
+     "text": "But try it tonight, and then go and check. And if it suddenly goes quiet, it isn't the weather. He's heard you.",
+     "spoken": "But try it tonight, and then go and check. And if it suddenly goes quiet, it isn't the weather. He's heard you.",
+     "seed": 7,
+     "start": 34.466,
+     "duration": 6.215
+    }
+   ]
+  }
+ ]
+}
