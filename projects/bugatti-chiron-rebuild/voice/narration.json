@@ -1,0 +1,335 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 367.815,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 26.202,
+   "sha256": "c897cdf4e7690e281cf456dd99bf9463da25a44ea089e2b4ca8904ca24a6019f",
+   "take": "8d98cd231ca2aaf077860dc336d8b7110eaf706603b291bfee242196accc1b76",
+   "paragraphs": [
+    {
+     "text": "This man owns this car. The company that built it offered to fix it. But it wouldn't sell him the parts to fix it himself.",
+     "spoken": "This man owns this car. The company that built it offered to fix it. But it wouldn't sell him the parts to fix it himself.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.956
+    },
+    {
+     "text": "He says it's his car, so it's his choice. They say that at the speeds it can do, a bad repair could kill somebody. And I think they've both got a point.",
+     "spoken": "He says it's his car, so it's his choice. They say that at the speeds it can do, a bad repair could kill somebody. And I think they've both got a point.",
+     "seed": 7,
+     "start": 7.406,
+     "duration": 8.414
+    },
+    {
+     "text": "So a YouTuber from Leicester decided to fix it anyway, without them. It took just over a year. This is how he did it, and what happened when he finally put his foot down.",
+     "spoken": "So a YouTuber from Leicester decided to fix it anyway, without them. It took just over a year. This is how he did it, and what happened when he finally put his foot down.",
+     "seed": 7,
+     "start": 16.269,
+     "duration": 9.933
+    }
+   ]
+  },
+  {
+   "scene": "02-the-wreck",
+   "file": "02-the-wreck.flac",
+   "start": 27.002,
+   "duration": 45.779,
+   "sha256": "c5382d423f5d4ce16de488917d6a80360e6d88788eaaeee89bbde7ec2ef50bd0",
+   "take": "4bf4de19a6943ed6072a5331b35ee45fc115a87bdbc2c6b0ce9326a540b1ed08",
+   "paragraphs": [
+    {
+     "text": "It's a Bugatti Chiron Pur Sport. They made sixty. It belongs to Alex Gonzalez, who makes videos in Miami, and in 2025 he crashed it.",
+     "spoken": "It's a Boo-gatti Shee-ron Poor Sport. They made sixty. It belongs to Alex Gon-zah-lez, who makes videos in Miami, and in 2025 he crashed it.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.818
+    },
+    {
+     "text": "It was bad. The nose was crushed, every airbag had gone off, and the casing around the gearbox had shattered. Bugatti's estimate to repair it was reported at one point seven million US dollars.",
+     "spoken": "It was bad. The nose was crushed, every airbag had gone off, and the casing around the gearbox had shattered. Boo-gatti's estimate to repair it was reported at one point seven million US dollars.",
+     "seed": 7,
+     "start": 9.268,
+     "duration": 11.568
+    },
+    {
+     "text": "His insurance company paid him out, and sent the car to auction. And then he bought it back. For about one point nine million dollars, he owned his own wreck.",
+     "spoken": "His insurance company paid him out, and sent the car to auction. And then he bought it back. For about one point nine million dollars, he owned his own wreck.",
+     "seed": 7,
+     "start": 21.286,
+     "duration": 9.419
+    },
+    {
+     "text": "He didn't want to send it to France. So Bugatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Mat Armstrong, who's rebuilt a lot of cars that people had given up on.",
+     "spoken": "He didn't want to send it to France. So Boo-gatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Mat Armstrong, who's rebuilt a lot of cars that people had given up on.",
+     "seed": 7,
+     "start": 31.155,
+     "duration": 14.624
+    }
+   ]
+  },
+  {
+   "scene": "03-the-other-side",
+   "file": "03-the-other-side.flac",
+   "start": 73.581,
+   "duration": 65.887,
+   "sha256": "7647bb2591fc5b5f246f1a69e458601d17887a02564791f9a58751c6320be9ca",
+   "take": "a6fc670bea453a9d49fe5baafb956ade54a3cbabeb7c4cd0fd8ea8e15538a813",
+   "paragraphs": [
+    {
+     "text": "It'd be easy to make Bugatti the villain here. But listen to what they actually said, because the boss, Mate Rimac, answered it himself.",
+     "spoken": "It'd be easy to make Boo-gatti the villain here. But listen to what they actually said, because the boss, Mah-teh Ree-mats, answered it himself.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.482
+    },
+    {
+     "text": "He said this wasn't a dented door. They thought the carbon fibre shell in the middle could be damaged, and that's the part that keeps you alive. He also said the parts aren't something you can print at home, and that handing them to somebody they haven't trained just isn't safe.",
+     "spoken": "He said this wasn't a dented door. They thought the carbon fibre shell in the middle could be damaged, and that's the part that keeps you alive. He also said the parts aren't something you can print at home, and that handing them to somebody they haven't trained just isn't safe.",
+     "seed": 7,
+     "start": 8.932,
+     "duration": 16.352
+    },
+    {
+     "text": "He gave a good example. On their newest car, they found that in extreme cold, the leather on the dashboard went stiff enough to get in the way of the airbag. So they changed how the leather's made. You'd never know that, in a workshop. You'd just fit a nice dashboard.",
+     "spoken": "He gave a good example. On their newest car, they found that in extreme cold, the leather on the dashboard went stiff enough to get in the way of the airbag. So they changed how the leather's made. You'd never know that, in a workshop. You'd just fit a nice dashboard.",
+     "seed": 7,
+     "start": 25.734,
+     "duration": 15.618
+    },
+    {
+     "text": "And they didn't refuse to fix it. They refused to help him fix it. They offered to do it themselves, in France, and a later estimate was reported at six or seven hundred thousand. Neither of those was ever a bill. They're just the numbers that got out. Gonzalez still said no. Some reports say they unblocked the car's number, too. But months later, Armstrong still couldn't get a part he needed out of them.",
+     "spoken": "And they didn't refuse to fix it. They refused to help him fix it. They offered to do it themselves, in France, and a later estimate was reported at six or seven hundred thousand. Neither of those was ever a bill. They're just the numbers that got out. Gon-zah-lez still said no. Some reports say they unblocked the car's number, too. But months later, Armstrong still couldn't get a part he needed out of them.",
+     "seed": 7,
+     "start": 41.802,
+     "duration": 24.085
+    }
+   ]
+  },
+  {
+   "scene": "04-cut-in-half",
+   "file": "04-cut-in-half.flac",
+   "start": 140.268,
+   "duration": 19.666,
+   "sha256": "179e99a2d881d1795bbce3669e3c1d9ce1c165a5c90ce6d1d565aa46c06fcf38",
+   "take": "b484f307d888762a7a666b4c4d33224860b7ae733ac84dfed771837449331c1f",
+   "paragraphs": [
+    {
+     "text": "So they were on their own. And the first job was the worst one. To get at the gearbox, you have to split the car in half.",
+     "spoken": "So they were on their own. And the first job was the worst one. To get at the gearbox, you have to split the car in half.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.764
+    },
+    {
+     "text": "Bugatti's line was that only two places in the world could do that.",
+     "spoken": "Boo-gatti's line was that only two places in the world could do that.",
+     "seed": 7,
+     "start": 7.214,
+     "duration": 3.942
+    },
+    {
+     "text": "Armstrong rang his dad. They used a normal workshop lift, some scrap, and the wheels off the bottom of a rubbish bin. And it came apart.",
+     "spoken": "Armstrong rang his dad. They used a normal workshop lift, some scrap, and the wheels off the bottom of a rubbish bin. And it came apart.",
+     "seed": 7,
+     "start": 11.606,
+     "duration": 8.06
+    }
+   ]
+  },
+  {
+   "scene": "05-the-parts",
+   "file": "05-the-parts.flac",
+   "start": 160.734,
+   "duration": 51.652,
+   "sha256": "bd85cd246c1ba8ff332a1d9ced946b2088bfe5af9b59c11c68eb9936a557de62",
+   "take": "fa0eb7eb8155dda22464abeb491f9b5f68550ed159f9d77784aa0f8578349f34",
+   "paragraphs": [
+    {
+     "text": "Then they had to find parts. And it turns out there's a lot of ordinary car inside a Bugatti, because for years it belonged to Volkswagen.",
+     "spoken": "Then they had to find parts. And it turns out there's a lot of ordinary car inside a Boo-gatti, because for years it belonged to Volkswagen.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.107
+    },
+    {
+     "text": "The bonnet catch came from a Volkswagen people carrier. When a cooling fan went wrong, they used the motor out of an Audi A3. The mesh in the front came from Amazon.",
+     "spoken": "The bonnet catch came from a Volkswagen people carrier. When a cooling fan went wrong, they used the motor out of an Owdy A3. The mesh in the front came from Amazon.",
+     "seed": 7,
+     "start": 8.557,
+     "duration": 9.745
+    },
+    {
+     "text": "The passenger airbag had the same part number as the one in an Audi A3. And this is where the two sides really disagree. Armstrong says that as far as he can tell, it's exactly the same airbag, so he fitted one. Rimac says that the same number doesn't make it safe to swap. And nobody's tested which of them is right. You only find out in a crash.",
+     "spoken": "The passenger airbag had the same part number as the one in an Owdy A3. And this is where the two sides really disagree. Armstrong says that as far as he can tell, it's exactly the same airbag, so he fitted one. Ree-mats says that the same number doesn't make it safe to swap. And nobody's tested which of them is right. You only find out in a crash.",
+     "seed": 7,
+     "start": 18.753,
+     "duration": 20.658
+    },
+    {
+     "text": "The body was the expensive bit. They couldn't get panels, so they bought a whole carbon fibre kit from another company. That was reported at seven hundred thousand dollars. Then they painted it purple.",
+     "spoken": "The body was the expensive bit. They couldn't get panels, so they bought a whole carbon fibre kit from another company. That was reported at seven hundred thousand dollars. Then they painted it purple.",
+     "seed": 7,
+     "start": 39.861,
+     "duration": 11.791
+    }
+   ]
+  },
+  {
+   "scene": "06-the-windscreen",
+   "file": "06-the-windscreen.flac",
+   "start": 213.186,
+   "duration": 32.959,
+   "sha256": "6836e6a27ad58f5ef34637e530ecb652d5b975cd026a3568897f3db5905c38e7",
+   "take": "4934a6c840684567e8422f85a846b8cfa1f56e191494e85eeb043637ee227716",
+   "paragraphs": [
+    {
+     "text": "By the end of the summer it looked finished. It just didn't have a windscreen. And you can't drive it on the road without one.",
+     "spoken": "By the end of the summer it looked finished. It just didn't have a windscreen. And you can't drive it on the road without one.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.325
+    },
+    {
+     "text": "They asked Bugatti, and it was still a no. But it's also not an easy thing to get. They'd heard that Bugatti's own supplier had made four bad ones for every good one, and had stopped making them.",
+     "spoken": "They asked Boo-gatti, and it was still a no. But it's also not an easy thing to get. They'd heard that Boo-gatti's own supplier had made four bad ones for every good one, and had stopped making them.",
+     "seed": 7,
+     "start": 7.775,
+     "duration": 11.602
+    },
+    {
+     "text": "So they scanned the hole, and had one made from scratch. That and the roof glass came to about forty thousand dollars, for the two together. They gave it a one in four chance of fitting.",
+     "spoken": "So they scanned the hole, and had one made from scratch. That and the roof glass came to about forty thousand dollars, for the two together. They gave it a one in four chance of fitting.",
+     "seed": 7,
+     "start": 19.827,
+     "duration": 10.986
+    },
+    {
+     "text": "It fitted first time.",
+     "spoken": "It fitted first time.",
+     "seed": 7,
+     "start": 31.262,
+     "duration": 1.697
+    }
+   ]
+  },
+  {
+   "scene": "07-the-misfire",
+   "file": "07-the-misfire.flac",
+   "start": 246.945,
+   "duration": 63.729,
+   "sha256": "e1d7dfe96f0378f27b0b0c806479bbe59776c1e34eb17e1bbb44de400ad2ac59",
+   "take": "de287cb0e3318cd0176202ef3845d74fa765e6bfa948fb34e801a8ac9dc85dfa",
+   "paragraphs": [
+    {
+     "text": "So they took it out, and it drove beautifully. And then he put his foot down, and it fell on its face.",
+     "spoken": "So they took it out, and it drove beautifully. And then he put his foot down, and it fell on its face.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.686
+    },
+    {
+     "text": "It was misfiring. That means some of the cylinders weren't burning their fuel properly, so the car cut its own power to protect itself. And in October 2026, nobody knew why. Armstrong's fear was that the car had been run without coolant before he got it, and that the engine was damaged inside. That was only ever a worry. But if he was right, it was all over.",
+     "spoken": "It was misfiring. That means some of the cylinders weren't burning their fuel properly, so the car cut its own power to protect itself. And in October 2026, nobody knew why. Armstrong's fear was that the car had been run without coolant before he got it, and that the engine was damaged inside. That was only ever a worry. But if he was right, it was all over.",
+     "seed": 7,
+     "start": 6.136,
+     "duration": 22.015
+    },
+    {
+     "text": "In a video from November 2026, he took out all sixteen spark plugs. It took hours. They were black, and some were soaked in fuel.",
+     "spoken": "In a video from November 2026, he took out all sixteen spark plugs. It took hours. They were black, and some were soaked in fuel.",
+     "seed": 7,
+     "start": 28.601,
+     "duration": 8.313
+    },
+    {
+     "text": "And there was a reason for that. For months, all that engine had done was start up, move a few metres, and get switched off. He reckoned it had never got hot enough to burn itself clean.",
+     "spoken": "And there was a reason for that. For months, all that engine had done was start up, move a few metres, and get switched off. He reckoned it had never got hot enough to burn itself clean.",
+     "seed": 7,
+     "start": 37.364,
+     "duration": 10.85
+    },
+    {
+     "text": "A Lamborghini dealer ordered him a set. Seven hundred and twenty nine dollars, for sixteen. He put them in, put it all back together, and drove off.",
+     "spoken": "A Lamborghini dealer ordered him a set. Seven hundred and twenty nine dollars, for sixteen. He put them in, put it all back together, and drove off.",
+     "seed": 7,
+     "start": 48.663,
+     "duration": 8.43
+    },
+    {
+     "text": "And it pulled all the way to the top. No misfire. So that was his answer, in the end. It was the spark plugs.",
+     "spoken": "And it pulled all the way to the top. No misfire. So that was his answer, in the end. It was the spark plugs.",
+     "seed": 7,
+     "start": 57.543,
+     "duration": 6.186
+    }
+   ]
+  },
+  {
+   "scene": "08-who-owns-it",
+   "file": "08-who-owns-it.flac",
+   "start": 311.474,
+   "duration": 27.536,
+   "sha256": "80d0a393526a65fd4b7103ebfaf7761dbb4f69a274cf09dde8eff7e23221a5fc",
+   "take": "0e01ae24e912934b5898ea1140a541320f93a9650b3f4e4298f395c3d1d04de6",
+   "paragraphs": [
+    {
+     "text": "So who was right? If you buy something, and it's yours, should the company that made it get to decide who fixes it?",
+     "spoken": "So who was right? If you buy something, and it's yours, should the company that made it get to decide who fixes it?",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.561
+    },
+    {
+     "text": "The best argument for Gonzalez is that he paid for it, he knew the risk, and if you can only ever take it back to the people who made it, you're really just borrowing it.",
+     "spoken": "The best argument for Gon-zah-lez is that he paid for it, he knew the risk, and if you can only ever take it back to the people who made it, you're really just borrowing it.",
+     "seed": 7,
+     "start": 7.011,
+     "duration": 9.623
+    },
+    {
+     "text": "And the best argument for Bugatti is the next person. Somebody will buy this one day. They'll take it up to some ridiculous speed, on their own, trusting a repair they never saw.",
+     "spoken": "And the best argument for Boo-gatti is the next person. Somebody will buy this one day. They'll take it up to some ridiculous speed, on their own, trusting a repair they never saw.",
+     "seed": 7,
+     "start": 17.084,
+     "duration": 10.452
+    }
+   ]
+  },
+  {
+   "scene": "09-the-answer",
+   "file": "09-the-answer.flac",
+   "start": 339.81,
+   "duration": 28.005,
+   "sha256": "bc00e8da3480ab47ca7bbd84c4e28c8d8a6919c0a4d8b50f6d2498e63911a96a",
+   "take": "86a8b0c9fa6da65d822b31cd4f32cb3078e15b1a1d860734dc41f5114bce8da3",
+   "paragraphs": [
+    {
+     "text": "So here's where it ended up. Armstrong gave it back, and Gonzalez drove it. It runs, it drives, and it pulls.",
+     "spoken": "So here's where it ended up. Armstrong gave it back, and Gon-zah-lez drove it. It runs, it drives, and it pulls.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.324
+    },
+    {
+     "text": "But there's one thing left. They always said they'd take it past two hundred miles an hour. They've booked a runway. As I'm recording this, I can't find any sign that they've done it.",
+     "spoken": "But there's one thing left. They always said they'd take it past two hundred miles an hour. They've booked a runway. As I'm recording this, I can't find any sign that they've done it.",
+     "seed": 7,
+     "start": 6.774,
+     "duration": 9.699
+    },
+    {
+     "text": "Bugatti never said you couldn't get it running. They said they didn't think it'd be safe. They wouldn't help him fix it, and he fixed it. But nobody knows yet whether he's proved them wrong.",
+     "spoken": "Boo-gatti never said you couldn't get it running. They said they didn't think it'd be safe. They wouldn't help him fix it, and he fixed it. But nobody knows yet whether he's proved them wrong.",
+     "seed": 7,
+     "start": 16.923,
+     "duration": 11.082
+    }
+   ]
+  }
+ ]
+}
