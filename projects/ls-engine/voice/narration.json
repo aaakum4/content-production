@@ -1,0 +1,387 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 465.871,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 23.082,
+   "sha256": "806795d1dab2f9fd0a18ae9c11c3529a53b15b4659253e0f29a4c7658f5e26cd",
+   "take": "7caa6ef811f2ede9baa512160b5131ca03ec2811c0030c5bf22542b3e25755e4",
+   "paragraphs": [
+    {
+     "text": "Drift cars. Old Skylines. Tiny Mazdas. Open enough bonnets, and you keep finding the same engine. None of those cars came with it. Somebody cut the old one out and put this in.",
+     "spoken": "Drift cars. Old Skylines. Tiny Mazdas. Open enough bonnets, and you keep finding the same engine. None of those cars came with it. Somebody cut the old one out and put this in.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.315
+    },
+    {
+     "text": "It's an American V8, from a family called the LS. This one's the LS2. And here's the odd thing about it. The basic idea inside was already old-fashioned the day it came out. So why does everybody want one?",
+     "spoken": "It's an American V8, from a family called the LS. This one's the LS2. And here's the odd thing about it. The basic idea inside was already old-fashioned the day it came out. So why does everybody want one?",
+     "seed": 7,
+     "start": 10.765,
+     "duration": 12.317
+    }
+   ]
+  },
+  {
+   "scene": "02-the-test-drive",
+   "file": "02-the-test-drive.flac",
+   "start": 23.882,
+   "duration": 61.281,
+   "sha256": "8befb22d337531aa74094f86062eaeed8edd8987dd7dac3bc7eab96bb1a0c1c6",
+   "take": "5fb1f43fd680e0e0726de5d0c401132d28967596c1eca7123e93ffeac7e8e006",
+   "paragraphs": [
+    {
+     "text": "In May 1992, General Motors was deciding what its next V8 should be. So it took a group of its bosses to a test track, and gave them two black Corvettes to drive. They looked the same. Nobody said what was different.",
+     "spoken": "In May 1992, General Motors was deciding what its next V8 should be. So it took a group of its bosses to a test track, and gave them two black Corvettes to drive. They looked the same. Nobody said what was different.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.831
+    },
+    {
+     "text": "One had the engine from the fastest Corvette you could buy. It was designed with Lotus, and it had its camshafts up on top, four of them. That was the modern way. It's how nearly everything is built now.",
+     "spoken": "One had the engine from the fastest Corvette you could buy. It was designed with Lotus, and it had its camshafts up on top, four of them. That was the modern way. It's how nearly everything is built now.",
+     "seed": 7,
+     "start": 14.281,
+     "duration": 11.797
+    },
+    {
+     "text": "The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
+     "spoken": "The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
+     "seed": 7,
+     "start": 26.529,
+     "duration": 11.202
+    },
+    {
+     "text": "One after another, they picked the second car. It pulled the moment you touched it. The other one was quick too, but you had to rev it first. Then somebody opened the bonnets.",
+     "spoken": "One after another, they picked the second car. It pulled the moment you touched it. The other one was quick too, but you had to rev it first. Then somebody opened the bonnets.",
+     "seed": 7,
+     "start": 38.181,
+     "duration": 10.108
+    },
+    {
+     "text": "Neither of those engines was the LS. That didn't exist yet. But when the company designed it from scratch, it kept the rods. That sounds like being stubborn. To see why it wasn't, you have to look at what they do.",
+     "spoken": "Neither of those engines was the LS. That didn't exist yet. But when the company designed it from scratch, it kept the rods. That sounds like being stubborn. To see why it wasn't, you have to look at what they do.",
+     "seed": 7,
+     "start": 48.739,
+     "duration": 12.542
+    }
+   ]
+  },
+  {
+   "scene": "03-how-it-breathes",
+   "file": "03-how-it-breathes.flac",
+   "start": 85.963,
+   "duration": 58.692,
+   "sha256": "8898dcc8ff210066aab841f47138ff66b122913b507d0cfd4ed48e4b2f09130a",
+   "take": "7fd06c79ca7febe01bb1ed106bda2287ee54c3c85c879485409ba81a7b53ba6a",
+   "paragraphs": [
+    {
+     "text": "An engine has to breathe. Every cylinder has a valve that lets air in, and a valve that lets the burnt gas out. Something has to push them open at exactly the right moment.",
+     "spoken": "An engine has to breathe. Every cylinder has a valve that lets air in, and a valve that lets the burnt gas out. Something has to push them open at exactly the right moment.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.102
+    },
+    {
+     "text": "That something is the camshaft. It's a steel shaft with egg-shaped bumps along it, one for every valve. There are eight cylinders, so that's sixteen bumps.",
+     "spoken": "That something is the camshaft. It's a steel shaft with egg-shaped bumps along it, one for every valve. There are eight cylinders, so that's sixteen bumps.",
+     "seed": 7,
+     "start": 10.552,
+     "duration": 9.089
+    },
+    {
+     "text": "Watch one bump come round. It pushes up a small roller, called a lifter. The lifter pushes a thin steel rod. The rod tips a little see-saw, called a rocker. And the other end of the rocker pushes the valve open.",
+     "spoken": "Watch one bump come round. It pushes up a small roller, called a lifter. The lifter pushes a thin steel rod. The rod tips a little see-saw, called a rocker. And the other end of the rocker pushes the valve open.",
+     "seed": 7,
+     "start": 20.091,
+     "duration": 12.273
+    },
+    {
+     "text": "The bump moves on, and a spring snaps it shut. Flat out, every valve in this engine does that more than fifty times a second.",
+     "spoken": "The bump moves on, and a spring snaps it shut. Flat out, every valve in this engine does that more than fifty times a second.",
+     "seed": 7,
+     "start": 32.814,
+     "duration": 7.185
+    },
+    {
+     "text": "There's a cost. All of those parts are being thrown up and down, and the faster you go, the harder it is to keep them under control. A standard LS2 stops at six and a half thousand revs. You can build one that goes higher, and people do. But it's hard work, and engines with the camshafts on top find it easier.",
+     "spoken": "There's a cost. All of those parts are being thrown up and down, and the faster you go, the harder it is to keep them under control. A standard LS2 stops at six and a half thousand revs. You can build one that goes higher, and people do. But it's hard work, and engines with the camshafts on top find it easier.",
+     "seed": 7,
+     "start": 40.449,
+     "duration": 18.243
+    }
+   ]
+  },
+  {
+   "scene": "04-the-trick",
+   "file": "04-the-trick.flac",
+   "start": 145.455,
+   "duration": 65.554,
+   "sha256": "dd0fb33b1137fa4de285776dd458af18c29fe39dd875e3bbbec4a814b813118a",
+   "take": "46e759ddef7b41f811dcc536a124d74de5a418703b051cbe0f2e55e7db380af4",
+   "paragraphs": [
+    {
+     "text": "So what do you get in return? Look at it from the front.",
+     "spoken": "So what do you get in return? Look at it from the front.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.232
+    },
+    {
+     "text": "Here's the same size of engine, but with its camshafts on top. There are two rows of cylinders, so now you need four of them. Plus bigger heads to hold them, and a long chain to drive them all.",
+     "spoken": "Here's the same size of engine, but with its camshafts on top. There are two rows of cylinders, so now you need four of them. Plus bigger heads to hold them, and a long chain to drive them all.",
+     "seed": 7,
+     "start": 3.683,
+     "duration": 10.889
+    },
+    {
+     "text": "One of General Motors' engineers said it would have made theirs about ten centimetres taller. It wouldn't have fitted under the bonnet.",
+     "spoken": "One of General Motors' engineers said it would have made theirs about ten centimetres taller. It wouldn't have fitted under the bonnet.",
+     "seed": 7,
+     "start": 15.021,
+     "duration": 8.177
+    },
+    {
+     "text": "It's wider, too. One magazine put a tape across two of them, a V8 from the LS family, and a five litre Ford with four camshafts. The Ford's the smaller engine on the inside. On the outside, it's about fifteen centimetres wider.",
+     "spoken": "It's wider, too. One magazine put a tape across two of them, a V8 from the LS family, and a five litre Ford with four camshafts. The Ford's the smaller engine on the inside. On the outside, it's about fifteen centimetres wider.",
+     "seed": 7,
+     "start": 23.648,
+     "duration": 13.422
+    },
+    {
+     "text": "And none of that extra size is where the fuel burns. The LS2 is six litres, and that's the space inside the cylinders. Each one holds about as much as a bottle of wine. So you get eight bottles' worth, without the big, wide engine that usually comes with it.",
+     "spoken": "And none of that extra size is where the fuel burns. The LS2 is six litres, and that's the space inside the cylinders. Each one holds about as much as a bottle of wine. So you get eight bottles' worth, without the big, wide engine that usually comes with it.",
+     "seed": 7,
+     "start": 37.52,
+     "duration": 15.275
+    },
+    {
+     "text": "That's the trick. It's big where it makes power, and small everywhere else. They didn't do it for people with old Skylines. They did it to fit a Corvette. But if it fits under that bonnet, it'll fit under yours.",
+     "spoken": "That's the trick. It's big where it makes power, and small everywhere else. They didn't do it for people with old Skylines. They did it to fit a Corvette. But if it fits under that bonnet, it'll fit under yours.",
+     "seed": 7,
+     "start": 53.245,
+     "duration": 12.309
+    }
+   ]
+  },
+  {
+   "scene": "05-the-bottom-end",
+   "file": "05-the-bottom-end.flac",
+   "start": 211.809,
+   "duration": 35.891,
+   "sha256": "eac65f4ecba15819ae4b87d60b7cba553977334b061093fe362677d56a5aaef1",
+   "take": "b84319c8a7fb318ddb0f6e6dd5d1b30689d063fb200c0f62c8f8903f37009f62",
+   "paragraphs": [
+    {
+     "text": "Small isn't much use if it breaks, though. So let's turn it over.",
+     "spoken": "Small isn't much use if it breaks, though. So let's turn it over.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.779
+    },
+    {
+     "text": "This is the crankshaft. Every bang in every cylinder tries to shove it out of the bottom of the engine. On this one, the sides of the block carry on down past it, so it sits inside a deep metal trough.",
+     "spoken": "This is the crankshaft. Every bang in every cylinder tries to shove it out of the bottom of the engine. On this one, the sides of the block carry on down past it, so it sits inside a deep metal trough.",
+     "seed": 7,
+     "start": 4.229,
+     "duration": 11.795
+    },
+    {
+     "text": "Then it's bolted in. Each of these caps has four bolts coming up from underneath, and two more through the sides. Six bolts on every one.",
+     "spoken": "Then it's bolted in. Each of these caps has four bolts coming up from underneath, and two more through the sides. Six bolts on every one.",
+     "seed": 7,
+     "start": 16.473,
+     "duration": 8.04
+    },
+    {
+     "text": "And the block is aluminium. On the first LS it weighed about forty nine kilos. The iron one it replaced was nearly double that. So that's a big lump of weight gone from the nose of the car.",
+     "spoken": "And the block is aluminium. On the first LS it weighed about forty nine kilos. The iron one it replaced was nearly double that. So that's a big lump of weight gone from the nose of the car.",
+     "seed": 7,
+     "start": 24.963,
+     "duration": 10.928
+    }
+   ]
+  },
+  {
+   "scene": "06-everywhere",
+   "file": "06-everywhere.flac",
+   "start": 248.5,
+   "duration": 45.107,
+   "sha256": "a25319296e8ebeb7eec6c329ff7e7120c3b4f0713799eedfaa821dac47ac040f",
+   "take": "b8b932cd843c6dd1b7c642a0494c9b53c7d55542966b43e7cedd2050cc331394",
+   "paragraphs": [
+    {
+     "text": "So it was small, light and tough. But plenty of good engines never get swapped into anything. This one had something better going for it. They put it in everything.",
+     "spoken": "So it was small, light and tough. But plenty of good engines never get swapped into anything. This one had something better going for it. They put it in everything.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.601
+    },
+    {
+     "text": "The Corvette got it first. Then came the trucks. From 1999, General Motors put iron versions of this engine into an enormous number of ordinary pickups.",
+     "spoken": "The Corvette got it first. Then came the trucks. From 1999, General Motors put iron versions of this engine into an enormous number of ordinary pickups.",
+     "seed": 7,
+     "start": 10.051,
+     "duration": 10.167
+    },
+    {
+     "text": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
+     "spoken": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
+     "seed": 7,
+     "start": 20.668,
+     "duration": 10.677
+    },
+    {
+     "text": "Because they're one family, a lot of the parts swap between them. So somebody makes the mounts for your car, somebody makes the wiring, and whatever goes wrong with yours has already gone wrong for a thousand other people.",
+     "spoken": "Because they're one family, a lot of the parts swap between them. So somebody makes the mounts for your car, somebody makes the wiring, and whatever goes wrong with yours has already gone wrong for a thousand other people.",
+     "seed": 7,
+     "start": 31.794,
+     "duration": 13.313
+    }
+   ]
+  },
+  {
+   "scene": "07-australia",
+   "file": "07-australia.flac",
+   "start": 294.407,
+   "duration": 44.911,
+   "sha256": "4ff711bb2c19a6c56dad52bed8320f80bd1be6bebefe33169b1aae19d3786aa8",
+   "take": "a3923970e1dbbd4b8be91a98d0cf507de3926121772a190a8052478912c7ebda",
+   "paragraphs": [
+    {
+     "text": "Australia had its own supply. In 1999, the Commodore's old iron V8 was replaced by the LS1. And from there, right up to the last Commodore built here in 2017, a V8 Holden meant one of these.",
+     "spoken": "Australia had its own supply. In 1999, the Commodore's old iron V8 was replaced by the LS1. And from there, right up to the last Commodore built here in 2017, a V8 Holden meant one of these.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.363
+    },
+    {
+     "text": "The LS2 went into the fast ones. HSV, Holden's performance arm, used it from 2005 to 2008. Four hundred horsepower in the Corvette, and a touch more in the later HSVs.",
+     "spoken": "The LS2 went into the fast ones. HSV, Holden's performance arm, used it from 2005 to 2008. Four hundred horsepower in the Corvette, and a touch more in the later HSVs.",
+     "seed": 7,
+     "start": 13.813,
+     "duration": 12.229
+    },
+    {
+     "text": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia that's ten to twenty thousand dollars. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.",
+     "spoken": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia that's ten to twenty thousand dollars. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.",
+     "seed": 7,
+     "start": 26.492,
+     "duration": 18.419
+    }
+   ]
+  },
+  {
+   "scene": "08-how-much",
+   "file": "08-how-much.flac",
+   "start": 340.118,
+   "duration": 52.976,
+   "sha256": "94bc51dcbcc9145114ac3fe313e1fc5ef371a4cba5f2ec2b7fc60306ba382f50",
+   "take": "96a4a4bf554a68dd3f03b45b8853ec5af6e6a9ea71416dc3fe60dbac12c87a00",
+   "paragraphs": [
+    {
+     "text": "It's still cheap for what it'll take. An American tester called Richard Holdener got hold of one out of an old truck. Not an LS2, its smaller cousin, the five point three, with two hundred and fifty thousand on the clock. Then he tried to find out how much it could stand.",
+     "spoken": "It's still cheap for what it'll take. An American tester called Richard Holdner got hold of one out of an old truck. Not an LS2, its smaller cousin, the five point three, with two hundred and fifty thousand on the clock. Then he tried to find out how much it could stand.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 16.021
+    },
+    {
+     "text": "He didn't leave it alone. It got better heads, a new camshaft, two big turbos, and a bit more room around the piston rings for the heat. But the crankshaft, the rods and the pistons were the ones it left the factory with.",
+     "spoken": "He didn't leave it alone. It got better heads, a new camshaft, two big turbos, and a bit more room around the piston rings for the heat. But the crankshaft, the rods and the pistons were the ones it left the factory with.",
+     "seed": 7,
+     "start": 16.471,
+     "duration": 12.492
+    },
+    {
+     "text": "Before the turbos, it made five hundred and three horsepower. He kept turning it up. Seven hundred. A thousand. He stopped at one thousand, three hundred and five. The bottom end was still in one piece.",
+     "spoken": "Before the turbos, it made five hundred and three horsepower. He kept turning it up. Seven hundred. A thousand. He stopped at one thousand, three hundred and five. The bottom end was still in one piece.",
+     "seed": 7,
+     "start": 29.413,
+     "duration": 12.026
+    },
+    {
+     "text": "Yours won't do that for long. He knows exactly what he's doing, and it only had to survive a few pulls on a test bench. But it tells you how much strength was sitting inside an ordinary truck.",
+     "spoken": "Yours won't do that for long. He knows exactly what he's doing, and it only had to survive a few pulls on a test bench. But it tells you how much strength was sitting inside an ordinary truck.",
+     "seed": 7,
+     "start": 41.889,
+     "duration": 11.087
+    }
+   ]
+  },
+  {
+   "scene": "09-what-breaks",
+   "file": "09-what-breaks.flac",
+   "start": 393.894,
+   "duration": 48.816,
+   "sha256": "e0cdaebe9c835c58efd2fae071834ab67c7c8f0731b67a18ac3b42b6bebc3175",
+   "take": "fed20a70501ae0a4094cd181ad94ddc4b3e4a7c89c83e9e8b0da9bf450bdc284",
+   "paragraphs": [
+    {
+     "text": "So is the whole family perfect? No. And the best known problem isn't on this engine at all. In the mid two thousands, General Motors gave some of its V8s a way to switch off half the cylinders, to save fuel. The LS2 never had it. A lot of its relatives did.",
+     "spoken": "So is the whole family perfect? No. And the best known problem isn't on this engine at all. In the mid two thousands, General Motors gave some of its V8s a way to switch off half the cylinders, to save fuel. The LS2 never had it. A lot of its relatives did.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 15.282
+    },
+    {
+     "text": "It works through the lifters. A small pin lets go inside, the lifter squashes, and the valve stops opening. When you want the power back, the pin clicks in again.",
+     "spoken": "It works through the lifters. A small pin lets go inside, the lifter squashes, and the valve stops opening. When you want the power back, the pin clicks in again.",
+     "seed": 7,
+     "start": 15.732,
+     "duration": 9.429
+    },
+    {
+     "text": "Unless it doesn't. If one sticks, that cylinder stays dead. Leave it, and it can grind the bump right off the camshaft. It happened enough that General Motors sent its dealers instructions for finding the bad ones.",
+     "spoken": "Unless it doesn't. If one sticks, that cylinder stays dead. Leave it, and it can grind the bump right off the camshaft. It happened enough that General Motors sent its dealers instructions for finding the bad ones.",
+     "seed": 7,
+     "start": 25.611,
+     "duration": 12.735
+    },
+    {
+     "text": "That's those engines, not every LS. When Holden first got its own six litre, it left the system out. So if you're buying one, don't just ask how big it is. Ask which one it is.",
+     "spoken": "That's those engines, not every LS. When Holden first got its own six litre, it left the system out. So if you're buying one, don't just ask how big it is. Ask which one it is.",
+     "seed": 7,
+     "start": 38.796,
+     "duration": 10.02
+    }
+   ]
+  },
+  {
+   "scene": "10-why-it-won",
+   "file": "10-why-it-won.flac",
+   "start": 443.51,
+   "duration": 22.361,
+   "sha256": "7f28f425c0ca1bc0423bea6bac56d3082f7531a19c4d82f45dfec2b98b5668b5",
+   "take": "1ab0ca216c1b2fa22da4626300f838b33b098b59dea73a1f7f4d2175643fc137",
+   "paragraphs": [
+    {
+     "text": "So go back to those two black Corvettes. On paper, the bosses picked the wrong one. The other engine was the clever one.",
+     "spoken": "So go back to those two black Corvettes. On paper, the bosses picked the wrong one. The other engine was the clever one.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.886
+    },
+    {
+     "text": "But nobody swaps an engine because it's clever. They swap it because it fits, it's strong, they can afford it, and someone down the road knows how to fix it.",
+     "spoken": "But nobody swaps an engine because it's clever. They swap it because it fits, it's strong, they can afford it, and someone down the road knows how to fix it.",
+     "seed": 7,
+     "start": 7.336,
+     "duration": 9.169
+    },
+    {
+     "text": "It was old-fashioned the day it came out. And that's exactly why it ended up in everything.",
+     "spoken": "It was old-fashioned the day it came out. And that's exactly why it ended up in everything.",
+     "seed": 7,
+     "start": 16.955,
+     "duration": 5.406
+    }
+   ]
+  }
+ ]
+}
