@@ -1,0 +1,20 @@
+<!-- assets/media/engine-old.jpg --><!-- assets/media/engine-red.jpg --><!-- assets/media/hilux-1978-grass.jpg --><!-- assets/media/topgear-wreck.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const GR = (y, c = '#1c242b') => D.box(0, y, 1920, 1080 - y, c, {r: 0});
+const RED = '#c8352a';
+const IMG = (f, o = 1, z = 1) => `<image href="${f}" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" opacity="${o}" transform="translate(960 540) scale(${z}) translate(-960 -540)"/>`;
+const tally = n => R2.lead(n, 1, '#ffb066', 'Should have died');
+const spin = (d, v = 1) => Array.from({length: 9}, (_, i) => D.path(`M${((i * 260 - d.t * 620 * v) % 2340 + 2340) % 2340 - 200},930 h120`, '#59636c', 7)).join('');
+
+Film([["So look at that old", 1], ["It wasn't unbreakable", 1], ["What it had was", 1], ["and a mechanic who", 1], ["Nothing on earth lasts", 1], ["It lasts because", 1]], [
+{photo: P('topgear-wreck.jpg'), zoom: [1.02, 1.16], origin: '55% 55%', title: 'One last look', titleAt: 'one last time'},
+{draw: d => { const k = d.k('broken in half', .5); return GR(890) + R2.ute(360, 420, 2.05, {c: RED, body: 1 - .75 * k, frame: k, crack: k}); }, title: 'Broken in half', titleAt: 'broken in half'},
+{photo: P('engine-old.jpg'), zoom: [1.1, 1.24], origin: '55% 50%', say: [{t: 'A simple engine', at: 'a simple engine'}, {t: 'Parts you could reach', at: 'parts you could'}]},
+{photo: P('engine-red.jpg'), zoom: [1.16, 1.3], origin: '40% 50%', title: 'And a mechanic', titleAt: 'a mechanic who'},
+{photo: P('hilux-1978-grass.jpg'), zoom: [1.02, 1.14], origin: '50% 50%', title: 'Nothing lasts because it never breaks', titleAt: 'it never breaks'},
+{draw: d => { const t = smooth(d.k('worth the trouble', .7)), dark = clamp01((d.p - .93) / .05); return D.box(0, 0, 1920, 1080, '#14181c', {r: 0}) + `<g transform="translate(960 540) scale(${1 + .2 * d.p})">` + D.circ(0, 0, 250, '#2b343c') + D.circ(0, 0, 190, '#98a3ac') + D.circ(0, 0, 150, '#c9d2d9') + ['OFF', 'ON', 'START'].map((s, i) => { const a = (-60 + i * 60) * Math.PI / 180; return D.text(s, 320 * Math.sin(a), -310 * Math.cos(a) + 12, {s: 38, c: i === 2 && t > .8 ? '#ffb066' : '#a8b3bd', w: 800}); }).join('') + `<g transform="rotate(${-60 + 60 * d.p * .9 + 66 * t})">` + D.box(-62, -130, 124, 250, '#14181c', {r: 50}) + D.circ(0, 78, 20, '#98a3ac') + D.box(-12, -110, 24, 130, '#59636c', {r: 8}) + '</g></g>' + D.box(0, 0, 1920, 1080, '#000', {r: 0, o: dark}); }, title: 'Somebody can fix it', titleAt: 'can fix it'}
+]);
+</script>

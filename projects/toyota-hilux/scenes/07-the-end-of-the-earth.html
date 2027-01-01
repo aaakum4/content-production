@@ -1,0 +1,20 @@
+<!-- assets/media/hilux-modern-black.jpg --><!-- assets/media/polar-1.jpg --><!-- assets/media/polar-2.jpg --><!-- assets/media/south-pole-wide.jpg --><!-- assets/media/south-pole.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const GR = (y, c = '#1c242b') => D.box(0, y, 1920, 1080 - y, c, {r: 0});
+const RED = '#c8352a';
+const IMG = (f, o = 1, z = 1) => `<image href="${f}" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" opacity="${o}" transform="translate(960 540) scale(${z}) translate(-960 -540)"/>`;
+const tally = n => R2.lead(n, 1, '#ffb066', 'Should have died');
+const spin = (d, v = 1) => Array.from({length: 9}, (_, i) => D.path(`M${((i * 260 - d.t * 620 * v) % 2340 + 2340) % 2340 - 200},930 h120`, '#59636c', 7)).join('');
+
+Film([["It's also been to", 1], ["You'll see that", 1], ["Those trucks were", 1], ["So it isn't the one", 1], ["But in 2010", 1], ["And the engine", 1]], [
+{photo: P('south-pole.jpg'), zoom: [1.02, 1.12], origin: '50% 60%', title: 'The South Pole', titleAt: 'the South Pole'},
+{photo: P('polar-1.jpg'), zoom: [1.02, 1.12], origin: '25% 70%', title: 'It needs a footnote', small: 'An Arctic Trucks HiLux, on another trip', titleAt: 'it needs a'},
+{photo: P('polar-2.jpg'), zoom: [1.02, 1.14], origin: '45% 60%', title: 'Rebuilt in Iceland', over: d => ['enormous soft tyres|soft tyres', 'new suspension|new suspension', 'extra low gears|low gears', 'more heating|more heating', 'and jet fuel|jet fuel'].map((s, i) => { const [a, b] = s.split('|'); return R2.plate(b, 1640, 480 + i * 112, {s: 52, bg: i === 4 ? '#b34f00' : undefined, o: d.k(a, .35)}); }).join('')},
+{photo: P('hilux-modern-black.jpg'), zoom: [1.04, 1.14], origin: '60% 50%', title: 'Not this one', titleAt: 'from your local'},
+{photo: P('south-pole-wide.jpg'), zoom: [1.02, 1.14], origin: '50% 70%', title: '2010: four trucks, there and back', over: d => R2.plate('4,600 km', 1560, 760, {s: 84, o: d.k('four thousand six', .4)}) + R2.plate('−56°', 1560, 930, {s: 84, o: d.k('minus fifty six', .4)})},
+{draw: d => { const k = d.k('the standard one', .5), v = 2 * Math.sin(d.t * 40); return D.box(0, 890, 1920, 200, '#cfe3ea', {r: 0}) + R2.ute(380, 395, 2, {c: RED, cab: 'dual', wheel: 72, body: .4}) + D.box(1250, 545 + v, 190, 130, R2.B, {r: 16}) + D.circ(1345, 610 + v, 130, 'none', {line: R2.B, lw: 9, o: .3 + .7 * k}) + D.text('standard engine', 1345, 360, {s: 66, c: R2.B, w: 800, o: k}) + D.text('according to Toyota', 1345, 420, {s: 40, c: '#59636c', o: k}); }, day: 1, title: 'And the engine?'}
+]);
+</script>

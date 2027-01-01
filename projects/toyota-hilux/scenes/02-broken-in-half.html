@@ -1,0 +1,21 @@
+<!-- assets/media/hilux-1980s.jpg --><!-- assets/media/hilux-africa.jpg --><!-- assets/media/topgear-wreck.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const GR = (y, c = '#1c242b') => D.box(0, y, 1920, 1080 - y, c, {r: 0});
+const RED = '#c8352a';
+const IMG = (f, o = 1, z = 1) => `<image href="${f}" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" opacity="${o}" transform="translate(960 540) scale(${z}) translate(-960 -540)"/>`;
+const tally = n => R2.lead(n, 1, '#ffb066', 'Should have died');
+const spin = (d, v = 1) => Array.from({length: 9}, (_, i) => D.path(`M${((i * 260 - d.t * 620 * v) % 2340 + 2340) % 2340 - 200},930 h120`, '#59636c', 7)).join('');
+
+Film([["That's the part everyone", 1], ["This is the part they", 1], ["When they got it", 1], ["The frame of the truck", 1], ["So the most famous", 1], ["It's a Toyota HiLux", 1], ["Because the real story", 1]], [
+{photo: P('topgear-wreck.jpg'), zoom: [1.18, 1.28], origin: '60% 65%', title: 'The bit everyone remembers', titleAt: 'everyone remembers'},
+{photo: P('topgear-wreck.jpg'), zoom: [1.5, 1.66], origin: '68% 45%', title: 'The bit they don’t', titleAt: 'This is the part'},
+{draw: d => { const k = smooth(clamp01((d.t - .8) / 1.8)), c = d.k('split right across', .5); return GR(890) + R2.ute(360, 420, 2.05, {c: RED, body: 1 - .88 * k, frame: k, crack: c}) + D.text('split right across', 1000, 330, {s: 76, c: '#ffb066', w: 800, o: c}) + D.arrow(1000, 360, 990, 640, '#ffb066', 9, c); }, title: 'Underneath', titleAt: 'the underneath'},
+{draw: d => { const k = d.k('the bodywork was holding', .7); return GR(890) + R2.ute(360, 420, 2.05, {c: RED, body: .12 + .6 * k, frame: 1, crack: 1}) + [560, 760, 1180, 1420].map(x => D.circ(x, 745, 20 * k, '#fff', {line: R2.B, lw: 8})).join('') + D.text('held together by the body', 1000, 330, {s: 76, c: '#8fabff', w: 800, o: k}); }, title: 'In two pieces', titleAt: 'in two pieces'},
+{photo: P('topgear-wreck.jpg'), zoom: [1.02, 1.14], origin: '50% 50%', title: 'Broken in half. Still running', titleAt: 'broken in half'},
+{photo: P('hilux-1980s.jpg'), zoom: [1.02, 1.14], origin: '60% 50%', title: 'Toyota HiLux', titleAt: 'Toyota HiLux'},
+{photo: P('hilux-africa.jpg'), zoom: [1.04, 1.2], origin: '35% 75%', title: 'What happens when it does break', titleAt: 'when it does'}
+]);
+</script>

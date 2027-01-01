@@ -1,0 +1,24 @@
+<!-- assets/media/hilux-1976.jpg --><!-- assets/media/hilux-1978-grass.jpg --><!-- assets/media/hilux-1978.jpg --><!-- assets/media/outback-road.jpg --><!-- assets/media/outback-turnoff.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const GR = (y, c = '#1c242b') => D.box(0, y, 1920, 1080 - y, c, {r: 0});
+const RED = '#c8352a';
+const IMG = (f, o = 1, z = 1) => `<image href="${f}" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" opacity="${o}" transform="translate(960 540) scale(${z}) translate(-960 -540)"/>`;
+const tally = n => R2.lead(n, 1, '#ffb066', 'Should have died');
+const spin = (d, v = 1) => Array.from({length: 9}, (_, i) => D.path(`M${((i * 260 - d.t * 620 * v) % 2340 + 2340) % 2340 - 200},930 h120`, '#59636c', 7)).join('');
+
+Film([["It didn't start out", 1], ["The first one", 1], ["Then it went abroad", 1], ["and people did things", 1], ["So Toyota sent its", 1], ["One of them", 1], ["He came to central", 1], ["You can see how", 1], ["The power steering", 1], ["Nobody puts that on", 1]], [
+{photo: P('hilux-1976.jpg'), zoom: [1.04, 1.14], origin: '60% 50%', title: 'Not a legend yet'},
+{draw: d => R2.road('M-50,930 H2000', 90, '#3b4650') + spin(d, .7) + R2.ute(560, 500 + 2 * Math.sin(d.t * 14), 1.62, {c: '#d9dee2', cab: 'single', wheel: 42, tray: 1}) + D.text('1968', 1610, 300, {s: 170, c: '#fff', w: 840}) + D.text('under 80 horsepower', 1400, 400, {s: 62, c: '#ffb066', o: d.k('eighty horsepower', .4)}), title: 'The first one'},
+{draw: d => { const J = R2.place('japan'); return R2.world('#2b343c') + ['australia', 'thailand', 'southafrica', 'arabia', 'india', 'brazil', 'usa', 'png', 'iceland'].map((n, i) => { const e = R2.place(n), k = clamp01(d.t / .8 - i * .05), m = [(J[0] + e[0]) / 2, Math.min(J[1], e[1]) - 120]; return D.path(`M${J} Q${m} ${e}`, R2.O, 6, {dash: '2000', off: 2000 - 2000 * k * .8}) + D.circ(e[0], e[1], 14 * clamp01(k * 3 - 1.6), '#fff'); }).join('') + D.circ(J[0], J[1], 18, R2.O); }},
+{photo: P('hilux-1978.jpg'), zoom: [1.04, 1.2], origin: '60% 60%', title: 'Used for everything', titleAt: 'nobody in Japan'},
+{photo: P('outback-road.jpg'), zoom: [1.02, 1.16], origin: '50% 70%', title: 'So Toyota sent its engineers to look'},
+{draw: d => { const k = smooth(d.k('designed the first', 1.2)); return GR(890) + R2.ute(360, 420, 2.05, {c: '#d9dee2', cab: 'single', body: 1 - .85 * k, frame: k}); }, title: 'Shigeo Asai', small: 'Designed the first one’s frame. Later ran the whole project'},
+{photo: P('outback-turnoff.jpg'), zoom: [1.02, 1.14], origin: '60% 60%', title: 'Central Australia', over: d => R2.plate('It needs four wheel drive', 1300, 920, {s: 62, bg: '#b34f00', o: d.k('four wheel drive', .4)})},
+{photo: P('hilux-1978-grass.jpg'), zoom: [1.04, 1.16], origin: '50% 50%', title: 'Light pedals', small: 'So nearly anyone could drive it', titleAt: 'The pedals were'},
+{draw: d => { const hit = (x, a) => { const p = (d.t % 1.5), j = a * Math.sin(p * 30) * Math.exp(-p * 3.2); return `<g transform="translate(${x} 530) rotate(${j})">` + D.circ(0, 0, 210, 'none', {line: '#f4f7f9', lw: 34}) + D.path('M-200,20 H200 M0,20 V200', '#f4f7f9', 30) + D.circ(0, 20, 56, '#59636c') + '</g>'; }, p = d.t % 1.5; return hit(540, 34) + hit(1380, 4) + D.text('before', 540, 850, {s: 64, c: '#ffb066', w: 780}) + D.text('after', 1380, 850, {s: 64, c: '#8fabff', w: 780}) + [540, 1380].map(x => R2.road(`M${x - 300},950 H${x + 300}`, 8, '#59636c') + D.shape(`M${x - 50},946 q50,-60 100,0 Z`, '#8c7440') + R2.wheel(x + 240 - 480 * p / 1.5 * 0, 900, 0)).join(''); }, title: 'Shocks stay out of your hands', titleAt: 'instead of passing'},
+{photo: P('outback-road.jpg'), zoom: [1.2, 1.44], origin: '50% 62%', title: 'Ten hours on a bad road', titleAt: 'after ten hours'}
+]);
+</script>

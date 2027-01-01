@@ -1,0 +1,22 @@
+<!-- assets/media/hilux-1982.jpg --><!-- assets/media/hilux-2025.jpg --><!-- assets/media/hilux-modern-red.jpg --><!-- assets/media/topgear-wreck.jpg -->
+<script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
+<script>
+const P = f => `assets/media/${f}`;
+
+const GR = (y, c = '#1c242b') => D.box(0, y, 1920, 1080 - y, c, {r: 0});
+const RED = '#c8352a';
+const IMG = (f, o = 1, z = 1) => `<image href="${f}" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" opacity="${o}" transform="translate(960 540) scale(${z}) translate(-960 -540)"/>`;
+const tally = n => R2.lead(n, 1, '#ffb066', 'Should have died');
+const spin = (d, v = 1) => Array.from({length: 9}, (_, i) => D.path(`M${((i * 260 - d.t * 620 * v) % 2340 + 2340) % 2340 - 200},930 h120`, '#59636c', 7)).join('');
+
+Film([["A reputation like", 1], ["From 2015", 1], ["In 2026", 1], ["It covers more", 1], ["That's the trade", 1], ["You won't fix", 1], ["Toyota knows which", 1], ["When they made", 1]], [
+{photo: P('hilux-modern-red.jpg'), zoom: [1.04, 1.14], origin: '45% 50%', title: 'A reputation can hide things', titleAt: 'can hide things'},
+{draw: d => { const k = d.k('a faulty exhaust', .5), g = .6 + .4 * Math.sin(d.t * 5); return GR(890) + R2.ute(360, 420, 2.05, {c: '#8b96a0', cab: 'dual', body: .55}) + D.path('M1400,770 H1180 M980,770 H430', '#59636c', 18) + D.box(980, 732, 200, 76, k > .3 ? R2.O : '#98a3ac', {r: 30, o: k > .3 ? .6 + .4 * g : 1}) + D.arrow(1080, 380, 1080, 700, '#ffb066', 9, k) + D.text('faulty exhaust filter', 1300, 340, {s: 64, c: '#ffb066', w: 800, o: k}); }, title: 'Australian diesels, from 2015', small: 'And two other Toyotas'},
+{draw: d => D.text('A$' + Math.round(750 * smooth(d.k('seven hundred and fifty', 1))) + ' million', 960, 600, {s: 210, c: '#ffb066', w: 840, o: d.k('seven hundred and fifty', .2)}) + D.text('settlement, approved by a court', 960, 710, {s: 56, c: '#fff'}), title: '2026'},
+{draw: d => { const k = clamp01(d.t / 2.2); return Array.from({length: 260}, (_, i) => i < k * 260 ? `<use href="#v" x="${90 + (i % 26) * 67}" y="${330 + Math.floor(i / 26) * 56}" fill="#8b96a0"/>` : '').join('') + '<defs><path id="v" d="M0,24 V11 H20 V0 H40 L48,11 H56 V24 Z"/></defs>'; }, title: '260,000+ vehicles', small: 'Each shape is a thousand'},
+{photo: P('hilux-2025.jpg'), zoom: [1.02, 1.14], origin: '55% 55%', say: [{t: 'Cleaner. Safer. Nicer to drive', at: 'cleaner, safer'}, {t: 'And more to go wrong', at: 'to go wrong'}]},
+{photo: P('hilux-1982.jpg'), zoom: [1.04, 1.16], origin: '55% 55%', title: 'A hammer and a can of spray', titleAt: 'with a hammer'},
+{photo: P('topgear-wreck.jpg'), zoom: [1.1, 1.22], origin: '40% 50%', title: 'The story people care about', titleAt: 'people care about'},
+{draw: d => { const s = d.since('dropped a caravan'), a = s > 0 ? clamp01(s / .4) ** 2 : 0, q = s > .4 ? 10 * Math.exp(-(s - .4) * 4) * Math.sin(d.t * 60) : 0; return GR(890) + `<g transform="translate(${q} 0)">` + R2.ute(560, 525 + (s > .4 ? 8 : 0), 1.6, {c: '#f4f7f9', cab: 'dual'}) + D.shape('M1290,590 l-40,70 h34 l-14,56 54,-78 h-34 l20,-48 Z', '#ffd34d') + '</g>' + `<g transform="translate(700 ${R2.mix(d.since('When they made') > 0 ? -60 : -420, 320, a)}) rotate(${-6 * a})">` + D.box(0, 0, 520, 210, '#dfe4e8', {r: 40}) + D.box(60, 46, 170, 70, '#7fa4bd', {r: 12}) + D.box(310, 40, 110, 160, '#b9c3cb', {r: 8}) + D.circ(260, 216, 36, '#59636c') + '</g>'; }, title: 'The electric one', titleAt: 'an electric one'}
+]);
+</script>
