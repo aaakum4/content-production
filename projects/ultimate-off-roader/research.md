@@ -28,6 +28,8 @@ Research pack. Nothing here is scripted or recorded yet.
 - **Payload example to copy:** a 2018 Ranger starts with 950 kg. Bar, winch, lights, steps, canopy, drawers, fridge and rear bar leave [425 kg](https://www.milford.one/assets/files/GVM.pdf) before anyone gets in.
 - Another guide allows about [100 kg for bar, lights and winch](https://www.4x4australia.com.au/gear/4x4-vehicle-loading-and-gvm-explained), 40 to 50 kg for a roof rack and 80 kg for a fridge and slide.
 
+- **Owner's choice:** a LandCruiser 79 Series dual cab. Use `script.md` and `model.md`. The mixed-ute table below is out of date.
+
 ## Visuals to build
 
 - One unbadged dual-cab ute, built chassis first. This is the biggest 3D job on the list.

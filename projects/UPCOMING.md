@@ -4,6 +4,22 @@ Each folder has `research.md` (story plan, facts, what to check), `claims.csv` (
 
 **To start one:** read its `research.md`, open every source you use, then write `script.md`. Move the photos you choose from `media.csv` into `credits.csv`, which downloads them.
 
+## Scripts written, waiting for the owner's approval
+
+| Video | Script | Length |
+| --- | --- | --- |
+| Why Everyone Uses the Same Engine | [script](ls-engine/script.md), [model sheet](ls-engine/model.md) | 7.0 min |
+| The LS2 reel | [script](short-ls2/script.md) | 1.0 min |
+| I Built the Ultimate Off-Roader in 3D (79 Series dual cab) | [script](ultimate-off-roader/script.md), [model sheet](ultimate-off-roader/model.md) | 6.9 min |
+| What Makes the Nürburgring So Special | [script](nurburgring/script.md) | 5.5 min |
+| This Car Empties Its Tank in About 12 Minutes | [script](veyron-flat-out/script.md) | 5.4 min |
+| The Rivalry F1 Never Got to Finish | [script](senna-schumacher/script.md) | 5.2 min |
+| Why Japan's Gangsters, Truckers and Teenagers All Modify Cars | [script](japan-car-scenes/script.md) | 5.1 min |
+| Shorts | [recorded voice](short-recorded-voice/script.md), [crickets](short-crickets/script.md), [baby pigeons](short-baby-pigeons/script.md) | 0.7 min each |
+
+In each `claims.csv`, rows marked “open before recording” still need their page opened and read.
+Everything else below goes to a second chat: see [HANDOFF.md](HANDOFF.md).
+
 ## Long form
 
 Suggested order.

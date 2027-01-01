@@ -17,7 +17,8 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
 2. **Research.** `claims.csv` with `claim,source_url,checked`. Use at least two good sources for
    anything technical. A claim without a source stays out of the script.
 3. **Script.** `script.md`, with a `>` line saying what is on screen for every paragraph. **Approval.**
-4. **Find visuals.** Search open footage first and log it in `credits.csv`.
+4. **Find visuals.** Search open footage first and log it in `credits.csv`. If a 3D model is a main part of the video,
+   write `model.md` and follow "3D finish" in the style guide. **Approval** of the model before any scene uses it.
 5. **Narration.** `narration` skill.
 6. **Build scenes** to `timings.json`, then a preview. **Approval.** Long-form videos always include
    `scenes/00-title.html`, which also adds the channel intro, unless the owner says otherwise. Shorts never do.
@@ -69,7 +70,12 @@ The builder adds the page, fonts, colours and timeline (`tools/video/kit.css`, `
 
 ## How deep to go
 
-Videos run 8 to 20 minutes, set by what the subject needs. Take the viewer down in this order:
+Length is set by what the subject needs, and never padded:
+
+- **Single-topic videos** (a car, a race, a story, one engine): under 10 minutes, intro included.
+- **Deep mechanism series** like Powertrain: up to 20 minutes, using the order below.
+
+The narrator speaks about 182 words a minute, so 10 minutes is about 1,750 words. For the deep series, take the viewer down in this order:
 
 1. **The simple version.** Someone who knows nothing understands the whole idea by about the
    halfway point. Say plainly that they now understand how it works.

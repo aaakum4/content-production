@@ -1,4 +1,23 @@
 scene,claim,source_url,checked
+02-the-sum,"100 litre tank, more than 125 L/100 km. Bugatti's figure is 12.5 minutes",https://www.fenderbender.com/running-a-shop/operations/article/33022490/how-do-you-stop-a-rocket,seen in a search extract 2027-01-01: open before recording
+02-the-sum,100 / 125 x 100 = 80 km. 80 / 407 x 60 = 11.8 min. 8.5 L a minute = 565 ml every 4 s,,"worked out, sum shown"
+03-hitting-the-air,"Drag rises with the square of speed. Power is force x speed, so eight times",https://newsroom.bugatti.com/press-releases/407-kmh-a-milestone-in-automotive-history,seen in a search extract 2027-01-01: open before recording
+03-hitting-the-air,"The power dial, and 270 hp at 250 km/h",https://www.autobild.de/artikel/fahrbericht-bugatti-eb-16.4-veyron-51878.html,seen in a search extract 2027-01-01: open before recording
+04-the-engine,"16 cylinders, four turbos, 1,001 PS",https://newsroom.bugatti.com/press-releases/bugatti-veyron-legends-the-modern-day-hyper-sports-car,seen in a search extract 2027-01-01: open before recording
+04-the-engine,"About 45,000 L of air a minute. A 3 x 4 x 2.5 m room is 30,000 L, so 40 s",https://en.wikipedia.org/wiki/Bugatti_Veyron,from the research pack: open before recording
+04-the-engine,Ten radiators. Confirm what each one cools,https://news.dupontregistry.com/blogs/bugatti-news/bugatti-veyron-specs-price-photos-and-review,from the research pack: open before recording
+05-the-second-key,"Separate key, checklist",https://en.wikipedia.org/wiki/Bugatti_Veyron,seen in a search extract 2027-01-01: open before recording
+05-the-second-key,125 mm down to 65 front and 70 rear; wing at two degrees; flaps closed,https://www.topgear.com/car-news/supercars/heres-key-helped-bugatti-do-407kmh,seen in a search extract 2027-01-01: open before recording
+05-the-second-key,Front brake ducts close,https://www.caradvice.com.au/caradvice/25-years-of-drive-bugatti-veyron-first-australian-drive/,seen in a search extract 2027-01-01: open before recording
+06-the-long-straight,"Ehra-Lessien straight, nearly 9 km",,general knowledge: add a source before recording
+06-the-long-straight,"408.47 km/h, 19 April 2005; first production car past 400",https://en.wikipedia.org/wiki/Bugatti_Veyron ; https://newsroom.bugatti.com/press-releases/407-kmh-a-milestone-in-automotive-history,seen in a search extract 2027-01-01: open before recording
+06-the-long-straight,Wing moves 113 degrees in 0.4 s,https://newsroom.bugatti.com/press-releases/113-degrees-in-0-4-seconds,seen in a search extract 2027-01-01: open before recording
+06-the-long-straight,About 400 km/h to zero in under ten seconds,https://www.fenderbender.com/running-a-shop/operations/article/33022490/how-do-you-stop-a-rocket,seen in a search extract 2027-01-01: open before recording
+07-the-tyres,"James May: tyres 15 minutes, fuel 12",https://www.fenderbender.com/running-a-shop/operations/article/33022490/how-do-you-stop-a-rocket,seen in a search extract 2027-01-01: open before recording
+07-the-tyres,Wheel speed: 113 m/s over a 2.23 m circumference = 50 turns a second. Check the tyre size,,"worked out, sum shown"
+07-the-tyres,"US$42,000 a set; US$25,000 fluid change",https://www.motor1.com/news/448940/bugatti-veyron-tire-replacement-cost/,from the research pack: open before recording
+08-how-far,"Road distances from Sydney: check on a map. Ordinary car taken as 50 L at 7 L/100 km, about 700 km",,general knowledge: add a source before recording
+09-the-answer,Half the tank gone and six minutes left are true for a video of 5.3 to 6.3 minutes. Re-check against timings.json,,"worked out, sum shown"
 research,"The maths: flat out, the Veyron burns more than 125 litres per 100 km. A 100-litre tank therefore lasts about 80 km. At 407 km/h, that takes 11.8 minutes.",https://www.fenderbender.com/running-a-shop/operations/article/33022490/how-do-you-stop-a-rocket,"found by 2026-12-31, mostly as search extracts: open before recording"
 research,Independent inspectors recorded 408.47 km/h on 19 April 2005 at Volkswagen’s Ehra-Lessien track.,https://en.wikipedia.org/wiki/Bugatti_Veyron,"found by 2026-12-31, mostly as search extracts: open before recording"
 research,"It needs a second key. Without it, the car stops at 213 mph, about 343 km/h.",https://www.evo.co.uk/bugatti/veyron,"found by 2026-12-31, mostly as search extracts: open before recording"

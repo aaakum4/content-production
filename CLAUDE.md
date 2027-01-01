@@ -36,6 +36,7 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 
 ## Next videos
 `projects/UPCOMING.md` lists researched ideas. Start from a video's `research.md` and re-check what it says to re-check.
+Several chats may work here at once. Pull before starting, change only your own project folders, and pull again before pushing.
 
 ## Every video
 A video is not finished until its project folder in this repository holds both of these:
@@ -48,6 +49,9 @@ the intro. Chapter times, and anything placed by time, must allow for it.
 
 Narration is checked twice, and every correction is checked twice again, before a final render. Follow the
 `narration` skill and report what was flagged, even when nothing needed changing.
+
+Single-topic videos stay under 10 minutes. 3D models follow "3D finish" in `.agents/rules/style-guide.md`: real
+measurements, real photos beside them, and the owner's approval before they go into scenes.
 
 Make the thumbnail and `publish.md` without being asked, and send the owner the thumbnail along with the video.
 

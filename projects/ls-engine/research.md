@@ -25,6 +25,9 @@ Research pack. Nothing here is scripted or recorded yet.
 
 - This is a new topic, so the whole pack below was researched today.
 
+- **Owner's figure:** a new LS2 crate engine costs A$10,000 to A$20,000. The LS2 is the engine we show.
+- The reel moved to `projects/short-ls2/script.md`. Use that version.
+
 ## Visuals to build
 
 - New 3D V8 with pushrods. The repo's straight-six model won't do, though its pistons, crank and valves can be a starting point.
