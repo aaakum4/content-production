@@ -1,0 +1,297 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 344.765,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 19.502,
+   "sha256": "0406da673f47ba20b22b770acfa492d61c7cb60c6f41d8d3e640d6b1175ce711",
+   "take": "6dc9c8e461932574cf2779a1e7395c293cc1664fad7a32aa09d2767c16a8033e",
+   "paragraphs": [
+    {
+     "text": "The fastest cars ever made are awful at being cars.",
+     "spoken": "The fastest cars ever made are awful at being cars.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.102
+    },
+    {
+     "text": "I don't mean they're badly made. They're some of the best made things on the planet. I mean that if you took one home and tried to use it, you'd be fed up by Thursday.",
+     "spoken": "I don't mean they're badly made. They're some of the best made things on the planet. I mean that if you took one home and tried to use it, you'd be fed up by Thursday.",
+     "seed": 7,
+     "start": 3.552,
+     "duration": 9.276
+    },
+    {
+     "text": "So let's do that. Let's take the keys to one, live with it, and add up what that last bit of speed really costs.",
+     "spoken": "So let's do that. Let's take the keys to one, live with it, and add up what that last bit of speed really costs.",
+     "seed": 7,
+     "start": 13.278,
+     "duration": 6.224
+    }
+   ]
+  },
+  {
+   "scene": "02-the-number",
+   "file": "02-the-number.flac",
+   "start": 20.302,
+   "duration": 52.737,
+   "sha256": "c0f70e03b0e70a84c875f2c8cdbaad4d4be512cdb9aba601b41110cacf693619",
+   "take": "476cfd4bd045dac9125e7f2e265dd31483ad29875dca61c5b83552ea0665f0e7",
+   "paragraphs": [
+    {
+     "text": "First, what are they all chasing? In 2005, a Bugatti did four hundred and seven kilometres an hour. Five years later, a faster one did four hundred and thirty one.",
+     "spoken": "First, what are they all chasing? In 2005, a Boo-gatti did four hundred and seven kilometres an hour. Five years later, a faster one did four hundred and thirty one.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.756
+    },
+    {
+     "text": "Then a Swedish car did four hundred and forty seven, and an American one did four hundred and fifty five. Those are averages. You drive it one way, then you turn round and drive it back, so that the wind and the slope can't help you.",
+     "spoken": "Then a Swedish car did four hundred and forty seven, and an American one did four hundred and fifty five. Those are averages. You drive it one way, then you turn round and drive it back, so that the wind and the slope can't help you.",
+     "seed": 7,
+     "start": 11.206,
+     "duration": 13.552
+    },
+    {
+     "text": "And some have gone faster, but only in one direction. In 2019, a Bugatti did four ninety. That was a prototype, not one you could buy. Then, in November 2026, an electric car from China did five hundred and three. That's an official record, but it's the record for going one way. So who's the fastest depends on which one you're counting.",
+     "spoken": "And some have gone faster, but only in one direction. In 2019, a Boo-gatti did four ninety. That was a prototype, not one you could buy. Then, in November 2026, an electric car from China did five hundred and three. That's an official record, but it's the record for going one way. So who's the fastest depends on which one you're counting.",
+     "seed": 7,
+     "start": 25.207,
+     "duration": 21.55
+    },
+    {
+     "text": "That's about ninety five kilometres an hour, in twenty one years. That's what all of this is for.",
+     "spoken": "That's about ninety five kilometres an hour, in twenty one years. That's what all of this is for.",
+     "seed": 7,
+     "start": 47.207,
+     "duration": 5.53
+    }
+   ]
+  },
+  {
+   "scene": "03-a-normal-week",
+   "file": "03-a-normal-week.flac",
+   "start": 73.839,
+   "duration": 47.347,
+   "sha256": "17b1c7994861765c0a4b6f4822798fbee70243fdd6855d01f8eaf7d8fa0e8751",
+   "take": "d885dc4df439470b94db56ec77e7150b52c0cb34ecdd2fc49cfa5d8fa82639ba",
+   "paragraphs": [
+    {
+     "text": "We'll take a Bugatti Chiron, because we know the most about owning one. Just under fifteen hundred horsepower, two seats, and around three million US dollars when it was new.",
+     "spoken": "We'll take a Boo-gatti Shee-ron, because we know the most about owning one. Just under fifteen hundred horsepower, two seats, and around three million US dollars when it was new.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.5
+    },
+    {
+     "text": "On Monday, you go to the shops. The boot's in the front, and it's forty four litres. That's one cabin bag. Bugatti was proud of it, because it was the first time you could fit a suitcase in one of their cars at all.",
+     "spoken": "On Monday, you go to the shops. The boot's in the front, and it's forty four litres. That's one cabin bag. Boo-gatti was proud of it, because it was the first time you could fit a suitcase in one of their cars at all.",
+     "seed": 7,
+     "start": 10.95,
+     "duration": 12.353
+    },
+    {
+     "text": "On Tuesday, you sit in traffic. In the low-speed part of the official test, a Chiron drinks nearly forty five litres for every hundred kilometres. A small family car might use seven.",
+     "spoken": "On Tuesday, you sit in traffic. In the low-speed part of the official test, a Shee-ron drinks nearly forty five litres for every hundred kilometres. A small family car might use seven.",
+     "seed": 7,
+     "start": 23.753,
+     "duration": 10.805
+    },
+    {
+     "text": "On Wednesday, you meet a speed bump. Your car's two metres wide, it weighs two tonnes, and it sits very low. The speed bump wins. By Thursday, you're taking the other car. You do have another car. We'll come to that.",
+     "spoken": "On Wednesday, you meet a speed bump. Your car's two metres wide, it weighs two tonnes, and it sits very low. The speed bump wins. By Thursday, you're taking the other car. You do have another car. We'll come to that.",
+     "seed": 7,
+     "start": 35.008,
+     "duration": 12.339
+    }
+   ]
+  },
+  {
+   "scene": "04-the-bill",
+   "file": "04-the-bill.flac",
+   "start": 121.986,
+   "duration": 52.521,
+   "sha256": "22743a0754438649d81f1014907ecf41f0b4c1f4fc9054f8ccd8a529134916de",
+   "take": "f6dd6e76b78ae35a5ec272ef3c73c52c88ea9a71f662a961dfbd51604159e317",
+   "paragraphs": [
+    {
+     "text": "Then it needs a service. These prices come from an American owner, Steve Hamilton, who published what he was quoted in 2023.",
+     "spoken": "Then it needs a service. These prices come from an American owner, Steve Hamilton, who published what he was quoted in 2023.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 8.385
+    },
+    {
+     "text": "The first four years are included. After that, a normal yearly service is eleven and a half thousand US dollars. Every four years there's a big one, and that's thirty four thousand. New brakes are forty seven thousand.",
+     "spoken": "The first four years are included. After that, a normal yearly service is eleven and a half thousand US dollars. Every four years there's a big one, and that's thirty four thousand. New brakes are forty seven thousand.",
+     "seed": 7,
+     "start": 8.835,
+     "duration": 12.887
+    },
+    {
+     "text": "Lose the key, and that's thirteen and a half thousand. He knows, because he lost one.",
+     "spoken": "Lose the key, and that's thirteen and a half thousand. He knows, because he lost one.",
+     "seed": 7,
+     "start": 22.172,
+     "duration": 4.737
+    },
+    {
+     "text": "And if something really goes wrong, a gearbox is a hundred and eighty five thousand. An engine is eight hundred and fifty six thousand, four hundred and six. I like the six.",
+     "spoken": "And if something really goes wrong, a gearbox is a hundred and eighty five thousand. An engine is eight hundred and fifty six thousand, four hundred and six. I like the six.",
+     "seed": 7,
+     "start": 27.359,
+     "duration": 10.075
+    },
+    {
+     "text": "To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost a hundred and fifty thousand euros. He says they're twenty five thousand each. Which is the only time that's ever been good news.",
+     "spoken": "To be fair, Boo-gatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost a hundred and fifty thousand euros. He says they're twenty five thousand each. Which is the only time that's ever been good news.",
+     "seed": 7,
+     "start": 37.884,
+     "duration": 14.637
+    }
+   ]
+  },
+  {
+   "scene": "05-the-tyres",
+   "file": "05-the-tyres.flac",
+   "start": 175.307,
+   "duration": 63.99,
+   "sha256": "b0440bc482cf104558be41b6a95094ccfbe174d8b5ca26fad09c9c31013a5d2f",
+   "take": "2b5e6d09bc8eaaa817f8aa354afe7341c70e114aa27ed58ce7487b050ab798e2",
+   "paragraphs": [
+    {
+     "text": "But here's the part that really gets me. You've paid for all of that, and you can't even have the speed.",
+     "spoken": "But here's the part that really gets me. You've paid for all of that, and you can't even have the speed.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 5.877
+    },
+    {
+     "text": "The normal Chiron's held back by its own computer, at four hundred and twenty. Not because it's run out of power. Bugatti said there was no tyre you could buy that would cope with what the car could do.",
+     "spoken": "The normal Shee-ron's held back by its own computer, at four hundred and twenty. Not because it's run out of power. Boo-gatti said there was no tyre you could buy that would cope with what the car could do.",
+     "seed": 7,
+     "start": 6.327,
+     "duration": 12.108
+    },
+    {
+     "text": "Look at the little valve that you put the air in through. It weighs about eighteen grams. At that speed, the wheel's flinging it outwards so hard that it weighs as much as a person. Fifty five kilos. Every part of the tyre's being pulled like that.",
+     "spoken": "Look at the little valve that you put the air in through. It weighs about eighteen grams. At that speed, the wheel's flinging it outwards so hard that it weighs as much as a person. Fifty five kilos. Every part of the tyre's being pulled like that.",
+     "seed": 7,
+     "start": 18.885,
+     "duration": 14.44
+    },
+    {
+     "text": "So when Bugatti wanted to go faster, Michelin tested the tyres on a machine in America. Michelin says it was originally built to test the tyres for the Space Shuttle.",
+     "spoken": "So when Boo-gatti wanted to go faster, Mish-eh-lin tested the tyres on a machine in America. Mish-eh-lin says it was originally built to test the tyres for the Space Shuttle.",
+     "seed": 7,
+     "start": 33.776,
+     "duration": 10.25
+    },
+    {
+     "text": "And it worked. That's how the prototype did four hundred and ninety. Then they sold thirty cars to celebrate, and limited those to four forty. Koenigsegg's computers say that one of its cars could do five hundred and thirty. In November 2026, the boss said he still wants to try, once they've got a tyre that can take it.",
+     "spoken": "And it worked. That's how the prototype did four hundred and ninety. Then they sold thirty cars to celebrate, and limited those to four forty. Kur-nig-seg's computers say that one of its cars could do five hundred and thirty. In November 2026, the boss said he still wants to try, once they've got a tyre that can take it.",
+     "seed": 7,
+     "start": 44.476,
+     "duration": 19.514
+    }
+   ]
+  },
+  {
+   "scene": "06-who-buys-them",
+   "file": "06-who-buys-them.flac",
+   "start": 240.097,
+   "duration": 25.302,
+   "sha256": "ccfb6057f31962d89023abb3509f0731dac57e0addd3dce969a1fb6a5a114288",
+   "take": "cbbb12aaf5fd5ed6809fb5656a653bba88fc202c76753041df17416f00be045d",
+   "paragraphs": [
+    {
+     "text": "So who'd live with that? Nobody, really. In 2014, before this car even came out, the man running Bugatti said that his average customer had about eighty four cars. And three jets, and a yacht.",
+     "spoken": "So who'd live with that? Nobody, really. In 2014, before this car even came out, the man running Boo-gatti said that his average customer had about eighty four cars. And three jets, and a yacht.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 12.181
+    },
+    {
+     "text": "That explains a lot. It doesn't need a boot, because it's never going shopping. It doesn't matter if it's a pain to use, because I'd guess it only has to be a car a few days a year. There are eighty three others for the rest.",
+     "spoken": "That explains a lot. It doesn't need a boot, because it's never going shopping. It doesn't matter if it's a pain to use, because I'd guess it only has to be a car a few days a year. There are eighty three others for the rest.",
+     "seed": 7,
+     "start": 12.631,
+     "duration": 12.671
+    }
+   ]
+  },
+  {
+   "scene": "07-the-electric-one",
+   "file": "07-the-electric-one.flac",
+   "start": 266.199,
+   "duration": 22.731,
+   "sha256": "bbcb36d2f041c1319ce9a7b2445acac6cba97a9bcff19431c602c4e8f8d3e33c",
+   "take": "aa5f5b5808d86b788afe9032890e3dbdcf29cce8f849fb298c967076929c9321",
+   "paragraphs": [
+    {
+     "text": "Maybe electric fixes it? That's the one that did five hundred and three. There's no big engine to service, for a start.",
+     "spoken": "Maybe electric fixes it? That's the one that did five hundred and three. There's no big engine to service, for a start.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 6.958
+    },
+    {
+     "text": "But they're only building thirty of the fast version. It ran on special tyres, on a closed highway in Abu Dhabi, and it still only counted one way. It's the same problem with a plug on it. Nobody's short of power any more. What they're short of is rubber, and road.",
+     "spoken": "But they're only building thirty of the fast version. It ran on special tyres, on a closed highway in Abu Dhabi, and it still only counted one way. It's the same problem with a plug on it. Nobody's short of power any more. What they're short of is rubber, and road.",
+     "seed": 7,
+     "start": 7.408,
+     "duration": 15.323
+    }
+   ]
+  },
+  {
+   "scene": "08-the-one-that-was-used",
+   "file": "08-the-one-that-was-used.flac",
+   "start": 289.73,
+   "duration": 55.035,
+   "sha256": "2ff990df7bee5ecc7a54834ae1086de9adbd442be683c57476192d2f59a8b17d",
+   "take": "2dc70237536451c26213f7096790ca38bbe8fd08e42cb3c3230267ffbd52ab3d",
+   "paragraphs": [
+    {
+     "text": "So as cars, I think they're terrible. They're thirsty, they're awkward, they cost a fortune to keep, and there's almost nowhere you're allowed to do the one thing you bought them for.",
+     "spoken": "So as cars, I think they're terrible. They're thirsty, they're awkward, they cost a fortune to keep, and there's almost nowhere you're allowed to do the one thing you bought them for.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.589
+    },
+    {
+     "text": "But there's one Chiron I can't argue with. Pictures of it went round in January 2026, with a hundred and seventy five thousand kilometres on the clock. That's more than four times around the world.",
+     "spoken": "But there's one Shee-ron I can't argue with. Pictures of it went round in January 2026, with a hundred and seventy five thousand kilometres on the clock. That's more than four times around the world.",
+     "seed": 7,
+     "start": 11.039,
+     "duration": 12.562
+    },
+    {
+     "text": "It doesn't seem to be an owner's. It's believed to be one of Bugatti's own test cars. So if that's right, the most used one that anybody's found was being driven by the people trying to find out what would break.",
+     "spoken": "It doesn't seem to be an owner's. It's believed to be one of Boo-gatti's own test cars. So if that's right, the most used one that anybody's found was being driven by the people trying to find out what would break.",
+     "seed": 7,
+     "start": 24.051,
+     "duration": 12.307
+    },
+    {
+     "text": "And that's when they make sense to me. It's an experiment, that happens to have number plates. Somebody had to find out how you hold a tyre together at that speed, and somebody else had to pay for it.",
+     "spoken": "And that's when they make sense to me. It's an experiment, that happens to have number plates. Somebody had to find out how you hold a tyre together at that speed, and somebody else had to pay for it.",
+     "seed": 7,
+     "start": 36.808,
+     "duration": 11.608
+    },
+    {
+     "text": "So yes, the fastest cars in the world are terrible cars. It's just that being a good car was never the point.",
+     "spoken": "So yes, the fastest cars in the world are terrible cars. It's just that being a good car was never the point.",
+     "seed": 7,
+     "start": 48.866,
+     "duration": 6.169
+    }
+   ]
+  }
+ ]
+}
