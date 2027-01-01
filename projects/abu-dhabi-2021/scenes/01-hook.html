@@ -1,4 +1,4 @@
-<!-- assets/media/austin-battle.jpg --><!-- assets/media/hamilton-crowd.jpg --><!-- assets/media/hamilton-flag.jpg --><!-- assets/media/yas-night.jpg -->
+<!-- assets/media/austin-battle.jpg --><!-- assets/media/hamilton-crowd.jpg --><!-- assets/media/hamilton-flag.jpg --><!-- assets/media/hamilton-silverstone.jpg --><!-- assets/media/yas-night.jpg -->
 <script src="assets/models/film.js"></script><script src="assets/models/drawings.js"></script><script src="assets/models/race.js"></script>
 <script>
 const P = f => `assets/media/${f}`;
@@ -10,7 +10,7 @@ Film([["This is the crash", 1], ["And neither of the men", 1], ["It was a car in
 {photo: P('yas-night.jpg'), zoom: [1.02, 1.12], origin: '45% 80%', title: 'Five laps to go', small: 'The last race of the year'},
 {photo: P('hamilton-crowd.jpg'), zoom: [1.02, 1.14], origin: '70% 80%', title: 'Until then, it was over', titleAt: 'it was over'},
 {photo: P('hamilton-flag.jpg'), zoom: [1.02, 1.12], origin: '50% 50%', title: 'More titles than anyone in history', titleAt: 'more championships'},
-{draw: d => { const a = d.k("he'd lost it", .4), b = d.k('was replaced', .4); return R2.stamp('TITLE LOST', 960, 380, a) + R2.stamp('RACE DIRECTOR OUT', 960, 690, b, '#59636c'); }},
+{photo: P('hamilton-silverstone.jpg'), zoom: [1.02, 1.1], over: d => R2.stamp('TITLE LOST', 960, 380, d.k("he'd lost it", .3)) + R2.stamp('RACE DIRECTOR OUT', 960, 760, d.k('was replaced', .3), '#59636c')},
 {draw: d => { const k = d.k('was changed', .5); return D.box(560, 130, 800, 820, '#fff', {r: 18, line: '#c3cbd1'}) + Array.from({length: 11}, (_, i) => D.box(650, 220 + i * 62, 620 - (i * 97) % 190, 20, '#d5dbe0', {r: 6})).join('') + D.path('M640,540 H1290', R2.O, 14, {o: k}) + D.path('M640,602 H1180', R2.O, 14, {o: k}); }, day: 1, title: 'Rules rewritten', titleAt: 'was changed'},
 {draw: d => R2.season(d, d.p * 22, {label: 0}), title: 'Nearly nine months earlier', titleAt: 'nearly nine months'}
 ]);
