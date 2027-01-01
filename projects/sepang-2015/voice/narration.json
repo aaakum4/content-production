@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 439.703,
+ "duration": 439.658,
  "scenes": [
   {
    "scene": "01-hook",
@@ -176,9 +176,9 @@
    "scene": "06-the-fight",
    "file": "06-the-fight.flac",
    "start": 219.284,
-   "duration": 40.94,
-   "sha256": "92dd3f8b36fd16921be6821ba3a08a10a5c09a3862a75d60827f440e3bb909b5",
-   "take": "36e236784cb7744172bbddaf115d5b08507232bbc5ad46db4e1139168545861d",
+   "duration": 40.895,
+   "sha256": "b1bc856d3ea9d9018c0ce9256d36fdd257e6a6f49893a4254b5e40df7727ec42",
+   "take": "7bcb602288c3e8ee068225e8b68a5599b250fbee3ff5522943e02de17a86e53f",
    "paragraphs": [
     {
      "text": "Sunday, the twenty fifth of October. Dani Pedrosa leads from the start and nobody catches him all day. Early on, Márquez runs wide, Lorenzo slips past into second, and that leaves Rossi and Márquez together, fighting over third.",
@@ -190,22 +190,22 @@
     {
      "text": "Rossi passes. Márquez passes him straight back. They swap places several times a lap, closer every time.",
      "spoken": "Rossi passes. Markez passes him straight back. They swap places several times a lap, closer every time.",
-     "seed": 7,
+     "seed": 8,
      "start": 13.993,
-     "duration": 6.108
+     "duration": 6.063
     },
     {
      "text": "And it's expensive. On lap five, the fight costs each of them about a second, and Lorenzo, the man Rossi actually has to beat, is disappearing up the road.",
      "spoken": "And it's expensive. On lap five, the fight costs each of them about a second, and Lorenzo, the man Rossi actually has to beat, is disappearing up the road.",
      "seed": 7,
-     "start": 20.551,
+     "start": 20.505,
      "duration": 8.981
     },
     {
      "text": "Afterwards, Rossi said Márquez kept passing him and then slowing down in the middle of the corners. Márquez said they were simply in each other's way. By lap seven, Rossi had had enough.",
      "spoken": "Afterwards, Rossi said Markez kept passing him and then slowing down in the middle of the corners. Markez said they were simply in each other's way. By lap seven, Rossi had had enough.",
      "seed": 7,
-     "start": 29.982,
+     "start": 29.937,
      "duration": 10.958
     }
    ]
@@ -213,7 +213,7 @@
   {
    "scene": "07-turn-fourteen",
    "file": "07-turn-fourteen.flac",
-   "start": 261.024,
+   "start": 260.979,
    "duration": 48.361,
    "sha256": "53807bf3dbb77037526f48cbd46aff842dcf1226791359907068ff987f314a01",
    "take": "df148ca5d81bf4758f2ff6c10c6f917f35bce7ac4ff41a52d7e983695fe2f548",
@@ -265,7 +265,7 @@
   {
    "scene": "08-verdict",
    "file": "08-verdict.flac",
-   "start": 310.185,
+   "start": 310.14,
    "duration": 53.817,
    "sha256": "bba23cf31156aa08c2afa4527e10b55a8ce97a08fa0a9363f988f1b3390d9bea",
    "take": "cf63d656c97b691a5fddaca90a15fff2d069f2c381943f3d28a51589f2fb477b",
@@ -303,7 +303,7 @@
   {
    "scene": "09-valencia",
    "file": "09-valencia.flac",
-   "start": 364.802,
+   "start": 364.757,
    "duration": 42.668,
    "sha256": "fb74a6137defcfb018e426f89e92a15ee5baea82f8dc58c19d45b7b6bec05105",
    "take": "6fdecc21ece24627e28d218de4c9bc929e4dd6b824728568441ee015724ea647",
@@ -348,7 +348,7 @@
   {
    "scene": "10-decide",
    "file": "10-decide.flac",
-   "start": 408.27,
+   "start": 408.225,
    "duration": 31.433,
    "sha256": "c13c3a48764c8fef9f72477ac56fd3298ebf2475a50ccbe86f2e773163438288",
    "take": "3eef676feb5084866441e8900c46ba79cae54b2124909aa9c5db1fa93d480c8f",
