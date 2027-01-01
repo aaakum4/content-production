@@ -17,7 +17,7 @@ Which might be for the best. Because this is what they look like.
 By the time one comes out, it's nearly full size. So it doesn't look like a baby. It looks like a pigeon.
 
 > Two birds side by side. Labels on the neck and the eye
-But you can tell. An adult has a shiny green and purple neck, and orange eyes. A young one's neck is plain, and its eyes are brown.
+But you can tell. An adult has a shiny green and purple neck, and orange eyes. A young one is duller, with hardly any shine, and its eyes are brown.
 
 > Back to the square. Freeze. One bird is circled in blue
 So look again tomorrow. There's probably one right in front of you.

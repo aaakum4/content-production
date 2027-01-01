@@ -44,7 +44,7 @@ At top speed it breathes in about forty five thousand litres of air a minute. Th
 And most of the energy in that fuel never gets near the road. It turns into heat. So the car has another problem, which is not cooking itself.
 
 > The bodywork goes see-through. Ten radiators light up, one by one
-A normal car has one or two radiators. This has ten. For the engine, the oil, the gearbox, the air going into the turbos, even the air conditioning. A lot of what looks like styling is a hole for something to breathe through.
+A normal car has one or two radiators. This has ten. Three for the engine, a big one for the hot air coming out of the turbos, and more for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling is a hole for something to breathe through.
 
 ## 05-the-second-key
 > Close on a key. It slides into a lock on the floor beside the seat
