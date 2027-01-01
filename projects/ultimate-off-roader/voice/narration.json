@@ -1,0 +1,407 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 536.821,
+ "scenes": [
+  {
+   "scene": "01-hook",
+   "file": "01-hook.flac",
+   "start": 0.0,
+   "duration": 25.711,
+   "sha256": "2d169ea4492332361ebd747e09c70baac0f36091a67bd3758313e9983a90e4de",
+   "take": "1221fbd61f769af8cda18f35e2a45de5e507f0307359fcb21e74b29927032082",
+   "paragraphs": [
+    {
+     "text": "I'm going to build the ultimate off-roader, one part at a time. And every part I add is going to make it better at something, and worse at something else.",
+     "spoken": "I'm going to build the ultimate off-roader, one part at a time. And every part I add is going to make it better at something, and worse at something else.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.097
+    },
+    {
+     "text": "By the end it'll go almost anywhere, it'll have cost nearly a quarter of a million dollars, and there'll be a good chance it's illegal to drive.",
+     "spoken": "By the end it'll go almost anywhere, it'll have cost nearly a quarter of a million dollars, and there'll be a good chance it's illegal to drive.",
+     "seed": 7,
+     "start": 9.547,
+     "duration": 8.415
+    },
+    {
+     "text": "Keep an eye on the number on the right. That's how much weight it can still legally carry. That's the one that catches people.",
+     "spoken": "Keep an eye on the number on the right. That's how much weight it can still legally carry. That's the one that catches people.",
+     "seed": 7,
+     "start": 18.412,
+     "duration": 7.299
+    }
+   ]
+  },
+  {
+   "scene": "02-the-starting-point",
+   "file": "02-the-starting-point.flac",
+   "start": 26.511,
+   "duration": 61.581,
+   "sha256": "ca096f12b55c643c76c4b3262302c73943df5e456571e4a8108e86b7df673336",
+   "take": "2f8a72b56cabe61ba78d20e51c2591d150d05f82c402a93b561dce85590b9efa",
+   "paragraphs": [
+    {
+     "text": "This is a LandCruiser 79 Series. It's the dual cab, and it's got the V8 diesel, because that's the one that people build. Toyota stopped making it in 2025. So this one's nearly new, but it's second-hand, and that's about a hundred and twenty thousand dollars. Remember the second-hand bit. And there's nothing on the back.",
+     "spoken": "This is a Land Cruiser 79 Series. It's the dual cab, and it's got the V8 diesel, because that's the one that people build. Toyota stopped making it in 2025. So this one's nearly new, but it's second-hand, and that's about a hundred and twenty thousand dollars. Remember the second-hand bit. And there's nothing on the back.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 20.352
+    },
+    {
+     "text": "Take the body off, and you can see why people start here. Two long steel rails. A solid axle at each end, which is one strong beam from wheel to wheel. Coil springs at the front, and leaf springs at the back, like a cart.",
+     "spoken": "Take the body off, and you can see why people start here. Two long steel rails. A solid axle at each end, which is one strong beam from wheel to wheel. Coil springs at the front, and leaf springs at the back, like a cart.",
+     "seed": 7,
+     "start": 20.802,
+     "duration": 12.785
+    },
+    {
+     "text": "It already has diff locks, front and rear. Normally, if one wheel's in the air, it just spins, and the one on the ground gets almost nothing. Lock them, and they have to turn together. The price is that it doesn't want to steer, so you only use it when you need it.",
+     "spoken": "It already has diff locks, front and rear. Normally, if one wheel's in the air, it just spins, and the one on the ground gets almost nothing. Lock them, and they have to turn together. The price is that it doesn't want to steer, so you only use it when you need it.",
+     "seed": 7,
+     "start": 34.037,
+     "duration": 15.379
+    },
+    {
+     "text": "It weighs about two point two tonnes. It's allowed to weigh three thousand, five hundred and ten kilos. So we've got one thousand, two hundred and seventy kilos to play with. That sounds like loads.",
+     "spoken": "It weighs about two point two tonnes. It's allowed to weigh three thousand, five hundred and ten kilos. So we've got one thousand, two hundred and seventy kilos to play with. That sounds like loads.",
+     "seed": 7,
+     "start": 49.866,
+     "duration": 11.715
+    }
+   ]
+  },
+  {
+   "scene": "03-tyres-and-wheels",
+   "file": "03-tyres-and-wheels.flac",
+   "start": 88.892,
+   "duration": 32.649,
+   "sha256": "7ed52f8d137e79e45166c7c2883c4e320993346aa382461861fed13a0b5d1468",
+   "take": "e9e16eefd521c88f0f1f7046be1f6f82b2ce0b7f526c559475f38e34adbbd8fa",
+   "paragraphs": [
+    {
+     "text": "First, wheels and tyres. Five of each, one for the spare. Method wheels, and mud tyres that are nearly thirty five inches tall. About five and a half thousand dollars.",
+     "spoken": "First, wheels and tyres. Five of each, one for the spare. Method wheels, and mud tyres that are nearly thirty five inches tall. About five and a half thousand dollars.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 9.852
+    },
+    {
+     "text": "They're the only thing on this whole list that lifts the axles. Everything else lifts the body. These are ninety five millimetres taller, and half of that ends up underneath you.",
+     "spoken": "They're the only thing on this whole list that lifts the axles. Everything else lifts the body. These are ninety five millimetres taller, and half of that ends up underneath you.",
+     "seed": 7,
+     "start": 10.302,
+     "duration": 10.356
+    },
+    {
+     "text": "Off-road, those big blocks dig in. The price is on the road. In the wet, tyres this aggressive usually can't brake as well as a good road tyre. They're louder, they're heavier, and they use more fuel.",
+     "spoken": "Off-road, those big blocks dig in. The price is on the road. In the wet, tyres this aggressive usually can't brake as well as a good road tyre. They're louder, they're heavier, and they use more fuel.",
+     "seed": 7,
+     "start": 21.108,
+     "duration": 11.541
+    }
+   ]
+  },
+  {
+   "scene": "04-the-springs",
+   "file": "04-the-springs.flac",
+   "start": 122.341,
+   "duration": 53.397,
+   "sha256": "15b4b21e9c7a849775a5b6cb4d9658ead91f0f3b98002883aa6095a4535e47d7",
+   "take": "babae721a8f0be481e5c234f06bc894a3743fbc3bfed7f5b5244b314ede28bb9",
+   "paragraphs": [
+    {
+     "text": "Now look at it from above. The back wheels are ninety five millimetres closer together than the front ones. Toyota widened the front years ago, to fit this V8, and left the back alone. So in soft sand, the back wheels have to push out their own tracks.",
+     "spoken": "Now look at it from above. The back wheels are ninety five millimetres closer together than the front ones. Toyota widened the front years ago, to fit this V8, and left the back alone. So in soft sand, the back wheels have to push out their own tracks.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.845
+    },
+    {
+     "text": "So this is the big one. The leaf springs go in the bin. New brackets bolt onto the frame, and the back gets coil springs, four arms to hold them, and a wider axle that lines up with the front.",
+     "spoken": "So this is the big one. The leaf springs go in the bin. New brackets bolt onto the frame, and the back gets coil springs, four arms to hold them, and a wider axle that lines up with the front.",
+     "seed": 7,
+     "start": 15.294,
+     "duration": 11.01
+    },
+    {
+     "text": "It rides better, and it bends a lot further, so the tyres stay on the ground. The front gets new springs and shocks to match, and the whole body goes up by three or four inches, depending on the springs and the load.",
+     "spoken": "It rides better, and it bends a lot further, so the tyres stay on the ground. The front gets new springs and shocks to match, and the whole body goes up by three or four inches, depending on the springs and the load.",
+     "seed": 7,
+     "start": 26.755,
+     "duration": 12.515
+    },
+    {
+     "text": "The kit comes from an Australian company, Superior Engineering. To be fair, it's more than springs. You get stronger steering parts, and a better brake booster. But with fitting, it starts at more than thirty four thousand dollars.",
+     "spoken": "The kit comes from an Australian company, Superior Engineering. To be fair, it's more than springs. You get stronger steering parts, and a better brake booster. But with fitting, it starts at more than thirty four thousand dollars.",
+     "seed": 7,
+     "start": 39.719,
+     "duration": 13.678
+    }
+   ]
+  },
+  {
+   "scene": "05-the-front",
+   "file": "05-the-front.flac",
+   "start": 176.538,
+   "duration": 30.223,
+   "sha256": "5767b121bd93e0208fe4c231f8db61650f5a713deba45eaae7424192210bef3f",
+   "take": "dffc848ec49c50861f5d6452136ff9ebbfe5d9a45e6ff990839e5d2004325c68",
+   "paragraphs": [
+    {
+     "text": "Next, the front. A steel bull bar, for the kangaroo you don't see in time. About three thousand, six hundred and fifty dollars, fitted, and fifty six kilos heavier than the bumper it replaced.",
+     "spoken": "Next, the front. A steel bull bar, for the kangaroo you don't see in time. About three thousand, six hundred and fifty dollars, fitted, and fifty six kilos heavier than the bumper it replaced.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 11.222
+    },
+    {
+     "text": "The winch goes inside it. That's a motor, some gears, and a rope. Another two thousand, three hundred or so, and another thirty three kilos.",
+     "spoken": "The winch goes inside it. That's a motor, some gears, and a rope. Another two thousand, three hundred or so, and another thirty three kilos.",
+     "seed": 7,
+     "start": 11.672,
+     "duration": 8.236
+    },
+    {
+     "text": "It's the best thing here if you travel on your own, as long as there's something to pull on. Add the gear to use it safely. That's nine hundred dollars, and forty five kilos.",
+     "spoken": "It's the best thing here if you travel on your own, as long as there's something to pull on. Add the gear to use it safely. That's nine hundred dollars, and forty five kilos.",
+     "seed": 7,
+     "start": 20.358,
+     "duration": 9.865
+    }
+   ]
+  },
+  {
+   "scene": "06-the-engine",
+   "file": "06-the-engine.flac",
+   "start": 207.561,
+   "duration": 76.663,
+   "sha256": "9457b411888be6461204c8295e34a4203d04c552b24b1aaed0f5c06cbfdd563e",
+   "take": "6d77a1aaffa51dcfb7259a1edcbe12c634d3cacd7d6f1ef05033c2984bd743ac",
+   "paragraphs": [
+    {
+     "text": "Now the fun part. From the factory, this V8 makes a hundred and fifty one kilowatts. For an engine this big, that's nothing.",
+     "spoken": "Now the fun part. From the factory, this V8 makes a hundred and fifty one kilowatts. For an engine this big, that's nothing.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 7.393
+    },
+    {
+     "text": "So, a much bigger turbo, the G four hundred Titanium, from GTurbo. Injectors that flow more fuel. A bigger intercooler, airbox and snorkel, and four inch pipe to feed it. And a much stronger clutch, because the standard one wouldn't cope.",
+     "spoken": "So, a much bigger turbo, the G four hundred Titanium, from G Turbo. Injectors that flow more fuel. A bigger intercooler, airbox and snorkel, and four inch pipe to feed it. And a much stronger clutch, because the standard one wouldn't cope.",
+     "seed": 7,
+     "start": 7.843,
+     "duration": 14.222
+    },
+    {
+     "text": "Then a four inch exhaust, from the filter back, instead of the three inch one that came with the springs. The filter itself stays, because taking it out isn't legal on the road. And a tune, to get it all working together. Keeping the filter doesn't make the rest of it legal, by the way. We'll get to that.",
+     "spoken": "Then a four inch exhaust, from the filter back, instead of the three inch one that came with the springs. The filter itself stays, because taking it out isn't legal on the road. And a tune, to get it all working together. Keeping the filter doesn't make the rest of it legal, by the way. We'll get to that.",
+     "seed": 7,
+     "start": 22.515,
+     "duration": 17.832
+    },
+    {
+     "text": "That's about twenty six thousand dollars, including my guess for the labour. The people who sell it say three hundred kilowatts, and a thousand newton metres. And they measure that at the wheels, after some of it's been lost on the way. Toyota's number is at the engine. So you can't line them up exactly, but it's a huge jump. And the gearbox behind it is still the one it came with.",
+     "spoken": "That's about twenty six thousand dollars, including my guess for the labour. The people who sell it say three hundred kilowatts, and a thousand newton metres. And they measure that at the wheels, after some of it's been lost on the way. Toyota's number is at the engine. So you can't line them up exactly, but it's a huge jump. And the gearbox behind it is still the one it came with.",
+     "seed": 7,
+     "start": 40.797,
+     "duration": 21.586
+    },
+    {
+     "text": "Which means it needs brakes. The spring kit helped you push the pedal. This is the part that does the stopping. Bigger discs, and bigger calipers at the front. Nearly five thousand dollars more. Nobody ever posts a photo of that bit.",
+     "spoken": "Which means it needs brakes. The spring kit helped you push the pedal. This is the part that does the stopping. Bigger discs, and bigger calipers at the front. Nearly five thousand dollars more. Nobody ever posts a photo of that bit.",
+     "seed": 7,
+     "start": 62.833,
+     "duration": 13.83
+    }
+   ]
+  },
+  {
+   "scene": "07-the-water",
+   "file": "07-the-water.flac",
+   "start": 285.024,
+   "duration": 17.538,
+   "sha256": "15f019dd6815695e2c95946b9b74983c084bcff22adf89515583cad2317edb1b",
+   "take": "5dcbc0e2289fd6a073686f57de9a10f47b9bbf2c0abaf8efc5f8bf2525e9c54b",
+   "paragraphs": [
+    {
+     "text": "Quick word on that snorkel, because it fools people. It brings air in from roof height, so the engine doesn't swallow water. But it only protects the air. The axles are still under there. So are the gearbox, the electrics, and your feet. It doesn't make it a boat. It makes it a ute with a tall nose.",
+     "spoken": "Quick word on that snorkel, because it fools people. It brings air in from roof height, so the engine doesn't swallow water. But it only protects the air. The axles are still under there. So are the gearbox, the electrics, and your feet. It doesn't make it a boat. It makes it a ute with a tall nose.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 17.538
+    }
+   ]
+  },
+  {
+   "scene": "08-the-canopy",
+   "file": "08-the-canopy.flac",
+   "start": 303.362,
+   "duration": 40.288,
+   "sha256": "4a0a42773f3bfd6a2315770f974ae236f2538e12367f0268dcd445b82f64ec25",
+   "take": "efe30ee0e9d7c22e8afef4de3ff243acf45f0794620d9ed9039e756daaf3aefb",
+   "paragraphs": [
+    {
+     "text": "Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair is nearly twenty seven thousand dollars, fitted. And even in aluminium, it's four hundred kilos. Empty.",
+     "spoken": "Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair is nearly twenty seven thousand dollars, fitted. And even in aluminium, it's four hundred kilos. Empty.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.47
+    },
+    {
+     "text": "Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's nearly five thousand dollars, and a hundred and forty kilos.",
+     "spoken": "Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's nearly five thousand dollars, and a hundred and forty kilos.",
+     "seed": 7,
+     "start": 14.92,
+     "duration": 9.863
+    },
+    {
+     "text": "A roof rack. Fourteen hundred dollars, and forty five kilos in the worst possible place. Watch the dot. That's the middle of all the weight. The higher it goes, the easier it is to tip over. And eighty litres of water, which weighs exactly what you'd think.",
+     "spoken": "A roof rack. Fourteen hundred dollars, and forty five kilos in the worst possible place. Watch the dot. That's the middle of all the weight. The higher it goes, the easier it is to tip over. And eighty litres of water, which weighs exactly what you'd think.",
+     "seed": 7,
+     "start": 25.233,
+     "duration": 15.055
+    }
+   ]
+  },
+  {
+   "scene": "09-the-nice-stuff",
+   "file": "09-the-nice-stuff.flac",
+   "start": 344.45,
+   "duration": 36.917,
+   "sha256": "01283947f0177523874bfe3286354feca26273339d5e8d2febd5e3ce9973a8df",
+   "take": "4ac7f6d0196d4f270b04fdeadb03006cc2f0ed4dbad7f36b4bcb4e2414eb558f",
+   "paragraphs": [
+    {
+     "text": "Now the inside, because you've still got to live in it. A bigger screen. A proper centre console, with somewhere to put your arm. And a UHF radio, for when there's no phone signal. Three thousand, seven hundred and fifty dollars.",
+     "spoken": "Now the inside, because you've still got to live in it. A bigger screen. A proper centre console, with somewhere to put your arm. And a U H F radio, for when there's no phone signal. Three thousand, seven hundred and fifty dollars.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 13.424
+    },
+    {
+     "text": "Then three things you'd miss in the desert. A hundred and eighty litre fuel tank, instead of a hundred and thirty. A second battery, so the fridge doesn't flatten the first one. And a compressor, to pump the tyres back up after sand. Another five thousand, two hundred and fifty. And with the full tank, I'd call all of that a hundred kilos.",
+     "spoken": "Then three things you'd miss in the desert. A hundred and eighty litre fuel tank, instead of a hundred and thirty. A second battery, so the fridge doesn't flatten the first one. And a compressor, to pump the tyres back up after sand. Another five thousand, two hundred and fifty. And with the full tank, I'd call all of that a hundred kilos.",
+     "seed": 7,
+     "start": 13.873,
+     "duration": 20.04
+    },
+    {
+     "text": "It looks finished. And we haven't got in yet.",
+     "spoken": "It looks finished. And we haven't got in yet.",
+     "seed": 7,
+     "start": 34.364,
+     "duration": 2.553
+    }
+   ]
+  },
+  {
+   "scene": "10-the-number",
+   "file": "10-the-number.flac",
+   "start": 382.167,
+   "duration": 41.981,
+   "sha256": "0dfe63b85fd27f04213aa754172c8f5b56e1a2cbcb1cfb4e1ba6cb72191afea1",
+   "take": "5c9dc69680c2ca5e63978b63cd6ef9eb3a7c76f2f80618db0be3bbc7cbdd251e",
+   "paragraphs": [
+    {
+     "text": "So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. And we're over. By thirty kilos. We haven't even hitched up the caravan.",
+     "spoken": "So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. And we're over. By thirty kilos. We haven't even hitched up the caravan.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 10.228
+    },
+    {
+     "text": "So hitch it up. About a tenth of a van's weight normally sits on the tow ball. With a three tonne van, that's three hundred kilos, and it counts as part of the ute's load. Now we're over by three hundred and thirty.",
+     "spoken": "So hitch it up. About a tenth of a van's weight normally sits on the tow ball. With a three tonne van, that's three hundred kilos, and it counts as part of the ute's load. Now we're over by three hundred and thirty.",
+     "seed": 7,
+     "start": 10.678,
+     "duration": 12.395
+    },
+    {
+     "text": "And I've been generous. I haven't counted the bigger tyres, the new axle, or anything I did to the engine. So it's worse than that. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.",
+     "spoken": "And I've been generous. I haven't counted the bigger tyres, the new axle, or anything I did to the engine. So it's worse than that. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.",
+     "seed": 7,
+     "start": 23.523,
+     "duration": 18.458
+    }
+   ]
+  },
+  {
+   "scene": "11-the-signature",
+   "file": "11-the-signature.flac",
+   "start": 424.948,
+   "duration": 71.934,
+   "sha256": "629a64fd2512cb8254a12e7bd504a50aa38e1389f9413d2b32edc8cc5b467994",
+   "take": "9a59ee7abb99ec09f6f36b73b05af22a0669e86768af2eab4da94eec7f0e6644",
+   "paragraphs": [
+    {
+     "text": "Here's the strange part. We might have already bought the fix. Those springs and that axle are built to carry four point two tonnes. That's nearly seven hundred kilos more. But bolting them on doesn't change the limit. The paperwork does.",
+     "spoken": "Here's the strange part. We might have already bought the fix. Those springs and that axle are built to carry four point two tonnes. That's nearly seven hundred kilos more. But bolting them on doesn't change the limit. The paperwork does.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 14.137
+    },
+    {
+     "text": "If the ute's brand new, and the kit goes on before it's first registered, one approval covers the whole country. But that approval is only for before. Ours is second-hand. So it needs an engineer, in your state, to inspect it and sign for it. And they don't have to say yes.",
+     "spoken": "If the ute's brand new, and the kit goes on before it's first registered, one approval covers the whole country. But that approval is only for before. Ours is second-hand. So it needs an engineer, in your state, to inspect it and sign for it. And they don't have to say yes.",
+     "seed": 7,
+     "start": 14.587,
+     "duration": 15.867
+    },
+    {
+     "text": "And it's not only the springs. It's the brakes, and the turbo, and probably an emissions test. I've allowed six and a half thousand dollars for all of it. That's a guess, and it could easily be more. So before you spend anything, show them the whole list, and ask what they'd sign.",
+     "spoken": "And it's not only the springs. It's the brakes, and the turbo, and probably an emissions test. I've allowed six and a half thousand dollars for all of it. That's a guess, and it could easily be more. So before you spend anything, show them the whole list, and ask what they'd sign.",
+     "seed": 7,
+     "start": 30.904,
+     "duration": 16.255
+    },
+    {
+     "text": "If they say yes to the full amount, the same ute, with the same people and the same van, has up to three hundred and sixty kilos to spare. Not one bolt has changed.",
+     "spoken": "If they say yes to the full amount, the same ute, with the same people and the same van, has up to three hundred and sixty kilos to spare. Not one bolt has changed.",
+     "seed": 7,
+     "start": 47.609,
+     "duration": 9.457
+    },
+    {
+     "text": "But it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and the kit doesn't raise that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about two point seven.",
+     "spoken": "But it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and the kit doesn't raise that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about two point seven.",
+     "seed": 7,
+     "start": 57.516,
+     "duration": 14.418
+    }
+   ]
+  },
+  {
+   "scene": "12-the-ultimate",
+   "file": "12-the-ultimate.flac",
+   "start": 497.682,
+   "duration": 39.139,
+   "sha256": "a4202a6e4fbef8b7bdd9cf90ca98667c09da27220dd94344249856e29595df36",
+   "take": "7fe7bc63ae72528948a8138e7c0eb07af1103bafcebf8f2517fc641c61f32eba",
+   "paragraphs": [
+    {
+     "text": "So there it is. A hundred and twenty thousand dollars of ute, and more than a hundred and twenty six thousand on top, with the paperwork. It'll cross a desert, it'll pull itself out of a river, and it'll probably embarrass somebody at the lights. It's also thirstier, taller, and a lot harder to park.",
+     "spoken": "So there it is. A hundred and twenty thousand dollars of ute, and more than a hundred and twenty six thousand on top, with the paperwork. It'll cross a desert, it'll pull itself out of a river, and it'll probably embarrass somebody at the lights. It's also thirstier, taller, and a lot harder to park.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 17.582
+    },
+    {
+     "text": "If it was my money, I'd take half of it off again. I'd keep the tyres, the winch, and the gear to get unstuck. I'd leave the rest until I'd been somewhere that I actually needed it.",
+     "spoken": "If it was my money, I'd take half of it off again. I'd keep the tyres, the winch, and the gear to get unstuck. I'd leave the rest until I'd been somewhere that I actually needed it.",
+     "seed": 7,
+     "start": 18.032,
+     "duration": 10.156
+    },
+    {
+     "text": "Because every part makes it better at something, and worse at something else. The ultimate off-roader isn't the one with everything on it. It's the one that's still got room for you.",
+     "spoken": "Because every part makes it better at something, and worse at something else. The ultimate off-roader isn't the one with everything on it. It's the one that's still got room for you.",
+     "seed": 7,
+     "start": 28.638,
+     "duration": 10.501
+    }
+   ]
+  }
+ ]
+}
