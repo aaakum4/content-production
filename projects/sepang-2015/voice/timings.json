@@ -1,6 +1,214 @@
 {
  "duration": 439.658,
- "review": [],
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-hook.1",
+   "level": "fix",
+   "fix": [
+    "“nothing” heard as “as”"
+   ],
+   "listen": [],
+   "script": "One of these two riders is about to lose a world championship. And it isn't the one who's about to crash.",
+   "heard": "One of these two riders is about to lose as a world championship, and it isn't the one who's about to crash.",
+   "heard_again": "One of these two riders is about to lose as a world championship, and it isn't the one who's about to crash."
+  },
+  {
+   "paragraph": "01-hook.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marc” heard as “mark”",
+    "“past” heard as “pass”"
+   ],
+   "script": "On the blue bike, Valentino Rossi. He's thirty six, he's leading the championship, and he hasn't won a title for six years. On the orange one, Marc Márquez. He's twenty two, he can't win the title any more, and he will not let Rossi past.",
+   "heard": "On the blue bike, Valentino Rossi. He's 36, he's leading the championship, and he hasn't won a title for six years. On the orange one, Mark Marquez. He's 22, he can't win the title anymore, and he will not let Rossi pass.",
+   "heard_again": "On the blue bike, Valentino Rossi. He's 36, he's leading the championship, and he hasn't won a title for six years. On the orange one, Marc Marquez. He's 22, he can't win the title anymore, and he will not let Rossi past."
+  },
+  {
+   "paragraph": "02-last-chance.4",
+   "level": "fix",
+   "fix": [
+    "“champion” heard as “champtioned”"
+   ],
+   "listen": [],
+   "script": "Then there was Márquez. He'd been champion two years running, but this year he kept falling off, and by October he was mathematically out of it. He had nothing left to race for except wins.",
+   "heard": "Then there was Marquez. He'd been champtioned two years running, but this year he kept falling off, and by October he was mathematically out of it. He had nothing left to race for, except wins.",
+   "heard_again": "Then there was Marquez. He'd been champs in two years running, but this year he kept falling off, and by October he was mathematically out of it. He had nothing left to race for, except wins."
+  },
+  {
+   "paragraph": "03-two-collisions.1",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”",
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "He and Rossi had already hit each other twice that year. In Argentina, Márquez was leading, Rossi hunted him down, and as they fought for it, Márquez ran into Rossi's back wheel and crashed. Rossi won.",
+   "heard": "He and Rossi had already hit each other twice that year. In Argentina, Marcus was leading, Rossi hunted him down, and as they fought for it, Marcus ran into Rossi's back wheel and crashed. Rossi won.",
+   "heard_again": "He and Rossi had already hit each other twice that year. In Argentina, Marquez was leading, Rossi hunted him down, and as they fought for it, Marquez ran into Rossi's back wheel and crashed. Rossi won."
+  },
+  {
+   "paragraph": "03-two-collisions.3",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Márquez thought he'd been robbed. The officials went through the footage, decided Rossi had been ahead all the way in, and called it a racing incident. So that was two collisions, no penalties, and two wins for Rossi.",
+   "heard": "Marcus thought he'd been robbed. The officials went through the footage, decided Rossi had been ahead all the way in, and called it a racing incident. So that was two collisions, no penalties, and two wins for Rossi.",
+   "heard_again": "Marcus thought he'd been robbed. The officials went through the footage, decided Rossi had been ahead all the way in, and called it a racing incident. So that was two collisions, no penalties, and two wins for Rossi."
+  },
+  {
+   "paragraph": "04-phillip-island.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“iannone” heard as “yannone”"
+   ],
+   "script": "Four riders fight over it all afternoon, and it's one of the best races anyone can remember. On the last lap, Márquez passes Lorenzo and wins. Rossi's beaten to third by Andrea Iannone, and his lead shrinks to eleven. If you watch what happens after the flag, Rossi and Márquez shake hands.",
+   "heard": "Four riders fight over it all afternoon and it's one of the best races anyone can remember. On the last lap, Marquez passes Lorenzo and wins. Rossi's beaten to third by Andrea Yannone, and his lead shrinks to 11. If you watch what happens after the flag, Rossi and Marquez shake hands.",
+   "heard_again": "Four riders fight over it all afternoon, and it's one of the best races anyone can remember. On the last lap, Marquez passes Lorenzo and wins. Rossi's beaten to third by Andrea Iannone, and his lead shrinks to 11. If you watch what happens after the flag, Rossi and Marquez shake hands."
+  },
+  {
+   "paragraph": "04-phillip-island.3",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”",
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Then Rossi went away and studied the lap times. Márquez's pace had gone up and down by more than half a second a lap. Márquez's explanation was that he'd been cooling an overheating front tyre. Rossi decided he'd been slowing down on purpose, to hold him up while Lorenzo got away.",
+   "heard": "Then Rossi went away and studied the lap times. Marcus's pace had gone up and down by more than half a second a lap. Marcus's explanation was that he'd been cooling an overheating front tire. Rossi decided he'd been slowing down on purpose, to hold him up while Lorenzo got away.",
+   "heard_again": "Then Rossi went away and studied the lap times. Marcus' pace had gone up and down by more than half a second a lap. Marcus' explanation was that he'd been cooling an overheating front tire. Rossi decided he'd been slowing down on purpose, to hold him up while Lorenzo got away."
+  },
+  {
+   "paragraph": "05-thursday.1",
+   "level": "fix",
+   "fix": [
+    "“nothing” heard as “as”"
+   ],
+   "listen": [
+    "“marc” heard as “mark”"
+   ],
+   "script": "Four days later, in Malaysia, Rossi had his first chance to win the championship. He sat down for the press conference with Lorenzo and Márquez beside him, and he said it in front of everybody. Lorenzo had a new supporter, and it was Marc.",
+   "heard": "Four days later, in Malaysia, Rossi had his first chance to win the championship. He sat down for the press conference with Lorenzo and Marquez beside him, and he said it in front of everybody. Lorenzo had a new supporter, and as it was Marc.",
+   "heard_again": "Four days later, in Malaysia, Rossi had his first chance to win the championship. He sat down for the press conference with Lorenzo and Marquez beside him, and he said it in front of everybody. Lorenzo had a new supporter, and as it was Mark."
+  },
+  {
+   "paragraph": "05-thursday.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Some of the journalists wondered if he was joking. He wasn't. Márquez said that if he'd wanted to help Lorenzo, he wouldn't have passed him on the last lap.",
+   "heard": "Some of the journalists wondered if he was joking. He wasn't. Marcus said that if he'd wanted to help Lorenzo, he wouldn't have passed him on the last lap.",
+   "heard_again": "Some of the journalists wondered if he was joking. He wasn't. Marcus said that if he'd wanted to help Lorenzo, he wouldn't have passed him on the last lap."
+  },
+  {
+   "paragraph": "05-thursday.3",
+   "level": "fix",
+   "fix": [
+    "“accused” heard as “accuse”"
+   ],
+   "listen": [],
+   "script": "If Rossi was right, he'd just warned the whole paddock what was going on. If he was wrong, he'd accused the rider who'd just won in Australia of cheating him, three days before the most important race he'd had in years. Either way, nobody was going to forget it by Sunday.",
+   "heard": "If Rossi was right, he'd just warned the whole paddock what was going on. If he was wrong, he'd accuse the rider who'd just won in Australia of cheating him, three days before the most important race he'd had in years. Either way, nobody was going to forget it by Sunday.",
+   "heard_again": "If Rossi was right, he'd just warned the whole paddock what was going on. If he was wrong, he'd accuse the rider who'd just won in Australia of cheating him, three days before the most important race he'd had in years. Either way, nobody was going to forget it by Sunday."
+  },
+  {
+   "paragraph": "06-the-fight.1",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“dani pedrosa” heard as “danny pedrasa”"
+   ],
+   "script": "Sunday, the twenty fifth of October. Dani Pedrosa leads from the start and nobody catches him all day. Early on, Márquez runs wide, Lorenzo slips past into second, and that leaves Rossi and Márquez together, fighting over third.",
+   "heard": "Sunday, the 25th of October. Danny Pedrasa leads from the start, and nobody catches him all day. Early on, Marquez runs wide, Lorenzo slips past into second, and that leaves Rossi and Marquez together, fighting over third.",
+   "heard_again": "Sunday, the 25th of October. Danny Pedrosa leads from the start, and nobody catches him all day. Early on, Marquez runs wide. Lorenzo slips past into second, and that leaves Rossi and Marquez together, fighting over third."
+  },
+  {
+   "paragraph": "06-the-fight.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Rossi passes. Márquez passes him straight back. They swap places several times a lap, closer every time.",
+   "heard": "Rossi passes. Marcus passes him straight back. They swap places several times a lap, closer every time.",
+   "heard_again": "Rossi passes. Marcus passes him straight back. They swap places several times a lap, closer every time."
+  },
+  {
+   "paragraph": "06-the-fight.4",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”",
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Afterwards, Rossi said Márquez kept passing him and then slowing down in the middle of the corners. Márquez said they were simply in each other's way. By lap seven, Rossi had had enough.",
+   "heard": "Afterwards, Rossi said Marcus kept passing him and then slowing down in the middle of the corners. Marcus said they were simply in each other's way. By lap seven, Rossi had had enough.",
+   "heard_again": "Afterwards, Rossi said Marquez kept passing him and then slowing down in the middle of the corners. Marquez said they were simply in each other's way. By lap 7, Rossi had had enough."
+  },
+  {
+   "paragraph": "07-turn-fourteen.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“rossi” heard as “rozzi”"
+   ],
+   "script": "This is the line you'd normally take, and Rossi doesn't take it. He slows down, and he drifts out, and he keeps drifting. Márquez is running out of track.",
+   "heard": "This is the line you'd normally take, and Rozzi doesn't take it. He slows down and he drifts out, and he keeps drifting. Marquez is running out of track.",
+   "heard_again": "This is the line you'd normally take, and Rossi doesn't take it. He slows down and he drifts out and he keeps drifting. Marquez is running out of track."
+  },
+  {
+   "paragraph": "07-turn-fourteen.5",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "Now, that leg. Honda said it was a kick. They said the data from the bike showed something hitting Márquez's front brake lever and locking the wheel, and they offered to show anyone who wanted to look.",
+   "heard": "Now, that leg. Honda said it was a kick. They said the data from the bike showed something hitting Marcus's front brake lever and locking the wheel, and they offered to show anyone who wanted to look.",
+   "heard_again": "Now, that leg. Honda said it was a kick. They said the data from the bike showed something hitting Marcus's front brake lever and locking the wheel, and they offered to show anyone who wanted to look."
+  },
+  {
+   "paragraph": "08-verdict.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "The officials never ruled that it was a kick. What they decided was that Rossi had run wide on purpose, to force another rider off line. The race director said there was fault on both sides. Márquez's riding had provoked him, but it didn't break a rule. Rossi's reaction did.",
+   "heard": "The officials never ruled that it was a kick. What they decided was that Rossi had run wide on purpose to force another rider offline. The race director said there was fault on both sides. Marcus's riding had provoked him, but it didn't break a rule. Rossi's reaction did.",
+   "heard_again": "The officials never ruled that it was a kick. What they decided was that Rossi had run wide on purpose to force another rider offline. The race director said there was fault on both sides. Marcus' riding had provoked him, but it didn't break a rule. Rossi's reaction did."
+  },
+  {
+   "paragraph": "08-verdict.4",
+   "level": "fix",
+   "fix": [
+    "“nothing” heard as “garza”"
+   ],
+   "listen": [
+    "“marquez” heard as “marcus”"
+   ],
+   "script": "One more thing, because it often gets left out. Once Márquez was gone, Rossi had clear track in front of him, and he still wasn't catching Lorenzo. From there to the flag, he only managed one lap quicker than him. The fight had cost him time, but it's hard to say it cost him second place.",
+   "heard": "One more thing, because it often gets left out. Once Marcus was gone, Rossi had clear track in front of him and he still wasn't catching Lorenzo Garza. From there to the flag, he only managed one lap quicker than him. The fight had cost him time, but it's hard to say it cost him second place.",
+   "heard_again": "One more thing, because it often gets left out. Once Marcus was gone, Rossi had clear track in front of him, and he still wasn't catching Lorenz Xerzo. From there to the flag, he only managed one lap quicker than him. The fight had cost him time, but it's hard to say it cost him second place."
+  },
+  {
+   "paragraph": "09-valencia.1",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“sport is” heard as “sports”"
+   ],
+   "script": "Rossi's team appealed that night, and lost. He asked sport's highest court to freeze the penalty, and it refused. So this was the maths. If Lorenzo won in Valencia, Rossi had to finish second, from the very back.",
+   "heard": "Rossi's team appealed that night and lost. He asked sports' highest court to freeze the penalty and it refused. So this was the maths. If Lorenzo won in Valencia, Rossi had to finish second from the very back.",
+   "heard_again": "Rossi's team appealed that night and lost. He asked Sport's highest court to freeze the penalty, and it refused. So this was the maths. If Lorenzo won in Valencia, Rossi had to finish second from the very back."
+  }
+ ],
  "scenes": [
   {
    "scene": "01-hook",
