@@ -1,0 +1,66 @@
+{
+ "voice": "better... pls",
+ "engine": "omnivoice",
+ "duration": 39.172,
+ "scenes": [
+  {
+   "scene": "01-reel",
+   "file": "01-reel.flac",
+   "start": 0.0,
+   "duration": 39.172,
+   "sha256": "5b59c553389820eb0d04bb8fe911e06ce6be564b8bffc0419c19d32984faeb77",
+   "take": "b16230cee6c9692d1fd80f22cbb99de6bd9621ed16734fb10ebf441145841b59",
+   "paragraphs": [
+    {
+     "text": "Everyone you know has heard your real voice. You haven't.",
+     "spoken": "Everyone you know has heard your real voice. You haven't.",
+     "seed": 7,
+     "start": 0.0,
+     "duration": 3.398
+    },
+    {
+     "text": "When you talk, sound comes out of your mouth, goes through the air, and into your ear. That's the voice everyone else gets.",
+     "spoken": "When you talk, sound comes out of your mouth, goes through the air, and into your ear. That's the voice everyone else gets.",
+     "seed": 7,
+     "start": 3.848,
+     "duration": 7.067
+    },
+    {
+     "text": "But you get a second one. Your voice also shakes your skull, and that goes straight to your inner ear.",
+     "spoken": "But you get a second one. Your voice also shakes your skull, and that goes straight to your inner ear.",
+     "seed": 7,
+     "start": 11.365,
+     "duration": 5.919
+    },
+    {
+     "text": "Bone is good at carrying low sounds. So your own voice always sounds deeper to you than it really is.",
+     "spoken": "Bone is good at carrying low sounds. So your own voice always sounds deeper to you than it really is.",
+     "seed": 7,
+     "start": 17.734,
+     "duration": 5.829
+    },
+    {
+     "text": "So this is me. And this is what I'd sound like to me.",
+     "spoken": "So this is me. And this is what I'd sound like to me.",
+     "seed": 7,
+     "start": 24.013,
+     "duration": 2.895
+    },
+    {
+     "text": "A recording only catches the part in the air. It isn't making you sound worse. It's just missing your skull.",
+     "spoken": "A recording only catches the part in the air. It isn't making you sound worse. It's just missing your skull.",
+     "seed": 7,
+     "start": 27.358,
+     "duration": 6.098
+    },
+    {
+     "text": "And that voice you hate? It's the only one your friends have ever known. They like it fine.",
+     "spoken": "And that voice you hate? It's the only one your friends have ever known. They like it fine.",
+     "seed": 7,
+     "start": 33.906,
+     "duration": 5.266
+    }
+   ]
+  }
+ ]
+}
