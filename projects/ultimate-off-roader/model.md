@@ -12,6 +12,8 @@ Unbadged. Build the chassis first, then hang everything from it.
 | Approach and departure | 33 and 27 degrees | Same |
 | Standard tyre | 265/70R16: 777 mm tall, 265 wide, on 16x7 | Same |
 | New tyre | 285/75R16: 834 mm tall, 285 wide | Worked out from the size |
+| Canopy base and canopy | 1,740 mm deck, 191 kg and 205 kg | [Norweld booklet](https://s3-ap-southeast-2.amazonaws.com/img-admin.exponews.com.au/exhibitors/a/1norweld-booklet-3_e-book_17031636.pdf), [weights list](https://www.fitout3d.com.au/blog/how-much-does-a-ute-canopy-weigh) |
+| Axle limits | 1,480 front, 2,300 rear. 1,540 and 2,420 with a 3,950 kg kit | [Pedders figures](https://www.4x4australia.com.au/gear/pedders-upgrades-landcruiser-79) |
 | Bull bar | 1,950 wide, 760 deep, 670 high | [TJM](https://tjm.com.au/tjm-outback-bar-black-steel-070st13o69j) |
 
 Still to find: frame rail depth and spacing, leaf count and length, cab and bonnet dimensions. Use Toyota's body-builder drawings if they can be found.
@@ -35,13 +37,13 @@ Still to find: frame rail depth and spacing, leaf count and length, cab and bonn
 | Bar | $11,200 | 1,269 |
 | Winch | $13,480 | 1,236 |
 | Recovery gear | $14,380 | 1,191 |
-| Canopy | $32,380 | 916 |
-| Drawers and fridge | $37,510 | 776 |
-| Roof rack | $38,940 | 731 |
-| Water | $38,940 | 651 |
-| Four people | $38,940 | 351 |
-| Bags and food | $38,940 | 251 |
-| Van on the ball | $38,940 | -49 |
-| New springs, higher limit | $44,440 | 391, less the weight of the kit |
+| Base and canopy | $32,380 | 795 |
+| Drawers and fridge | $37,510 | 655 |
+| Roof rack | $38,940 | 610 |
+| Water | $38,940 | 530 |
+| Four people | $38,940 | 230 |
+| Bags and food | $38,940 | 130 |
+| Van on the ball | $38,940 | -170 |
+| New springs, higher limit | $44,440 | 270, less the weight of the kit |
 
 Say on screen: “Tyre and axle weight not counted.”

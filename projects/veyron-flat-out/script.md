@@ -12,10 +12,10 @@ And while it's going, I want to answer something. This car makes a thousand and 
 
 ## 02-the-sum
 > Three numbers slide in: 100 litres, 125 litres per 100 km, 407 km/h
-It's a simple sum. The Bugatti Veyron holds a hundred litres. Flat out, Bugatti says, it burns more than a hundred and twenty five litres for every hundred kilometres. So a tank gets you about eighty.
+It's a simple sum. The Bugatti Veyron holds a hundred litres. Flat out, Bugatti has been quoted as saying, it burns more than a hundred and twenty five litres for every hundred kilometres. So a tank gets you about eighty.
 
 > The Veyron and a small hatchback. The hatchback's bar is tiny beside it. Distance: 80 km, time: 11.8 min
-And at four hundred and seven kilometres an hour, eighty kilometres doesn't take long. It's just under twelve minutes.
+And at four hundred and seven kilometres an hour, eighty kilometres doesn't take long. It's just under twelve minutes. Nobody actually drives like that, by the way. There's hardly anywhere on earth you could. This is what happens if you never lift.
 
 > Water bottles drop into the engine bay, one every four seconds, in time with the gauge
 That's about eight and a half litres a minute. Picture an ordinary bottle of water being tipped into the engine every four seconds, for as long as your foot's down.
@@ -74,20 +74,20 @@ Stopping it's nearly as hard. Hit the brakes at that speed, and the wing at the 
 And all of this is riding on four patches of rubber, each about the size of your hand. At this speed, every wheel goes round more than fifty times a second. The tyre's trying to throw itself apart.
 
 > A second countdown appears next to the fuel: tyres, 15 minutes
-So they had special ones made. Even those were only good for about fifteen minutes, flat out.
+So they had special ones made. In normal driving, they last like tyres. But held right at the top speed, even those were only said to be good for about fifteen minutes.
 
 > Two bars race: fuel 12, tyres 15. The fuel runs out first
 James May worked out the good news when he drove one for Top Gear. The tyres only last fifteen minutes. But that's all right, because the fuel runs out in twelve.
 
-> A bill prints: a set of tyres, US$42,000. Fluid change, US$25,000
-Which is lucky, because a new set has been reported at forty two thousand US dollars. Changing the fluids was put at twenty five thousand. You could buy a car for that. You could buy a nice one for the tyres.
+> A bill prints: a set of tyres, US$42,000. Fluid change, US$25,000. Label: reported in the US, 2020
+Which is lucky, because in 2020, a new set was reported to cost forty two thousand US dollars. Changing the fluids was put at twenty five thousand. You could buy a car for that. You could buy a nice one for the tyres.
 
 ## 08-how-far
 > The Sydney map fills the screen. The line has passed Hornsby and is heading for the Hawkesbury
 So let's see how we're doing. We left the middle of Sydney at the start of this video, and we've never lifted off.
 
 > The line keeps moving. Label: distance so far, live. Ahead, a ring at 80 km
-The number on the map is where you are. The ring is where you stop. Eighty kilometres, which is about as far as the Central Coast. In an ordinary car, on an ordinary tank, you'd have carried on past Newcastle, Port Macquarie and Coffs Harbour.
+The number on the map is where you are. The ring is where you stop. Eighty kilometres, which gets you somewhere on the Central Coast. In an ordinary car, on an ordinary tank, you'd have carried on past Newcastle, Port Macquarie and Coffs Harbour.
 
 > The fuel gauge and the map side by side. The engine note is still flat out
 That's the thing nobody tells you about the fastest car in the world. It wasn't built to go a long way. It was hardly built to go fast for a long time. It was built to touch one number, and then slow down.

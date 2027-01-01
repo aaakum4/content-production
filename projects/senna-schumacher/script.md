@@ -30,7 +30,7 @@ Then the race is stopped for rain. And while everyone's waiting to restart, Senn
 > Two figures, very close. One finger, nearly touching a chest
 He tells Schumacher exactly what he thinks, with a finger almost on his chest. Schumacher doesn't say a word.
 
-> Hockenheim pit lane, top-down. Two garages. One dot marches from one to the other. Others rush in between
+> Label: Hockenheim test, July 1992. The pit lane, top-down. Two garages. One dot marches from one to the other. Others rush in between
 A couple of weeks after that, they're both testing in Germany. Senna thinks he's been blocked on a fast lap. So he walks into the other team's garage, and gets hold of him. Mechanics have to pull them apart.
 
 > The dots separate. A beat of silence
@@ -44,7 +44,7 @@ In 1993, neither of them had the best car. Alain Prost did, and he won the title
 In races, it wasn't close. Senna won five, and Schumacher won one. But look at qualifying, which is one lap, as fast as you can go. Over the season, it was eight each.
 
 > The two columns level off. Year flips to 1994
-So you could see it coming. One of them was still the best. The other one was catching up. All they needed was a fair fight.
+So they weren't equals. Not yet. Senna was still the best there was. But you could see who was coming next. All they needed was the chance to sort it out.
 
 ## 05-twenty-nil
 > Photo: the 1994 Williams. A tick beside it. The word: favourite
@@ -67,10 +67,10 @@ Two races. Twenty points to nil.
 After that crash, Senna didn't go straight back to the garage. He stood at the side of the track, and listened to Schumacher's Benetton go past, lap after lap. And he came away more suspicious than before.
 
 > A computer menu, ten lines. It scrolls past the end. Line 13 glows: launch control
-He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, hidden in a menu where you couldn't see it.
+He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.
 
-> The FIA's finding as plain text: best evidence, not used at Imola
-Benetton said it was only for testing. And the official finding was that the best evidence showed it hadn't been used in the race they'd checked. So nobody ever proved he was right. And he never got to hear any of it.
+> The FIA's finding as plain text: “the best evidence is that Benetton was not using launch control” at Imola. No picture of the car or Schumacher here
+Benetton said it was only for testing. And the official finding was that, on the best evidence they had, it hadn't been used in the race they checked. So there was something there, and nobody ever showed that it was used. And he never got to hear any of it.
 
 ## 07-imola
 > Imola, still and grey. Three days as three plain cards. No crash is shown at any point
@@ -103,16 +103,19 @@ And then he just kept winning. People argued about whether he'd have beaten Senn
 
 ## 09-forty-one
 > The press conference table again. Three chairs, now three figures
-So now go back to that room at Monza.
-
-> A single marshal's flag, lowered
-It had already been a terrible day. A fire marshal had been killed by debris on the first lap. And Schumacher was under huge pressure to win a title for Ferrari. He said himself that there were other things on his mind.
+So now go back to that room at Monza, and the question about forty one.
 
 > The number 41 again. It appears twice, side by side. One in yellow
-But the question was about forty one. He'd finally drawn level with a man he could never race again.
+He'd finally drawn level with a man he could never race again.
 
 > The figure's head goes down. The one beside him leans across
-Mika Häkkinen, the man he was fighting for that title, was sitting next to him. He put an arm around him, and asked everyone for a break.
+He breaks down. Mika Häkkinen, the man he's fighting for the title, is sitting next to him. He puts an arm around him, and asks everyone for a break.
+
+> Two words appear, one on each side of the table: Ferrari, Senna
+People had all sorts of theories about it. A couple of weeks later, he explained it himself. He was happy. He'd won for Ferrari, in Italy, in front of their own fans. And at the same time, he was thinking about Senna, and about Imola. He couldn't carry both.
+
+> A single marshal's flag, lowered. Quiet
+There was more bad news that day, and he hadn't been told yet. A fire marshal had been killed in a crash on the first lap. He found that out afterwards.
 
 > Two dots on an empty track, nose to tail, going round and round. Fade to black
-I don't think you cry like that over a statistic. Senna was the one he'd measured himself against from the start. They were on the same lap, one behind the other, and it never got finished.
+But I don't think you cry like that over a statistic. Senna was the one he'd chased from the start. They were on the same lap, one behind the other, and it never got finished.

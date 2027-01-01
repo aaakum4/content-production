@@ -8,20 +8,20 @@ Drift cars. Old Skylines. Tiny Mazdas. Open enough bonnets, and you keep finding
 It's an American V8, from a family called the LS. This one's the LS2. And here's the odd thing about it. The basic idea inside was already old-fashioned the day it came out. So why does everybody want one?
 
 ## 02-the-test-drive
-> Two identical Corvette outlines on a pale background. Year: 1992
-In May 1992, the bosses at General Motors had a decision to make. They needed a new V8, and they had two cars to drive. Two Corvettes, with one big difference.
+> Two identical black Corvettes on a huge empty test pad. Label: May 1992
+In May 1992, General Motors was deciding what its next V8 should be. So it took a group of its bosses to a test track, and gave them two black Corvettes to drive. They looked the same. Nobody said what was different.
 
-> The first outline goes see-through. Four camshafts glow on top of its engine
-The first one had its camshafts up on top of the engine. That was the modern way. It's how most new cars were heading, and it's how nearly everything is built now.
+> The first car goes see-through. Four camshafts glow on top of its engine. Label: from the ZR-1
+One had the engine from the fastest Corvette you could buy. It was designed with Lotus, and it had its camshafts up on top, four of them. That was the modern way. It's how nearly everything is built now.
 
-> The second outline. One camshaft glows, deep in the middle
-The second had one camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.
+> The second car. One camshaft glows, deep in the middle. Label: an early version of the next standard V8
+The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.
 
-> Both cars drive off. The second one comes back alone. A stamp: approved
-They drove both. And they picked the old one.
+> Both cars pull away. The second jumps forward. The first one's revs have to climb before it catches up
+One after another, they picked the second car. It pulled the moment you touched it. The other one was quick too, but you had to rev it first. Then somebody opened the bonnets.
 
-> The engine splits open along its length
-That sounds like a company being stubborn. To see why it wasn't, you have to look at what those rods do.
+> Both engines fade. A new outline is drawn in their place. Label: LS1, 1997
+Neither of those engines was the LS. That didn't exist yet. But when the company designed it from scratch, it kept the rods. That sounds like being stubborn. To see why it wasn't, you have to look at what they do.
 
 ## 03-how-it-breathes
 > 3D cutaway of one cylinder. The piston drops, the intake valve opens, blue air pours in
@@ -36,8 +36,8 @@ Watch one bump come round. It pushes up a small roller, called a lifter. The lif
 > The bump passes. A spring snaps the valve shut. Then all sixteen run together
 The bump moves on, and a spring snaps it shut. Flat out, every valve in this engine does that more than fifty times a second.
 
-> The lifter, rod and rocker glow orange as the revs climb. The needle stops at 6,500
-There's a cost. All of those parts are being thrown up and down, and the faster you go, the harder it is to keep them under control. So this engine stops at six and a half thousand revs. Some modern engines go a long way past that.
+> The lifter, rod and rocker glow orange as the revs climb. The needle stops at 6,500. Label: standard LS2
+There's a cost. All of those parts are being thrown up and down, and the faster you go, the harder it is to keep them under control. A standard LS2 stops at six and a half thousand revs. You can build one that goes higher, and people do. But it's hard work, and engines with the camshafts on top find it easier.
 
 ## 04-the-trick
 > Front view. The LS2, flat on. An outline traces around it
@@ -49,11 +49,11 @@ Here's the same size of engine, but with its camshafts on top. There are two row
 > The Corvette bonnet line drops in. The pushrod engine fits. The tall one pokes through by 102 mm
 One of General Motors' engineers said it would have made theirs about ten centimetres taller. It wouldn't have fitted under the bonnet.
 
-> Top view, both engines. Two numbers: about 58 cm, about 74 cm
-It's wider, too. One magazine measured an LS race engine against one of Ford's four-cam V8s. Roughly fifty eight centimetres across, against seventy four.
+> Front view, both engines. Labels: LS family crate engine, 58 cm. Ford 5.0 four-cam, 74 cm. Measured across the valve covers
+It's wider, too. One magazine put a tape across two of them, a V8 from the LS family, and a five litre Ford with four camshafts. The Ford's the smaller engine on the inside. On the outside, it's about fifteen centimetres wider.
 
-> Eight wine bottles fill, then tip into the eight cylinders
-And none of that extra size is where the fuel burns. Inside, this is a six litre engine. Each cylinder holds about as much as a bottle of wine. Eight bottles, in a box small enough for a Mazda.
+> Eight wine bottles fill, then tip into the eight cylinders. Label: the space inside
+And none of that extra size is where the fuel burns. The LS2 is six litres, and that's the space inside the cylinders. Each one holds about as much as a bottle of wine. So you get eight bottles' worth, without the big, wide engine that usually comes with it.
 
 > The small outline drops into car after car, with room to spare
 That's the trick. It's big where it makes power, and small everywhere else. They didn't do it for people with old Skylines. They did it to fit a Corvette. But if it fits under that bonnet, it'll fit under yours.
@@ -95,11 +95,11 @@ The LS2 went into the fast ones. HSV, Holden's performance arm, used it from 200
 If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia that's ten to twenty thousand dollars. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.
 
 ## 08-how-much
-> A dyno room in 3D. A dusty truck engine. Odometer: 250,000 miles
-It's still cheap for what it'll take. An American tester called Richard Holdener got hold of an old truck one, with around two hundred and fifty thousand miles on it. That's four hundred thousand kilometres. Then he tried to find out how much it could stand.
+> A dyno room in 3D. A dusty 5.3 litre truck engine. Odometer: 250,000
+It's still cheap for what it'll take. An American tester called Richard Holdener got hold of one out of an old truck. Not an LS2, its smaller cousin, the five point three, with two hundred and fifty thousand on the clock. Then he tried to find out how much it could stand.
 
-> New parts bolt on, in blue: heads, cam, intake, two turbos. The bottom stays grey
-He didn't leave it alone. It got better heads, a new camshaft, and two big turbos. But the crankshaft, the rods and the pistons were the ones it left the factory with.
+> New parts bolt on, in blue: heads, cam, intake, two turbos. The ring gaps widen. The bottom stays grey
+He didn't leave it alone. It got better heads, a new camshaft, two big turbos, and a bit more room around the piston rings for the heat. But the crankshaft, the rods and the pistons were the ones it left the factory with.
 
 > The power number climbs: 503, 697, 1,015. It stops at 1,305
 Before the turbos, it made five hundred and three horsepower. He kept turning it up. Seven hundred. A thousand. He stopped at one thousand, three hundred and five. The bottom end was still in one piece.
@@ -109,7 +109,7 @@ Yours won't do that for long. He knows exactly what he's doing, and it only had 
 
 ## 09-what-breaks
 > Eight cylinders from above. Four go dark. Label: to save fuel
-So is it perfect? No. And the worst problem came from trying to modernise it. In the mid two thousands, General Motors started switching off half the cylinders on some of these engines to save fuel.
+So is the whole family perfect? No. And the best known problem isn't on this engine at all. In the mid two thousands, General Motors gave some of its V8s a way to switch off half the cylinders, to save fuel. The LS2 never had it. A lot of its relatives did.
 
 > Inside one special lifter. A tiny pin slides out. The lifter squashes, and the valve stays shut
 It works through the lifters. A small pin lets go inside, the lifter squashes, and the valve stops opening. When you want the power back, the pin clicks in again.
@@ -117,12 +117,12 @@ It works through the lifters. A small pin lets go inside, the lifter squashes, a
 > The pin jams halfway. The camshaft bump grinds down. Orange sparks
 Unless it doesn't. If one sticks, that cylinder stays dead. Leave it, and it can grind the bump right off the camshaft. It happened enough that General Motors sent its dealers instructions for finding the bad ones.
 
-> The LS2 comes back. Label: not fitted. A Holden badge-free outline beside it
-The LS2 never had that system. And when Holden got its version of the six litre, it left it out. So if you're buying one, don't just ask how big it is. Ask which one it is.
+> The family lines up. A few engines are marked: has the system. The LS2 and an early Holden 6.0 are marked: doesn't
+That's those engines, not every LS. When Holden first got its own six litre, it left the system out. So if you're buying one, don't just ask how big it is. Ask which one it is.
 
 ## 10-why-it-won
-> The two 1992 Corvettes again, side by side
-So go back to that day in 1992. On paper, they chose the wrong car. The other engine was the clever one.
+> The two black Corvettes again, bonnets up
+So go back to those two black Corvettes. On paper, the bosses picked the wrong one. The other engine was the clever one.
 
 > The engine drops into outline after outline, faster and faster, until they blur
 But nobody swaps an engine because it's clever. They swap it because it fits, it's strong, they can afford it, and someone down the road knows how to fix it.

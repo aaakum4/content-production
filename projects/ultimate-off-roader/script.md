@@ -11,8 +11,8 @@ By the end it'll go almost anywhere, it'll have cost more than a hundred and for
 Keep an eye on the number on the right. That's how much weight it can still legally carry. That's the one that catches people.
 
 ## 02-the-starting-point
-> The truck turns slowly. Label: LandCruiser 79 Series dual cab
-This is a LandCruiser 79 Series dual cab. It costs just under ninety eight thousand dollars, on the road, before we touch it. And when you buy it, there's nothing on the back.
+> The truck turns slowly. Label: LandCruiser 79 Series, GXL dual cab, automatic, 2026
+This is a LandCruiser 79 Series. It's the GXL dual cab, with the automatic, and every number from here on is for that one. It costs just under ninety eight thousand dollars, on the road, before we touch it. And when you buy it, there's nothing on the back.
 
 > The cab and panels lift away. Two steel rails, two solid axles, springs
 Take the body off, and you can see why people start here. Two long steel rails. A solid axle at each end, which is one strong beam from wheel to wheel. Coil springs at the front, and leaf springs at the back, like a cart. It's about as simple as a modern ute gets.
@@ -20,8 +20,8 @@ Take the body off, and you can see why people start here. Two long steel rails. 
 > Two parts glow blue: the snorkel, then both differentials
 It also comes with two things that most people have to buy. The first is a raised air intake, or snorkel. The second is diff locks, front and rear, on this version.
 
-> One wheel lifts off the ground and spins. The truck sits still. Then a collar slides across and both wheels turn together
-Here's what those do. Normally, an axle sends its effort to whichever wheel is easiest to turn. So if one wheel's in the air, it spins, and you go nowhere. Lock it, and both wheels have to turn together. The one on the ground drags you out. The price is that it doesn't want to steer, so you only use it when you need it.
+> One wheel lifts off the ground and spins. Two equal arrows, both tiny. Then a collar slides across, the wheels turn together, and the grounded arrow grows
+Here's what those do. Normally, an axle shares its effort equally between its two wheels. Which sounds fair, until one's in the air. It takes almost nothing to spin that wheel, so almost nothing is all the other one gets. Lock them, and they have to turn together. The one on the ground drags you out. The price is that it doesn't want to steer, so you only use it when you need it.
 
 > The counters fill in: A$97,951. Payload: 1,325 kg
 It weighs about two point two tonnes. It's allowed to weigh three and a half. So we've got one thousand, three hundred and twenty five kilos to play with. That sounds like loads.
@@ -70,8 +70,8 @@ But it only protects the air. The axles are still under there. So are the gearbo
 The axles have a fix. They're hot, the river's cold, and as they cool down they suck air in. If the breather is under water, they suck that in instead. So you run a cheap bit of hose up to somewhere high. Nobody will ever compliment you on it.
 
 ## 07-the-canopy
-> The bare chassis. A tray and an aluminium canopy lower on. Cost jumps by A$18,000. Added: 275 kg
-Now the back. An aluminium canopy, which is a big box with doors. From one of the top makers, they start at around eighteen thousand dollars. Yes, for the box. Call it two hundred and seventy five kilos, empty.
+> The bare chassis. An aluminium base lowers on, then the canopy. Cost jumps by A$18,000. Added: 396 kg
+Now the back. There's nothing there, so you need a base, and then a canopy, which is a big box with doors. From one of the top makers, the pair starts at around eighteen thousand dollars. And even in aluminium, it's nearly four hundred kilos. Empty.
 
 > Drawers slide in, then a fridge on a slide. Cost: A$5,130. Added: 140 kg
 Then you fill it. Drawers, so you can find things. A fridge, and a slide so you can reach the fridge. That's five thousand dollars, and a hundred and forty kilos.
@@ -82,28 +82,37 @@ A roof rack. It's fourteen hundred dollars, and forty five kilos in the worst po
 > A tank fills with water. Added: 80 kg
 And eighty litres of water. It weighs exactly what you'd think. Eighty kilos.
 
-> The counters hold. Payload left: 651 kg
-It looks finished. We've used up about half of what it can carry. And we haven't got in yet.
+> The counters hold. Payload left: 530 kg
+It looks finished. We've used up well over half of what it can carry. And we haven't got in yet.
 
 ## 08-the-number
 > Four people get in, one at a time. The counter drops with each one
-So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. We're down to two hundred and fifty one.
+So let's go on holiday. Four people, at seventy five kilos each. Bags, food, chairs, a hundred kilos. We're down to a hundred and thirty.
 
 > A caravan rolls up behind. Its front end settles onto the tow ball. The rear springs sag
 Now hook up the caravan. It can tow three and a half tonnes, so a three tonne van should be easy. But about a tenth of a van's weight normally sits on the tow ball. That's three hundred kilos, and it counts as part of the ute's load.
 
-> The counter passes zero. Minus 49 kg. It turns orange
-And we're over. By forty nine kilos. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
+> The counter passes zero. Minus 170 kg. It turns orange
+And we're over. By a hundred and seventy kilos. Nothing's broken, and it hasn't left the driveway. But if something goes wrong, you were driving an overloaded vehicle, and that's a horrible conversation to have with your insurer.
+
+> Side view. The ball pushes down behind the back wheels. The ute tips like a see-saw. Label: rear axle limit, 2,300 kg
+And that's only the limit people know about. Each axle has one of its own. The canopy, the fridge and the water are all sitting near the back one, and the caravan's pushing down behind it, like a see-saw. So you can be fine on the total, and still be over at the back. The only way to know is to put it on a weighbridge, one axle at a time.
 
 ## 09-the-fix
-> Springs, shocks and a small metal plate. Limit: 3,510 becomes 3,950. Cost: A$5,500
-There's a fix, and it's mostly springs. New suspension, tested and approved, with a plate to prove it. The legal limit goes up by four hundred and forty kilos. Allow about five and a half thousand, and it's simplest to do before the ute's first registered.
+> Springs, shocks and a small metal plate. Limit: 3,510 becomes 3,950. Rear axle: 2,300 becomes 2,420. Cost: A$5,500
+There's a fix, and it's mostly springs. You can buy a suspension kit that's been tested and approved for this exact ute, with a plate to prove it. The one we're using raises the limit by four hundred and forty kilos. Allow about five and a half thousand.
 
-> The body rises 50 mm on its springs. The axles stay where they are. The bars line up: 50 plus 28. Limit: 75
-Most of those kits lift it about fifty millimetres as well. That looks great. But add the twenty eight from the tyres, and we're seventy eight millimetres up. In New South Wales, Victoria and Queensland, the limit without an engineer's certificate is seventy five. We've missed it by about the thickness of a dollar coin.
+> A calendar. A tick before the number plate goes on. Then one wrong part swaps in, and the plate fades
+It's simplest before the ute's first registered, because that approval counts in every state. Afterwards, it's more paperwork. And the approval's for the whole kit. Swap a part for a different one, and you can lose it.
+
+> The body rises 50 mm on its springs. The axles stay where they are. Two bars stack up: 50 and 28. A dotted line at 75
+It lifts the body about fifty millimetres as well. That doesn't put any more room under the axles. Only the tyres did that. But it all counts towards your height. Fifty, plus twenty eight, is seventy eight. In New South Wales, Victoria and Queensland, seventy five is about where you need an engineer.
+
+> The line wobbles. Three question marks: which tyre, which kit, which state
+I say about, because it isn't that neat. It depends which of Toyota's own tyre sizes you measure from, and some kits come approved with bigger tyres already. Some other states are stricter. So ask whoever has to sign it, before you spend anything.
 
 > A scale. As the ute's weight goes up, the trailer's allowance comes down. 3,500 falls to 3,060
-And it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and that didn't move. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about three.
+And it can't carry more and still tow the same. The ute and the trailer together have a limit of their own, and this kit doesn't change that. Load it right up to its new limit, and the three and a half tonnes you can tow becomes about three.
 
 ## 10-the-ultimate
 > The finished truck, slow and beautiful. Every part still visible. Total: A$142,400
