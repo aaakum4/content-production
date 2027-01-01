@@ -1,6 +1,121 @@
 {
  "duration": 413.011,
- "review": [],
+ "checks": 2,
+ "review": [
+  {
+   "paragraph": "01-hook.2",
+   "level": "fix",
+   "fix": [
+    "“ropes” heard as “rope”"
+   ],
+   "listen": [],
+   "script": "They drove it into a tree. They tied it down on a beach and let the tide come in, and the ropes snapped, and it was gone for five hours. A mechanic got it going again without a single spare part. So they dropped a caravan on it, hit it with a wrecking ball, and set it on fire.",
+   "heard": "They drove it into a tree. They tied it down on a beach and let the tide come in, and the rope snapped, and it was gone for five hours. A mechanic got it going again without a single spare part. So they dropped a caravan on it, hit it with a wrecking ball, and set it on fire.",
+   "heard_again": "They drove it into a tree. They tied it down on a beach and let the tide come in, and the rope snapped, and it was gone for five hours. A mechanic got it going again without a single spare part. So they dropped a caravan on it, hit it with a wrecking ball, and set it on fire."
+  },
+  {
+   "paragraph": "03-a-small-truck.1",
+   "level": "fix",
+   "fix": [
+    "“work” heard as “works”"
+   ],
+   "listen": [],
+   "script": "It didn't start out as a legend. The first one, in 1968, was a small, ordinary work truck with less than eighty horsepower, developed with a truck maker called Hino.",
+   "heard": "it didn't start out as a legend. The first one, in 1968, was a small, ordinary works truck with less than 80 horsepower, developed with a truck maker called Hino.",
+   "heard_again": "it didn't start out as a legend. The first one, in 1968, was a small, ordinary works truck with less than 80 horsepower, developed with a truck maker called Hino."
+  },
+  {
+   "paragraph": "03-a-small-truck.2",
+   "level": "fix",
+   "fix": [
+    "“see” heard as “sea”"
+   ],
+   "listen": [
+    "“shigeo” heard as “shigao”",
+    "“hilux is” heard as “high luxus”"
+   ],
+   "script": "Then it went abroad, and people did things with it that nobody in Japan had pictured. So Toyota sent its engineers out to see. One of them, Shigeo Asai, designed the first HiLux's frame, and later ran the whole project. He came to central Australia, saw the mud and the sand, and decided it had to have four wheel drive.",
+   "heard": "Then it went abroad, and people did things with it that nobody in Japan had pictured. So Toyota sent its engineers out to sea. One of them, Shigao Asai, designed the first high luxus frame and later ran the whole project. He came to central Australia, saw the mud and the sand, and decided it had to have four-wheel drive.",
+   "heard_again": "Then it went abroad, and people did things with it that nobody in Japan had pictured. So Toyota sent its engineers out to sea. One of them, Shigeo Asai, designed the first high-luxus frame, and later ran the whole project. He came to central Australia, saw the mud and the sand, and decided it had to have four-wheel drive."
+  },
+  {
+   "paragraph": "04-the-ladder.4",
+   "level": "fix",
+   "fix": [
+    "“goes” heard as “took”"
+   ],
+   "listen": [],
+   "script": "That's good for carrying weight, because the load goes straight into the steel. It also means you can bolt almost anything on the back. The price is that it's heavier, it sits higher, and it's bouncier. Empty, on a rough road, you'll feel every bit of it.",
+   "heard": "That's good for carrying weight because the load took straight into the steel. It also means you can bolt almost anything on the back. The price is that it's heavier, it sits higher, and it's bouncier. Empty. On a rough road, you'll feel every bit of it.",
+   "heard_again": "That's good for carrying weight, because the load digs straight into the steel. It also means you can bolt almost anything on the back. The price is that it's heavier, it sits higher, and it's bouncier. Empty, on a rough road, you'll feel every bit of it."
+  },
+  {
+   "paragraph": "04-the-ladder.5",
+   "level": "fix",
+   "fix": [
+    "“break” heard as “brake”"
+   ],
+   "listen": [],
+   "script": "And it's a big part of why that truck was still in one piece. The frame had snapped, but the body was bolted to it on both sides of the break. It had help, too. A company that makes roll cages says it had fitted one to that truck, and yours won't have that. So don't take it as a crash test. It was lucky, as well as tough.",
+   "heard": "and it's a big part of why that truck was still in one piece. The frame had snapped, but the body was bolted to it on both sides of the brake. It had help too. A company that makes roll cages says it had fitted one to that truck, and yours won't have that. So don't take it as a crash test. It was lucky, as well as tough.",
+   "heard_again": "and it's a big part of why that truck was still in one piece. The frame had snapped, but the body was bolted to it on both sides of the brake. It had help, too. A company that makes roll cages says it had fitted one to that truck, and yours won't have that. So don't take it as a crash test. It was lucky, as well as tough."
+  },
+  {
+   "paragraph": "05-fix-it-anywhere.3",
+   "level": "fix",
+   "fix": [
+    "“a” heard as “nothing”"
+   ],
+   "listen": [],
+   "script": "And it's been sold in more than a hundred and ninety countries and regions. So wherever one dies, there's a decent chance there's another nearby, and somebody who knows how to fix it. People buy it because it's easy to keep going, and it's easy to keep going because so many people bought it.",
+   "heard": "and it's been sold in more than 190 countries and regions. So, wherever one dies, there's a decent chance there's another nearby, and somebody who knows how to fix it. People buy it because it's easy to keep going, and it's easy to keep going because so many people bought it.",
+   "heard_again": "and it's been sold in more than 190 countries and regions. So wherever one dies, there's a decent chance there's another nearby, and somebody who knows how to fix it. People buy it because it's easy to keep going, and it's easy to keep going because so many people bought it."
+  },
+  {
+   "paragraph": "06-the-toyota-war.2",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“hiluxes” heard as “high luxes”"
+   ],
+   "script": "Chad had about four hundred Toyotas, a mix of HiLuxes and bigger LandCruisers, supplied by its allies. France also sent missiles that could stop a tank, and aircraft to help cover the sky.",
+   "heard": "Chad had about 400 Toyotas, a mix of high luxes and bigger land cruisers supplied by its allies. France also sent missiles that could stop a tank and aircraft to help cover the sky.",
+   "heard_again": "Chad had about 400 Toyotas, a mix of Hiluxes and bigger Land Cruisers, supplied by its allies. France also sent missiles that could stop a tank and aircraft to help cover the sky."
+  },
+  {
+   "paragraph": "06-the-toyota-war.3",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“chadians” heard as “chadeans”"
+   ],
+   "script": "A tank is dangerous from the front, and slow to turn its gun around. So the Chadians didn't line up in front of them. They drove fast across open desert and came from two sides at once.",
+   "heard": "A tank is dangerous from the front and slow to turn its gun around. So the Chadeans didn't line up in front of them. They drove fast across open desert and came from two sides at once.",
+   "heard_again": "A tank is dangerous from the front and slow to turn its gun around. So the Chadians didn't line up in front of them. They drove fast across open desert and came from two sides at once."
+  },
+  {
+   "paragraph": "06-the-toyota-war.4",
+   "level": "fix",
+   "fix": [
+    "“a” heard as “nothing”"
+   ],
+   "listen": [],
+   "script": "In January, they hit a base at a town called Fada. Historians put Libya's losses there at around a hundred tanks, and more than seven hundred dead. Chad's own losses were tiny by comparison, though the counts differ.",
+   "heard": "In January, they hit a base at a town called Fada. Historians put Libya's losses there at around 100 tanks and more than 700 dead. Chad's own losses were tiny by comparison, though the counts differ.",
+   "heard_again": "In January, they hit a base at a town called Fada. Historians put Libya's losses there at around 100 tanks and more than 700 dead. Chad's own losses were tiny by comparison, though the counts differ."
+  },
+  {
+   "paragraph": "06-the-toyota-war.6",
+   "level": "fix",
+   "fix": [
+    "“ended” heard as “end it”"
+   ],
+   "listen": [],
+   "script": "There's an uncomfortable side to that. Armies use them, and so do rebels, and so did the Islamic State. In 2015, American officials asked Toyota how they'd ended up with so many. If you make a truck that anyone can rely on, you don't get to choose who.",
+   "heard": "There's an uncomfortable side to that. Armies use them, and so do rebels. And so did the Islamic State. In 2015, American officials asked Toyota how they'd end it up with so many. If you make a truck that anyone can rely on, you don't get to choose who.",
+   "heard_again": "There's an uncomfortable side to that. Armies use them, and so do rebels. And so did the Islamic State. In 2015, American officials asked Toyota how they'd end it up with so many. If you make a truck that anyone can rely on, you don't get to choose who."
+  }
+ ],
  "scenes": [
   {
    "scene": "01-hook",
