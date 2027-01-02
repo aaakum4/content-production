@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 330.68,
+ "duration": 330.727,
  "scenes": [
   {
    "scene": "01-hook",
@@ -114,29 +114,29 @@
    "scene": "04-nineteen-ninety-three",
    "file": "04-nineteen-ninety-three.flac",
    "start": 96.071,
-   "duration": 27.577,
-   "sha256": "330261ad436fbccb4b15d44ccd2bfcdb3b9b918f8a13b16d75380413c17d91fd",
-   "take": "c9a6b3d5ffb31b969ae58199fb1c76329afe8f64ea7268cba78c86a8565bfb24",
+   "duration": 27.624,
+   "sha256": "07320962bcf54ef63f8cda8aaaedac0954c2f12d0cb4794494a9e3e13b4603c7",
+   "take": "1834eeb32f815f0a732c67a1a32c04c408c09f88a96b215bb2eb6dfcb779c337",
    "paragraphs": [
     {
      "text": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Schumacher was fourth.",
      "spoken": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Shoe-macker was fourth.",
-     "seed": 7,
+     "seed": 8,
      "start": 0.0,
-     "duration": 8.298
+     "duration": 8.345
     },
     {
      "text": "In races, it wasn't close. Senna won five, and Schumacher won one. But look at qualifying, which is one lap, as fast as you can go. Over the season, it was eight each.",
      "spoken": "In races, it wasn't close. Senna won five, and Shoe-macker won one. But look at qualifying, which is one lap, as fast as you can go. Over the season, it was eight each.",
      "seed": 7,
-     "start": 8.748,
+     "start": 8.795,
      "duration": 9.48
     },
     {
      "text": "So they weren't equals. Not yet. Senna was still the best there was. But you could see who was coming next. All they needed was the chance to sort it out.",
      "spoken": "So they weren't equals. Not yet. Senna was still the best there was. But you could see who was coming next. All they needed was the chance to sort it out.",
      "seed": 7,
-     "start": 18.678,
+     "start": 18.725,
      "duration": 8.899
     }
    ]
@@ -144,7 +144,7 @@
   {
    "scene": "05-twenty-nil",
    "file": "05-twenty-nil.flac",
-   "start": 124.448,
+   "start": 124.495,
    "duration": 38.269,
    "sha256": "b413e81deb9db48e2c69e138901939fcad1a718f63292d0db52b4c235c7791c8",
    "take": "b4d582cdefae3b511927261cc98472b99af7abb33a5c4b79adc628964ed49c4b",
@@ -189,7 +189,7 @@
   {
    "scene": "06-what-he-heard",
    "file": "06-what-he-heard.flac",
-   "start": 163.517,
+   "start": 163.564,
    "duration": 42.732,
    "sha256": "2b0d28513d3bb40819ceeed12e3ea4a0263fe21cce991fb352da05305178e842",
    "take": "58a7bedcc13df136ff5e2543aa6f45dfe20f88f3c6d09a9965470478c658397c",
@@ -220,7 +220,7 @@
   {
    "scene": "07-imola",
    "file": "07-imola.flac",
-   "start": 207.049,
+   "start": 207.096,
    "duration": 47.123,
    "sha256": "59cea9af6441af8b7dadda4e513a5ece36be9a07772d01a8410c66d34cc22475",
    "take": "f852090bc8a61fc69cac05a85d4522091491e40cc2a2b717e48b30a4713289bb",
@@ -272,7 +272,7 @@
   {
    "scene": "08-what-was-left",
    "file": "08-what-was-left.flac",
-   "start": 254.972,
+   "start": 255.019,
    "duration": 22.772,
    "sha256": "9c896e61cff40d26afe6552964c66f406dc408eebf4b092fd6862c1d7ad37bc2",
    "take": "98c9bc6e530abb7177644cffa84b5e8f57b3ed4655b35f1bc4967ebed9d50bcb",
@@ -303,7 +303,7 @@
   {
    "scene": "09-forty-one",
    "file": "09-forty-one.flac",
-   "start": 278.544,
+   "start": 278.591,
    "duration": 52.136,
    "sha256": "2eccb1c4a8db0e033a2077305732853a72e8923f3235cd54f1777dbae9d7c205",
    "take": "d0b76eb428bb6640be0c37cfea72dd0330fee6b78dc45fc392bd1814b7a46eaa",

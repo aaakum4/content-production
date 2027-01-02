@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 456.776,
+ "duration": 456.817,
  "scenes": [
   {
    "scene": "01-hook",
@@ -221,43 +221,43 @@
    "scene": "07-the-club",
    "file": "07-the-club.flac",
    "start": 265.975,
-   "duration": 66.537,
-   "sha256": "df3160f02f6a5531828e3a742dc7c9f14fffaf04ac5b4184e4e03a8f83f096a1",
-   "take": "9c226163c1cc4256e7f5e1828e8ca38cb4fa7180c237ce51ac10d40e9ce8136f",
+   "duration": 66.526,
+   "sha256": "35a36f1fce349c6ddae290d083b8c8df6b6526e553bfaa87eda299ef23c33d47",
+   "take": "75d7277b3318757a463acb7c8fba5a233252f8fe93114f35236f683b1a798853",
    "paragraphs": [
     {
      "text": "In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it.",
      "spoken": "In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tah-jee-mah stuck around. And a couple of years later, he was running it.",
-     "seed": 7,
+     "seed": 8,
      "start": 0.0,
-     "duration": 11.754
+     "duration": 11.658
     },
     {
      "text": "The first thing he did was change the rules. Anybody could join. And look at who turned up. He reckons that about six in ten of them had gone off the rails, or used to be in a gang. So those teenagers on the motorbikes? Some of them grew up, and this is where they went.",
      "spoken": "The first thing he did was change the rules. Anybody could join. And look at who turned up. He reckons that about six in ten of them had gone off the rails, or used to be in a gang. So those teenagers on the motorbikes? Some of them grew up, and this is where they went.",
      "seed": 7,
-     "start": 12.204,
+     "start": 12.108,
      "duration": 15.626
     },
     {
      "text": "It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
      "spoken": "It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
-     "seed": 7,
-     "start": 28.28,
-     "duration": 12.066
+     "seed": 8,
+     "start": 28.184,
+     "duration": 12.15
     },
     {
      "text": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.",
      "spoken": "Then, in January 1995, an earthquake hit Koh-bay. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.",
      "seed": 7,
-     "start": 40.796,
+     "start": 40.785,
      "duration": 13.394
     },
     {
      "text": "They've been doing it ever since. He says that the police know them by now, and wave them through the roadblocks. After the tsunami in 2011, by his own count, he went back about a hundred times.",
      "spoken": "They've been doing it ever since. He says that the police know them by now, and wave them through the roadblocks. After the tsunami in 2011, by his own count, he went back about a hundred times.",
      "seed": 7,
-     "start": 54.64,
+     "start": 54.629,
      "duration": 11.897
     }
    ]
@@ -265,10 +265,10 @@
   {
    "scene": "08-the-fans",
    "file": "08-the-fans.flac",
-   "start": 333.312,
-   "duration": 33.839,
-   "sha256": "39d3796d165106174159238e513948c2e9943f716a5bcb809c747dab63b0e24e",
-   "take": "bb197fd42766127c92c29e9b5b1e684f5c93bfed6c03d11f06ee2378442f7e05",
+   "start": 333.301,
+   "duration": 33.891,
+   "sha256": "2c7d91633edefeecba96f18447c3aa04fea274076edc325492efd96874c378e6",
+   "take": "beefd13b399bb985b353d143c005eb1efb2b6c4bbc21e2d1d5074b5af826f229",
    "paragraphs": [
     {
      "text": "There's one more lot, and they're the last people you'd expect. Anime fans. They take a normal car, and cover it in their favourite character, from end to end.",
@@ -280,15 +280,15 @@
     {
      "text": "They call them itasha. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
      "spoken": "They call them ee-tah-shah. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
-     "seed": 7,
+     "seed": 8,
      "start": 9.621,
-     "duration": 13.561
+     "duration": 13.613
     },
     {
      "text": "They all started for different reasons. But think about that kid on his bike. Every one of these is somebody who didn't fit in, and turned the lights up, to see who'd come over.",
      "spoken": "They all started for different reasons. But think about that kid on his bike. Every one of these is somebody who didn't fit in, and turned the lights up, to see who'd come over.",
      "seed": 7,
-     "start": 23.632,
+     "start": 23.684,
      "duration": 10.207
     }
    ]
@@ -296,7 +296,7 @@
   {
    "scene": "09-the-truck",
    "file": "09-the-truck.flac",
-   "start": 367.951,
+   "start": 367.992,
    "duration": 24.795,
    "sha256": "343d0b7c131fd058165e4d726513babfd86e1ce988df159af917b4bd8c48248d",
    "take": "6cec4e1b2a236c87dd1bf6d32dddee6b02ed3548f2820c262cf54121370e4e07",
@@ -320,7 +320,7 @@
   {
    "scene": "10-new-years-day",
    "file": "10-new-years-day.flac",
-   "start": 393.546,
+   "start": 393.587,
    "duration": 63.23,
    "sha256": "46f3e925da2644b3074bba846def585da54a7fe42fd65985661c2bba6939a64d",
    "take": "7738c55afb0af6085c6f7f3e0bacc29e057a05ed236808395447146dc81c9636",

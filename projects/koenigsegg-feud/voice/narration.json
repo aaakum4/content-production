@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 391.053,
+ "duration": 391.023,
  "scenes": [
   {
    "scene": "01-hook",
@@ -259,9 +259,9 @@
    "scene": "08-the-miata",
    "file": "08-the-miata.flac",
    "start": 314.563,
-   "duration": 45.749,
-   "sha256": "aad48f0ff480e3f746ae565472f70236dbc21219b6555a6e2b0e8c569dd36bf0",
-   "take": "d5ad87300cac49039cd1e7ee74f4c86c63083369f566200ff242d80e62383221",
+   "duration": 45.719,
+   "sha256": "d9fbcb3866ca71a8cd622f6f80283e5315f97288d0da1ceedabb1352a27675bd",
+   "take": "14e210de58c6d9acb436683e8870253c3c63c8b5f0916d581cab9229ee02bef6",
    "paragraphs": [
     {
      "text": "Which leaves him with a spare engine, and he says it's worth about half a million dollars.",
@@ -280,15 +280,15 @@
     {
      "text": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
      "spoken": "And there's a reason that's funny. Christian von Kur-nig-seg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
-     "seed": 7,
+     "seed": 8,
      "start": 16.805,
-     "duration": 14.465
+     "duration": 14.434
     },
     {
      "text": "So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It isn't finished, and it hasn't run. But it does fit, just.",
      "spoken": "So Hamilton went and found one to match. Black, tan interior. He paid sixteen and a half thousand dollars for it. As I'm recording this, they've only tested that the engine fits. It isn't finished, and it hasn't run. But it does fit, just.",
      "seed": 7,
-     "start": 31.72,
+     "start": 31.69,
      "duration": 14.029
     }
    ]
@@ -296,7 +296,7 @@
   {
    "scene": "09-the-score",
    "file": "09-the-score.flac",
-   "start": 361.112,
+   "start": 361.082,
    "duration": 29.941,
    "sha256": "e2da6766968644d181dc8b89ee9340b911eaefee570a041bc6b5eef85e360ced",
    "take": "4f39e6b5218f23182660868e6fc3b944b2980a08730daf689d6098ab30835c21",

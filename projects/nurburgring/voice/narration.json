@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 374.153,
+ "duration": 374.174,
  "scenes": [
   {
    "scene": "01-hook",
@@ -114,29 +114,29 @@
    "scene": "04-the-man-who-mastered-it",
    "file": "04-the-man-who-mastered-it.flac",
    "start": 105.553,
-   "duration": 39.745,
-   "sha256": "40b1520aac18bd800c58a6a53e9852ccbcdbc0ed048c376f44ff6f6e32e35b2a",
-   "take": "b41ce48a7c81b368c1f94cdcf652c2fa0564cf2aff82c8162dbc1cb6786bb533",
+   "duration": 39.754,
+   "sha256": "05038b5a35ad84fac1218dfd6187c7c9893f820afc383b6e7ed14e9f102e487d",
+   "take": "1e9140d431188ee1eaa139b8c346680cdbde55bc431e14d70378f6e150ea9113",
    "paragraphs": [
     {
      "text": "So, Niki Lauda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
-     "spoken": "So, Niki Lowda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
+     "spoken": "So, Niki Louda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
      "seed": 7,
      "start": 0.0,
-     "duration": 11.613
+     "duration": 11.623
     },
     {
      "text": "He averaged a hundred and ninety six kilometres an hour. On a mountain road, with trees.",
      "spoken": "He averaged a hundred and ninety six kilometres an hour. On a mountain road, with trees.",
      "seed": 7,
-     "start": 12.063,
+     "start": 12.073,
      "duration": 5.117
     },
     {
      "text": "And that's what makes the next part so strange. If anyone could say he wasn't scared of it, it was him. But he could see the problem. Every stretch of a track needs its own marshals, its own fire crew, and a quick way out for an ambulance. This one was so long that it needed about five times as many as a normal one. So if you crashed out at the back, there might be nobody near you.",
      "spoken": "And that's what makes the next part so strange. If anyone could say he wasn't scared of it, it was him. But he could see the problem. Every stretch of a track needs its own marshals, its own fire crew, and a quick way out for an ambulance. This one was so long that it needed about five times as many as a normal one. So if you crashed out at the back, there might be nobody near you.",
      "seed": 7,
-     "start": 17.63,
+     "start": 17.639,
      "duration": 22.115
     }
    ]
@@ -144,10 +144,10 @@
   {
    "scene": "05-the-vote",
    "file": "05-the-vote.flac",
-   "start": 146.098,
-   "duration": 33.336,
-   "sha256": "3466c6ec46d4225c13fbf068b7bf67ae25cce888e7f04469a852c2e56f9d5a96",
-   "take": "ccc2dcd8031d6e6a5f57c2a977d1ac00050dd2515da6aa4a592366c9806a9fab",
+   "start": 146.107,
+   "duration": 33.308,
+   "sha256": "6710020f5fe215ff464e7bd534fbe5fe6fef7d6bb86742a6471b02dee19b4396",
+   "take": "5439f1c570616953e69ec2d414b3571ae959b156b2d5a82e5dc07cd03558f0e3",
    "paragraphs": [
     {
      "text": "It wasn't a good time to be a racing driver. In just over three years before that race, five men had been killed in Formula One cars.",
@@ -165,16 +165,16 @@
     },
     {
      "text": "So in 1976, Lauda asked them to do it again. He talked about it years later. The way he remembered it, only five of them voted, and it was three against two.",
-     "spoken": "So in 1976, Lowda asked them to do it again. He talked about it years later. The way he remembered it, only five of them voted, and it was three against two.",
+     "spoken": "So in 1976, Louda asked them to do it again. He talked about it years later. The way he remembered it, only five of them voted, and it was three against two.",
      "seed": 7,
      "start": 19.153,
-     "duration": 10.116
+     "duration": 10.089
     },
     {
      "text": "He'd lost, and he went along with it. So they raced, and so did he.",
      "spoken": "He'd lost, and he went along with it. So they raced, and so did he.",
      "seed": 7,
-     "start": 29.719,
+     "start": 29.691,
      "duration": 3.617
     }
    ]
@@ -182,10 +182,10 @@
   {
    "scene": "06-first-of-august",
    "file": "06-first-of-august.flac",
-   "start": 180.234,
-   "duration": 50.357,
-   "sha256": "06baadd3c0b15f63da634c581f68554b1a3d6beeff4819595330c4d9974a591b",
-   "take": "fe02d07a5b31c3a4137f8e8baa119db66eda5ebdc4a5613726b7252e10c07e51",
+   "start": 180.215,
+   "duration": 50.352,
+   "sha256": "274e1e930d4618396de2bd914e2334119fa54ed40aed77e3acfafde45b8cdfe1",
+   "take": "8e516465c5e30882f6b324265453f11bb202b9a8462a54d2651bb033c207362d",
    "paragraphs": [
     {
      "text": "The first of August 1976. It had rained before the start, but only on some of it.",
@@ -196,30 +196,30 @@
     },
     {
      "text": "On the second lap, far out near a corner called Bergwerk, Lauda's Ferrari went off the road, hit the bank, and came back across the track on fire.",
-     "spoken": "On the second lap, far out near a corner called Bairg-vairk, Lowda's Ferrari went off the road, hit the bank, and came back across the track on fire.",
+     "spoken": "On the second lap, far out near a corner called Bairg-vairk, Louda's Ferrari went off the road, hit the bank, and came back across the track on fire.",
      "seed": 7,
      "start": 6.034,
-     "duration": 8.762
+     "duration": 8.758
     },
     {
      "text": "Two cars hit it. And the people who got him out weren't marshals. They were other drivers. Guy Edwards, Brett Lunger, Harald Ertl and Arturo Merzario stopped their own races, and went into the fire.",
      "spoken": "Two cars hit it. And the people who got him out weren't marshals. They were other drivers. Guy Edwards, Brett Lunger, Harald Airtl and Arturo Mert-zahrio stopped their own races, and went into the fire.",
      "seed": 7,
-     "start": 15.246,
+     "start": 15.242,
      "duration": 11.952
     },
     {
      "text": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving round the rest of the lap would have taken far too long.",
      "spoken": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving round the rest of the lap would have taken far too long.",
      "seed": 7,
-     "start": 27.649,
+     "start": 27.644,
      "duration": 16.021
     },
     {
      "text": "He was so badly burned that people thought he'd die. Six weeks later, he raced at Monza, and finished fourth.",
      "spoken": "He was so badly burned that people thought he'd die. Six weeks later, he raced at Monza, and finished fourth.",
      "seed": 7,
-     "start": 44.12,
+     "start": 44.115,
      "duration": 6.237
     }
    ]
@@ -227,37 +227,37 @@
   {
    "scene": "07-it-should-have-closed",
    "file": "07-it-should-have-closed.flac",
-   "start": 231.391,
-   "duration": 60.716,
-   "sha256": "9f9f765f78d7666c5c0d336f34c74b4ebf2b229a4149b030174ba21fc3e2fa60",
-   "take": "7b1bef467f7bee27e90933e9a067961ee45e353bdc419ce9b40082753cb34d98",
+   "start": 231.367,
+   "duration": 60.765,
+   "sha256": "aa7cfe412527128b4f283d07ac514b56c6900983d8bda1b386e5d5fc40cd5688",
+   "take": "a480a2a28857120b2f82368e3bb202c60afd8683d11ec2c512e13a1b02a45add",
    "paragraphs": [
     {
      "text": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lauda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
-     "spoken": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lowda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
+     "spoken": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Louda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
      "seed": 7,
      "start": 0.0,
-     "duration": 18.675
+     "duration": 18.723
     },
     {
      "text": "But the long one never shut. And that old rule from 1927 still held. When there isn't a race on, you can pay and have a go.",
      "spoken": "But the long one never shut. And that old rule from 1927 still held. When there isn't a race on, you can pay and have a go.",
      "seed": 7,
-     "start": 19.125,
+     "start": 19.173,
      "duration": 8.112
     },
     {
      "text": "This year, a lap costs thirty euros from Monday to Thursday, and forty from Friday to Sunday, or on a public holiday. You need a road-legal car and a licence. You don't need to have ever been on a racetrack.",
      "spoken": "This year, a lap costs thirty euros from Monday to Thursday, and forty from Friday to Sunday, or on a public holiday. You need a road-legal car and a licence. You don't need to have ever been on a racetrack.",
      "seed": 7,
-     "start": 27.687,
+     "start": 27.736,
      "duration": 12.012
     },
     {
      "text": "It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get a few guided training days here, and their own sessions on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.",
      "spoken": "It's not a race, and you're not allowed to treat it like one. You only pass on the left. Since 2025, motorbikes haven't been allowed on the public laps. They get a few guided training days here, and their own sessions on the newer Grand Prix circuit. And it's still dangerous. People die here, and the track doesn't publish how many.",
      "seed": 7,
-     "start": 40.149,
+     "start": 40.198,
      "duration": 20.567
     }
    ]
@@ -265,7 +265,7 @@
   {
    "scene": "08-the-clock",
    "file": "08-the-clock.flac",
-   "start": 292.907,
+   "start": 292.932,
    "duration": 53.706,
    "sha256": "0cb43104d185195de428d970d1bb8b971b2a6718bb15181ceb85b2fe17481590",
    "take": "51d7f1dcbedded7bac14786c875fb3c2d1a9694933baed302e9707b01733be61",
@@ -303,30 +303,30 @@
   {
    "scene": "09-he-was-right",
    "file": "09-he-was-right.flac",
-   "start": 347.413,
-   "duration": 26.74,
-   "sha256": "77766b7c8d9141c7fb69e80f8d7fa0197c4d27d69afc76907342b31151b01419",
-   "take": "59b2301603e343a2dd368ad32448330f9a69203c5f853f525dc390f09ee3a298",
+   "start": 347.438,
+   "duration": 26.736,
+   "sha256": "f93f6383db9f587145ad8edc40500410345733ca9b7ebfec3cdb28ef70da2745",
+   "take": "3168fbae458cb0fe3f1a253a6531bd1a869ff4f94fb1604d01798b6cfcbe181f",
    "paragraphs": [
     {
      "text": "So was Lauda wrong about this place? No. He was right that you couldn't look after a Formula One race here. It was too long, and too far from help, and it nearly killed him to prove it.",
-     "spoken": "So was Lowda wrong about this place? No. He was right that you couldn't look after a Formula One race here. It was too long, and too far from help, and it nearly killed him to prove it.",
+     "spoken": "So was Louda wrong about this place? No. He was right that you couldn't look after a Formula One race here. It was too long, and too far from help, and it nearly killed him to prove it.",
      "seed": 7,
      "start": 0.0,
-     "duration": 10.618
+     "duration": 10.613
     },
     {
      "text": "But that's also the answer. Every other track got shorter, and flatter, and safer, and they were right to. This one's too big to fix. It's the last place left where you can find out what they were all so scared of.",
      "spoken": "But that's also the answer. Every other track got shorter, and flatter, and safer, and they were right to. This one's too big to fix. It's the last place left where you can find out what they were all so scared of.",
      "seed": 7,
-     "start": 11.068,
+     "start": 11.063,
      "duration": 12.271
     },
     {
      "text": "He asked everyone not to race on it. Now they queue.",
      "spoken": "He asked everyone not to race on it. Now they queue.",
      "seed": 7,
-     "start": 23.788,
+     "start": 23.784,
      "duration": 2.952
     }
    ]
