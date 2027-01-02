@@ -5,12 +5,13 @@ Made by GitHub after every build, so don't edit it by hand. Click **Download** t
 
 After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` to that video's details page.
 
-## Ready to upload (11)
+## Ready to upload (12)
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
 | Bugatti Refused to Help Fix This Car | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286388031/artifacts/18461995146) (138 MB, until 2027-04-02) | [Details](projects/bugatti-chiron-rebuild/publish.md) |
 | How Drifting Went From Illegal to a Pro Sport | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286404129/artifacts/18460763955) (192 MB, until 2027-04-02) | [Details](projects/drifting-history/publish.md) |
+| The Anime That Made a Cheap Toyota Expensive | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286393521/artifacts/18461692211) (277 MB, until 2027-04-02) | [Details](projects/initial-d/publish.md) |
 | The Fastest Cars in the World Are Terrible Cars | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286398710/artifacts/18461103024) (228 MB, until 2027-04-02) | [Details](projects/worst-best-cars/publish.md) |
 | This Car Empties Its Tank in About 12 Minutes | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286409228/artifacts/18461496733) (171 MB, until 2027-04-02) | [Details](projects/veyron-flat-out/publish.md) |
 | Nobody Hears Your Voice Like You Do | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267710908/artifacts/18455943143) (13 MB, until 2027-04-02) | [Details](projects/short-recorded-voice/publish.md) |
@@ -21,12 +22,11 @@ After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` 
 | You Can Tell the Temperature From a Cricket | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267701470/artifacts/18455179803) (12 MB, until 2027-04-02) | [Details](projects/short-crickets/publish.md) |
 | You've Seen a Baby Pigeon. You Just Didn't Know | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267696596/artifacts/18457270248) (40 MB, until 2027-04-02) | [Details](projects/short-baby-pigeons/publish.md) |
 
-## Drafts to review (6)
+## Drafts to review (5)
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
 | He Bought a $2.2M Koenigsegg to Destroy It | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267651891/artifacts/18457155221) (106 MB, until 2027-01-16) | [Details](projects/koenigsegg-feud/publish.md) |
-| The Anime That Made a Cheap Toyota Expensive | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53271349937/artifacts/18456643306) (111 MB, until 2027-01-16) | [Details](projects/initial-d/publish.md) |
 | The Racetrack That Got Too Dangerous for F1 | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267656951/artifacts/18456931628) (101 MB, until 2027-01-16) | [Details](projects/nurburgring/publish.md) |
 | The Rivalry F1 Never Got to Finish | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267662147/artifacts/18455309747) (89 MB, until 2027-01-16) | [Details](projects/senna-schumacher/publish.md) |
 | Why Everyone Uses the Same Engine | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267631017/artifacts/18455643791) (183 MB, until 2027-01-16) | [Details](projects/ls-engine/publish.md) |
