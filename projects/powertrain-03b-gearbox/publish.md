@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** How Does a Car Change Gear by Itself?
 
 **Other titles to test**

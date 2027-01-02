@@ -1,4 +1,5 @@
 name: Build video
+run-name: ${{ inputs.project && format('{0}: {1}', inputs.quality == 'final' && 'FINAL' || 'Draft', inputs.project) || 'Draft: changed scenes' }}
 
 # Renders a project's scenes side by side, then joins them with the narration,
 # captions and quality checks. The result is downloaded from the run's page.

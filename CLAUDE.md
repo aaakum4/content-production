@@ -38,6 +38,9 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 `projects/UPCOMING.md` lists researched ideas. Start from a video's `research.md` and re-check what it says to re-check.
 Several chats may work here at once. Pull before starting, change only your own project folders, and pull again before pushing.
 
+`VIDEOS.md` lists every video with its download link. GitHub rewrites it after each build. When the owner says a video is up,
+add `**Uploaded:** <date>` under the heading in its `publish.md`.
+
 ## Every video
 A video is not finished until its project folder in this repository holds both of these:
 - `thumbnail.json`, with **two genuinely different thumbnail designs, A and B**, for YouTube's "Test & compare". Follow

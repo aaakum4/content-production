@@ -4,6 +4,7 @@ Runs on GitHub Actions (check-narration.yml) with the Whisper in tools/requireme
 
     python tools/narrator/check_words.py --pending
     python tools/narrator/check_words.py projects/clutch
+    python tools/narrator/check_words.py --settle projects/clutch     only the third hearing, for words still marked fix
 
 Reads   PROJECT/voice/narration.json and the scene FLAC files beside it
 Writes  PROJECT/voice/timings.json
@@ -12,6 +13,9 @@ Every paragraph is heard twice, by two different Whisper models, and compared wo
     fix     both models heard the same words differently from the script. A final video will not
             build until the paragraph is voiced again or listed in voice/accepted.csv.
     listen  only one model did, or it is a name, or the pace or a pause is odd. A person decides.
+Words that sound the same but are written differently ("a hundred" and "100", "brakes" and "breaks")
+are not mistakes. Whatever both models still hear wrongly goes to a third, the largest one. If that one
+hears the script's words, the paragraph drops to listen.
 A paragraph that is voiced again is new audio, so it goes through both checks again by itself.
 """
 import argparse
@@ -27,6 +31,7 @@ from script_text import NarrationError
 
 MODEL = "small.en"  # first check, which also times the words
 SECOND = "turbo"  # second check: a larger model, so the two rarely make the same mistake
+THIRD = "large-v3"  # third check, only for words that both others heard wrongly
 CHECKS = 2  # raise this when the checks change, so a repeat run listens to everything again
 PAUSE = 1.6  # seconds of silence inside a paragraph that sound like a fault
 PACE = (1.5, 4.8)  # words a second that sound normal
@@ -44,6 +49,22 @@ def is_pending(project):
         return False
     wanted = [(s["scene"], s["sha256"], s["start"]) for s in narration["scenes"]]
     return not timings or wanted != [(s["scene"], s["sha256"], s["start"]) for s in timings["scenes"]]
+
+
+# The same sounds, spelled two ways. Only true sound-alikes belong here.
+SAME = {"a hundred": "one hundred", "a thousand": "one thousand", "a million": "one million", "nought": "zero", "per cent": "percent",
+        "adviser": "advisor", "breaks": "brakes", "break": "brake", "breaking": "braking", "matt": "mat", "alright": "all right",
+        "secondhand": "second hand", "second-hand": "second hand", "mm": "millimetres", "km/h": "kilometres an hour", "km": "kilometres"}
+
+
+def spoken(text, normalise):
+    """The words of a text, without differences that cannot be heard."""
+    text = re.sub(r"[$£€¥]", "", text.lower()).replace("%", " percent")
+    text = re.sub(r"(?<=\d)(?=mm|km)", " ", text)
+    for one, other in SAME.items():
+        text = re.sub(rf"(?<!\w){re.escape(one)}(?!\w)", other, text)
+    # A sentence at a time, or "Three hundred. Three fifty." becomes one number.
+    return [word for part in re.split(r"(?<=[.?!])\s+", text) for word in re.sub(r"[$£€¥]", "", normalise(part)).split()]
 
 
 def differences(expected, heard):
@@ -72,9 +93,9 @@ def compare(text, first, second, normalise, names):
     for name, say in names.items():  # the respelling counts as the name
         pattern = re.compile(rf"\b{re.escape(say)}\b", re.IGNORECASE)
         first, second = pattern.sub(name, first), pattern.sub(name, second)
-    expected = normalise(text).split()
+    expected = spoken(text, normalise)
     called = {word for name in names for word in normalise(name).split()}
-    one, two = (differences(expected, normalise(said).split()) for said in (first, second))
+    one, two = (differences(expected, spoken(said, normalise)) for said in (first, second))
 
     def meets(x, y):
         return x[0] <= y[1] and y[0] <= x[1]
@@ -167,6 +188,41 @@ def check_scene(scene, audio, transcribe, again, normalise, names):
     return words, flagged
 
 
+def settle(project):
+    """Looks again at every paragraph marked fix. Returns how many are still wrong."""
+    import whisper
+    from whisper.normalizers import EnglishTextNormalizer
+
+    path, names, normalise = project / "voice/timings.json", known_names(project), EnglishTextNormalizer()
+    timings, narration = load(path), load(project / "voice/narration.json")
+    model, left = None, 0
+    for row in timings["review"]:
+        if row["level"] != "fix":
+            continue
+        say = lambda rows: [f"“{a or 'nothing'}” heard as “{b or 'nothing'}”" for a, b in rows]
+        odd = [note for note in row["listen"] if "heard as" not in note]
+        fix, listen = compare(row["script"], row["heard"], row["heard_again"], normalise, names)
+        if fix:
+            name, number = row["paragraph"].rsplit(".", 1)
+            scene = next(scene for scene in narration["scenes"] if scene["scene"] == name)
+            part = scene["paragraphs"][int(number) - 1]
+            audio = whisper.load_audio(str(project / "voice" / scene["file"]))
+            clip = audio[int(part["start"] * RATE):int((part["start"] + part["duration"]) * RATE)]
+            model = model or whisper.load_model(THIRD)
+            row["heard_third"] = model.transcribe(clip, language="en", fp16=False, condition_on_previous_text=False)["text"].strip()
+            wrong, _ = compare(row["script"], row["heard_third"], row["heard_third"], normalise, names)
+            heard_wrong = {word for pair in wrong for word in pair[0].split()} | {pair[1] for pair in wrong if not pair[0]}
+            still = [pair for pair in fix if set(pair[0].split()) & heard_wrong or (not pair[0] and pair[1] in heard_wrong)]
+            listen += [pair for pair in fix if pair not in still]
+            fix = still
+        row["fix"], row["listen"], row["level"] = say(fix), say(listen) + odd, "fix" if fix else "listen"
+        left += bool(fix)
+        print(f"- {project.name} {row['paragraph']}: {row['level']} {row['fix']}\n  - Script: {row['script']}\n  - Third: {row.get('heard_third', '(only spelled differently)')}", flush=True)
+    timings["review"] = [row for row in timings["review"] if row["fix"] or row["listen"]]
+    path.write_text(json.dumps(timings, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return left
+
+
 def check(project):
     import whisper
     from whisper.normalizers import EnglishTextNormalizer
@@ -208,9 +264,13 @@ def check(project):
     (project / "voice/timings.json").write_text(json.dumps(
         {"duration": narration["duration"], "checks": CHECKS, "review": review, "scenes": scenes},
         indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    if any(row["level"] == "fix" for row in review):
+        model = second = None  # the third model is large, so make room for it
+        settle(project)
+        review = load(project / "voice/timings.json")["review"]
     count = sum(len(scene["words"]) for scene in scenes)
     print(f"### {project.name}\n\n{count} words timed in {len(scenes)} scenes.\n")
-    for level, title in (("fix", "Voice these again. Both checks heard something else"),
+    for level, title in (("fix", "Voice these again. All three checks heard something else"),
                          ("listen", "Listen to these. One check was unsure")):
         rows = [row for row in review if row["level"] == level]
         if rows:
@@ -227,11 +287,14 @@ def main():
     parser.add_argument("project", nargs="?", type=Path)
     parser.add_argument("--pending", action="store_true",
                         help="list the projects whose narration still needs checking")
+    parser.add_argument("--settle", action="store_true", help="only hear paragraphs marked fix a third time")
     options = parser.parse_args()
     if options.pending:
         for path in sorted(Path("projects").glob("*/voice/narration.json")):
             if is_pending(path.parents[1]):
                 print(path.parents[1].name)
+    elif options.project and options.settle:
+        settle(options.project)
     elif options.project:
         check(options.project)
     else:

@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** What Really Kills an Engine (and Why the 2JZ Survives)
 
 **Other titles to test**

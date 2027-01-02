@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** The Corner That Ended Rossi's Last Title Fight
 
 **Other titles to test**

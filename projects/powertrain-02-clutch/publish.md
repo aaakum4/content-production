@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** What a Clutch Really Does (and Why It Smells)
 
 **Other titles to test**

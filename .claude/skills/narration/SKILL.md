@@ -23,7 +23,8 @@ Keep paragraphs to one to four sentences. Write numbers and units the way they s
 4. Commit and push the whole `voice/` folder together. This starts the "Check narration"
    workflow, which commits `voice/timings.json`. Pull before continuing.
 5. Read `review` in `timings.json`. Every paragraph is heard twice, by two different models, and
-   compared with the script word by word. `fix` means both heard a wrong word: voice it again.
+   compared with the script word by word. Spelling differences that can't be heard are ignored, and anything both got wrong
+   is heard a third time by the largest model. `fix` means all three heard a wrong word: voice it again.
    `listen` means one was unsure, or it is a name: look into every one and say what you decided.
    - Wrong sound: add the word to `projects/<name>/pronunciation.csv` (`word,say`), or to
      `tools/narrator/pronunciation.csv` if every video needs it, then repeat from step 2.

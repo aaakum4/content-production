@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** The Truck That Refuses to Die Was Broken in Half
 
 **Other titles to test**

@@ -1,5 +1,7 @@
 # Content Production
 
+**Looking for a finished video? Every download is on one page: [VIDEOS.md](VIDEOS.md)**
+
 The workspace for a general YouTube channel: engineering, cars, science, gaming, sport and
 anything else worth explaining. Long-form videos come first, with Shorts later.
 

@@ -1,5 +1,7 @@
 # Publishing details
 
+**Uploaded:** before 2 January 2027
+
 **Title:** The Crash That Decided the 2021 F1 Title
 
 **Other titles to test**

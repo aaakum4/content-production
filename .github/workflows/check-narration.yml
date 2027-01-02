@@ -9,6 +9,10 @@ on:
       project:
         description: Project folder to check again from the start. Leave empty for new narration only.
         type: string
+      settle:
+        description: Only hear the lines still marked fix a third time. Projects can be a list with spaces.
+        type: boolean
+        default: false
   push:
     paths:
       - projects/*/voice/narration.json
@@ -37,8 +41,10 @@ jobs:
           PROJECT: ${{ inputs.project }}
         run: |
           if [ -n "$PROJECT" ]; then
-            test -f "projects/$PROJECT/voice/narration.json"
-            echo "$PROJECT" | tee pending.txt
+            for project in $PROJECT; do
+              test -f "projects/$project/voice/narration.json"
+              echo "$project"
+            done | tee pending.txt
           else
             python3 tools/narrator/check_words.py --pending | tee pending.txt
           fi
@@ -61,9 +67,11 @@ jobs:
 
       - name: Check words
         if: steps.find.outputs.count != '0'
+        env:
+          SETTLE: ${{ inputs.settle && '--settle' || '' }}
         run: |
           while read -r project; do
-            python tools/narrator/check_words.py "projects/$project" \
+            python tools/narrator/check_words.py $SETTLE "projects/$project" \
               | tee -a "$GITHUB_STEP_SUMMARY"
           done < pending.txt
 
