@@ -19,7 +19,7 @@ Then an earthquake hits, and you find out what the lights are for.
 3:34 The gangsters
 4:25 The club
 5:33 The fans
-6:07 The truck
+6:08 The truck
 6:33 New Year's Day
 
 The narration uses an AI voice, used with permission.

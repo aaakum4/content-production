@@ -18,7 +18,7 @@ This is what was behind it: two years of arguments with Ayrton Senna, and a riva
 2:04 20 points to nil
 2:43 What he heard
 3:27 Imola
-4:14 What was left
+4:15 What was left
 4:38 41
 
 The narration uses an AI voice, used with permission.

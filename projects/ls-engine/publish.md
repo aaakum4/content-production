@@ -19,7 +19,7 @@ This is why the LS V8 ended up in everything: the trick that keeps it small, the
 4:08 Everywhere
 4:54 Australia
 5:40 How much
-6:34 What breaks
+6:33 What breaks
 7:23 Why it won
 
 The narration uses an AI voice, used with permission.
