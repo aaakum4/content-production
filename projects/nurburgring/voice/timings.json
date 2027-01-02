@@ -3,17 +3,6 @@
  "checks": 2,
  "review": [
   {
-   "paragraph": "02-why-it-exists.1",
-   "level": "listen",
-   "fix": [],
-   "listen": [
-    "“kilometers” heard as “km”"
-   ],
-   "script": "In 1925, Germany wanted somewhere to show off its cars and its drivers. So they went up into the hills, and built a track twenty eight kilometres long. Most modern ones are about five. It went through the forest, and right around a castle.",
-   "heard": "In 1925, Germany wanted somewhere to show off its cars and its drivers. So they went up into the hills and built a track 28 km long. Most modern ones are about 5. It went through the forest and right around a castle.",
-   "heard_again": "In 1925, Germany wanted somewhere to show off its cars and its drivers, so they went up into the hills and built a track 28 kilometers long. Most modern ones are about five. It went through the forest and right around a castle."
-  },
-  {
    "paragraph": "03-one-lap.1",
    "level": "listen",
    "fix": [],
