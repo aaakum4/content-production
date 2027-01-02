@@ -58,6 +58,25 @@ Still to find: frame rail depth and spacing, leaf count and length, cab and bonn
 Say on screen: “Extra tyre, axle and engine weight not included. The real overload is greater.” Still to find: how much weight the coil kit adds.
 
 ## Built so far
-`assets/models/ute79.js`, a first pass. `show('stock')` and `show('built')` switch the whole build; every mod is its own part. Snorkel is on the driver's side (right), from fitting guides. Not yet compared with real photos, and not yet approved by the owner.
+`assets/models/ute79.js`. `show('stock')` and `show('built')` switch the whole build; every mod is its own part.
 
-Guesses to confirm: which side each diff sits on, frame rail depth, cab and bonnet curves. Simplified: engine bay plumbing, door handles and seals, seats, dash buttons, brake lines.
+**Rebuilt on 2 January 2027** after the owner said the first one didn't look right. The body was redrawn from measurements
+taken off [56 photos of a 2026 GXL double cab](https://www.carexpert.com.au/car-reviews/2026-toyota-landcruiser-79-series-gxl-double-cab-review)
+and a [side view of an older double cab](https://www.vehiclesizes.com/cars/toyota/land-cruiser/land-cruiser-j79-pickup-truck-2004/images/10394-side-view-double-cab-pickup-snorkel-2012).
+Those photos were only looked at. None is in the video.
+
+| What was wrong | Now |
+| --- | --- |
+| Doors ended 0.80 m off the ground | 0.55 m, with the sill at 0.49 m |
+| Front doors started too far back | They meet the front guards, 0.6 m behind the front axle |
+| Flat, boxy sides | Curved sides with the real crease, rolled bonnet and roof edges, windows leaning in |
+| Bonnet scoop | Removed. [Toyota dropped it on the 2023 face](https://www.carsales.com.au/editorial/details/2024-toyota-landcruiser-70-series-five-things-we-love-and-five-we-dont-142109), V8 included |
+| Bar grille | Round lamps with light rings, wide diamond mesh, vent above, slots below |
+| Plain bumper | Bright middle, dark plastic corners with fog lamps |
+| Round arches | Flat-topped plastic flares |
+| Silver wheels | The GXL's dark five-spoke alloys |
+
+Front, side, rear and three-quarter stills were checked against the photos. **Waiting for the owner's approval.**
+
+Guesses to confirm: which side each diff sits on, frame rail depth. Simplified: no badges or lettering, engine bay plumbing,
+seats, dash buttons, brake lines. Snorkel is on the driver's side (right), from fitting guides.

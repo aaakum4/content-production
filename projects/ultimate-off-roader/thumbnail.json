@@ -1,1 +1,4 @@
-{"file": "i-built-the-ultimate-off-roader-in-3d-thumbnail.jpg", "photo": "title.jpg", "words": "$126,000<br><b>too heavy</b>", "label": "79 Series", "size": 165, "zoom": 1.0, "x": 60, "y": 50}
+{
+  "A": {"color": "radial-gradient(circle at 62% 55%,#ffb000 0,#ff5a00 48%,#8e1d00 100%)", "subject": {"file": "thumb-built.webp", "x": 63, "y": 59, "w": 70, "glow": "#fff"}, "words": "$126,000<br><b>OF MODS</b>", "at": "left top", "size": 215},
+  "B": {"color": "linear-gradient(#9fd0ff,#e9f4ff 62%,#c9a46a 62%,#a97f45)", "subject": {"file": "thumb-van.webp", "x": 50, "y": 62, "w": 96}, "words": "330 KG<br><b>TOO HEAVY</b>", "style": "plate", "at": "left top", "size": 178, "ink": "#ff3b30", "arrow": [88, 10, 62, 57], "bend": 0.2}
+}
