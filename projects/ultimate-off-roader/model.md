@@ -76,7 +76,7 @@ Those photos were only looked at. None is in the video.
 | Round arches | Flat-topped plastic flares |
 | Silver wheels | The GXL's dark five-spoke alloys |
 
-Front, side, rear and three-quarter stills were checked against the photos. **Waiting for the owner's approval.**
+Front, side, rear and three-quarter stills were checked against the photos. **Not approved. The owner paused this video on 2 January 2027.**
 
 Guesses to confirm: which side each diff sits on, frame rail depth. Simplified: no badges or lettering, engine bay plumbing,
 seats, dash buttons, brake lines. Snorkel is on the driver's side (right), from fitting guides.

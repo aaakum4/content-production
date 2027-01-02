@@ -1,5 +1,7 @@
 # Publishing details
 
+**PAUSED by the owner on 2 January 2027.** The 3D modelling is too hard to get right for now. Don't build, finish or publish this video until he says so. Everything is kept.
+
 **Title:** I Built the Perfect 79 Series. Then I Weighed It
 
 **Other titles to test**
