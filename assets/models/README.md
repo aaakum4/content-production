@@ -44,3 +44,9 @@ Made for the gearbox to wheels episodes. Speeds come from the teeth or the geome
 - Shown for clarity, not to scale: the differential's near end is opened up, and the push chart assumes 5% is lost on the way. With the tyres' limit at 9,300 newtons the lines cross at 82 km/h.
 - `live: {f: (model, d) => text, label}` shows a number read from the model. `over: (d, model) => svg` draws on top of a 3D shot.
 - `clip: 'assets/media/file.mp4'` plays footage. The builder cuts it into pictures, so keep files short and at 1080p.
+
+## Boards: storyboard frames that move
+- `board.js` plays a storyboard as a scene, one frame for each paragraph. Each piece of a drawing arrives on the word it belongs to. Numbers climb, lines draw themselves, cars roll in, and photos push in slowly. The long list of options is at the top of the file.
+- `cars.js` has nine unbadged 3D cars (`Cars`), a Japanese show truck (`Deko`) and a plain V8 for comparing shapes (`PlainV8`). All need `studio.js`.
+- `cars/` holds ready-made pictures of those cars, body and wheel apart, for flat shots. The builder copies the ones a scene uses.
+- Shorts are upright, 1080 x 1920, with words on screen. The builder does this for any project whose name starts with `short-`.

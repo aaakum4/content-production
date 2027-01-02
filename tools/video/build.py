@@ -42,6 +42,14 @@ PART = 10       # seconds; longer scenes are rendered in parts, each on its own 
 ROOM = -62      # dB; quiet room sound that hides the voice engine's gaps of total silence
 
 
+SHORT_CSS = "<style>html,body,#root,#scene{width:1080px;height:1920px}</style>"
+
+
+def is_short(name):
+    """Shorts are upright, 1080 x 1920. Their project names start with short-."""
+    return name.startswith("short-")
+
+
 class BuildError(Exception):
     pass
 
@@ -190,6 +198,10 @@ def prepare(name, scene, quality):
     for model in set(re.findall(r"assets/models/([\w-]+\.js)", body)):
         (assets / "models").mkdir(exist_ok=True)
         shutil.copy(ROOT / "assets/models" / model, assets / "models")
+    for picture in set(re.findall(r"assets/models/(cars/[\w-]+\.webp)", body)):  # ready-made pictures of the 3D cars
+        (assets / "models/cars").mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / "assets/models" / picture, assets / "models" / picture)
+    width, height = (1080, 1920) if is_short(name) else (1920, 1080)
     for file in set(re.findall(r"assets/media/([\w./-]+)", body)):
         if not (project / "media" / file).exists():
             raise BuildError(f"{source.name} uses media/{file}, which does not exist.")
@@ -201,7 +213,7 @@ def prepare(name, scene, quality):
         frames.mkdir(parents=True, exist_ok=True)
         fps = QUALITY[quality]["fps"]
         run(["ffmpeg", "-v", "error", "-i", project / "media" / file, "-an", "-vf",
-             f"fps={fps},scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080", "-q:v", "3", frames / "%05d.jpg"])
+             f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height}", "-q:v", "3", frames / "%05d.jpg"])
         (assets / "media" / file).unlink()
         clips[file] = {"fps": fps, "count": len(list(frames.iterdir()))}
     length = scene["frames"] / QUALITY[quality]["fps"]
@@ -211,8 +223,8 @@ def prepare(name, scene, quality):
     (folder / "index.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>{scene["scene"]}</title><link rel="stylesheet" href="assets/kit.css">
 <script src="assets/gsap.min.js"></script><script>window.SCENE={data}</script>
-<script src="assets/kit.js"></script></head><body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="{length:.6f}" data-width="1920" data-height="1080">
+<script src="assets/kit.js"></script>{SHORT_CSS if is_short(name) else ""}</head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{length:.6f}" data-width="{width}" data-height="{height}">
 <div id="scene" class="clip" data-start="0" data-duration="{length:.6f}" data-track-index="0">
 {body}
 </div></div><script>finishScene()</script></body></html>
@@ -440,7 +452,7 @@ def finish(name, quality):
         (output / f"{name}.srt").write_text(captions(scenes), encoding="utf-8")
     every = max(1, total / fps / 40)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf",
-         f"fps=1/{every:.3f},scale=480:-1,tile=5x8:padding=6", "-frames:v", "1", "-q:v", "4",
+         f"fps=1/{every:.3f},scale={270 if is_short(name) else 480}:-1,tile={'8x5' if is_short(name) else '5x8'}:padding=6", "-frames:v", "1", "-q:v", "4",
          output / "overview.jpg"])
 
     cards = [s["scene"] for s in scenes if not scene_file(name, s["scene"]).exists()]
