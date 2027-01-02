@@ -1,15 +1,15 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 58.589,
+ "duration": 58.355,
  "scenes": [
   {
    "scene": "01-reel",
    "file": "01-reel.flac",
    "start": 0.0,
-   "duration": 58.589,
-   "sha256": "30a1191046f3aae379e261a12686f859f14df0428d33c16fd730be251651bc55",
-   "take": "47f6ce8cdaf6aa2795e349e7d60453548c3f28c7da9742283a9905e4f531122d",
+   "duration": 58.355,
+   "sha256": "5882313351c9cac83d1f77955242de3cdebe874636cc6c855fd3f90b44ab47ab",
+   "take": "a3a05209a2a0a35f2ae43eb64d190e82afccfa9b5f601ce8f067dbfc016f6e50",
    "paragraphs": [
     {
      "text": "Why does everyone put the same engine in everything?",
@@ -28,43 +28,43 @@
     {
      "text": "In 1992, General Motors gave its bosses two Corvettes, and didn't say what was different. One had four camshafts on top. The other had one, buried in the middle. They picked the old idea.",
      "spoken": "In 1992, General Motors gave its bosses two Corvettes, and didn't say what was different. One had four camshafts on top. The other had one, buried in the middle. They picked the old idea.",
-     "seed": 7,
+     "seed": 8,
      "start": 9.795,
-     "duration": 11.933
+     "duration": 11.699
     },
     {
      "text": "Here's why. Put the camshafts on top, and the engine gets taller and wider. Put one in the middle, and it stays small.",
      "spoken": "Here's why. Put the camshafts on top, and the engine gets taller and wider. Put one in the middle, and it stays small.",
      "seed": 7,
-     "start": 22.178,
+     "start": 21.944,
      "duration": 6.801
     },
     {
      "text": "So you get a six litre V8 that'll squeeze into a Mazda.",
      "spoken": "So you get a six litre V8 that'll squeeze into a Mazda.",
      "seed": 7,
-     "start": 29.429,
+     "start": 29.195,
      "duration": 3.263
     },
     {
      "text": "Then they put it in Commodores, and a mountain of ordinary trucks. So it's easy to find, and whatever breaks, somebody's already fixed it.",
      "spoken": "Then they put it in Commodores, and a mountain of ordinary trucks. So it's easy to find, and whatever breaks, somebody's already fixed it.",
      "seed": 7,
-     "start": 33.143,
+     "start": 32.908,
      "duration": 8.199
     },
     {
      "text": "And it's tough. One worn out truck version got two turbos, and new parts on top. It made thirteen hundred horsepower. The crank, rods and pistons were still the originals.",
      "spoken": "And it's tough. One worn out truck version got two turbos, and new parts on top. It made thirteen hundred horsepower. The crank, rods and pistons were still the originals.",
      "seed": 7,
-     "start": 41.791,
+     "start": 41.557,
      "duration": 10.061
     },
     {
      "text": "They're not all perfect. Some of the family can eat their own camshaft. Which ones? That's in the full video.",
      "spoken": "They're not all perfect. Some of the family can eat their own camshaft. Which ones? That's in the full video.",
      "seed": 7,
-     "start": 52.302,
+     "start": 52.068,
      "duration": 6.287
     }
    ]

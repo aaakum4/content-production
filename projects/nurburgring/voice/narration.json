@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 373.937,
+ "duration": 374.153,
  "scenes": [
   {
    "scene": "01-hook",
@@ -266,9 +266,9 @@
    "scene": "08-the-clock",
    "file": "08-the-clock.flac",
    "start": 292.907,
-   "duration": 53.49,
-   "sha256": "0a7b3f75525e2176dad670479affa6b230fd45c4d524d257b41b29d7fc76ae18",
-   "take": "00130ab65e0640a88e7eeb07c0f61fecb73e86d06beff29ec7f6969da6dfb2dd",
+   "duration": 53.706,
+   "sha256": "0cb43104d185195de428d970d1bb8b971b2a6718bb15181ceb85b2fe17481590",
+   "take": "51d7f1dcbedded7bac14786c875fb3c2d1a9694933baed302e9707b01733be61",
    "paragraphs": [
     {
      "text": "Meanwhile, the car companies worked out that one lap here is the best advert there is. So let's line some of them up. It isn't a fair fight, because they're completely different kinds of car.",
@@ -287,15 +287,15 @@
     {
      "text": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything the regulations had forced on them. Five minutes and nineteen seconds. It averaged two hundred and thirty five.",
      "spoken": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything the regulations had forced on them. Five minutes and nineteen seconds. It averaged two hundred and thirty five.",
-     "seed": 7,
+     "seed": 8,
      "start": 33.813,
-     "duration": 12.081
+     "duration": 12.297
     },
     {
      "text": "And that's you, in a hatchback, for thirty euros. Nobody's timing you, and you've got a bus behind you. But it's the same road.",
      "spoken": "And that's you, in a hatchback, for thirty euros. Nobody's timing you, and you've got a bus behind you. But it's the same road.",
      "seed": 7,
-     "start": 46.344,
+     "start": 46.56,
      "duration": 7.146
     }
    ]
@@ -303,7 +303,7 @@
   {
    "scene": "09-he-was-right",
    "file": "09-he-was-right.flac",
-   "start": 347.197,
+   "start": 347.413,
    "duration": 26.74,
    "sha256": "77766b7c8d9141c7fb69e80f8d7fa0197c4d27d69afc76907342b31151b01419",
    "take": "59b2301603e343a2dd368ad32448330f9a69203c5f853f525dc390f09ee3a298",

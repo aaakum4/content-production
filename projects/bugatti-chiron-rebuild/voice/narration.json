@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 367.815,
+ "duration": 367.961,
  "scenes": [
   {
    "scene": "01-hook",
@@ -38,36 +38,36 @@
    "scene": "02-the-wreck",
    "file": "02-the-wreck.flac",
    "start": 27.002,
-   "duration": 45.779,
-   "sha256": "c5382d423f5d4ce16de488917d6a80360e6d88788eaaeee89bbde7ec2ef50bd0",
-   "take": "4bf4de19a6943ed6072a5331b35ee45fc115a87bdbc2c6b0ce9326a540b1ed08",
+   "duration": 45.925,
+   "sha256": "80509e466785f08b8d92aed950f9a473a834da791aac51e8244e459df8358730",
+   "take": "ce28440013580e48e66b14854279c4297c4e95de404815805f89379f50f95ff9",
    "paragraphs": [
     {
      "text": "It's a Bugatti Chiron Pur Sport. They made sixty. It belongs to Alex Gonzalez, who makes videos in Miami, and in 2025 he crashed it.",
      "spoken": "It's a Boo-gatti Shee-ron Poor Sport. They made sixty. It belongs to Alex Gon-zah-lez, who makes videos in Miami, and in 2025 he crashed it.",
-     "seed": 7,
+     "seed": 8,
      "start": 0.0,
-     "duration": 8.818
+     "duration": 8.964
     },
     {
      "text": "It was bad. The nose was crushed, every airbag had gone off, and the casing around the gearbox had shattered. Bugatti's estimate to repair it was reported at one point seven million US dollars.",
      "spoken": "It was bad. The nose was crushed, every airbag had gone off, and the casing around the gearbox had shattered. Boo-gatti's estimate to repair it was reported at one point seven million US dollars.",
      "seed": 7,
-     "start": 9.268,
+     "start": 9.414,
      "duration": 11.568
     },
     {
      "text": "His insurance company paid him out, and sent the car to auction. And then he bought it back. For about one point nine million dollars, he owned his own wreck.",
      "spoken": "His insurance company paid him out, and sent the car to auction. And then he bought it back. For about one point nine million dollars, he owned his own wreck.",
      "seed": 7,
-     "start": 21.286,
+     "start": 21.432,
      "duration": 9.419
     },
     {
      "text": "He didn't want to send it to France. So Bugatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Mat Armstrong, who's rebuilt a lot of cars that people had given up on.",
      "spoken": "He didn't want to send it to France. So Boo-gatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Mat Armstrong, who's rebuilt a lot of cars that people had given up on.",
      "seed": 7,
-     "start": 31.155,
+     "start": 31.301,
      "duration": 14.624
     }
    ]
@@ -75,7 +75,7 @@
   {
    "scene": "03-the-other-side",
    "file": "03-the-other-side.flac",
-   "start": 73.581,
+   "start": 73.727,
    "duration": 65.887,
    "sha256": "7647bb2591fc5b5f246f1a69e458601d17887a02564791f9a58751c6320be9ca",
    "take": "a6fc670bea453a9d49fe5baafb956ade54a3cbabeb7c4cd0fd8ea8e15538a813",
@@ -113,7 +113,7 @@
   {
    "scene": "04-cut-in-half",
    "file": "04-cut-in-half.flac",
-   "start": 140.268,
+   "start": 140.414,
    "duration": 19.666,
    "sha256": "179e99a2d881d1795bbce3669e3c1d9ce1c165a5c90ce6d1d565aa46c06fcf38",
    "take": "b484f307d888762a7a666b4c4d33224860b7ae733ac84dfed771837449331c1f",
@@ -144,7 +144,7 @@
   {
    "scene": "05-the-parts",
    "file": "05-the-parts.flac",
-   "start": 160.734,
+   "start": 160.88,
    "duration": 51.652,
    "sha256": "bd85cd246c1ba8ff332a1d9ced946b2088bfe5af9b59c11c68eb9936a557de62",
    "take": "fa0eb7eb8155dda22464abeb491f9b5f68550ed159f9d77784aa0f8578349f34",
@@ -182,7 +182,7 @@
   {
    "scene": "06-the-windscreen",
    "file": "06-the-windscreen.flac",
-   "start": 213.186,
+   "start": 213.332,
    "duration": 32.959,
    "sha256": "6836e6a27ad58f5ef34637e530ecb652d5b975cd026a3568897f3db5905c38e7",
    "take": "4934a6c840684567e8422f85a846b8cfa1f56e191494e85eeb043637ee227716",
@@ -220,7 +220,7 @@
   {
    "scene": "07-the-misfire",
    "file": "07-the-misfire.flac",
-   "start": 246.945,
+   "start": 247.091,
    "duration": 63.729,
    "sha256": "e1d7dfe96f0378f27b0b0c806479bbe59776c1e34eb17e1bbb44de400ad2ac59",
    "take": "de287cb0e3318cd0176202ef3845d74fa765e6bfa948fb34e801a8ac9dc85dfa",
@@ -272,7 +272,7 @@
   {
    "scene": "08-who-owns-it",
    "file": "08-who-owns-it.flac",
-   "start": 311.474,
+   "start": 311.62,
    "duration": 27.536,
    "sha256": "80d0a393526a65fd4b7103ebfaf7761dbb4f69a274cf09dde8eff7e23221a5fc",
    "take": "0e01ae24e912934b5898ea1140a541320f93a9650b3f4e4298f395c3d1d04de6",
@@ -303,7 +303,7 @@
   {
    "scene": "09-the-answer",
    "file": "09-the-answer.flac",
-   "start": 339.81,
+   "start": 339.956,
    "duration": 28.005,
    "sha256": "bc00e8da3480ab47ca7bbd84c4e28c8d8a6919c0a4d8b50f6d2498e63911a96a",
    "take": "86a8b0c9fa6da65d822b31cd4f32cb3078e15b1a1d860734dc41f5114bce8da3",

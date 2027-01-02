@@ -1,15 +1,15 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 55.085,
+ "duration": 54.494,
  "scenes": [
   {
    "scene": "01-reel",
    "file": "01-reel.flac",
    "start": 0.0,
-   "duration": 55.085,
-   "sha256": "86d9f1a98e659f2499606e245fbd68ef58ca3f80c4e6e1825664eb059a29619a",
-   "take": "5e71faad302e8c345c345bac730f6bfb4372d99546363be340771907ee64cad8",
+   "duration": 54.494,
+   "sha256": "3544a66d791f9dbb9f13373f715c2e93fc230436a631aeb9abfd4aab4eee712b",
+   "take": "23a6b511494d6f98706f0d95ba60c5ecea97fabb7a55d10d36fdff4d196e476d",
    "paragraphs": [
     {
      "text": "These ants are lost, and they don't know it.",
@@ -42,22 +42,22 @@
     {
      "text": "In 1921, a scientist wrote about one in the jungle that was nearly four hundred metres round. One lap took an ant two and a half hours. By the second morning they were still going, and dropping what they carried.",
      "spoken": "In 1921, a scientist wrote about one in the jungle that was nearly four hundred metres round. One lap took an ant two and a half hours. By the second morning they were still going, and dropping what they carried.",
-     "seed": 7,
+     "seed": 8,
      "start": 26.612,
-     "duration": 13.214
+     "duration": 12.623
     },
     {
      "text": "They can keep walking until they die. What saved that lot was one worn out ant, who wandered off the wrong way. The rest just followed it out.",
      "spoken": "They can keep walking until they die. What saved that lot was one worn out ant, who wandered off the wrong way. The rest just followed it out.",
      "seed": 7,
-     "start": 40.276,
+     "start": 39.685,
      "duration": 8.427
     },
     {
      "text": "The ones in your kitchen are fine, by the way. It's mostly army ants. And not one of them knew it was lost.",
      "spoken": "The ones in your kitchen are fine, by the way. It's mostly army ants. And not one of them knew it was lost.",
      "seed": 7,
-     "start": 49.153,
+     "start": 48.562,
      "duration": 5.932
     }
    ]

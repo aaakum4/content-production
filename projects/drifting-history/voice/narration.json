@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 379.122,
+ "duration": 379.065,
  "scenes": [
   {
    "scene": "01-hook",
@@ -83,9 +83,9 @@
    "scene": "03-what-a-drift-is",
    "file": "03-what-a-drift-is.flac",
    "start": 85.322,
-   "duration": 36.321,
-   "sha256": "82be642b681b1b268f882bb1f17558ee96272c92b3ca38154328d22a50b4ce44",
-   "take": "02a7a4fe0706ea77fd08c4eb96b75f31cbe669e7e0442c632d26c8391054f7bc",
+   "duration": 36.264,
+   "sha256": "d6f1f3d579fa47cb28520dce73306f6128d714c384bdbccbf6f410d80d91d522",
+   "take": "18b13c9663aa1b638fa16aec7eb235850a2e7eba95a983b1c7e03add955337df",
    "paragraphs": [
     {
      "text": "Quickly, here's what you're looking at. In a normal corner, the front wheels point where you want to go, and the back of the car follows.",
@@ -97,15 +97,15 @@
     {
      "text": "In a drift, the back tyres have let go. Say the road bends left. The back of the car swings out to the right, and it wants to keep going, and spin. So you turn the front wheels right, towards the slide, to catch it. The car's still going round to the left. But the wheels are pointing the other way.",
      "spoken": "In a drift, the back tyres have let go. Say the road bends left. The back of the car swings out to the right, and it wants to keep going, and spin. So you turn the front wheels right, towards the slide, to catch it. The car's still going round to the left. But the wheels are pointing the other way.",
-     "seed": 7,
+     "seed": 8,
      "start": 8.489,
-     "duration": 17.061
+     "duration": 17.004
     },
     {
      "text": "And you keep it going with your right foot. Too much power, and you spin. Too little, and the tyres grip again and it snaps straight. So you're balancing it, all the way through.",
      "spoken": "And you keep it going with your right foot. Too much power, and you spin. Too little, and the tyres grip again and it snaps straight. So you're balancing it, all the way through.",
      "seed": 7,
-     "start": 26.0,
+     "start": 25.943,
      "duration": 10.321
     }
    ]
@@ -113,7 +113,7 @@
   {
    "scene": "04-the-mountain",
    "file": "04-the-mountain.flac",
-   "start": 122.443,
+   "start": 122.386,
    "duration": 52.325,
    "sha256": "dbaf1893d4ba82261f08fb83077ba9fc4289a9dd8924a8570128dde5e331f599",
    "take": "d09e943bf8f732f5fea0904118c787ebc99b98a76be52b6fbac8cface34183a2",
@@ -151,7 +151,7 @@
   {
    "scene": "05-the-cost",
    "file": "05-the-cost.flac",
-   "start": 175.568,
+   "start": 175.511,
    "duration": 49.066,
    "sha256": "122af433e9b37afab296ed8d100f614f9abf632d92dda2cfc64612b6bc52e002",
    "take": "2f40410902034999140dfb40d86ab24d528d365591316f29e24d25bc562e898d",
@@ -189,7 +189,7 @@
   {
    "scene": "06-three-thousand-people",
    "file": "06-three-thousand-people.flac",
-   "start": 225.434,
+   "start": 225.377,
    "duration": 37.504,
    "sha256": "ae683c8cba97c7c69aba3a31e6d334474f8a45026fda6b00a156d59c0b58f657",
    "take": "80e196294621c364fec23a0065f9e4cbfafb5fb3825a9246c269c49cfbe827b9",
@@ -220,7 +220,7 @@
   {
    "scene": "07-how-you-win",
    "file": "07-how-you-win.flac",
-   "start": 263.738,
+   "start": 263.681,
    "duration": 53.894,
    "sha256": "0fa1ac4ca824ddc68ae4f99f495185191cdc55c1df237b8dff900bdbd587e886",
    "take": "3837bc736ce6567792b2a90065314706178db72615ecc85f4fe515441bb568be",
@@ -265,7 +265,7 @@
   {
    "scene": "08-the-stadium",
    "file": "08-the-stadium.flac",
-   "start": 318.432,
+   "start": 318.375,
    "duration": 33.593,
    "sha256": "1c040a94aebd91675a6d857f68d5fe87aa94a497a9411c39cb9990a2dc9497de",
    "take": "cf1c4a6a1feb575229c70af059f3b73c12728a550d251a7dce4d3e5dc409b68d",
@@ -296,7 +296,7 @@
   {
    "scene": "09-back-to-the-mountain",
    "file": "09-back-to-the-mountain.flac",
-   "start": 352.825,
+   "start": 352.768,
    "duration": 26.297,
    "sha256": "0f68eb1820d0329511a41b9bf35bda3e38530d441aba0e5d0cea0c80fb924285",
    "take": "c0b84e578233e5a48133472b3649afbed762c94e3d1765659f875ae4e94840fb",

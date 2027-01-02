@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 372.092,
+ "duration": 372.142,
  "scenes": [
   {
    "scene": "01-hook",
@@ -211,9 +211,9 @@
    "scene": "06-the-tax",
    "file": "06-the-tax.flac",
    "start": 239.974,
-   "duration": 58.61,
-   "sha256": "e2aaded80c3d7a5cc52a7d52422aac091a38a63159e3043d9348cfdd8f99a84b",
-   "take": "a704ca1f560d07962599c7995846618452b0ee5bd82e4a79a9bbaca6ae3f965b",
+   "duration": 58.66,
+   "sha256": "c89f67509f3b16b1109796634680248b8b4f3c8aaffdf39d5ec7b0c84897aa2b",
+   "take": "d8ca6992894a729d3f5d9ae4c4f86a7a5201bf5d39fa24d09e9867bb41528686",
    "paragraphs": [
     {
      "text": "So that's the tax. Fans call it the Takumi tax.",
@@ -225,22 +225,22 @@
     {
      "text": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.",
      "spoken": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.",
-     "seed": 7,
+     "seed": 8,
      "start": 3.383,
-     "duration": 21.703
+     "duration": 21.753
     },
     {
      "text": "A really clean one that nobody's messed with is worth more than fifty, according to Toyota Australia. One in Britain made over fifty thousand pounds.",
      "spoken": "A really clean one that nobody's messed with is worth more than fifty, according to Toyota Australia. One in Britain made over fifty thousand pounds.",
      "seed": 7,
-     "start": 25.536,
+     "start": 25.587,
      "duration": 9.06
     },
     {
      "text": "And in 2026, a famous Toyota tuning company called TOM'S started selling finished ones. They take a car right back to the shell, rebuild it, and give it a stronger engine. Sixteen and a half million yen for the whole car. Thirteen point two, if you bring your own. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levin.",
      "spoken": "And in 2026, a famous Toyota tuning company called Toms started selling finished ones. They take a car right back to the shell, rebuild it, and give it a stronger engine. Sixteen and a half million yen for the whole car. Thirteen point two, if you bring your own. Forget inflation for a second, and that's ten times the number on the sticker in the eighties. And that one's the Levvin.",
      "seed": 7,
-     "start": 35.047,
+     "start": 35.097,
      "duration": 23.563
     }
    ]
@@ -248,7 +248,7 @@
   {
    "scene": "07-the-other-side",
    "file": "07-the-other-side.flac",
-   "start": 299.384,
+   "start": 299.434,
    "duration": 32.201,
    "sha256": "7bbeabc7d1d5618ef11c6efd4d9b99c334453529e8b01213759a996f4eba0cab",
    "take": "c72eb2899ebee3e6937a4f176c420e764e71213053b41a9ac1c74099967c1a72",
@@ -279,7 +279,7 @@
   {
    "scene": "08-the-tofu-car",
    "file": "08-the-tofu-car.flac",
-   "start": 332.385,
+   "start": 332.435,
    "duration": 39.707,
    "sha256": "12ba814861255d616d9e62bc3281e4bd4dfb37097463704f03c0b2dfde0cb339",
    "take": "4cadf783b849441c88564ebf9c932c766de52f844dafbe14edea6d61f22c295c",

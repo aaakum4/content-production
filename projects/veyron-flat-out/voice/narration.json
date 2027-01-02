@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 354.697,
+ "duration": 354.331,
  "scenes": [
   {
    "scene": "01-hook",
@@ -114,9 +114,9 @@
    "scene": "04-problem-two-cool-it",
    "file": "04-problem-two-cool-it.flac",
    "start": 114.783,
-   "duration": 36.563,
-   "sha256": "9e75ef1ede40a286298f0960ed3bc45fb228aedb2981031285aa40a9e4dbe0dd",
-   "take": "a6afc5b642fd262bbca80eab0ea4c6723d20978ab6dce7ecf179b0fef040add5",
+   "duration": 36.197,
+   "sha256": "fea168108a491bf65d1230cc707a6a99fc86ab9c4ea5378d7de33babd7c3ccc1",
+   "take": "467b8e19203b8012b2611b21668f739e7510117c1e76c8250d8d5fd6a1f29432",
    "paragraphs": [
     {
      "text": "Second problem. Most of the energy in that fuel never gets to the wheels. It turns into heat.",
@@ -128,22 +128,22 @@
     {
      "text": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new ones. And that's in a building. Now put it in a car, right behind two people's heads.",
      "spoken": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new ones. And that's in a building. Now put it in a car, right behind two people's heads.",
-     "seed": 7,
+     "seed": 8,
      "start": 5.921,
-     "duration": 11.005
+     "duration": 10.64
     },
     {
      "text": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through.",
      "spoken": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Vay-ron is a hole for something to breathe through.",
      "seed": 7,
-     "start": 17.376,
+     "start": 17.011,
      "duration": 16.654
     },
     {
      "text": "Cross it off. And check your gauge.",
      "spoken": "Cross it off. And check your gauge.",
      "seed": 7,
-     "start": 34.48,
+     "start": 34.114,
      "duration": 2.083
     }
    ]
@@ -151,7 +151,7 @@
   {
    "scene": "05-problem-three-the-air",
    "file": "05-problem-three-the-air.flac",
-   "start": 152.146,
+   "start": 151.78,
    "duration": 34.388,
    "sha256": "7e18fa7f7e9c9aae308e9f57ed67b661dc6022f2cb43d7a0edba199ded7bda2f",
    "take": "f808fbf8bcf65915ac3c8ca63de6cfdf8934b08f245fcf347773703eaf438ea3",
@@ -182,7 +182,7 @@
   {
    "scene": "06-problem-four-it-wants-to-fly",
    "file": "06-problem-four-it-wants-to-fly.flac",
-   "start": 187.334,
+   "start": 186.968,
    "duration": 38.473,
    "sha256": "6f4573f9fa5c8f156a0a61b593636e0390d7156a475211ceba37ed7eec64be07",
    "take": "0ffdeca9eaa65d6e9afe1f54a731ca27a66cf287d4677c4147283454d4553fa3",
@@ -220,7 +220,7 @@
   {
    "scene": "07-the-key",
    "file": "07-the-key.flac",
-   "start": 226.607,
+   "start": 226.241,
    "duration": 34.041,
    "sha256": "a40b30788a59ceeb4e194620f393648796cb3322330dcff486e2d152f3cbf50a",
    "take": "1777553e944d337bf26c10acb13ee87f0e373e2f5e8616c6cb11d888fbec0e1d",
@@ -258,7 +258,7 @@
   {
    "scene": "08-the-run",
    "file": "08-the-run.flac",
-   "start": 261.448,
+   "start": 261.082,
    "duration": 30.926,
    "sha256": "e2256206337b2c37125db5e2a197dc4fb919a33c069947f9b8cd0fe1717eeb16",
    "take": "c00767ec0630e126e4b58c301b3e59e0d62d235a9a8cec068de03f613fab3d5c",
@@ -296,7 +296,7 @@
   {
    "scene": "09-the-last-problem",
    "file": "09-the-last-problem.flac",
-   "start": 293.174,
+   "start": 292.808,
    "duration": 61.523,
    "sha256": "1efc27f00ed86caf5498b14f37a8892c04f8d7ae942363c34db841e1293250cb",
    "take": "cd70fbf9347261647fa4c903acb3d71e2d3087b1d0580134b3575f4fcc508efa",

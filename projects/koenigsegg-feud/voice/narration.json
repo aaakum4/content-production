@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 391.233,
+ "duration": 391.053,
  "scenes": [
   {
    "scene": "01-hook",
@@ -69,9 +69,9 @@
    "scene": "03-the-argument",
    "file": "03-the-argument.flac",
    "start": 68.102,
-   "duration": 54.893,
-   "sha256": "91e2488b429184b8641da6723bc41112322d00b6545fb260476a5039cbe18c53",
-   "take": "60be4ebeb6ef344b81b368f4c961a9c26607a8e4e4e99a585ac1a8d4eff47308",
+   "duration": 54.891,
+   "sha256": "937d9bad99d916264c1530786a8798c611a4bf1878073b520bf628ef2fa97fa9",
+   "take": "6c0471e438ff23c4b80a2c54d2b2e763ec28efeb029cd9b01fe8c4e1b1eff30f",
    "paragraphs": [
     {
      "text": "In November 2025, he went public. He called the Regera a crapshow. He said other owners were telling him the same thing. He'd also ordered a newer model, a Jesko, and it was late, and he wanted it.",
@@ -83,22 +83,22 @@
     {
      "text": "The boss answered him, himself, on video. His name's Christian von Koenigsegg. He said the car had come from another dealer, it had gone three years without a service, and it was missing important updates. He said his team had flown out and done them, for free.",
      "spoken": "The boss answered him, himself, on video. His name's Christian von Kur-nig-seg. He said the car had come from another dealer, it had gone three years without a service, and it was missing important updates. He said his team had flown out and done them, for free.",
-     "seed": 7,
+     "seed": 8,
      "start": 13.034,
-     "duration": 15.275
+     "duration": 15.273
     },
     {
      "text": "Hamilton said it had been stuck at the dealer for two months. The company said it had only just got there. The company said the Jesko wasn't fully paid for. Hamilton said the last payment wasn't due until it was ready to ship.",
      "spoken": "Hamilton said it had been stuck at the dealer for two months. The company said it had only just got there. The company said the Yes-ko wasn't fully paid for. Hamilton said the last payment wasn't due until it was ready to ship.",
      "seed": 7,
-     "start": 28.759,
+     "start": 28.757,
      "duration": 13.368
     },
     {
      "text": "You see the problem. They might both be telling the truth. You can have a car that's been neglected, and have it fixed for nothing, and still be sick of it. And I haven't seen the paperwork from either of them.",
      "spoken": "You see the problem. They might both be telling the truth. You can have a car that's been neglected, and have it fixed for nothing, and still be sick of it. And I haven't seen the paperwork from either of them.",
      "seed": 7,
-     "start": 42.577,
+     "start": 42.575,
      "duration": 12.316
     }
    ]
@@ -106,7 +106,7 @@
   {
    "scene": "04-it-gets-better",
    "file": "04-it-gets-better.flac",
-   "start": 123.795,
+   "start": 123.793,
    "duration": 43.094,
    "sha256": "bc647cd8c31ee039e0db543d71c5157c554a8ff9a1f85983da035e50779af114",
    "take": "5a5531c61d6f4b84c71557fa807da5a19ef980ad491ede93e2bca96c2541ae55",
@@ -144,10 +144,10 @@
   {
    "scene": "05-the-second-car",
    "file": "05-the-second-car.flac",
-   "start": 167.689,
-   "duration": 70.95,
-   "sha256": "233aebf44154f625f585c8a2cd20de9247f74689949f6b5816d57e2c2132556d",
-   "take": "9fe0984d7ef0dafd30cf58e3aba1e3d620ede78ce7a9f8d2eeee872bc78a662a",
+   "start": 167.687,
+   "duration": 70.772,
+   "sha256": "febc8277d8e7f817e6a917bd52ebf5ddc81a8d079c5c2d8ad0d81aa9b33d223f",
+   "take": "12e2ea268c175a32ff026737f4706fc0ac901ca357971df7fc07f4f14e5fc60c",
    "paragraphs": [
     {
      "text": "This one was from 2021. You'll hear two prices for it. Three million US dollars is roughly what people ask for one, and it's the number in the videos. Two point two is what he says he actually paid. And he said straight away that he was going to destroy it, and then rebuild it the way he thinks it should have been made.",
@@ -159,36 +159,36 @@
     {
      "text": "He handed it over to a YouTuber called WhistlinDiesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him, for two days.",
      "spoken": "He handed it over to a YouTuber called Whistling Diesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him, for two days.",
-     "seed": 7,
+     "seed": 8,
      "start": 19.833,
-     "duration": 10.915
+     "duration": 10.737
     },
     {
      "text": "There were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because they said that's forty thousand dollars.",
      "spoken": "There were two rules. Don't crack the carbon fibre tub, which is the middle of the car, that everything bolts to. And don't break the windscreen, because they said that's forty thousand dollars.",
      "seed": 7,
-     "start": 31.197,
+     "start": 31.019,
      "duration": 11.388
     },
     {
      "text": "Then they took it into a field. It overheated, because the vents filled up with grass. They drove it over a giant speed bump, in both directions, and wrecked the front suspension. They ran it flat out on stands, until the exhaust caught fire.",
      "spoken": "Then they took it into a field. It overheated, because the vents filled up with grass. They drove it over a giant speed bump, in both directions, and wrecked the front suspension. They ran it flat out on stands, until the exhaust caught fire.",
      "seed": 7,
-     "start": 43.035,
+     "start": 42.857,
      "duration": 14.27
     },
     {
      "text": "They hit the rear wing about eighty times, and cut it with a saw. And then somebody pressed the button, and it folded itself away.",
      "spoken": "They hit the rear wing about eighty times, and cut it with a saw. And then somebody pressed the button, and it folded itself away.",
      "seed": 7,
-     "start": 57.755,
+     "start": 57.577,
      "duration": 7.683
     },
     {
      "text": "The windscreen didn't make it. Somebody tried to roll over the bonnet, and landed on it.",
      "spoken": "The windscreen didn't make it. Somebody tried to roll over the bonnet, and landed on it.",
      "seed": 7,
-     "start": 65.888,
+     "start": 65.71,
      "duration": 5.062
     }
    ]
@@ -196,7 +196,7 @@
   {
    "scene": "06-what-it-proved",
    "file": "06-what-it-proved.flac",
-   "start": 239.439,
+   "start": 239.259,
    "duration": 38.092,
    "sha256": "6eed196a20e5977067f96bf0182560b3e6e85db8af07ba6ff961aaf2e185a589",
    "take": "8dda0f33132712800e49613857de068e45a32569823e050ce4481acad1b51673",
@@ -227,7 +227,7 @@
   {
    "scene": "07-taking-it-apart",
    "file": "07-taking-it-apart.flac",
-   "start": 278.331,
+   "start": 278.151,
    "duration": 35.612,
    "sha256": "94fdb365a4ea0bbf9e0bf9fa3cf9c4412552fe1a1eaf4eb04a6a641c202d263c",
    "take": "7f520d602df529bb368ba33f2da22e357269619466cd4f78f3026318bfa49767",
@@ -258,7 +258,7 @@
   {
    "scene": "08-the-miata",
    "file": "08-the-miata.flac",
-   "start": 314.743,
+   "start": 314.563,
    "duration": 45.749,
    "sha256": "aad48f0ff480e3f746ae565472f70236dbc21219b6555a6e2b0e8c569dd36bf0",
    "take": "d5ad87300cac49039cd1e7ee74f4c86c63083369f566200ff242d80e62383221",
@@ -296,7 +296,7 @@
   {
    "scene": "09-the-score",
    "file": "09-the-score.flac",
-   "start": 361.292,
+   "start": 361.112,
    "duration": 29.941,
    "sha256": "e2da6766968644d181dc8b89ee9340b911eaefee570a041bc6b5eef85e360ced",
    "take": "4f39e6b5218f23182660868e6fc3b944b2980a08730daf689d6098ab30835c21",

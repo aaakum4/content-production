@@ -1,7 +1,7 @@
 {
  "voice": "better... pls",
  "engine": "omnivoice",
- "duration": 465.871,
+ "duration": 465.984,
  "scenes": [
   {
    "scene": "01-hook",
@@ -31,9 +31,9 @@
    "scene": "02-the-test-drive",
    "file": "02-the-test-drive.flac",
    "start": 23.882,
-   "duration": 61.281,
-   "sha256": "8befb22d337531aa74094f86062eaeed8edd8987dd7dac3bc7eab96bb1a0c1c6",
-   "take": "5fb1f43fd680e0e0726de5d0c401132d28967596c1eca7123e93ffeac7e8e006",
+   "duration": 61.42,
+   "sha256": "34f9e76ceb46f795e1c3fe451f614db7f88d10e0f91627a0145dc725773d7904",
+   "take": "62115243ad280e8a47180f954fea77871ad240e365d8856c2439cda3178bb429",
    "paragraphs": [
     {
      "text": "In May 1992, General Motors was deciding what its next V8 should be. So it took a group of its bosses to a test track, and gave them two black Corvettes to drive. They looked the same. Nobody said what was different.",
@@ -52,22 +52,22 @@
     {
      "text": "The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
      "spoken": "The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
-     "seed": 7,
+     "seed": 8,
      "start": 26.529,
-     "duration": 11.202
+     "duration": 11.341
     },
     {
      "text": "One after another, they picked the second car. It pulled the moment you touched it. The other one was quick too, but you had to rev it first. Then somebody opened the bonnets.",
      "spoken": "One after another, they picked the second car. It pulled the moment you touched it. The other one was quick too, but you had to rev it first. Then somebody opened the bonnets.",
      "seed": 7,
-     "start": 38.181,
+     "start": 38.32,
      "duration": 10.108
     },
     {
      "text": "Neither of those engines was the LS. That didn't exist yet. But when the company designed it from scratch, it kept the rods. That sounds like being stubborn. To see why it wasn't, you have to look at what they do.",
      "spoken": "Neither of those engines was the LS. That didn't exist yet. But when the company designed it from scratch, it kept the rods. That sounds like being stubborn. To see why it wasn't, you have to look at what they do.",
      "seed": 7,
-     "start": 48.739,
+     "start": 48.878,
      "duration": 12.542
     }
    ]
@@ -75,7 +75,7 @@
   {
    "scene": "03-how-it-breathes",
    "file": "03-how-it-breathes.flac",
-   "start": 85.963,
+   "start": 86.102,
    "duration": 58.692,
    "sha256": "8898dcc8ff210066aab841f47138ff66b122913b507d0cfd4ed48e4b2f09130a",
    "take": "7fd06c79ca7febe01bb1ed106bda2287ee54c3c85c879485409ba81a7b53ba6a",
@@ -120,7 +120,7 @@
   {
    "scene": "04-the-trick",
    "file": "04-the-trick.flac",
-   "start": 145.455,
+   "start": 145.594,
    "duration": 65.554,
    "sha256": "dd0fb33b1137fa4de285776dd458af18c29fe39dd875e3bbbec4a814b813118a",
    "take": "46e759ddef7b41f811dcc536a124d74de5a418703b051cbe0f2e55e7db380af4",
@@ -172,7 +172,7 @@
   {
    "scene": "05-the-bottom-end",
    "file": "05-the-bottom-end.flac",
-   "start": 211.809,
+   "start": 211.948,
    "duration": 35.891,
    "sha256": "eac65f4ecba15819ae4b87d60b7cba553977334b061093fe362677d56a5aaef1",
    "take": "b84319c8a7fb318ddb0f6e6dd5d1b30689d063fb200c0f62c8f8903f37009f62",
@@ -210,10 +210,10 @@
   {
    "scene": "06-everywhere",
    "file": "06-everywhere.flac",
-   "start": 248.5,
-   "duration": 45.107,
-   "sha256": "a25319296e8ebeb7eec6c329ff7e7120c3b4f0713799eedfaa821dac47ac040f",
-   "take": "b8b932cd843c6dd1b7c642a0494c9b53c7d55542966b43e7cedd2050cc331394",
+   "start": 248.639,
+   "duration": 45.081,
+   "sha256": "5e310b03bb87c1044b9089344857a816a398b18e43751213d5bfe5f319090a0d",
+   "take": "f4fd6b38be86bc16105a9d87339bfb23cb7613bcc20653d18721228f3e97dd01",
    "paragraphs": [
     {
      "text": "So it was small, light and tough. But plenty of good engines never get swapped into anything. This one had something better going for it. They put it in everything.",
@@ -232,15 +232,15 @@
     {
      "text": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
      "spoken": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
-     "seed": 7,
+     "seed": 8,
      "start": 20.668,
-     "duration": 10.677
+     "duration": 10.651
     },
     {
      "text": "Because they're one family, a lot of the parts swap between them. So somebody makes the mounts for your car, somebody makes the wiring, and whatever goes wrong with yours has already gone wrong for a thousand other people.",
      "spoken": "Because they're one family, a lot of the parts swap between them. So somebody makes the mounts for your car, somebody makes the wiring, and whatever goes wrong with yours has already gone wrong for a thousand other people.",
      "seed": 7,
-     "start": 31.794,
+     "start": 31.768,
      "duration": 13.313
     }
    ]
@@ -248,7 +248,7 @@
   {
    "scene": "07-australia",
    "file": "07-australia.flac",
-   "start": 294.407,
+   "start": 294.52,
    "duration": 44.911,
    "sha256": "4ff711bb2c19a6c56dad52bed8320f80bd1be6bebefe33169b1aae19d3786aa8",
    "take": "a3923970e1dbbd4b8be91a98d0cf507de3926121772a190a8052478912c7ebda",
@@ -279,7 +279,7 @@
   {
    "scene": "08-how-much",
    "file": "08-how-much.flac",
-   "start": 340.118,
+   "start": 340.231,
    "duration": 52.976,
    "sha256": "94bc51dcbcc9145114ac3fe313e1fc5ef371a4cba5f2ec2b7fc60306ba382f50",
    "take": "96a4a4bf554a68dd3f03b45b8853ec5af6e6a9ea71416dc3fe60dbac12c87a00",
@@ -317,7 +317,7 @@
   {
    "scene": "09-what-breaks",
    "file": "09-what-breaks.flac",
-   "start": 393.894,
+   "start": 394.007,
    "duration": 48.816,
    "sha256": "e0cdaebe9c835c58efd2fae071834ab67c7c8f0731b67a18ac3b42b6bebc3175",
    "take": "fed20a70501ae0a4094cd181ad94ddc4b3e4a7c89c83e9e8b0da9bf450bdc284",
@@ -355,7 +355,7 @@
   {
    "scene": "10-why-it-won",
    "file": "10-why-it-won.flac",
-   "start": 443.51,
+   "start": 443.623,
    "duration": 22.361,
    "sha256": "7f28f425c0ca1bc0423bea6bac56d3082f7531a19c4d82f45dfec2b98b5668b5",
    "take": "1ab0ca216c1b2fa22da4626300f838b33b098b59dea73a1f7f4d2175643fc137",
