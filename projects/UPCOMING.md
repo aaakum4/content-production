@@ -22,6 +22,8 @@ Everything else below goes to a second chat: see [HANDOFF.md](HANDOFF.md).
 
 ## Long form
 
+Any new idea added here needs enough material for over 8 minutes. The videos below were written before that rule.
+
 Suggested order.
 
 | # | Video | Sourced lines | Free media | Main thing left |

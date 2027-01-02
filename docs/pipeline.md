@@ -34,6 +34,8 @@ All of these are built, for long videos and upright Shorts.
   (such as `?` and `:`) are left out. The download is a zip named by the title, holding `<Title>.mp4`, `<Title>.srt`,
   `<Title> - Thumbnail A.png`, `<Title> - Thumbnail B.png`, `<Title> - Upload details.txt` and a `Checks` folder.
 - Upright videos start with `short-`, or `story-` for Roblox and Reddit story reels, which also need thumbnails.
+- `publish.md` always stays in the project folder, as well as being copied into the download as `<Title> - Upload details.txt`.
+- New long videos must be over 8 minutes long, from 2 January 2027. Earlier ones keep their length.
 - Photos come from the library in `assets/library/`. Only public domain, CC0 and CC BY are used.
 - No music. Sound effects are generated from the numbers on screen, so nothing needs a licence
   and no audio files are stored. They sit under the narration and dip while he speaks.

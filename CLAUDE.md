@@ -9,7 +9,7 @@ The goal is to create genuinely engaging, high-quality videos rather than generi
 
 ## Working principles
 - Prioritise quality, originality, accuracy and audience value.
-- Do not pad videos to reach an arbitrary duration.
+- Long-form videos must run over 8 minutes. Get there with more substance, never with padding.
 - Use research and storytelling to make videos interesting.
 - Treat reference videos as style and technique inspiration only.
 - Never copy scripts, footage, audio, branding or distinctive creative work.
@@ -47,6 +47,8 @@ A video is not finished until its project folder in this repository holds both o
   "Titles and thumbnails" in `.agents/rules/style-guide.md`, then run `python3 tools/video/thumbnail.py <name>` and look at both.
   Long videos and Roblox or Reddit **story reels** need them. Engineering and science Shorts need none.
 - `publish.md`, with a curiosity-driven title on the `**Title:**` line, other titles, description with chapters and credits, tags and settings.
+  It always stays in the project folder on GitHub, also after the video is uploaded. The copy in the download is an extra,
+  never a replacement: don't delete, move or ignore the one in the folder.
 
 Every video goes straight from its hook into the content. Never introduce the channel, its name or its creator, on screen
 or out loud: no intro, no logo, no title card, no name card. This holds for every video, long or short.
@@ -57,8 +59,13 @@ download holds the video, captions, both thumbnails and the upload details. Neve
 Narration is checked twice, and every correction is checked twice again, before a final render. Follow the
 `narration` skill and report what was flagged, even when nothing needed changing.
 
-Single-topic videos stay under 10 minutes. 3D models follow "3D finish" in `.agents/rules/style-guide.md`: real
-measurements, real photos beside them, and the owner's approval before they go into scenes.
+**Every new long-form video must be over 8 minutes long**, measured on the finished video. Single-topic videos stay under
+10 minutes, so aim for about 9. Check the length at the script stage, again after voicing, and tell the owner what it is.
+This covers every long video whose script was started after 2 January 2027. Earlier ones keep their length. Shorts and
+reels are not affected. See "How long" in the `make-video` skill.
+
+3D models follow "3D finish" in `.agents/rules/style-guide.md`: real measurements, real photos beside them, and the
+owner's approval before they go into scenes.
 
 Make both thumbnails and `publish.md` without being asked, and send the owner both thumbnails along with the video.
 

@@ -31,7 +31,7 @@ You're working on my YouTube channel. Everything is in my GitHub repo: https://g
 - Reddit-style and Roblox-style stories: read `references/shorts/stories.md`. The plots are in my private research doc, which that page links to. Keep the plots out of the repo, because it's public, and give me those scripts in the chat
 
 **Rules for every script**
-- Long videos stay under 10 minutes, which is about 1,750 words. Don't pad: 900 to 1,300 words is normal. Shorts are 110 to 180 words, and Reddit stories 150 to 220.
+- New long videos must be over 8 minutes and under 10, which is 1,700 to 1,850 words. Add substance, never padding. The five videos above were written before this rule and keep their length. Shorts are 110 to 180 words, and Reddit stories 150 to 220.
 - Save each one as `projects/<folder>/script.md`: a `# Title`, then `## 01-name` sections. Put a `>` line before every paragraph saying what's on screen.
 - Open on a claim or a question. Short, plain sentences that sound like a person talking. The last line answers the first.
 - The research mostly came from search previews. Open every source again before you use a fact, and leave out anything you can't back up.

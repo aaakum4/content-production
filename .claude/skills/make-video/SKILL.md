@@ -16,14 +16,17 @@ Each step ends with files in `projects/<name>/`. **Stop for the owner's approval
    two different thumbnails now. If they are not interesting, change the idea. **Approval.**
 2. **Research.** `claims.csv` with `claim,source_url,checked`. Use at least two good sources for
    anything technical. A claim without a source stays out of the script.
-3. **Script.** `script.md`, with a `>` line saying what is on screen for every paragraph. **Approval.**
+3. **Script.** `script.md`, with a `>` line saying what is on screen for every paragraph. Long-form must come
+   out over 8 minutes: count the words and see "How long" below. **Approval.**
 4. **Find visuals.** Search open footage first and log it in `credits.csv`. If a 3D model is a main part of the video,
    write `model.md` and follow "3D finish" in the style guide. **Approval** of the model before any scene uses it.
-5. **Narration.** `narration` skill.
+5. **Narration.** `narration` skill. Add up the real length afterwards. If a long video is 8 minutes or less, go back to
+   the script before building scenes.
 6. **Build scenes** to `timings.json`, then a preview. **Approval.** The first scene is the hook. Never add an
    intro, logo, title card or name card, and never introduce the channel or its creator.
 7. **Final render, then publishing details:** title, description with chapters, credits and
-   three hashtags, tags (under 500 characters), and "AI use" set to Yes, saved as `publish.md`. Then two different
+   three hashtags, tags (under 500 characters), and "AI use" set to Yes, saved as `publish.md`, which stays in the
+   project folder for good. Then two different
    thumbnail designs in `thumbnail.json`, following "Titles and thumbnails" in the style guide. Run
    `tools/video/thumbnail.py <name>` and look at both at phone size. Push them all. The final download holds everything
    for the upload, named by the title. Shorts need no thumbnails, except Roblox and Reddit story reels (`story-...`).
@@ -69,14 +72,24 @@ The builder adds the page, fonts, colours and timeline (`tools/video/kit.css`, `
   one in `credits.csv`.
 - Pushing scenes to `main` builds a draft. Look at the overview picture and report before sharing it.
 
+## How long
+
+**Every new long-form video must be over 8 minutes long.** The owner set this on 2 January 2027, for every long video whose
+script was started after that day. Shorts and reels are not affected.
+
+- **Single-topic videos** (a car, a race, a story, one engine): over 8 and under 10 minutes.
+- **Deep mechanism series** like Powertrain: over 8 and up to 20 minutes, using the order below.
+
+Finished videos run at 187 to 202 words a minute. Write 1,700 to 1,850 words for a single-topic video, which is about 9 minutes.
+Under 1,650 words is too close to 8 minutes to be safe.
+
+Never reach 8 minutes by padding, repeating or slowing down. If a script is short, research more: another question the viewer
+would ask, the other side of the story, what happened next, a worked example. If the subject still can't fill 8 good minutes,
+tell the owner and suggest a wider angle or a Short instead.
+
 ## How deep to go
 
-Length is set by what the subject needs, and never padded:
-
-- **Single-topic videos** (a car, a race, a story, one engine): under 10 minutes.
-- **Deep mechanism series** like Powertrain: up to 20 minutes, using the order below.
-
-The narrator speaks about 182 words a minute, so 10 minutes is about 1,750 words. For the deep series, take the viewer down in this order:
+For the deep series, take the viewer down in this order:
 
 1. **The simple version.** Someone who knows nothing understands the whole idea by about the
    halfway point. Say plainly that they now understand how it works.
