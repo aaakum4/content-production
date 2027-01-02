@@ -52,11 +52,11 @@
   },
   {
    "paragraph": "07-imola.3",
-   "level": "fix",
-   "fix": [
+   "level": "listen",
+   "fix": [],
+   "listen": [
     "“sport is” heard as “sports”"
    ],
-   "listen": [],
    "script": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sport's doctor, Sid Watkins, said that Senna cried on his shoulder.",
    "heard": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",
    "heard_again": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",

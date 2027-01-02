@@ -61,10 +61,14 @@ def spoken(text, normalise):
     """The words of a text, without differences that cannot be heard."""
     text = re.sub(r"[$£€¥]", "", text.lower()).replace("%", " percent")
     text = re.sub(r"(?<=\d)(?=mm|km)", " ", text)
+    text = re.sub(r"\b(?!(?:he|she|it|that|there|here|what|who|where|how|let)\b)(\w+)(?:'s|’s|s'|s’)(?!\w)", r"\1s", text)  # sport's, sports and sports' sound the same
     for one, other in SAME.items():
         text = re.sub(rf"(?<!\w){re.escape(one)}(?!\w)", other, text)
     # A sentence at a time, or "Three hundred. Three fifty." becomes one number.
-    return [word for part in re.split(r"(?<=[.?!])\s+", text) for word in re.sub(r"[$£€¥]", "", normalise(part)).split()]
+    words = [word for part in re.split(r"(?<=[.?!])\s+", text) for word in re.sub(r"[$£€¥]", "", normalise(part)).split()]
+    # "ten to twenty thousand" is often written 10,000 to 20,000
+    return [re.sub(r"000$", "", word) if words[i + 1:i + 2] == ["to"] and re.fullmatch(r"\d+000", "".join(words[i + 2:i + 3])) else word
+            for i, word in enumerate(words)]
 
 
 def differences(expected, heard):
@@ -95,6 +99,7 @@ def compare(text, first, second, normalise, names):
         first, second = pattern.sub(name, first), pattern.sub(name, second)
     expected = spoken(text, normalise)
     called = {word for name in names for word in normalise(name).split()}
+    called |= {word + "s" for word in called}  # Lauda's
     one, two = (differences(expected, spoken(said, normalise)) for said in (first, second))
 
     def meets(x, y):

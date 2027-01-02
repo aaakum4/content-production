@@ -31,6 +31,8 @@ Keep paragraphs to one to four sentences. Write numbers and units the way they s
    - Skipped or garbled: `narrate.py projects/<name> --retake 02-friction.1`, then repeat from step 3.
    - Only heard differently: ask the user to listen to that line, then add it to
      `voice/accepted.csv` (`paragraph,heard,reason`, with `heard` copied from `timings.json`).
+     If the owner hands that decision to you, accept only lines whose meaning is unchanged, and write in `reason` who decided
+     and that nobody listened. Anything that sounds wrong is voiced again.
 6. **After any correction, check again, then check everything.** A new take goes through both checks
    by itself when it is pushed. Repeat steps 2 to 5 until no `fix` is left and every `listen` is
    explained. Then run "Check narration" by hand with the project's name, which checks the whole
