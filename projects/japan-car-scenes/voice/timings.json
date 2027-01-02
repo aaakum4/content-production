@@ -22,7 +22,8 @@
    "listen": [],
    "script": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They'd joined up to get away from all that, and it turned out to be full of it.",
    "heard": "They said that young people didn't want the strict rules or to be told what to do by whoever was above them. They joined up to get away from all that and it turned out to be full of it.",
-   "heard_again": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They joined up to get away from all that, and it turned out to be full of it."
+   "heard_again": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They joined up to get away from all that, and it turned out to be full of it.",
+   "heard_third": "They said that young people didn't want the strict rules, or to be told what to do by whoever was above them. They joined up to get away from all that, and it turned out to be full of it."
   },
   {
    "paragraph": "05-ten-friends.2",
@@ -44,7 +45,8 @@
    "listen": [],
    "script": "In 1979, the films stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it.",
    "heard": "In 1979, the film stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around, and a couple of years later, he was running it.",
-   "heard_again": "In 1979, the film stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it."
+   "heard_again": "In 1979, the film stopped. The club more or less fell apart, because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it.",
+   "heard_third": "In 1979, the film stopped. The club more or less fell apart because there was nothing left for it to do. Tajima stuck around. And a couple of years later, he was running it."
   },
   {
    "paragraph": "07-the-club.3",
@@ -55,7 +57,8 @@
    "listen": [],
    "script": "It grew to about three thousand members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
    "heard": "It grew at about 3,000 members and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times and that once the police had to guard his house.",
-   "heard_again": "It grew at about 3,000 members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house."
+   "heard_again": "It grew at about 3,000 members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house.",
+   "heard_third": "It grew at about 3,000 members, and they were a handful. He'd get calls from drivers who'd been arrested. He says he was nearly killed three times, and that once, the police had to guard his house."
   },
   {
    "paragraph": "07-the-club.4",
@@ -66,7 +69,8 @@
    "listen": [],
    "script": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He's said that they filled them with food, and left that same night.",
    "heard": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He said that they filled them with food and left that same night.",
-   "heard_again": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He said that they filled them with food and left that same night."
+   "heard_again": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He said that they filled them with food and left that same night.",
+   "heard_third": "Then, in January 1995, an earthquake hit Kobe. Thousands of people died. He had trucks, and he had drivers in every corner of the country. He said that they filled them with food and left that same night."
   },
   {
    "paragraph": "08-the-fans.2",
@@ -80,7 +84,8 @@
    ],
    "script": "They call them itasha. It means painful car. It's painful to look at, and it's painful to pay for, and that's the owners' joke, not mine. If you liked that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
    "heard": "They call them eetasha. It means painful car. It's painful to look at and it's painful to pay for and that's the owner's joke, not mine. If you like that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
-   "heard_again": "They call them e-tasha. It means painful car. It's painful to look at, and it's painful to pay for. And that's the owner's joke, not mine. If you like that stuff, you were supposed to keep quiet about it. They put it on the bonnet."
+   "heard_again": "They call them e-tasha. It means painful car. It's painful to look at, and it's painful to pay for. And that's the owner's joke, not mine. If you like that stuff, you were supposed to keep quiet about it. They put it on the bonnet.",
+   "heard_third": "They call them e-tasha. It means painful car. It's painful to look at, and it's painful to pay for. And that's the owner's joke, not mine. If you like that stuff, you were supposed to keep quiet about it. They put it on the bonnet."
   },
   {
    "paragraph": "09-the-truck.1",
@@ -91,18 +96,8 @@
    "listen": [],
    "script": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He's said that it cost about thirty million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.",
    "heard": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting with bamboo growing around it. He said that it cost about 30 million yen to fix and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films to get them right.",
-   "heard_again": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He said that it cost about 30 million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right."
-  },
-  {
-   "paragraph": "10-new-years-day.1",
-   "level": "fix",
-   "fix": [
-    "“all right” heard as “alright”"
-   ],
-   "listen": [],
-   "script": "So, New Year's Day, 2024. Back in that noodle shop. Tajima goes home, puts the television on, and rings a man he knows up there. The man's all right. His house is gone.",
-   "heard": "So, New Year's Day, 2024. Back in that noodle shop, Tajima goes home, puts the television on, and rings a man he knows up there. The man's alright. His house is gone.",
-   "heard_again": "So, New Year's Day, 2024. Back in that noodle shop, Tajima goes home, puts the television on, and rings a man he knows up there. The man's alright. His house is gone."
+   "heard_again": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He said that it cost about 30 million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right.",
+   "heard_third": "In 2014, Tajima managed to buy the real truck. The one from the films. It had been sitting outside for years, rusting, with bamboo growing around it. He said that it cost about 30 million yen to fix, and that he put up his life insurance to do it. He even found the man who'd done the paintings for the films, to get them right."
   },
   {
    "paragraph": "10-new-years-day.5",
@@ -124,7 +119,8 @@
    "listen": [],
    "script": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey. But he's spent about fifty years making sure that it isn't.",
    "heard": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey. But he spent about 50 years making sure that it isn't.",
-   "heard_again": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey, but he spent about 50 years making sure that it isn't."
+   "heard_again": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey, but he spent about 50 years making sure that it isn't.",
+   "heard_third": "The kid with the lights on his bike wanted somebody to come over. And it might still say on that roof that it's a lonely journey, but he spent about 50 years making sure that it isn't."
   }
  ],
  "scenes": [

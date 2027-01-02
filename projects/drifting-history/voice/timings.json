@@ -48,14 +48,15 @@
   },
   {
    "paragraph": "04-the-mountain.4",
-   "level": "fix",
-   "fix": [
+   "level": "listen",
+   "fix": [],
+   "listen": [
     "“is” heard as “nothing”"
    ],
-   "listen": [],
    "script": "What saved him was a magazine editor, called Daijiro Inada, who got people to speak up for him. He kept his licence. But he's said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back.",
    "heard": "What saved him was a magazine editor called Dai Jiro Inada who got people to speak up for him. He kept his license, but he said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back.",
-   "heard_again": "What saved him was a magazine editor called Daijiro Inada who got people to speak up for him. He kept his license, but he said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back."
+   "heard_again": "What saved him was a magazine editor called Daijiro Inada who got people to speak up for him. He kept his license, but he said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back.",
+   "heard_third": "What saved him was a magazine editor called Daijiro Inada who got people to speak up for him. He kept his license, but he's said to have signed a promise that he wouldn't drive like that on the mountain again. Remember the editor. He comes back."
   },
   {
    "paragraph": "05-the-cost.2",
@@ -90,7 +91,8 @@
    "listen": [],
    "script": "Then they swap, and do it again. The judges compare the two leads, and the two chases, and pick who was better. Spin, or stop sliding, and you can score nothing for that run.",
    "heard": "Then they swap and do it again. The judges compare the two leads and the two chases, and pick who is better. Spin or stop sliding, and you can score nothing for that run.",
-   "heard_again": "Then they swap and do it again. The judges compare the two leads and the two chases and pick who is better, spin or stop sliding, and you can score nothing for that run."
+   "heard_again": "Then they swap and do it again. The judges compare the two leads and the two chases and pick who is better, spin or stop sliding, and you can score nothing for that run.",
+   "heard_third": "Then they swap and do it again. The judges compare the two leads and the two chases and pick who is better, spin or stop sliding, and you can score nothing for that run."
   },
   {
    "paragraph": "09-back-to-the-mountain.1",

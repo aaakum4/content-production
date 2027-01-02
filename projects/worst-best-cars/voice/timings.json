@@ -38,40 +38,14 @@
   },
   {
    "paragraph": "04-the-bill.2",
-   "level": "fix",
-   "fix": [
-    "“brakes” heard as “breaks”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
-    "“11500 us dollars” heard as “$11500”",
-    "“34000” heard as “$34000”",
-    "“47000” heard as “$47000”"
+    "“us dollars” heard as “nothing”"
    ],
    "script": "The first four years are included. After that, a normal yearly service is eleven and a half thousand US dollars. Every four years there's a big one, and that's thirty four thousand. New brakes are forty seven thousand.",
    "heard": "The first four years are included. After that, a normal yearly service is 11,500 US dollars. Every four years, there's a big one, and that's 34,000. New breaks are 47,000.",
    "heard_again": "The first four years are included. After that, a normal yearly service is $11,500. Every four years, there's a big one, and that's $34,000. New breaks are $47,000."
-  },
-  {
-   "paragraph": "04-the-bill.4",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [],
-   "script": "And if something really goes wrong, a gearbox is a hundred and eighty five thousand. An engine is eight hundred and fifty six thousand, four hundred and six. I like the six.",
-   "heard": "And if something really goes wrong, a gearbox is 185,000. An engine is 856,406. I like the six.",
-   "heard_again": "And if something really goes wrong, a gearbox is 185,000. An engine is 856,406. I like the six."
-  },
-  {
-   "paragraph": "04-the-bill.5",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [],
-   "script": "To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost a hundred and fifty thousand euros. He says they're twenty five thousand each. Which is the only time that's ever been good news.",
-   "heard": "To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost 150,000 euros. He says they're 25,000 each, which is the only time that's ever been good news.",
-   "heard_again": "To be fair, Bugatti's boss says a lot of the prices online are wrong. People were saying a pair of headlights cost 150,000 euros. He says they're 25,000 each, which is the only time that's ever been good news."
   },
   {
    "paragraph": "05-the-tyres.2",
@@ -109,13 +83,10 @@
   },
   {
    "paragraph": "08-the-one-that-was-used.2",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
-    "“chiron” heard as “she ron”",
-    "“kilometers” heard as “km”"
+    "“chiron” heard as “she ron”"
    ],
    "script": "But there's one Chiron I can't argue with. Pictures of it went round in January 2026, with a hundred and seventy five thousand kilometres on the clock. That's more than four times around the world.",
    "heard": "But there's one she-ron I can't argue with. Pictures of it went round in January 2026 with 175,000 km on the clock. That's more than four times around the world.",

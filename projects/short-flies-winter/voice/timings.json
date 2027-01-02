@@ -4,14 +4,15 @@
  "review": [
   {
    "paragraph": "01-reel.4",
-   "level": "fix",
-   "fix": [
+   "level": "listen",
+   "fix": [],
+   "listen": [
     "“wait it” heard as “weighted”"
    ],
-   "listen": [],
    "script": "Ordinary house flies do it differently. Where it's properly cold, most of them wait it out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
    "heard": "Ordinary house flies do it differently, where it's properly cold, most of them weighted out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
-   "heard_again": "Ordinary house flies do it differently. Where it's properly cold, most of them weighted out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure."
+   "heard_again": "Ordinary house flies do it differently. Where it's properly cold, most of them weighted out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure.",
+   "heard_third": "Ordinary house flies do it differently. Where it's properly cold, most of them wait it out as maggots, or as a sealed brown case, in something warm and rotten. Usually manure."
   }
  ],
  "scenes": [

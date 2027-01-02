@@ -25,17 +25,6 @@
    "heard_again": "Here's why drivers are obsessed with it. This is the big northern loop, the Nordschleife, as it is today. Just under 21 kilometers."
   },
   {
-   "paragraph": "03-one-lap.3",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [],
-   "script": "Officially, it has seventy three corners. Plenty of drivers will tell you it's over a hundred and fifty, and they're not wrong either. It depends where you think one stops and the next one starts.",
-   "heard": "Officially, it has 73 corners. Plenty of drivers will tell you it's over 150, and they're not wrong either. It depends where you think one stops and the next one starts.",
-   "heard_again": "Officially, it has 73 corners. Plenty of drivers will tell you it's over 150, and they're not wrong either. It depends where you think one stops and the next one starts."
-  },
-  {
    "paragraph": "03-one-lap.4",
    "level": "listen",
    "fix": [],
@@ -57,17 +46,6 @@
    "script": "So, Niki Lauda. In 1975, this track was nearly twenty three kilometres long, and he went round it in under seven minutes. Nobody else ever did that on the full circuit. Not once.",
    "heard": "So, Nicky Loda. In 1975, this track was nearly 23 kilometers long, and he went around it in under 7 minutes. Nobody else ever did that on the full circuit. Not once.",
    "heard_again": "So, Niki Loda. In 1975, this track was nearly 23 kilometers long, and he went round it in under 7 minutes. Nobody else ever did that on the full circuit. Not once."
-  },
-  {
-   "paragraph": "04-the-man-who-mastered-it.2",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [],
-   "script": "He averaged a hundred and ninety six kilometres an hour. On a mountain road, with trees.",
-   "heard": "He averaged 196 kilometers an hour on a mountain road with trees.",
-   "heard_again": "He averaged 196 kilometers an hour on a mountain road with trees."
   },
   {
    "paragraph": "05-the-vote.3",
@@ -124,7 +102,8 @@
    "listen": [],
    "script": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving round the rest of the lap would have taken far too long.",
    "heard": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving around the rest of the lap would have taken far too long.",
-   "heard_again": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving around the rest of the lap would have taken far too long."
+   "heard_again": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving around the rest of the lap would have taken far too long.",
+   "heard_third": "It was exactly what he'd warned them about. He was out at the back, and help was a long way off. According to one of the other drivers, they had to talk the ambulance into going the wrong way down the track, because driving around the rest of the lap would have taken far too long."
   },
   {
    "paragraph": "07-it-should-have-closed.1",
@@ -137,7 +116,8 @@
    ],
    "script": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lauda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
    "heard": "Formula One didn't walk away that day. It took until March 1977, when the driver's own representatives came back, inspected the track, and decided that was it. Lotus Crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door.",
-   "heard_again": "Formula One didn't walk away that day. It took until March 1977, when the driver's own representatives came back, inspected the track, and decided that was it. Lotus crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door."
+   "heard_again": "Formula One didn't walk away that day. It took until March 1977, when the driver's own representatives came back, inspected the track, and decided that was it. Lotus crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door.",
+   "heard_third": "Formula One didn't walk away that day. It took until March 1977 when the driver's own representatives came back, inspected the track, and decided that was it. Lotus crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door."
   },
   {
    "paragraph": "09-he-was-right.1",

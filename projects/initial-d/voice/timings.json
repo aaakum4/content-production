@@ -3,17 +3,6 @@
  "checks": 2,
  "review": [
   {
-   "paragraph": "01-hook.1",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [],
-   "script": "This car has about a hundred and thirty horsepower. People pay extra for it, because of an anime.",
-   "heard": "This car has about 130 horsepower. People pay extra for it because of an anime.",
-   "heard_again": "This car has about 130 horsepower. People pay extra for it because of an anime."
-  },
-  {
    "paragraph": "03-the-real-car.1",
    "level": "listen",
    "fix": [],
@@ -34,17 +23,6 @@
    "script": "The driving was real, too. There was a racing driver called Keiichi Tsuchiya, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.",
    "heard": "The driving was real, too. There was a racing driver called Keiichi Tsuchiya, who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video.",
    "heard_again": "The driving was real, too. There was a racing driver called Keichi Tsuchiya who got famous for sliding one of these down a mountain. That's a whole story of its own, and I've told it in another video."
-  },
-  {
-   "paragraph": "04-the-real-driver.2",
-   "level": "fix",
-   "fix": [
-    "“adviser” heard as “advisor”"
-   ],
-   "listen": [],
-   "script": "When they turned the comic into an anime, he was an adviser on it. He's even in it. So it's a made up story, but a lot of the driving isn't. Even a rally driver has praised how real it is.",
-   "heard": "When they turned the comic into an anime, he was an advisor on it. He's even in it. So it's a made-up story. But a lot of the driving isn't. Even a rally driver has praised how real it is.",
-   "heard_again": "When they turned the comic into an anime, he was an advisor on it. He's even in it. So it's a made-up story, but a lot of the driving isn't. Even a rally driver has praised how real it is."
   },
   {
    "paragraph": "04-the-real-driver.3",
@@ -128,10 +106,8 @@
   },
   {
    "paragraph": "08-the-tofu-car.4",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
     "“nothing” heard as “torque”"
    ],

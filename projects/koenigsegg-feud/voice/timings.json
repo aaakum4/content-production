@@ -14,17 +14,6 @@
    "heard_again": "This man bought a car for a reported 2.2 million US dollars so that somebody could break it."
   },
   {
-   "paragraph": "02-the-first-car.1",
-   "level": "fix",
-   "fix": [
-    "“2nd hand” heard as “secondhand”"
-   ],
-   "listen": [],
-   "script": "The thing most people miss is that there are two cars. His name's Steve Hamilton, he collects supercars, and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old, and second-hand.",
-   "heard": "The thing most people miss is that there are two cars. His name is Steve Hamilton. He collects supercars and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old and secondhand.",
-   "heard_again": "The thing most people miss is that there are two cars. His name's Steve Hamilton. He collects supercars, and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old and secondhand."
-  },
-  {
    "paragraph": "03-the-argument.1",
    "level": "listen",
    "fix": [],
@@ -82,10 +71,8 @@
   },
   {
    "paragraph": "04-it-gets-better.3",
-   "level": "fix",
-   "fix": [
-    "“nought per cent” heard as “0%”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
     "“regera” heard as “rei yera”"
    ],
@@ -135,7 +122,8 @@
    "listen": [],
    "script": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Regeras for a living.",
    "heard": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rijeras for a living.",
-   "heard_again": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living."
+   "heard_again": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living.",
+   "heard_third": "Then they took it to pieces. And this is where it stops looking like revenge. Because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living."
   },
   {
    "paragraph": "08-the-miata.3",
@@ -149,7 +137,8 @@
    ],
    "script": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
    "heard": "And there's a reason that's funny. Christian von Cournigsegg has one. He bought it when he was 19, and he still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior.",
-   "heard_again": "And there's a reason that's funny. Christian von Coeur Nigg Seg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior."
+   "heard_again": "And there's a reason that's funny. Christian von Coeur Nigg Seg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior.",
+   "heard_third": "And there's a reason that's funny. Christian von Kornigsegg has one. He bought it when he was 19, and he still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior."
   },
   {
    "paragraph": "09-the-score.2",

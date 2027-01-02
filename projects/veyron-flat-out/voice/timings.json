@@ -15,21 +15,20 @@
   },
   {
    "paragraph": "01-hook.3",
-   "level": "fix",
-   "fix": [
+   "level": "listen",
+   "fix": [],
+   "listen": [
     "“fuel is” heard as “fuels”"
    ],
-   "listen": [],
    "script": "And fuel's the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about five hundred. Some of them would stop it. A couple of them could kill you.",
    "heard": "and fuels the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about 500. Some of them would stop it. A couple of them could kill you.",
-   "heard_again": "and fuels the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about 500. Some of them would stop it. A couple of them could kill you."
+   "heard_again": "and fuels the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about 500. Some of them would stop it. A couple of them could kill you.",
+   "heard_third": "and fuel's the easy bit. Because when one engineer was handed this car, he was also handed a list of things that were wrong with it. There were about 500. Some of them would stop it. A couple of them could kill you."
   },
   {
    "paragraph": "02-the-promise.1",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
     "“piech” heard as “px”"
    ],
@@ -38,30 +37,17 @@
    "heard_again": "It started with a promise. In 2000, the boss of Volkswagen, Ferdinand PX, stood up at a motor show and told everyone what the new Bugatti would do. 1,001 horsepower in metric. 400 kilometers an hour. And you'd be able to drive it to the opera."
   },
   {
-   "paragraph": "03-problem-one-feed-it.3",
-   "level": "fix",
-   "fix": [
-    "“a” heard as “nothing”"
-   ],
-   "listen": [
-    "“a” heard as “nothing”"
-   ],
-   "script": "So they fixed that. Which is why your gauge is dropping like it is. A hundred litres, and it burns about a hundred and twenty five every hundred kilometres. You do the sum, and it's eighty kilometres. At this speed, that's just under twelve minutes.",
-   "heard": "So they fixed that. Which is why your gauge is dropping like it is. A hundred liters and it burns about 125 every hundred kilometers. You do the sum and it's 80 kilometers. At this speed, that's just under 12 minutes.",
-   "heard_again": "So they fixed that. Which is why your gauge is dropping like it is. 100 liters, and it burns about 125 every 100 kilometers. You do the sum, and it's 80 kilometers. At this speed, that's just under 12 minutes."
-  },
-  {
    "paragraph": "04-problem-two-cool-it.3",
-   "level": "fix",
-   "fix": [
-    "“and” heard as “in”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
-    "“or” heard as “of her”"
+    "“or” heard as “of her”",
+    "“and” heard as “in”"
    ],
    "script": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through.",
    "heard": "Everything ran too hot. A normal car has one of her two radiators. They ended up with 10. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox in the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through.",
-   "heard_again": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox in the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through."
+   "heard_again": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox in the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through.",
+   "heard_third": "Everything ran too hot. A normal car has one or two radiators. They ended up with ten. For the water, for the air coming out of the turbos, for the oil in the engine, the gearbox and the back axle. A lot of what looks like styling on a Veyron is a hole for something to breathe through."
   },
   {
    "paragraph": "07-the-key.1",
@@ -76,11 +62,11 @@
   },
   {
    "paragraph": "08-the-run.2",
-   "level": "fix",
-   "fix": [
-    "“3035375” heard as “300 350 375”"
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“it” heard as “at”"
    ],
-   "listen": [],
    "script": "In April 2005, they turned the key, and sent one down it. Three hundred. Three fifty. Three seventy five, where it used to stop.",
    "heard": "In April 2005, they turned the key and sent one down it. 300 350 375 Where it used to stop.",
    "heard_again": "In April 2005, they turned the key and sent one down at 300, 350, 375, where it used to stop."
@@ -94,7 +80,8 @@
    "listen": [],
    "script": "The tyres. At this speed, every wheel goes round about fifty times a second, and the rubber's trying to tear itself off. They had special ones made, and tested them on equipment that's meant for jet engines.",
    "heard": "The tires. At this speed, every wheel goes around about 50 times a second, and the rubber is trying to tear itself off. They had special ones made and tested them on equipment that's meant for jet engines.",
-   "heard_again": "the tires. At this speed, every wheel goes around about 50 times a second, and the rubber is trying to tear itself off. They had special ones made and tested them on equipment that's meant for jet engines."
+   "heard_again": "the tires. At this speed, every wheel goes around about 50 times a second, and the rubber is trying to tear itself off. They had special ones made and tested them on equipment that's meant for jet engines.",
+   "heard_third": "The tires. At this speed, every wheel goes around about 50 times a second, and the rubber's trying to tear itself off. They had special ones made and tested them on equipment that's meant for jet engines."
   },
   {
    "paragraph": "09-the-last-problem.4",

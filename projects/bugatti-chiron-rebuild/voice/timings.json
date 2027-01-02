@@ -26,17 +26,6 @@
    "heard_again": "It's a Bugatti Chiron poor sport. They made 60. It belongs to Alex González, who makes videos in Miami, and in 2025 he crashed it."
   },
   {
-   "paragraph": "02-the-wreck.4",
-   "level": "fix",
-   "fix": [
-    "“mat” heard as “matt”"
-   ],
-   "listen": [],
-   "script": "He didn't want to send it to France. So Bugatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Mat Armstrong, who's rebuilt a lot of cars that people had given up on.",
-   "heard": "he didn't want to send it to France. So Bugatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Matt Armstrong, who's rebuilt a lot of cars that people had given up on.",
-   "heard_again": "He didn't want to send it to France. So Bugatti reportedly blocked the car's identity number, which meant that no dealer would sell him a part for it. And that's when he called Matt Armstrong, who's rebuilt a lot of cars that people had given up on."
-  },
-  {
    "paragraph": "03-the-other-side.1",
    "level": "listen",
    "fix": [],

@@ -24,7 +24,8 @@
    ],
    "script": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Schumacher was fourth.",
    "heard": "In 1993, neither of them had the best car. Alain Pross did, and he won the title. Senna, second. Schumacher was fourth.",
-   "heard_again": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna, second. Schumacher was fourth."
+   "heard_again": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna, second. Schumacher was fourth.",
+   "heard_third": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna, the second. Schumacher was fourth."
   },
   {
    "paragraph": "06-what-he-heard.2",
@@ -35,7 +36,8 @@
    "listen": [],
    "script": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
    "heard": "he thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
-   "heard_again": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it."
+   "heard_again": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
+   "heard_third": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it."
   },
   {
    "paragraph": "07-imola.2",
@@ -57,7 +59,8 @@
    "listen": [],
    "script": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sport's doctor, Sid Watkins, said that Senna cried on his shoulder.",
    "heard": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",
-   "heard_again": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder."
+   "heard_again": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",
+   "heard_third": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder."
   },
   {
    "paragraph": "07-imola.5",
@@ -102,7 +105,8 @@
    "listen": [],
    "script": "But I don't think you cry like that over a statistic. Senna was the one he'd chased from the start. They were on the same lap, one behind the other, and it never got finished.",
    "heard": "But I don't think you cry like that over a statistic. Senna was the one he chased from the start. They were on the same lap, one behind the other, and it never got finished.",
-   "heard_again": "But I don't think you cry like that over a statistic. Senna was the one he chased from the start. They were on the same lap, one behind the other, and it never got finished."
+   "heard_again": "But I don't think you cry like that over a statistic. Senna was the one he chased from the start. They were on the same lap, one behind the other, and it never got finished.",
+   "heard_third": "But I don't think you cry like that over a statistic. Senna was the one he chased from the start. They were on the same lap, one behind the other, and it never got finished."
   }
  ],
  "scenes": [
