@@ -20,7 +20,7 @@ After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` 
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
-| Bugatti Refused to Help Fix This Car | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267636342/artifacts/18455035717) (78 MB, until 2027-01-16) | [Details](projects/bugatti-chiron-rebuild/publish.md) |
+| Bugatti Refused to Help Fix This Car | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53286239727/artifacts/18460553028) (78 MB, until 2027-01-16) | [Details](projects/bugatti-chiron-rebuild/publish.md) |
 | He Bought a $2.2M Koenigsegg to Destroy It | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267651891/artifacts/18457155221) (106 MB, until 2027-01-16) | [Details](projects/koenigsegg-feud/publish.md) |
 | How Drifting Went From Illegal to a Pro Sport | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267641836/artifacts/18454162624) (90 MB, until 2027-01-16) | [Details](projects/drifting-history/publish.md) |
 | The Anime That Made a Cheap Toyota Expensive | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53271349937/artifacts/18456643306) (111 MB, until 2027-01-16) | [Details](projects/initial-d/publish.md) |
