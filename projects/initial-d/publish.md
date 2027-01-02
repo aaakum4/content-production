@@ -1,7 +1,5 @@
 # Publishing details
 
-Draft. Chapters, photo credits, thumbnail and the info button's time are filled in once the video is built.
-
 **Title:** The Anime That Made a Cheap Toyota Expensive
 
 **Other titles to test**
@@ -15,11 +13,25 @@ Toyota sold a near-identical twin, so we can check how much of the price really 
 
 How drifting went from the mountains to a stadium: LINK TO THE DRIFTING VIDEO
 
-(chapters go here)
+0:00 Intro
+0:08 Hook
+0:32 A boy and some tofu
+1:29 The real car
+2:10 The real driver
+2:45 The twin
+4:08 The tax
+5:08 The other side
+5:41 The tofu car
 
 The narration uses an AI voice, used with permission.
 
-(photo credits go here)
+Photo credits (some are cropped)
+- More Cars, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Trueno_GT_APEX_%E2%80%93_Germany_02.jpg
+- Kansai explorer, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Jusan-Touge,_Nara_and_Osaka01.JPG
+- Public domain and CC0: TTTNIS, crash71100, others, listed in the project, 先従隗始
+
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 #initiald #ae86 #toyota
 
@@ -33,7 +45,7 @@ The narrator says "I've told it in another video", so this video needs a button 
 
 - **Links to:** How Drifting Went From Illegal to a Pro Sport (`projects/drifting-history`)
 - **Video link:** add it here once it is published
-- **When it appears:** section 04, as the narrator says "I've told it in another video". Exact time: add it from the finished video, including the intro
+- **When it appears:** section 04, as the narrator says "I've told it in another video". Time: 2:21, which includes the intro
 
 **Publish the drifting video first.** A card can only link to a public video, and the line says it is already out.
 
@@ -49,7 +61,9 @@ If the drifting video is not public yet, hold this one back, or cut that sentenc
 Cards do not show on videos set as Made for Kids. Guide: https://support.google.com/youtube/answer/6140493
 
 **Settings**
-- Thumbnail: made once the video is built
+- Video: `initial-d-final.mp4`, from the final download
+- Thumbnail: [the-anime-that-made-a-cheap-toyota-expensive-thumbnail.jpg](the-anime-that-made-a-cheap-toyota-expensive-thumbnail.jpg)
+- Captions: upload the `.srt` file from the final download
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Autos & Vehicles
