@@ -1,5 +1,5 @@
 {
- "duration": 465.871,
+ "duration": 465.984,
  "checks": 2,
  "review": [
   {
@@ -16,17 +16,6 @@
    "heard_again": "It's an American V8, which from a family called the LS. This one's the LS2. And here's the odd about it. The basic idea inside was already old-fashioned the day it came out. So why does everybody want one?"
   },
   {
-   "paragraph": "02-the-test-drive.3",
-   "level": "fix",
-   "fix": [
-    "“camshaft” heard as “kimshaft”"
-   ],
-   "listen": [],
-   "script": "The other had the older idea. One camshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
-   "heard": "The other had the older idea. One kimshaft buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955.",
-   "heard_again": "The other had the older idea. One kimshaft, buried down in the middle, working the valves with long metal rods. General Motors had been building V8s like that since 1955."
-  },
-  {
    "paragraph": "02-the-test-drive.5",
    "level": "fix",
    "fix": [
@@ -41,13 +30,12 @@
    "paragraph": "06-everywhere.3",
    "level": "fix",
    "fix": [
-    "“they get” heard as “scare”",
     "“500” heard as “$500”"
    ],
    "listen": [],
    "script": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
-   "heard": "People crash pickups, they rust and scare scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500 US dollars.",
-   "heard_again": "People crash pickups. They rust and you're scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500."
+   "heard": "People crash pickups, they rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500 US dollars.",
+   "heard_again": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500."
   },
   {
    "paragraph": "07-australia.3",
@@ -445,9 +433,9 @@
   {
    "scene": "02-the-test-drive",
    "file": "02-the-test-drive.flac",
-   "sha256": "8befb22d337531aa74094f86062eaeed8edd8987dd7dac3bc7eab96bb1a0c1c6",
+   "sha256": "34f9e76ceb46f795e1c3fe451f614db7f88d10e0f91627a0145dc725773d7904",
    "start": 23.882,
-   "duration": 61.281,
+   "duration": 61.42,
    "words": [
     {
      "word": "In",
@@ -857,131 +845,131 @@
     {
      "word": "The",
      "start": 26.529,
-     "end": 26.669
+     "end": 26.749
     },
     {
      "word": "other",
-     "start": 26.669,
-     "end": 26.829
+     "start": 26.749,
+     "end": 26.969
     },
     {
      "word": "had",
-     "start": 26.829,
-     "end": 27.049
+     "start": 26.969,
+     "end": 27.249
     },
     {
      "word": "the",
-     "start": 27.049,
-     "end": 27.189
+     "start": 27.249,
+     "end": 27.389
     },
     {
      "word": "older",
-     "start": 27.189,
-     "end": 27.549
+     "start": 27.389,
+     "end": 27.609
     },
     {
      "word": "idea.",
-     "start": 27.549,
-     "end": 27.989
+     "start": 27.609,
+     "end": 28.029
     },
     {
      "word": "One",
-     "start": 28.489,
-     "end": 28.689
+     "start": 28.669,
+     "end": 28.969
     },
     {
      "word": "camshaft,",
-     "start": 28.689,
-     "end": 29.249
+     "start": 28.969,
+     "end": 29.629
     },
     {
      "word": "buried",
-     "start": 29.249,
-     "end": 29.769
+     "start": 29.909,
+     "end": 30.049
     },
     {
      "word": "down",
-     "start": 29.769,
-     "end": 30.029
+     "start": 30.049,
+     "end": 30.289
     },
     {
      "word": "in",
-     "start": 30.029,
-     "end": 30.149
+     "start": 30.289,
+     "end": 30.409
     },
     {
      "word": "the",
-     "start": 30.149,
-     "end": 30.229
+     "start": 30.409,
+     "end": 30.509
     },
     {
      "word": "middle,",
-     "start": 30.229,
-     "end": 30.469
+     "start": 30.509,
+     "end": 30.729
     },
     {
      "word": "working",
-     "start": 30.869,
-     "end": 31.209
+     "start": 31.009,
+     "end": 31.329
     },
     {
      "word": "the",
-     "start": 31.209,
-     "end": 31.429
+     "start": 31.329,
+     "end": 31.529
     },
     {
      "word": "valves",
-     "start": 31.429,
-     "end": 31.769
+     "start": 31.529,
+     "end": 31.789
     },
     {
      "word": "with",
-     "start": 31.769,
+     "start": 31.789,
      "end": 32.049
     },
     {
      "word": "long",
      "start": 32.049,
-     "end": 32.389
+     "end": 32.349
     },
     {
      "word": "metal",
-     "start": 32.389,
-     "end": 32.649
+     "start": 32.349,
+     "end": 32.609
     },
     {
      "word": "rods.",
-     "start": 32.649,
-     "end": 33.049
+     "start": 32.609,
+     "end": 33.009
     },
     {
      "word": "General",
-     "start": 33.729,
-     "end": 33.969
+     "start": 33.769,
+     "end": 34.009
     },
     {
      "word": "Motors",
-     "start": 33.969,
-     "end": 34.309
+     "start": 34.009,
+     "end": 34.329
     },
     {
      "word": "had",
-     "start": 34.309,
-     "end": 34.609
+     "start": 34.329,
+     "end": 34.589
     },
     {
      "word": "been",
-     "start": 34.609,
-     "end": 34.789
+     "start": 34.589,
+     "end": 34.749
     },
     {
      "word": "building",
-     "start": 34.789,
-     "end": 35.089
+     "start": 34.749,
+     "end": 35.029
     },
     {
      "word": "V8s",
-     "start": 35.089,
+     "start": 35.029,
      "end": 35.589
     },
     {
@@ -992,387 +980,387 @@
     {
      "word": "that",
      "start": 35.729,
-     "end": 36.049
+     "end": 35.949
     },
     {
      "word": "since",
-     "start": 36.049,
-     "end": 36.289
+     "start": 35.949,
+     "end": 36.129
     },
     {
      "word": "1955.",
-     "start": 36.289,
-     "end": 37.149
+     "start": 36.129,
+     "end": 37.269
     },
     {
      "word": "One",
-     "start": 38.181,
-     "end": 38.401
+     "start": 38.32,
+     "end": 38.54
     },
     {
      "word": "after",
-     "start": 38.401,
-     "end": 38.641
+     "start": 38.54,
+     "end": 38.78
     },
     {
      "word": "another,",
-     "start": 38.641,
-     "end": 39.021
+     "start": 38.78,
+     "end": 39.16
     },
     {
      "word": "they",
-     "start": 39.341,
-     "end": 39.541
+     "start": 39.48,
+     "end": 39.68
     },
     {
      "word": "picked",
-     "start": 39.541,
-     "end": 39.721
+     "start": 39.68,
+     "end": 39.86
     },
     {
      "word": "the",
-     "start": 39.721,
-     "end": 39.901
+     "start": 39.86,
+     "end": 40.04
     },
     {
      "word": "second",
-     "start": 39.901,
-     "end": 40.181
+     "start": 40.04,
+     "end": 40.32
     },
     {
      "word": "car.",
-     "start": 40.181,
-     "end": 40.521
+     "start": 40.32,
+     "end": 40.66
     },
     {
      "word": "It",
-     "start": 41.061,
-     "end": 41.201
+     "start": 41.2,
+     "end": 41.34
     },
     {
      "word": "pulled",
-     "start": 41.201,
-     "end": 41.421
+     "start": 41.34,
+     "end": 41.56
     },
     {
      "word": "the",
-     "start": 41.421,
-     "end": 41.621
+     "start": 41.56,
+     "end": 41.76
     },
     {
      "word": "moment",
-     "start": 41.621,
-     "end": 41.801
+     "start": 41.76,
+     "end": 41.94
     },
     {
      "word": "you",
-     "start": 41.801,
-     "end": 42.021
+     "start": 41.94,
+     "end": 42.16
     },
     {
      "word": "touched",
-     "start": 42.021,
-     "end": 42.221
+     "start": 42.16,
+     "end": 42.36
     },
     {
      "word": "it.",
-     "start": 42.221,
-     "end": 42.561
+     "start": 42.36,
+     "end": 42.7
     },
     {
      "word": "The",
-     "start": 43.021,
-     "end": 43.141
+     "start": 43.16,
+     "end": 43.28
     },
     {
      "word": "other",
-     "start": 43.141,
-     "end": 43.261
+     "start": 43.28,
+     "end": 43.4
     },
     {
      "word": "one",
-     "start": 43.261,
-     "end": 43.421
+     "start": 43.4,
+     "end": 43.56
     },
     {
      "word": "was",
-     "start": 43.421,
-     "end": 43.601
+     "start": 43.56,
+     "end": 43.74
     },
     {
      "word": "quick",
-     "start": 43.601,
-     "end": 43.881
+     "start": 43.74,
+     "end": 44.02
     },
     {
      "word": "too,",
-     "start": 43.881,
-     "end": 44.301
+     "start": 44.02,
+     "end": 44.44
     },
     {
      "word": "but",
-     "start": 44.701,
-     "end": 44.801
+     "start": 44.84,
+     "end": 44.94
     },
     {
      "word": "you",
-     "start": 44.801,
-     "end": 44.921
+     "start": 44.94,
+     "end": 45.06
     },
     {
      "word": "had",
-     "start": 44.921,
-     "end": 45.081
+     "start": 45.06,
+     "end": 45.22
     },
     {
      "word": "to",
-     "start": 45.081,
-     "end": 45.261
+     "start": 45.22,
+     "end": 45.4
     },
     {
      "word": "rev",
-     "start": 45.261,
-     "end": 45.461
+     "start": 45.4,
+     "end": 45.6
     },
     {
      "word": "it",
-     "start": 45.461,
-     "end": 45.621
+     "start": 45.6,
+     "end": 45.76
     },
     {
      "word": "first.",
-     "start": 45.621,
-     "end": 45.941
+     "start": 45.76,
+     "end": 46.08
     },
     {
      "word": "Then",
-     "start": 46.601,
-     "end": 46.781
+     "start": 46.74,
+     "end": 46.92
     },
     {
      "word": "somebody",
-     "start": 46.781,
-     "end": 47.121
+     "start": 46.92,
+     "end": 47.26
     },
     {
      "word": "opened",
-     "start": 47.121,
-     "end": 47.461
+     "start": 47.26,
+     "end": 47.6
     },
     {
      "word": "the",
-     "start": 47.461,
-     "end": 47.621
+     "start": 47.6,
+     "end": 47.76
     },
     {
      "word": "bonnets.",
-     "start": 47.621,
-     "end": 47.961
+     "start": 47.76,
+     "end": 48.1
     },
     {
      "word": "Neither",
-     "start": 48.739,
-     "end": 49.179
+     "start": 48.878,
+     "end": 49.318
     },
     {
      "word": "of",
-     "start": 49.179,
-     "end": 49.379
+     "start": 49.318,
+     "end": 49.518
     },
     {
      "word": "those",
-     "start": 49.379,
-     "end": 49.579
+     "start": 49.518,
+     "end": 49.718
     },
     {
      "word": "engines",
-     "start": 49.579,
-     "end": 49.919
+     "start": 49.718,
+     "end": 50.058
     },
     {
      "word": "was",
-     "start": 49.919,
-     "end": 50.179
+     "start": 50.058,
+     "end": 50.318
     },
     {
      "word": "the",
-     "start": 50.179,
-     "end": 50.339
+     "start": 50.318,
+     "end": 50.478
     },
     {
      "word": "LS.",
-     "start": 50.339,
-     "end": 50.679
+     "start": 50.478,
+     "end": 50.818
     },
     {
      "word": "That",
-     "start": 51.299,
-     "end": 51.479
+     "start": 51.438,
+     "end": 51.618
     },
     {
      "word": "didn't",
-     "start": 51.479,
-     "end": 51.739
+     "start": 51.618,
+     "end": 51.878
     },
     {
      "word": "exist",
-     "start": 51.739,
-     "end": 52.019
+     "start": 51.878,
+     "end": 52.158
     },
     {
      "word": "yet.",
-     "start": 52.019,
-     "end": 52.319
+     "start": 52.158,
+     "end": 52.458
     },
     {
      "word": "But",
-     "start": 52.799,
-     "end": 52.899
+     "start": 52.938,
+     "end": 53.038
     },
     {
      "word": "when",
-     "start": 52.899,
-     "end": 53.039
+     "start": 53.038,
+     "end": 53.178
     },
     {
      "word": "the",
-     "start": 53.039,
-     "end": 53.139
+     "start": 53.178,
+     "end": 53.278
     },
     {
      "word": "company",
-     "start": 53.139,
-     "end": 53.379
+     "start": 53.278,
+     "end": 53.518
     },
     {
      "word": "designed",
-     "start": 53.379,
-     "end": 53.719
+     "start": 53.518,
+     "end": 53.858
     },
     {
      "word": "it",
-     "start": 53.719,
-     "end": 53.899
+     "start": 53.858,
+     "end": 54.038
     },
     {
      "word": "from",
-     "start": 53.899,
-     "end": 53.999
+     "start": 54.038,
+     "end": 54.138
     },
     {
      "word": "scratch,",
-     "start": 53.999,
-     "end": 54.419
+     "start": 54.138,
+     "end": 54.558
     },
     {
      "word": "it",
-     "start": 54.719,
-     "end": 54.819
+     "start": 54.858,
+     "end": 54.958
     },
     {
      "word": "kept",
-     "start": 54.819,
-     "end": 55.099
+     "start": 54.958,
+     "end": 55.238
     },
     {
      "word": "the",
-     "start": 55.099,
-     "end": 55.299
+     "start": 55.238,
+     "end": 55.438
     },
     {
      "word": "rods.",
-     "start": 55.299,
-     "end": 55.639
+     "start": 55.438,
+     "end": 55.778
     },
     {
      "word": "That",
-     "start": 56.399,
-     "end": 56.519
+     "start": 56.538,
+     "end": 56.658
     },
     {
      "word": "sounds",
-     "start": 56.519,
-     "end": 56.779
+     "start": 56.658,
+     "end": 56.918
     },
     {
      "word": "like",
-     "start": 56.779,
-     "end": 57.039
+     "start": 56.918,
+     "end": 57.178
     },
     {
      "word": "being",
-     "start": 57.039,
-     "end": 57.039
+     "start": 57.178,
+     "end": 57.178
     },
     {
      "word": "stubborn.",
-     "start": 57.039,
-     "end": 57.439
+     "start": 57.178,
+     "end": 57.578
     },
     {
      "word": "To",
-     "start": 58.239,
-     "end": 58.359
+     "start": 58.378,
+     "end": 58.498
     },
     {
      "word": "see",
-     "start": 58.359,
-     "end": 58.519
+     "start": 58.498,
+     "end": 58.658
     },
     {
      "word": "why",
-     "start": 58.519,
-     "end": 58.699
+     "start": 58.658,
+     "end": 58.838
     },
     {
      "word": "it",
-     "start": 58.699,
-     "end": 58.819
+     "start": 58.838,
+     "end": 58.958
     },
     {
      "word": "wasn't,",
-     "start": 58.819,
-     "end": 59.259
+     "start": 58.958,
+     "end": 59.398
     },
     {
      "word": "you",
-     "start": 59.599,
-     "end": 59.719
+     "start": 59.738,
+     "end": 59.858
     },
     {
      "word": "have",
-     "start": 59.719,
-     "end": 59.939
+     "start": 59.858,
+     "end": 60.078
     },
     {
      "word": "to",
-     "start": 59.939,
-     "end": 60.139
+     "start": 60.078,
+     "end": 60.278
     },
     {
      "word": "look",
-     "start": 60.139,
-     "end": 60.279
+     "start": 60.278,
+     "end": 60.418
     },
     {
      "word": "at",
-     "start": 60.279,
-     "end": 60.439
+     "start": 60.418,
+     "end": 60.578
     },
     {
      "word": "what",
-     "start": 60.439,
-     "end": 60.599
+     "start": 60.578,
+     "end": 60.738
     },
     {
      "word": "they",
-     "start": 60.599,
-     "end": 60.759
+     "start": 60.738,
+     "end": 60.898
     },
     {
      "word": "do.",
-     "start": 60.759,
-     "end": 61.039
+     "start": 60.898,
+     "end": 61.178
     }
    ]
   },
@@ -1380,7 +1368,7 @@
    "scene": "03-how-it-breathes",
    "file": "03-how-it-breathes.flac",
    "sha256": "8898dcc8ff210066aab841f47138ff66b122913b507d0cfd4ed48e4b2f09130a",
-   "start": 85.963,
+   "start": 86.102,
    "duration": 58.692,
    "words": [
     {
@@ -2329,7 +2317,7 @@
    "scene": "04-the-trick",
    "file": "04-the-trick.flac",
    "sha256": "dd0fb33b1137fa4de285776dd458af18c29fe39dd875e3bbbec4a814b813118a",
-   "start": 145.455,
+   "start": 145.594,
    "duration": 65.554,
    "words": [
     {
@@ -3368,7 +3356,7 @@
    "scene": "05-the-bottom-end",
    "file": "05-the-bottom-end.flac",
    "sha256": "eac65f4ecba15819ae4b87d60b7cba553977334b061093fe362677d56a5aaef1",
-   "start": 211.809,
+   "start": 211.948,
    "duration": 35.891,
    "words": [
     {
@@ -3966,9 +3954,9 @@
   {
    "scene": "06-everywhere",
    "file": "06-everywhere.flac",
-   "sha256": "a25319296e8ebeb7eec6c329ff7e7120c3b4f0713799eedfaa821dac47ac040f",
-   "start": 248.5,
-   "duration": 45.107,
+   "sha256": "5e310b03bb87c1044b9089344857a816a398b18e43751213d5bfe5f319090a0d",
+   "start": 248.639,
+   "duration": 45.081,
    "words": [
     {
      "word": "So",
@@ -4258,26 +4246,26 @@
     {
      "word": "crash",
      "start": 20.908,
-     "end": 21.328
+     "end": 21.228
     },
     {
      "word": "pickups.",
-     "start": 21.328,
-     "end": 21.808
+     "start": 21.228,
+     "end": 21.688
     },
     {
      "word": "They",
-     "start": 22.248,
-     "end": 22.388
+     "start": 22.168,
+     "end": 22.348
     },
     {
      "word": "rust,",
-     "start": 22.388,
-     "end": 22.748
+     "start": 22.348,
+     "end": 22.608
     },
     {
      "word": "and",
-     "start": 22.748,
+     "start": 23.008,
      "end": 23.088
     },
     {
@@ -4288,312 +4276,312 @@
     {
      "word": "get",
      "start": 23.188,
-     "end": 23.288
+     "end": 23.328
     },
     {
      "word": "scrapped,",
-     "start": 23.288,
-     "end": 23.788
+     "start": 23.328,
+     "end": 23.688
     },
     {
      "word": "and",
-     "start": 24.028,
-     "end": 24.088
-    },
-    {
-     "word": "the",
      "start": 24.088,
      "end": 24.188
     },
     {
-     "word": "engine's",
+     "word": "the",
      "start": 24.188,
-     "end": 24.588
+     "end": 24.288
+    },
+    {
+     "word": "engine's",
+     "start": 24.288,
+     "end": 24.828
     },
     {
      "word": "usually",
-     "start": 24.588,
-     "end": 24.808
+     "start": 24.828,
+     "end": 25.108
     },
     {
      "word": "fine.",
-     "start": 24.808,
-     "end": 25.228
+     "start": 25.108,
+     "end": 25.548
     },
     {
      "word": "One",
-     "start": 25.888,
-     "end": 26.048
+     "start": 25.948,
+     "end": 26.108
     },
     {
      "word": "American",
-     "start": 26.048,
-     "end": 26.308
+     "start": 26.108,
+     "end": 26.428
     },
     {
      "word": "parts",
-     "start": 26.308,
-     "end": 26.668
+     "start": 26.428,
+     "end": 26.748
     },
     {
      "word": "company",
-     "start": 26.668,
-     "end": 26.988
+     "start": 26.748,
+     "end": 27.108
     },
     {
      "word": "bought",
-     "start": 26.988,
-     "end": 27.268
+     "start": 27.108,
+     "end": 27.408
     },
     {
      "word": "one",
-     "start": 27.268,
-     "end": 27.508
+     "start": 27.408,
+     "end": 27.648
     },
     {
      "word": "for",
-     "start": 27.508,
-     "end": 27.708
+     "start": 27.648,
+     "end": 27.808
     },
     {
      "word": "a",
-     "start": 27.708,
-     "end": 27.848
+     "start": 27.808,
+     "end": 27.948
     },
     {
      "word": "project,",
-     "start": 27.848,
-     "end": 28.208
+     "start": 27.948,
+     "end": 28.308
     },
     {
      "word": "in",
-     "start": 28.528,
-     "end": 28.628
+     "start": 28.688,
+     "end": 28.808
     },
     {
      "word": "pieces,",
-     "start": 28.628,
-     "end": 28.948
+     "start": 28.808,
+     "end": 29.168
     },
     {
      "word": "for",
-     "start": 29.348,
-     "end": 29.568
+     "start": 29.608,
+     "end": 29.728
     },
     {
      "word": "five",
-     "start": 29.568,
-     "end": 29.908
+     "start": 29.728,
+     "end": 29.998
     },
     {
      "word": "hundred",
-     "start": 29.908,
-     "end": 30.248
+     "start": 29.998,
+     "end": 30.268
     },
     {
      "word": "US",
-     "start": 30.248,
-     "end": 30.588
+     "start": 30.268,
+     "end": 30.628
     },
     {
      "word": "dollars.",
-     "start": 30.588,
+     "start": 30.628,
      "end": 31.028
     },
     {
      "word": "Because",
-     "start": 31.794,
-     "end": 32.374
+     "start": 31.768,
+     "end": 32.348
     },
     {
      "word": "they're",
-     "start": 32.374,
-     "end": 32.574
+     "start": 32.348,
+     "end": 32.548
     },
     {
      "word": "one",
-     "start": 32.574,
-     "end": 32.734
+     "start": 32.548,
+     "end": 32.708
     },
     {
      "word": "family,",
-     "start": 32.734,
-     "end": 33.114
+     "start": 32.708,
+     "end": 33.088
     },
     {
      "word": "a",
-     "start": 33.494,
-     "end": 33.574
+     "start": 33.468,
+     "end": 33.548
     },
     {
      "word": "lot",
-     "start": 33.574,
-     "end": 33.714
+     "start": 33.548,
+     "end": 33.688
     },
     {
      "word": "of",
-     "start": 33.714,
-     "end": 33.814
+     "start": 33.688,
+     "end": 33.788
     },
     {
      "word": "the",
-     "start": 33.814,
-     "end": 33.894
+     "start": 33.788,
+     "end": 33.868
     },
     {
      "word": "parts",
-     "start": 33.894,
-     "end": 34.134
+     "start": 33.868,
+     "end": 34.108
     },
     {
      "word": "swap",
-     "start": 34.134,
-     "end": 34.674
+     "start": 34.108,
+     "end": 34.648
     },
     {
      "word": "between",
-     "start": 34.674,
-     "end": 35.114
+     "start": 34.648,
+     "end": 35.088
     },
     {
      "word": "them.",
-     "start": 35.114,
-     "end": 35.554
+     "start": 35.088,
+     "end": 35.528
     },
     {
      "word": "So",
-     "start": 36.174,
-     "end": 36.314
+     "start": 36.148,
+     "end": 36.288
     },
     {
      "word": "somebody",
-     "start": 36.314,
-     "end": 36.594
+     "start": 36.288,
+     "end": 36.568
     },
     {
      "word": "makes",
-     "start": 36.594,
-     "end": 36.834
+     "start": 36.568,
+     "end": 36.808
     },
     {
      "word": "the",
-     "start": 36.834,
-     "end": 36.994
+     "start": 36.808,
+     "end": 36.968
     },
     {
      "word": "mounts",
-     "start": 36.994,
-     "end": 37.194
+     "start": 36.968,
+     "end": 37.168
     },
     {
      "word": "for",
-     "start": 37.194,
-     "end": 37.374
+     "start": 37.168,
+     "end": 37.348
     },
     {
      "word": "your",
-     "start": 37.374,
-     "end": 37.514
+     "start": 37.348,
+     "end": 37.488
     },
     {
      "word": "car,",
-     "start": 37.514,
-     "end": 37.874
+     "start": 37.488,
+     "end": 37.848
     },
     {
      "word": "somebody",
-     "start": 38.334,
-     "end": 38.654
+     "start": 38.308,
+     "end": 38.628
     },
     {
      "word": "makes",
-     "start": 38.654,
-     "end": 38.914
+     "start": 38.628,
+     "end": 38.888
     },
     {
      "word": "the",
-     "start": 38.914,
-     "end": 39.074
+     "start": 38.888,
+     "end": 39.048
     },
     {
      "word": "wiring,",
-     "start": 39.074,
-     "end": 39.474
+     "start": 39.048,
+     "end": 39.448
     },
     {
      "word": "and",
-     "start": 40.054,
-     "end": 40.234
+     "start": 40.028,
+     "end": 40.208
     },
     {
      "word": "whatever",
-     "start": 40.234,
-     "end": 40.474
+     "start": 40.208,
+     "end": 40.448
     },
     {
      "word": "goes",
-     "start": 40.474,
-     "end": 40.914
+     "start": 40.448,
+     "end": 40.888
     },
     {
      "word": "wrong",
-     "start": 40.914,
-     "end": 41.194
+     "start": 40.888,
+     "end": 41.168
     },
     {
      "word": "with",
-     "start": 41.194,
-     "end": 41.374
+     "start": 41.168,
+     "end": 41.348
     },
     {
      "word": "yours",
-     "start": 41.374,
-     "end": 41.674
+     "start": 41.348,
+     "end": 41.648
     },
     {
      "word": "has",
-     "start": 41.674,
-     "end": 42.074
+     "start": 41.648,
+     "end": 42.048
     },
     {
      "word": "already",
-     "start": 42.074,
-     "end": 42.394
+     "start": 42.048,
+     "end": 42.368
     },
     {
      "word": "gone",
-     "start": 42.394,
-     "end": 42.694
+     "start": 42.368,
+     "end": 42.668
     },
     {
      "word": "wrong",
-     "start": 42.694,
-     "end": 43.094
+     "start": 42.668,
+     "end": 43.068
     },
     {
      "word": "for",
-     "start": 43.094,
-     "end": 43.694
+     "start": 43.068,
+     "end": 43.668
     },
     {
      "word": "a",
-     "start": 43.694,
-     "end": 43.774
+     "start": 43.668,
+     "end": 43.748
     },
     {
      "word": "thousand",
-     "start": 43.774,
-     "end": 44.194
+     "start": 43.748,
+     "end": 44.168
     },
     {
      "word": "other",
-     "start": 44.194,
-     "end": 44.414
+     "start": 44.168,
+     "end": 44.388
     },
     {
      "word": "people.",
-     "start": 44.414,
-     "end": 44.714
+     "start": 44.388,
+     "end": 44.688
     }
    ]
   },
@@ -4601,7 +4589,7 @@
    "scene": "07-australia",
    "file": "07-australia.flac",
    "sha256": "4ff711bb2c19a6c56dad52bed8320f80bd1be6bebefe33169b1aae19d3786aa8",
-   "start": 294.407,
+   "start": 294.52,
    "duration": 44.911,
    "words": [
     {
@@ -5245,7 +5233,7 @@
    "scene": "08-how-much",
    "file": "08-how-much.flac",
    "sha256": "94bc51dcbcc9145114ac3fe313e1fc5ef371a4cba5f2ec2b7fc60306ba382f50",
-   "start": 340.118,
+   "start": 340.231,
    "duration": 52.976,
    "words": [
     {
@@ -6099,7 +6087,7 @@
    "scene": "09-what-breaks",
    "file": "09-what-breaks.flac",
    "sha256": "e0cdaebe9c835c58efd2fae071834ab67c7c8f0731b67a18ac3b42b6bebc3175",
-   "start": 393.894,
+   "start": 394.007,
    "duration": 48.816,
    "words": [
     {
@@ -6883,7 +6871,7 @@
    "scene": "10-why-it-won",
    "file": "10-why-it-won.flac",
    "sha256": "7f28f425c0ca1bc0423bea6bac56d3082f7531a19c4d82f45dfec2b98b5668b5",
-   "start": 443.51,
+   "start": 443.623,
    "duration": 22.361,
    "words": [
     {

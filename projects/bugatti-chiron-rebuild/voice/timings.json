@@ -1,5 +1,5 @@
 {
- "duration": 367.815,
+ "duration": 367.961,
  "checks": 2,
  "review": [
   {
@@ -15,16 +15,15 @@
   },
   {
    "paragraph": "02-the-wreck.1",
-   "level": "fix",
-   "fix": [
-    "“nothing” heard as “a”"
-   ],
+   "level": "listen",
+   "fix": [],
    "listen": [
-    "“pur” heard as “pour”"
+    "“pur” heard as “pour”",
+    "“gonzalez” heard as “gonzales”"
    ],
    "script": "It's a Bugatti Chiron Pur Sport. They made sixty. It belongs to Alex Gonzalez, who makes videos in Miami, and in 2025 he crashed it.",
-   "heard": "It's a Bugatti Chiron pour sport. They made 60. It belongs to Alex Gonzalez, who makes videos in a Miami, and in 2025, he crashed it.",
-   "heard_again": "It's a Bugatti Chiron poor sport. They made 60. It belongs to Alex Gonzalez, who makes videos into Miami, and in 2025 he crashed it."
+   "heard": "It's a Bugatti Chiron pour sport. They made 60. It belongs to Alex Gonzales, who makes videos in Miami, and in 2025, he crashed it.",
+   "heard_again": "It's a Bugatti Chiron poor sport. They made 60. It belongs to Alex González, who makes videos in Miami, and in 2025 he crashed it."
   },
   {
    "paragraph": "02-the-wreck.4",
@@ -585,689 +584,689 @@
   {
    "scene": "02-the-wreck",
    "file": "02-the-wreck.flac",
-   "sha256": "c5382d423f5d4ce16de488917d6a80360e6d88788eaaeee89bbde7ec2ef50bd0",
+   "sha256": "80509e466785f08b8d92aed950f9a473a834da791aac51e8244e459df8358730",
    "start": 27.002,
-   "duration": 45.779,
+   "duration": 45.925,
    "words": [
     {
      "word": "It's",
      "start": 0.0,
-     "end": 0.2
+     "end": 0.22
     },
     {
      "word": "a",
-     "start": 0.2,
-     "end": 0.32
+     "start": 0.22,
+     "end": 0.3
     },
     {
      "word": "Bugatti",
-     "start": 0.32,
-     "end": 0.78
+     "start": 0.3,
+     "end": 0.7
     },
     {
      "word": "Chiron",
-     "start": 0.78,
-     "end": 1.28
+     "start": 0.7,
+     "end": 1.34
     },
     {
      "word": "Pur",
-     "start": 1.28,
-     "end": 1.54
+     "start": 1.34,
+     "end": 1.64
     },
     {
      "word": "Sport.",
-     "start": 1.54,
-     "end": 1.98
+     "start": 1.64,
+     "end": 2.04
     },
     {
      "word": "They",
-     "start": 2.4,
-     "end": 2.42
+     "start": 2.5,
+     "end": 2.58
     },
     {
      "word": "made",
-     "start": 2.42,
-     "end": 2.6
+     "start": 2.58,
+     "end": 2.76
     },
     {
      "word": "sixty.",
-     "start": 2.6,
-     "end": 3.56
-    },
-    {
-     "word": "It",
-     "start": 3.56,
+     "start": 2.76,
      "end": 3.66
     },
     {
-     "word": "belongs",
+     "word": "It",
      "start": 3.66,
-     "end": 3.86
+     "end": 3.78
+    },
+    {
+     "word": "belongs",
+     "start": 3.78,
+     "end": 4.04
     },
     {
      "word": "to",
-     "start": 3.86,
-     "end": 4.06
+     "start": 4.04,
+     "end": 4.26
     },
     {
      "word": "Alex",
-     "start": 4.06,
-     "end": 4.36
+     "start": 4.26,
+     "end": 4.58
     },
     {
      "word": "Gonzalez,",
-     "start": 4.36,
-     "end": 4.76
-    },
-    {
-     "word": "who",
-     "start": 5.32,
-     "end": 5.4
-    },
-    {
-     "word": "makes",
-     "start": 5.4,
+     "start": 4.58,
      "end": 5.56
     },
     {
-     "word": "videos",
+     "word": "who",
      "start": 5.56,
-     "end": 5.76
+     "end": 5.64
+    },
+    {
+     "word": "makes",
+     "start": 5.64,
+     "end": 5.84
+    },
+    {
+     "word": "videos",
+     "start": 5.84,
+     "end": 6.16
     },
     {
      "word": "in",
-     "start": 5.76,
-     "end": 5.88
+     "start": 6.16,
+     "end": 6.38
     },
     {
      "word": "Miami,",
-     "start": 5.96,
-     "end": 6.22
+     "start": 6.38,
+     "end": 6.7
     },
     {
      "word": "and",
-     "start": 6.64,
-     "end": 6.72
+     "start": 7.02,
+     "end": 7.06
     },
     {
      "word": "in",
-     "start": 6.72,
-     "end": 6.86
+     "start": 7.06,
+     "end": 7.2
     },
     {
      "word": "2025",
-     "start": 6.86,
-     "end": 7.52
+     "start": 7.2,
+     "end": 7.8
     },
     {
      "word": "he",
-     "start": 7.52,
-     "end": 8.02
+     "start": 7.8,
+     "end": 8.26
     },
     {
      "word": "crashed",
-     "start": 8.02,
-     "end": 8.34
+     "start": 8.26,
+     "end": 8.54
     },
     {
      "word": "it.",
-     "start": 8.34,
-     "end": 8.58
+     "start": 8.54,
+     "end": 8.74
     },
     {
      "word": "It",
-     "start": 9.268,
-     "end": 9.428
+     "start": 9.414,
+     "end": 9.574
     },
     {
      "word": "was",
-     "start": 9.428,
-     "end": 9.608
+     "start": 9.574,
+     "end": 9.754
     },
     {
      "word": "bad.",
-     "start": 9.608,
-     "end": 9.988
+     "start": 9.754,
+     "end": 10.134
     },
     {
      "word": "The",
-     "start": 10.508,
-     "end": 10.608
+     "start": 10.654,
+     "end": 10.754
     },
     {
      "word": "nose",
-     "start": 10.608,
-     "end": 10.808
+     "start": 10.754,
+     "end": 10.954
     },
     {
      "word": "was",
-     "start": 10.808,
-     "end": 11.008
+     "start": 10.954,
+     "end": 11.154
     },
     {
      "word": "crushed,",
-     "start": 11.008,
-     "end": 11.468
+     "start": 11.154,
+     "end": 11.614
     },
     {
      "word": "every",
-     "start": 11.768,
-     "end": 12.008
+     "start": 11.914,
+     "end": 12.154
     },
     {
      "word": "airbag",
-     "start": 12.008,
-     "end": 12.388
+     "start": 12.154,
+     "end": 12.534
     },
     {
      "word": "had",
-     "start": 12.388,
-     "end": 12.548
+     "start": 12.534,
+     "end": 12.694
     },
     {
      "word": "gone",
-     "start": 12.548,
-     "end": 12.708
+     "start": 12.694,
+     "end": 12.854
     },
     {
      "word": "off,",
-     "start": 12.708,
-     "end": 12.948
+     "start": 12.854,
+     "end": 13.094
     },
     {
      "word": "and",
-     "start": 13.128,
-     "end": 13.208
+     "start": 13.274,
+     "end": 13.354
     },
     {
      "word": "the",
-     "start": 13.208,
-     "end": 13.328
+     "start": 13.354,
+     "end": 13.474
     },
     {
      "word": "casing",
-     "start": 13.328,
-     "end": 13.668
+     "start": 13.474,
+     "end": 13.814
     },
     {
      "word": "around",
-     "start": 13.668,
-     "end": 14.008
+     "start": 13.814,
+     "end": 14.154
     },
     {
      "word": "the",
-     "start": 14.008,
-     "end": 14.188
+     "start": 14.154,
+     "end": 14.334
     },
     {
      "word": "gearbox",
-     "start": 14.188,
-     "end": 14.588
+     "start": 14.334,
+     "end": 14.734
     },
     {
      "word": "had",
-     "start": 14.588,
-     "end": 14.848
+     "start": 14.734,
+     "end": 14.994
     },
     {
      "word": "shattered.",
-     "start": 14.848,
-     "end": 15.328
+     "start": 14.994,
+     "end": 15.474
     },
     {
      "word": "Bugatti's",
-     "start": 16.188,
-     "end": 16.668
+     "start": 16.334,
+     "end": 16.814
     },
     {
      "word": "estimate",
-     "start": 16.668,
-     "end": 16.928
+     "start": 16.814,
+     "end": 17.074
     },
     {
      "word": "to",
-     "start": 16.928,
-     "end": 17.208
+     "start": 17.074,
+     "end": 17.334
     },
     {
      "word": "repair",
-     "start": 17.208,
-     "end": 17.468
+     "start": 17.334,
+     "end": 17.614
     },
     {
      "word": "it",
-     "start": 17.468,
-     "end": 17.648
+     "start": 17.614,
+     "end": 17.794
     },
     {
      "word": "was",
-     "start": 17.648,
-     "end": 17.848
+     "start": 17.794,
+     "end": 17.994
     },
     {
      "word": "reported",
-     "start": 17.848,
-     "end": 18.268
+     "start": 17.994,
+     "end": 18.414
     },
     {
      "word": "at",
-     "start": 18.268,
-     "end": 18.508
+     "start": 18.414,
+     "end": 18.654
     },
     {
      "word": "one",
-     "start": 18.508,
-     "end": 18.808
+     "start": 18.654,
+     "end": 18.954
     },
     {
      "word": "point",
-     "start": 18.808,
-     "end": 19.108
+     "start": 18.954,
+     "end": 19.254
     },
     {
      "word": "seven",
-     "start": 19.108,
-     "end": 19.408
+     "start": 19.254,
+     "end": 19.554
     },
     {
      "word": "million",
-     "start": 19.408,
-     "end": 19.728
+     "start": 19.554,
+     "end": 19.874
     },
     {
      "word": "US",
-     "start": 19.728,
-     "end": 20.068
+     "start": 19.874,
+     "end": 20.214
     },
     {
      "word": "dollars.",
-     "start": 20.068,
-     "end": 20.428
+     "start": 20.214,
+     "end": 20.574
     },
     {
      "word": "His",
-     "start": 21.286,
-     "end": 21.726
+     "start": 21.432,
+     "end": 21.872
     },
     {
      "word": "insurance",
-     "start": 21.726,
-     "end": 22.086
+     "start": 21.872,
+     "end": 22.232
     },
     {
      "word": "company",
-     "start": 22.086,
-     "end": 22.426
+     "start": 22.232,
+     "end": 22.572
     },
     {
      "word": "paid",
-     "start": 22.426,
-     "end": 22.726
+     "start": 22.572,
+     "end": 22.872
     },
     {
      "word": "him",
-     "start": 22.726,
-     "end": 22.846
+     "start": 22.872,
+     "end": 22.992
     },
     {
      "word": "out,",
-     "start": 22.846,
-     "end": 23.086
+     "start": 22.992,
+     "end": 23.232
     },
     {
      "word": "and",
-     "start": 23.086,
-     "end": 23.606
+     "start": 23.232,
+     "end": 23.752
     },
     {
      "word": "sent",
-     "start": 23.606,
-     "end": 23.926
+     "start": 23.752,
+     "end": 24.072
     },
     {
      "word": "the",
-     "start": 23.926,
-     "end": 24.106
+     "start": 24.072,
+     "end": 24.252
     },
     {
      "word": "car",
-     "start": 24.106,
-     "end": 24.266
+     "start": 24.252,
+     "end": 24.412
     },
     {
      "word": "to",
-     "start": 24.266,
-     "end": 24.406
+     "start": 24.412,
+     "end": 24.552
     },
     {
      "word": "auction.",
-     "start": 24.406,
-     "end": 24.786
+     "start": 24.552,
+     "end": 24.932
     },
     {
      "word": "And",
-     "start": 24.786,
-     "end": 25.286
+     "start": 24.932,
+     "end": 25.432
     },
     {
      "word": "then",
-     "start": 25.286,
-     "end": 25.466
+     "start": 25.432,
+     "end": 25.612
     },
     {
      "word": "he",
-     "start": 25.466,
-     "end": 25.606
+     "start": 25.612,
+     "end": 25.752
     },
     {
      "word": "bought",
-     "start": 25.606,
-     "end": 25.746
+     "start": 25.752,
+     "end": 25.892
     },
     {
      "word": "it",
-     "start": 25.746,
-     "end": 25.886
+     "start": 25.892,
+     "end": 26.032
     },
     {
      "word": "back.",
-     "start": 25.886,
-     "end": 26.166
+     "start": 26.032,
+     "end": 26.312
     },
     {
      "word": "For",
-     "start": 27.086,
-     "end": 27.266
+     "start": 27.232,
+     "end": 27.412
     },
     {
      "word": "about",
-     "start": 27.266,
-     "end": 27.466
+     "start": 27.412,
+     "end": 27.612
     },
     {
      "word": "one",
-     "start": 27.466,
-     "end": 27.753
+     "start": 27.612,
+     "end": 27.899
     },
     {
      "word": "point",
-     "start": 27.753,
-     "end": 28.039
+     "start": 27.899,
+     "end": 28.185
     },
     {
      "word": "nine",
-     "start": 28.039,
-     "end": 28.326
+     "start": 28.185,
+     "end": 28.472
     },
     {
      "word": "million",
-     "start": 28.326,
-     "end": 28.546
+     "start": 28.472,
+     "end": 28.692
     },
     {
      "word": "dollars,",
-     "start": 28.546,
-     "end": 29.046
+     "start": 28.692,
+     "end": 29.192
     },
     {
      "word": "he",
-     "start": 29.046,
-     "end": 29.286
+     "start": 29.192,
+     "end": 29.432
     },
     {
      "word": "owned",
-     "start": 29.286,
-     "end": 29.506
+     "start": 29.432,
+     "end": 29.652
     },
     {
      "word": "his",
-     "start": 29.506,
-     "end": 29.666
+     "start": 29.652,
+     "end": 29.812
     },
     {
      "word": "own",
-     "start": 29.666,
-     "end": 29.846
+     "start": 29.812,
+     "end": 29.992
     },
     {
      "word": "wreck.",
-     "start": 29.846,
-     "end": 30.106
+     "start": 29.992,
+     "end": 30.252
     },
     {
      "word": "He",
-     "start": 31.155,
-     "end": 31.315
+     "start": 31.301,
+     "end": 31.461
     },
     {
      "word": "didn't",
-     "start": 31.315,
-     "end": 31.495
+     "start": 31.461,
+     "end": 31.641
     },
     {
      "word": "want",
-     "start": 31.495,
-     "end": 31.615
+     "start": 31.641,
+     "end": 31.761
     },
     {
      "word": "to",
-     "start": 31.615,
-     "end": 31.755
+     "start": 31.761,
+     "end": 31.901
     },
     {
      "word": "send",
-     "start": 31.755,
-     "end": 31.935
+     "start": 31.901,
+     "end": 32.081
     },
     {
      "word": "it",
-     "start": 31.935,
-     "end": 32.055
+     "start": 32.081,
+     "end": 32.201
     },
     {
      "word": "to",
-     "start": 32.055,
-     "end": 32.175
+     "start": 32.201,
+     "end": 32.321
     },
     {
      "word": "France.",
-     "start": 32.175,
-     "end": 32.535
+     "start": 32.321,
+     "end": 32.681
     },
     {
      "word": "So",
-     "start": 33.715,
-     "end": 33.755
+     "start": 33.861,
+     "end": 33.901
     },
     {
      "word": "Bugatti",
-     "start": 33.755,
-     "end": 34.155
+     "start": 33.901,
+     "end": 34.301
     },
     {
      "word": "reportedly",
-     "start": 34.155,
-     "end": 34.655
+     "start": 34.301,
+     "end": 34.801
     },
     {
      "word": "blocked",
-     "start": 34.655,
-     "end": 35.075
+     "start": 34.801,
+     "end": 35.221
     },
     {
      "word": "the",
-     "start": 35.075,
-     "end": 35.295
+     "start": 35.221,
+     "end": 35.441
     },
     {
      "word": "car's",
-     "start": 35.295,
-     "end": 35.595
+     "start": 35.441,
+     "end": 35.741
     },
     {
      "word": "identity",
-     "start": 35.595,
-     "end": 35.915
+     "start": 35.741,
+     "end": 36.061
     },
     {
      "word": "number,",
-     "start": 35.915,
-     "end": 36.375
+     "start": 36.061,
+     "end": 36.521
     },
     {
      "word": "which",
-     "start": 36.595,
-     "end": 36.835
+     "start": 36.741,
+     "end": 36.981
     },
     {
      "word": "meant",
-     "start": 36.835,
-     "end": 37.275
+     "start": 36.981,
+     "end": 37.421
     },
     {
      "word": "that",
-     "start": 37.275,
-     "end": 37.495
+     "start": 37.421,
+     "end": 37.641
     },
     {
      "word": "no",
-     "start": 37.495,
-     "end": 37.775
+     "start": 37.641,
+     "end": 37.921
     },
     {
      "word": "dealer",
-     "start": 37.775,
-     "end": 38.115
+     "start": 37.921,
+     "end": 38.261
     },
     {
      "word": "would",
-     "start": 38.115,
-     "end": 38.335
+     "start": 38.261,
+     "end": 38.481
     },
     {
      "word": "sell",
-     "start": 38.335,
-     "end": 38.555
+     "start": 38.481,
+     "end": 38.701
     },
     {
      "word": "him",
-     "start": 38.555,
-     "end": 38.715
+     "start": 38.701,
+     "end": 38.861
     },
     {
      "word": "a",
-     "start": 38.715,
-     "end": 38.815
+     "start": 38.861,
+     "end": 38.961
     },
     {
      "word": "part",
-     "start": 38.815,
-     "end": 38.995
+     "start": 38.961,
+     "end": 39.141
     },
     {
      "word": "for",
-     "start": 38.995,
-     "end": 39.235
+     "start": 39.141,
+     "end": 39.381
     },
     {
      "word": "it.",
-     "start": 39.235,
-     "end": 39.495
+     "start": 39.381,
+     "end": 39.641
     },
     {
      "word": "And",
-     "start": 40.035,
-     "end": 40.175
+     "start": 40.181,
+     "end": 40.321
     },
     {
      "word": "that's",
-     "start": 40.175,
-     "end": 40.435
+     "start": 40.321,
+     "end": 40.581
     },
     {
      "word": "when",
-     "start": 40.435,
-     "end": 40.555
+     "start": 40.581,
+     "end": 40.701
     },
     {
      "word": "he",
-     "start": 40.555,
-     "end": 40.675
+     "start": 40.701,
+     "end": 40.821
     },
     {
      "word": "called",
-     "start": 40.675,
-     "end": 40.995
+     "start": 40.821,
+     "end": 41.141
     },
     {
      "word": "Mat",
-     "start": 40.995,
-     "end": 41.435
+     "start": 41.141,
+     "end": 41.581
     },
     {
      "word": "Armstrong,",
-     "start": 41.435,
-     "end": 42.015
+     "start": 41.581,
+     "end": 42.161
     },
     {
      "word": "who's",
-     "start": 42.555,
-     "end": 42.655
+     "start": 42.701,
+     "end": 42.801
     },
     {
      "word": "rebuilt",
-     "start": 42.655,
-     "end": 43.035
+     "start": 42.801,
+     "end": 43.181
     },
     {
      "word": "a",
-     "start": 43.035,
-     "end": 43.475
+     "start": 43.181,
+     "end": 43.621
     },
     {
      "word": "lot",
-     "start": 43.475,
-     "end": 43.775
+     "start": 43.621,
+     "end": 43.921
     },
     {
      "word": "of",
-     "start": 43.775,
-     "end": 43.995
+     "start": 43.921,
+     "end": 44.121
     },
     {
      "word": "cars",
-     "start": 43.995,
-     "end": 44.375
+     "start": 44.121,
+     "end": 44.521
     },
     {
      "word": "that",
-     "start": 44.375,
-     "end": 44.635
+     "start": 44.521,
+     "end": 44.781
     },
     {
      "word": "people",
-     "start": 44.635,
-     "end": 44.835
+     "start": 44.781,
+     "end": 44.981
     },
     {
      "word": "had",
-     "start": 44.835,
-     "end": 45.035
+     "start": 44.981,
+     "end": 45.181
     },
     {
      "word": "given",
-     "start": 45.035,
-     "end": 45.215
+     "start": 45.181,
+     "end": 45.361
     },
     {
      "word": "up",
-     "start": 45.215,
-     "end": 45.375
+     "start": 45.361,
+     "end": 45.521
     },
     {
      "word": "on.",
-     "start": 45.375,
-     "end": 45.575
+     "start": 45.521,
+     "end": 45.721
     }
    ]
   },
@@ -1275,7 +1274,7 @@
    "scene": "03-the-other-side",
    "file": "03-the-other-side.flac",
    "sha256": "7647bb2591fc5b5f246f1a69e458601d17887a02564791f9a58751c6320be9ca",
-   "start": 73.581,
+   "start": 73.727,
    "duration": 65.887,
    "words": [
     {
@@ -2289,7 +2288,7 @@
    "scene": "04-cut-in-half",
    "file": "04-cut-in-half.flac",
    "sha256": "179e99a2d881d1795bbce3669e3c1d9ce1c165a5c90ce6d1d565aa46c06fcf38",
-   "start": 140.268,
+   "start": 140.414,
    "duration": 19.666,
    "words": [
     {
@@ -2628,7 +2627,7 @@
    "scene": "05-the-parts",
    "file": "05-the-parts.flac",
    "sha256": "bd85cd246c1ba8ff332a1d9ced946b2088bfe5af9b59c11c68eb9936a557de62",
-   "start": 160.734,
+   "start": 160.88,
    "duration": 51.652,
    "words": [
     {
@@ -3442,7 +3441,7 @@
    "scene": "06-the-windscreen",
    "file": "06-the-windscreen.flac",
    "sha256": "6836e6a27ad58f5ef34637e530ecb652d5b975cd026a3568897f3db5905c38e7",
-   "start": 213.186,
+   "start": 213.332,
    "duration": 32.959,
    "words": [
     {
@@ -3966,7 +3965,7 @@
    "scene": "07-the-misfire",
    "file": "07-the-misfire.flac",
    "sha256": "e1d7dfe96f0378f27b0b0c806479bbe59776c1e34eb17e1bbb44de400ad2ac59",
-   "start": 246.945,
+   "start": 247.091,
    "duration": 63.729,
    "words": [
     {
@@ -4990,7 +4989,7 @@
    "scene": "08-who-owns-it",
    "file": "08-who-owns-it.flac",
    "sha256": "80d0a393526a65fd4b7103ebfaf7761dbb4f69a274cf09dde8eff7e23221a5fc",
-   "start": 311.474,
+   "start": 311.62,
    "duration": 27.536,
    "words": [
     {
@@ -5454,7 +5453,7 @@
    "scene": "09-the-answer",
    "file": "09-the-answer.flac",
    "sha256": "bc00e8da3480ab47ca7bbd84c4e28c8d8a6919c0a4d8b50f6d2498e63911a96a",
-   "start": 339.81,
+   "start": 339.956,
    "duration": 28.005,
    "words": [
     {

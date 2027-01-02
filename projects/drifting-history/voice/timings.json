@@ -1,5 +1,5 @@
 {
- "duration": 379.122,
+ "duration": 379.065,
  "checks": 2,
  "review": [
   {
@@ -34,17 +34,6 @@
    "script": "Quickly, here's what you're looking at. In a normal corner, the front wheels point where you want to go, and the back of the car follows.",
    "heard": "Quickly, here's what you're looking at. In a normal corner, the front wheel's point where you wanna go, and the back of the car follows.",
    "heard_again": "Quickly, here's what you're looking at. In a normal corner, the front wheels point where you want to go, and the back of the car follows."
-  },
-  {
-   "paragraph": "03-what-a-drift-is.2",
-   "level": "fix",
-   "fix": [
-    "“nothing” heard as “out”"
-   ],
-   "listen": [],
-   "script": "In a drift, the back tyres have let go. Say the road bends left. The back of the car swings out to the right, and it wants to keep going, and spin. So you turn the front wheels right, towards the slide, to catch it. The car's still going round to the left. But the wheels are pointing the other way.",
-   "heard": "In a drift, the back tires have let go. Say the road bends left. The back of the car swings out out to the right and it wants to keep going and spin. So you turn the front wheels right towards the slide to catch it. The car's still going round to the left, but the wheels are pointing the other way.",
-   "heard_again": "In a drift, the back tires have let go. Say the road bends left. The back of the car swings out, out to the right, and it wants to keep going and spin. So you turn the front wheels right towards the slide to catch it. The car is still going round to the left, but the wheels are pointing the other way."
   },
   {
    "paragraph": "04-the-mountain.3",
@@ -1422,9 +1411,9 @@
   {
    "scene": "03-what-a-drift-is",
    "file": "03-what-a-drift-is.flac",
-   "sha256": "82be642b681b1b268f882bb1f17558ee96272c92b3ca38154328d22a50b4ce44",
+   "sha256": "d6f1f3d579fa47cb28520dce73306f6128d714c384bdbccbf6f410d80d91d522",
    "start": 85.322,
-   "duration": 36.321,
+   "duration": 36.264,
    "words": [
     {
      "word": "Quickly,",
@@ -1559,11 +1548,11 @@
     {
      "word": "In",
      "start": 8.489,
-     "end": 8.629
+     "end": 8.649
     },
     {
      "word": "a",
-     "start": 8.629,
+     "start": 8.649,
      "end": 8.729
     },
     {
@@ -1573,463 +1562,463 @@
     },
     {
      "word": "the",
-     "start": 9.369,
-     "end": 9.429
+     "start": 9.429,
+     "end": 9.509
     },
     {
      "word": "back",
-     "start": 9.429,
-     "end": 9.629
+     "start": 9.509,
+     "end": 9.689
     },
     {
      "word": "tyres",
-     "start": 9.629,
-     "end": 9.949
+     "start": 9.689,
+     "end": 10.009
     },
     {
      "word": "have",
-     "start": 9.949,
-     "end": 10.109
+     "start": 10.009,
+     "end": 10.229
     },
     {
      "word": "let",
-     "start": 10.109,
-     "end": 10.249
+     "start": 10.229,
+     "end": 10.449
     },
     {
      "word": "go.",
-     "start": 10.249,
-     "end": 10.549
+     "start": 10.449,
+     "end": 10.769
     },
     {
      "word": "Say",
-     "start": 11.329,
-     "end": 11.549
+     "start": 11.129,
+     "end": 11.229
     },
     {
      "word": "the",
-     "start": 11.549,
-     "end": 11.709
+     "start": 11.229,
+     "end": 11.369
     },
     {
      "word": "road",
-     "start": 11.709,
-     "end": 11.949
+     "start": 11.369,
+     "end": 11.629
     },
     {
      "word": "bends",
-     "start": 11.949,
-     "end": 12.189
+     "start": 11.629,
+     "end": 11.889
     },
     {
      "word": "left.",
-     "start": 12.189,
-     "end": 12.489
+     "start": 11.889,
+     "end": 12.169
     },
     {
      "word": "The",
-     "start": 13.089,
-     "end": 13.229
+     "start": 12.729,
+     "end": 12.849
     },
     {
      "word": "back",
-     "start": 13.229,
-     "end": 13.429
+     "start": 12.849,
+     "end": 13.049
     },
     {
      "word": "of",
-     "start": 13.429,
-     "end": 13.529
+     "start": 13.049,
+     "end": 13.169
     },
     {
      "word": "the",
-     "start": 13.529,
-     "end": 13.649
+     "start": 13.169,
+     "end": 13.309
     },
     {
      "word": "car",
-     "start": 13.649,
-     "end": 13.889
+     "start": 13.309,
+     "end": 13.549
     },
     {
      "word": "swings",
-     "start": 13.889,
-     "end": 14.189
+     "start": 13.549,
+     "end": 13.849
     },
     {
      "word": "out",
-     "start": 14.489,
-     "end": 14.709
+     "start": 13.849,
+     "end": 14.109
     },
     {
      "word": "to",
-     "start": 14.709,
-     "end": 14.809
+     "start": 14.109,
+     "end": 14.249
     },
     {
      "word": "the",
-     "start": 14.809,
-     "end": 14.889
+     "start": 14.249,
+     "end": 14.349
     },
     {
      "word": "right,",
-     "start": 14.889,
-     "end": 15.089
+     "start": 14.349,
+     "end": 14.589
     },
     {
      "word": "and",
-     "start": 15.089,
-     "end": 15.329
+     "start": 14.889,
+     "end": 14.929
     },
     {
      "word": "it",
-     "start": 15.329,
-     "end": 15.429
+     "start": 14.929,
+     "end": 14.989
     },
     {
      "word": "wants",
-     "start": 15.429,
-     "end": 15.649
+     "start": 14.989,
+     "end": 15.149
     },
     {
      "word": "to",
-     "start": 15.649,
-     "end": 15.829
+     "start": 15.149,
+     "end": 15.369
     },
     {
      "word": "keep",
-     "start": 15.829,
-     "end": 15.989
+     "start": 15.369,
+     "end": 15.529
     },
     {
      "word": "going,",
-     "start": 15.989,
-     "end": 16.309
+     "start": 15.529,
+     "end": 15.889
     },
     {
      "word": "and",
-     "start": 16.309,
-     "end": 16.569
+     "start": 15.889,
+     "end": 16.169
     },
     {
      "word": "spin.",
-     "start": 16.569,
-     "end": 16.889
+     "start": 16.169,
+     "end": 16.609
     },
     {
      "word": "So",
-     "start": 17.869,
-     "end": 18.049
+     "start": 17.169,
+     "end": 17.389
     },
     {
      "word": "you",
-     "start": 18.049,
-     "end": 18.149
+     "start": 17.389,
+     "end": 17.629
     },
     {
      "word": "turn",
-     "start": 18.149,
-     "end": 18.329
+     "start": 17.629,
+     "end": 18.029
     },
     {
      "word": "the",
-     "start": 18.329,
-     "end": 18.509
+     "start": 18.029,
+     "end": 18.269
     },
     {
      "word": "front",
-     "start": 18.509,
-     "end": 18.649
+     "start": 18.269,
+     "end": 18.449
     },
     {
      "word": "wheels",
-     "start": 18.649,
-     "end": 18.949
+     "start": 18.449,
+     "end": 18.809
     },
     {
      "word": "right,",
-     "start": 18.949,
-     "end": 19.429
+     "start": 18.809,
+     "end": 19.149
     },
     {
      "word": "towards",
-     "start": 19.429,
-     "end": 19.969
+     "start": 19.149,
+     "end": 19.609
     },
     {
      "word": "the",
-     "start": 19.969,
-     "end": 20.529
+     "start": 19.609,
+     "end": 19.849
     },
     {
      "word": "slide,",
-     "start": 20.529,
-     "end": 20.849
+     "start": 19.849,
+     "end": 20.189
     },
     {
      "word": "to",
-     "start": 20.849,
-     "end": 21.049
+     "start": 20.189,
+     "end": 20.489
     },
     {
      "word": "catch",
-     "start": 21.049,
-     "end": 21.229
+     "start": 20.489,
+     "end": 20.709
     },
     {
      "word": "it.",
-     "start": 21.229,
-     "end": 21.529
+     "start": 20.709,
+     "end": 20.949
     },
     {
      "word": "The",
-     "start": 21.809,
-     "end": 21.909
+     "start": 21.309,
+     "end": 21.409
     },
     {
      "word": "car's",
-     "start": 21.909,
-     "end": 22.169
+     "start": 21.409,
+     "end": 21.729
     },
     {
      "word": "still",
-     "start": 22.169,
-     "end": 22.389
+     "start": 21.729,
+     "end": 21.949
     },
     {
      "word": "going",
-     "start": 22.389,
-     "end": 22.649
+     "start": 21.949,
+     "end": 22.249
     },
     {
      "word": "round",
-     "start": 22.649,
-     "end": 22.809
+     "start": 22.249,
+     "end": 22.449
     },
     {
      "word": "to",
-     "start": 22.809,
-     "end": 22.949
+     "start": 22.449,
+     "end": 22.609
     },
     {
      "word": "the",
-     "start": 22.949,
-     "end": 23.049
+     "start": 22.609,
+     "end": 22.709
     },
     {
      "word": "left.",
-     "start": 23.049,
-     "end": 23.329
+     "start": 22.709,
+     "end": 22.989
     },
     {
      "word": "But",
-     "start": 23.829,
-     "end": 24.029
+     "start": 23.549,
+     "end": 23.709
     },
     {
      "word": "the",
-     "start": 24.029,
-     "end": 24.129
+     "start": 23.709,
+     "end": 23.829
     },
     {
      "word": "wheels",
-     "start": 24.129,
-     "end": 24.349
+     "start": 23.829,
+     "end": 24.049
     },
     {
      "word": "are",
-     "start": 24.349,
-     "end": 24.529
+     "start": 24.049,
+     "end": 24.229
     },
     {
      "word": "pointing",
-     "start": 24.529,
-     "end": 24.729
+     "start": 24.229,
+     "end": 24.469
     },
     {
      "word": "the",
-     "start": 24.729,
-     "end": 24.929
+     "start": 24.469,
+     "end": 24.689
     },
     {
      "word": "other",
-     "start": 24.929,
-     "end": 25.069
+     "start": 24.689,
+     "end": 24.909
     },
     {
      "word": "way.",
-     "start": 25.069,
-     "end": 25.309
+     "start": 24.909,
+     "end": 25.209
     },
     {
      "word": "And",
-     "start": 26.0,
-     "end": 26.16
+     "start": 25.943,
+     "end": 26.103
     },
     {
      "word": "you",
-     "start": 26.16,
-     "end": 26.26
+     "start": 26.103,
+     "end": 26.223
     },
     {
      "word": "keep",
-     "start": 26.26,
-     "end": 26.44
+     "start": 26.223,
+     "end": 26.383
     },
     {
      "word": "it",
-     "start": 26.44,
-     "end": 26.58
+     "start": 26.383,
+     "end": 26.523
     },
     {
      "word": "going",
-     "start": 26.58,
-     "end": 26.78
+     "start": 26.523,
+     "end": 26.723
     },
     {
      "word": "with",
-     "start": 26.78,
-     "end": 27.04
+     "start": 26.723,
+     "end": 26.983
     },
     {
      "word": "your",
-     "start": 27.04,
-     "end": 27.16
+     "start": 26.983,
+     "end": 27.103
     },
     {
      "word": "right",
-     "start": 27.16,
-     "end": 27.34
+     "start": 27.103,
+     "end": 27.283
     },
     {
      "word": "foot.",
-     "start": 27.34,
-     "end": 27.7
+     "start": 27.283,
+     "end": 27.643
     },
     {
      "word": "Too",
-     "start": 28.32,
-     "end": 28.38
+     "start": 28.263,
+     "end": 28.323
     },
     {
      "word": "much",
-     "start": 28.38,
-     "end": 28.5
+     "start": 28.323,
+     "end": 28.443
     },
     {
      "word": "power,",
-     "start": 28.5,
-     "end": 28.86
+     "start": 28.443,
+     "end": 28.803
     },
     {
      "word": "and",
-     "start": 28.86,
-     "end": 29.46
+     "start": 28.803,
+     "end": 29.403
     },
     {
      "word": "you",
-     "start": 29.46,
-     "end": 29.62
+     "start": 29.403,
+     "end": 29.563
     },
     {
      "word": "spin.",
-     "start": 29.62,
-     "end": 29.96
+     "start": 29.563,
+     "end": 29.903
     },
     {
      "word": "Too",
-     "start": 30.44,
-     "end": 30.64
+     "start": 30.383,
+     "end": 30.583
     },
     {
      "word": "little,",
-     "start": 30.64,
-     "end": 30.92
+     "start": 30.583,
+     "end": 30.863
     },
     {
      "word": "and",
-     "start": 30.92,
-     "end": 31.26
+     "start": 30.863,
+     "end": 31.203
     },
     {
      "word": "the",
-     "start": 31.26,
-     "end": 31.38
+     "start": 31.203,
+     "end": 31.323
     },
     {
      "word": "tyres",
-     "start": 31.38,
-     "end": 31.72
+     "start": 31.323,
+     "end": 31.663
     },
     {
      "word": "grip",
-     "start": 31.72,
-     "end": 32.08
+     "start": 31.663,
+     "end": 32.023
     },
     {
      "word": "again",
-     "start": 32.08,
-     "end": 32.42
+     "start": 32.023,
+     "end": 32.363
     },
     {
      "word": "and",
-     "start": 32.42,
-     "end": 32.66
+     "start": 32.363,
+     "end": 32.603
     },
     {
      "word": "it",
-     "start": 32.66,
-     "end": 32.78
+     "start": 32.603,
+     "end": 32.723
     },
     {
      "word": "snaps",
-     "start": 32.78,
-     "end": 33.04
+     "start": 32.723,
+     "end": 32.983
     },
     {
      "word": "straight.",
-     "start": 33.04,
-     "end": 33.48
+     "start": 32.983,
+     "end": 33.423
     },
     {
      "word": "So",
-     "start": 34.12,
-     "end": 34.3
+     "start": 34.063,
+     "end": 34.243
     },
     {
      "word": "you're",
-     "start": 34.3,
-     "end": 34.5
+     "start": 34.243,
+     "end": 34.443
     },
     {
      "word": "balancing",
-     "start": 34.5,
-     "end": 34.78
+     "start": 34.443,
+     "end": 34.723
     },
     {
      "word": "it,",
-     "start": 34.78,
-     "end": 35.12
+     "start": 34.723,
+     "end": 35.063
     },
     {
      "word": "all",
-     "start": 35.12,
-     "end": 35.5
+     "start": 35.063,
+     "end": 35.443
     },
     {
      "word": "the",
-     "start": 35.5,
-     "end": 35.64
+     "start": 35.443,
+     "end": 35.583
     },
     {
      "word": "way",
-     "start": 35.64,
-     "end": 35.78
+     "start": 35.583,
+     "end": 35.723
     },
     {
      "word": "through.",
-     "start": 35.78,
-     "end": 36.04
+     "start": 35.723,
+     "end": 35.983
     }
    ]
   },
@@ -2037,7 +2026,7 @@
    "scene": "04-the-mountain",
    "file": "04-the-mountain.flac",
    "sha256": "dbaf1893d4ba82261f08fb83077ba9fc4289a9dd8924a8570128dde5e331f599",
-   "start": 122.443,
+   "start": 122.386,
    "duration": 52.325,
    "words": [
     {
@@ -2831,7 +2820,7 @@
    "scene": "05-the-cost",
    "file": "05-the-cost.flac",
    "sha256": "122af433e9b37afab296ed8d100f614f9abf632d92dda2cfc64612b6bc52e002",
-   "start": 175.568,
+   "start": 175.511,
    "duration": 49.066,
    "words": [
     {
@@ -3610,7 +3599,7 @@
    "scene": "06-three-thousand-people",
    "file": "06-three-thousand-people.flac",
    "sha256": "ae683c8cba97c7c69aba3a31e6d334474f8a45026fda6b00a156d59c0b58f657",
-   "start": 225.434,
+   "start": 225.377,
    "duration": 37.504,
    "words": [
     {
@@ -4159,7 +4148,7 @@
    "scene": "07-how-you-win",
    "file": "07-how-you-win.flac",
    "sha256": "0fa1ac4ca824ddc68ae4f99f495185191cdc55c1df237b8dff900bdbd587e886",
-   "start": 263.738,
+   "start": 263.681,
    "duration": 53.894,
    "words": [
     {
@@ -5048,7 +5037,7 @@
    "scene": "08-the-stadium",
    "file": "08-the-stadium.flac",
    "sha256": "1c040a94aebd91675a6d857f68d5fe87aa94a497a9411c39cb9990a2dc9497de",
-   "start": 318.432,
+   "start": 318.375,
    "duration": 33.593,
    "words": [
     {
@@ -5497,7 +5486,7 @@
    "scene": "09-back-to-the-mountain",
    "file": "09-back-to-the-mountain.flac",
    "sha256": "0f68eb1820d0329511a41b9bf35bda3e38530d441aba0e5d0cea0c80fb924285",
-   "start": 352.825,
+   "start": 352.768,
    "duration": 26.297,
    "words": [
     {

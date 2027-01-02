@@ -1,5 +1,5 @@
 {
- "duration": 372.092,
+ "duration": 372.142,
  "checks": 2,
  "review": [
   {
@@ -108,15 +108,15 @@
    "paragraph": "06-the-tax.2",
    "level": "fix",
    "fix": [
-    "“importer” heard as “porter”",
-    "“would cost” heard as “costs”"
+    "“would” heard as “nothing”",
+    "“same” heard as “sainsome”"
    ],
    "listen": [
     "“40” heard as “$40000”"
    ],
    "script": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions, and worked out what it'd cost to land one here. About twenty six thousand dollars, before you register it or fix anything. The ready-picked ones on the same site were around forty. That's one company's sums, not a price guide.",
-   "heard": "Let's do real money. At the end of 2026, one Australian porter took the middle price from a few months of Japanese auctions and worked out what it costs to land one here. About $26,000 before you register it or fix anything. The ready-picked ones on the same site were around $40,000. That's one company's sums, not a price guide.",
-   "heard_again": "Let's do real money. At the end of 2026, one Australian porter took the middle price from a few months of Japanese auctions and worked out what it cost to land one here. About $26,000 before you register it or fix anything. The ready-picked ones on the same site were around 40. That's one company's sums, not a price guide."
+   "heard": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions and worked out what it cost to land one here. About $26,000 before you register it or fix anything. The ready-picked ones on the Sainsome site were around $40,000. That's one company's sums, not a price guide.",
+   "heard_again": "Let's do real money. At the end of 2026, one Australian importer took the middle price from a few months of Japanese auctions and worked out what it cost to land one here. About $26,000 before you register it or fix anything. The ready-picked ones on the Saysom site were around 40. That's one company's sums, not a price guide."
   },
   {
    "paragraph": "06-the-tax.4",
@@ -3887,9 +3887,9 @@
   {
    "scene": "06-the-tax",
    "file": "06-the-tax.flac",
-   "sha256": "e2aaded80c3d7a5cc52a7d52422aac091a38a63159e3043d9348cfdd8f99a84b",
+   "sha256": "c89f67509f3b16b1109796634680248b8b4f3c8aaffdf39d5ec7b0c84897aa2b",
    "start": 239.974,
-   "duration": 58.61,
+   "duration": 58.66,
    "words": [
     {
      "word": "So",
@@ -3944,797 +3944,797 @@
     {
      "word": "Let's",
      "start": 3.383,
-     "end": 3.783
+     "end": 3.703
     },
     {
      "word": "do",
-     "start": 3.783,
-     "end": 3.983
+     "start": 3.703,
+     "end": 3.843
     },
     {
      "word": "real",
-     "start": 3.983,
-     "end": 4.303
+     "start": 3.843,
+     "end": 4.063
     },
     {
      "word": "money.",
-     "start": 4.303,
-     "end": 4.683
+     "start": 4.063,
+     "end": 4.403
     },
     {
      "word": "At",
-     "start": 5.183,
-     "end": 5.263
+     "start": 5.263,
+     "end": 5.323
     },
     {
      "word": "the",
-     "start": 5.263,
-     "end": 5.383
+     "start": 5.323,
+     "end": 5.443
     },
     {
      "word": "end",
-     "start": 5.383,
-     "end": 5.563
+     "start": 5.443,
+     "end": 5.643
     },
     {
      "word": "of",
-     "start": 5.563,
-     "end": 5.683
+     "start": 5.643,
+     "end": 5.763
     },
     {
      "word": "2026,",
-     "start": 5.683,
-     "end": 6.963
+     "start": 5.763,
+     "end": 6.623
     },
     {
      "word": "one",
-     "start": 7.263,
-     "end": 7.423
+     "start": 7.063,
+     "end": 7.183
     },
     {
      "word": "Australian",
-     "start": 7.423,
-     "end": 7.823
+     "start": 7.183,
+     "end": 7.563
     },
     {
      "word": "importer",
-     "start": 7.823,
-     "end": 8.103
+     "start": 7.563,
+     "end": 8.003
     },
     {
      "word": "took",
-     "start": 8.103,
-     "end": 8.383
+     "start": 8.003,
+     "end": 8.283
     },
     {
      "word": "the",
-     "start": 8.383,
-     "end": 8.583
+     "start": 8.283,
+     "end": 8.483
     },
     {
      "word": "middle",
-     "start": 8.583,
-     "end": 8.803
+     "start": 8.483,
+     "end": 8.683
     },
     {
      "word": "price",
-     "start": 8.803,
-     "end": 9.103
+     "start": 8.683,
+     "end": 8.963
     },
     {
      "word": "from",
-     "start": 9.103,
-     "end": 9.283
+     "start": 8.963,
+     "end": 9.203
     },
     {
      "word": "a",
-     "start": 9.283,
-     "end": 9.383
+     "start": 9.203,
+     "end": 9.323
     },
     {
      "word": "few",
-     "start": 9.383,
-     "end": 9.583
+     "start": 9.323,
+     "end": 9.503
     },
     {
      "word": "months",
-     "start": 9.583,
-     "end": 9.863
+     "start": 9.503,
+     "end": 9.723
     },
     {
      "word": "of",
-     "start": 9.863,
-     "end": 10.303
+     "start": 9.723,
+     "end": 9.903
     },
     {
      "word": "Japanese",
-     "start": 10.303,
-     "end": 10.703
+     "start": 9.903,
+     "end": 10.303
     },
     {
      "word": "auctions,",
-     "start": 10.703,
-     "end": 11.123
+     "start": 10.303,
+     "end": 10.823
     },
     {
      "word": "and",
-     "start": 11.123,
-     "end": 11.763
+     "start": 10.823,
+     "end": 11.623
     },
     {
      "word": "worked",
-     "start": 11.763,
-     "end": 11.983
+     "start": 11.623,
+     "end": 11.843
     },
     {
      "word": "out",
-     "start": 11.983,
-     "end": 12.263
+     "start": 11.843,
+     "end": 12.083
     },
     {
      "word": "what",
-     "start": 12.263,
-     "end": 12.483
+     "start": 12.083,
+     "end": 12.303
     },
     {
      "word": "it'd",
-     "start": 12.483,
-     "end": 12.693
+     "start": 12.303,
+     "end": 12.423
     },
     {
      "word": "cost",
-     "start": 12.693,
-     "end": 12.903
+     "start": 12.423,
+     "end": 12.663
     },
     {
      "word": "to",
-     "start": 12.903,
-     "end": 13.203
+     "start": 12.663,
+     "end": 12.903
     },
     {
      "word": "land",
-     "start": 13.203,
-     "end": 13.423
+     "start": 12.903,
+     "end": 13.103
     },
     {
      "word": "one",
-     "start": 13.423,
-     "end": 13.703
+     "start": 13.103,
+     "end": 13.363
     },
     {
      "word": "here.",
-     "start": 13.703,
-     "end": 14.023
+     "start": 13.363,
+     "end": 13.703
     },
     {
      "word": "About",
-     "start": 14.803,
-     "end": 15.043
+     "start": 14.403,
+     "end": 14.683
     },
     {
      "word": "twenty",
-     "start": 15.043,
-     "end": 15.328
+     "start": 14.683,
+     "end": 15.003
     },
     {
      "word": "six",
-     "start": 15.328,
-     "end": 15.613
+     "start": 15.003,
+     "end": 15.323
     },
     {
      "word": "thousand",
-     "start": 15.613,
-     "end": 15.898
+     "start": 15.323,
+     "end": 15.643
     },
     {
      "word": "dollars,",
-     "start": 15.898,
-     "end": 16.183
+     "start": 15.643,
+     "end": 15.963
     },
     {
      "word": "before",
-     "start": 16.183,
-     "end": 16.783
+     "start": 15.963,
+     "end": 16.683
     },
     {
      "word": "you",
-     "start": 16.783,
-     "end": 17.023
+     "start": 16.683,
+     "end": 16.883
     },
     {
      "word": "register",
-     "start": 17.023,
-     "end": 17.323
+     "start": 16.883,
+     "end": 17.203
     },
     {
      "word": "it",
-     "start": 17.323,
-     "end": 17.623
+     "start": 17.203,
+     "end": 17.503
     },
     {
      "word": "or",
-     "start": 17.623,
-     "end": 17.783
+     "start": 17.503,
+     "end": 17.643
     },
     {
      "word": "fix",
-     "start": 17.783,
-     "end": 18.083
+     "start": 17.643,
+     "end": 17.903
     },
     {
      "word": "anything.",
-     "start": 18.083,
-     "end": 18.503
+     "start": 17.903,
+     "end": 18.343
     },
     {
      "word": "The",
-     "start": 19.203,
-     "end": 19.303
+     "start": 19.023,
+     "end": 19.123
     },
     {
      "word": "ready-picked",
-     "start": 19.303,
-     "end": 19.723
+     "start": 19.123,
+     "end": 19.563
     },
     {
      "word": "ones",
-     "start": 19.723,
-     "end": 20.003
+     "start": 19.563,
+     "end": 19.903
     },
     {
      "word": "on",
-     "start": 20.003,
-     "end": 20.203
+     "start": 19.903,
+     "end": 20.103
     },
     {
      "word": "the",
-     "start": 20.203,
-     "end": 20.323
+     "start": 20.103,
+     "end": 20.243
     },
     {
      "word": "same",
-     "start": 20.323,
-     "end": 20.523
+     "start": 20.243,
+     "end": 20.563
     },
     {
      "word": "site",
-     "start": 20.523,
-     "end": 20.863
+     "start": 20.563,
+     "end": 20.823
     },
     {
      "word": "were",
-     "start": 20.863,
-     "end": 21.143
+     "start": 20.823,
+     "end": 21.223
     },
     {
      "word": "around",
-     "start": 21.143,
+     "start": 21.223,
      "end": 21.503
     },
     {
      "word": "forty.",
      "start": 21.503,
-     "end": 22.423
+     "end": 22.303
     },
     {
      "word": "That's",
-     "start": 22.423,
-     "end": 22.743
+     "start": 22.303,
+     "end": 22.623
     },
     {
      "word": "one",
-     "start": 22.743,
-     "end": 22.943
+     "start": 22.623,
+     "end": 22.863
     },
     {
      "word": "company's",
-     "start": 22.943,
-     "end": 23.423
+     "start": 22.863,
+     "end": 23.383
     },
     {
      "word": "sums,",
-     "start": 23.423,
-     "end": 23.663
+     "start": 23.383,
+     "end": 23.563
     },
     {
      "word": "not",
-     "start": 23.963,
-     "end": 24.183
+     "start": 23.883,
+     "end": 24.143
     },
     {
      "word": "a",
-     "start": 24.183,
-     "end": 24.323
+     "start": 24.143,
+     "end": 24.343
     },
     {
      "word": "price",
-     "start": 24.323,
-     "end": 24.503
+     "start": 24.343,
+     "end": 24.563
     },
     {
      "word": "guide.",
-     "start": 24.503,
-     "end": 24.783
+     "start": 24.563,
+     "end": 24.863
     },
     {
      "word": "A",
-     "start": 25.536,
-     "end": 25.996
+     "start": 25.587,
+     "end": 26.047
     },
     {
      "word": "really",
-     "start": 25.996,
-     "end": 26.356
+     "start": 26.047,
+     "end": 26.407
     },
     {
      "word": "clean",
-     "start": 26.356,
-     "end": 26.696
+     "start": 26.407,
+     "end": 26.747
     },
     {
      "word": "one",
-     "start": 26.696,
-     "end": 26.916
+     "start": 26.747,
+     "end": 26.967
     },
     {
      "word": "that",
-     "start": 26.916,
-     "end": 27.076
+     "start": 26.967,
+     "end": 27.127
     },
     {
      "word": "nobody's",
-     "start": 27.076,
-     "end": 27.516
+     "start": 27.127,
+     "end": 27.567
     },
     {
      "word": "messed",
-     "start": 27.516,
-     "end": 27.676
+     "start": 27.567,
+     "end": 27.727
     },
     {
      "word": "with",
-     "start": 27.676,
-     "end": 27.916
+     "start": 27.727,
+     "end": 27.947
     },
     {
      "word": "is",
-     "start": 27.916,
-     "end": 28.116
+     "start": 27.947,
+     "end": 28.147
     },
     {
      "word": "worth",
-     "start": 28.116,
-     "end": 28.316
+     "start": 28.147,
+     "end": 28.367
     },
     {
      "word": "more",
-     "start": 28.316,
-     "end": 28.656
+     "start": 28.367,
+     "end": 28.707
     },
     {
      "word": "than",
-     "start": 28.656,
-     "end": 28.896
+     "start": 28.707,
+     "end": 28.947
     },
     {
      "word": "fifty,",
-     "start": 28.896,
-     "end": 29.696
+     "start": 28.947,
+     "end": 29.747
     },
     {
      "word": "according",
-     "start": 29.696,
-     "end": 30.036
+     "start": 29.747,
+     "end": 30.087
     },
     {
      "word": "to",
-     "start": 30.036,
-     "end": 30.276
+     "start": 30.087,
+     "end": 30.327
     },
     {
      "word": "Toyota",
-     "start": 30.276,
-     "end": 30.576
+     "start": 30.327,
+     "end": 30.627
     },
     {
      "word": "Australia.",
-     "start": 30.576,
-     "end": 31.156
+     "start": 30.627,
+     "end": 31.207
     },
     {
      "word": "One",
-     "start": 31.776,
-     "end": 31.976
+     "start": 31.827,
+     "end": 32.027
     },
     {
      "word": "in",
-     "start": 31.976,
-     "end": 32.116
+     "start": 32.027,
+     "end": 32.167
     },
     {
      "word": "Britain",
-     "start": 32.116,
-     "end": 32.296
+     "start": 32.167,
+     "end": 32.347
     },
     {
      "word": "made",
-     "start": 32.296,
-     "end": 32.636
+     "start": 32.347,
+     "end": 32.687
     },
     {
      "word": "over",
-     "start": 32.636,
-     "end": 33.036
+     "start": 32.687,
+     "end": 33.087
     },
     {
      "word": "fifty",
-     "start": 33.036,
-     "end": 33.476
+     "start": 33.087,
+     "end": 33.527
     },
     {
      "word": "thousand",
-     "start": 33.476,
-     "end": 33.916
+     "start": 33.527,
+     "end": 33.967
     },
     {
      "word": "pounds.",
-     "start": 33.916,
-     "end": 34.156
+     "start": 33.967,
+     "end": 34.207
     },
     {
      "word": "And",
-     "start": 35.047,
-     "end": 35.427
+     "start": 35.097,
+     "end": 35.477
     },
     {
      "word": "in",
-     "start": 35.427,
-     "end": 35.547
+     "start": 35.477,
+     "end": 35.597
     },
     {
      "word": "2026,",
-     "start": 35.547,
-     "end": 36.367
+     "start": 35.597,
+     "end": 36.417
     },
     {
      "word": "a",
-     "start": 36.587,
-     "end": 36.707
+     "start": 36.637,
+     "end": 36.757
     },
     {
      "word": "famous",
-     "start": 36.707,
-     "end": 36.967
+     "start": 36.757,
+     "end": 37.017
     },
     {
      "word": "Toyota",
-     "start": 36.967,
-     "end": 37.427
+     "start": 37.017,
+     "end": 37.477
     },
     {
      "word": "tuning",
-     "start": 37.427,
-     "end": 37.747
+     "start": 37.477,
+     "end": 37.797
     },
     {
      "word": "company",
-     "start": 37.747,
-     "end": 38.087
+     "start": 37.797,
+     "end": 38.157
     },
     {
      "word": "called",
-     "start": 38.087,
-     "end": 38.427
+     "start": 38.157,
+     "end": 38.477
     },
     {
      "word": "TOM'S",
-     "start": 38.427,
-     "end": 39.007
+     "start": 38.477,
+     "end": 39.057
     },
     {
      "word": "started",
-     "start": 39.007,
-     "end": 39.527
+     "start": 39.057,
+     "end": 39.577
     },
     {
      "word": "selling",
-     "start": 39.527,
-     "end": 39.887
+     "start": 39.577,
+     "end": 39.937
     },
     {
      "word": "finished",
-     "start": 39.887,
-     "end": 40.167
+     "start": 39.937,
+     "end": 40.217
     },
     {
      "word": "ones.",
-     "start": 40.167,
-     "end": 40.527
+     "start": 40.217,
+     "end": 40.577
     },
     {
      "word": "They",
-     "start": 41.527,
-     "end": 41.707
+     "start": 41.557,
+     "end": 41.757
     },
     {
      "word": "take",
-     "start": 41.707,
-     "end": 41.867
+     "start": 41.757,
+     "end": 41.917
     },
     {
      "word": "a",
-     "start": 41.867,
-     "end": 42.007
+     "start": 41.917,
+     "end": 42.057
     },
     {
      "word": "car",
-     "start": 42.007,
-     "end": 42.207
+     "start": 42.057,
+     "end": 42.257
     },
     {
      "word": "right",
-     "start": 42.207,
-     "end": 42.467
+     "start": 42.257,
+     "end": 42.517
     },
     {
      "word": "back",
-     "start": 42.467,
-     "end": 42.707
+     "start": 42.517,
+     "end": 42.757
     },
     {
      "word": "to",
-     "start": 42.707,
-     "end": 42.847
+     "start": 42.757,
+     "end": 42.897
     },
     {
      "word": "the",
-     "start": 42.847,
-     "end": 42.967
+     "start": 42.897,
+     "end": 43.017
     },
     {
      "word": "shell,",
-     "start": 42.967,
-     "end": 43.227
+     "start": 43.017,
+     "end": 43.277
     },
     {
      "word": "rebuild",
-     "start": 43.487,
-     "end": 43.767
+     "start": 43.537,
+     "end": 43.817
     },
     {
      "word": "it,",
-     "start": 43.767,
-     "end": 44.047
+     "start": 43.817,
+     "end": 44.097
     },
     {
      "word": "and",
-     "start": 44.267,
-     "end": 44.367
+     "start": 44.317,
+     "end": 44.417
     },
     {
      "word": "give",
-     "start": 44.367,
-     "end": 44.507
+     "start": 44.417,
+     "end": 44.557
     },
     {
      "word": "it",
-     "start": 44.507,
-     "end": 44.607
+     "start": 44.557,
+     "end": 44.657
     },
     {
      "word": "a",
-     "start": 44.607,
-     "end": 44.707
+     "start": 44.657,
+     "end": 44.777
     },
     {
      "word": "stronger",
-     "start": 44.707,
-     "end": 44.967
+     "start": 44.777,
+     "end": 45.017
     },
     {
      "word": "engine.",
-     "start": 44.967,
-     "end": 45.367
+     "start": 45.017,
+     "end": 45.417
     },
     {
      "word": "Sixteen",
-     "start": 45.367,
-     "end": 45.832
+     "start": 45.417,
+     "end": 45.882
     },
     {
      "word": "and",
-     "start": 45.832,
-     "end": 46.297
+     "start": 45.882,
+     "end": 46.347
     },
     {
      "word": "a",
-     "start": 46.297,
-     "end": 46.762
+     "start": 46.347,
+     "end": 46.812
     },
     {
      "word": "half",
-     "start": 46.762,
-     "end": 47.227
+     "start": 46.812,
+     "end": 47.277
     },
     {
      "word": "million",
-     "start": 47.227,
-     "end": 47.527
+     "start": 47.277,
+     "end": 47.577
     },
     {
      "word": "yen",
-     "start": 47.527,
-     "end": 47.847
+     "start": 47.577,
+     "end": 47.897
     },
     {
      "word": "for",
-     "start": 47.847,
-     "end": 48.107
+     "start": 47.897,
+     "end": 48.157
     },
     {
      "word": "the",
-     "start": 48.107,
-     "end": 48.207
+     "start": 48.157,
+     "end": 48.257
     },
     {
      "word": "whole",
-     "start": 48.207,
-     "end": 48.427
+     "start": 48.257,
+     "end": 48.477
     },
     {
      "word": "car.",
-     "start": 48.427,
-     "end": 48.767
+     "start": 48.477,
+     "end": 48.817
     },
     {
      "word": "Thirteen",
-     "start": 48.767,
-     "end": 49.414
+     "start": 48.817,
+     "end": 49.464
     },
     {
      "word": "point",
-     "start": 49.414,
-     "end": 50.06
+     "start": 49.464,
+     "end": 50.11
     },
     {
      "word": "two,",
-     "start": 50.06,
-     "end": 50.707
+     "start": 50.11,
+     "end": 50.757
     },
     {
      "word": "if",
-     "start": 50.707,
-     "end": 50.867
+     "start": 50.757,
+     "end": 50.917
     },
     {
      "word": "you",
-     "start": 50.867,
-     "end": 50.987
+     "start": 50.917,
+     "end": 51.037
     },
     {
      "word": "bring",
-     "start": 50.987,
-     "end": 51.127
+     "start": 51.037,
+     "end": 51.177
     },
     {
      "word": "your",
-     "start": 51.127,
-     "end": 51.267
+     "start": 51.177,
+     "end": 51.317
     },
     {
      "word": "own.",
-     "start": 51.267,
-     "end": 51.507
+     "start": 51.317,
+     "end": 51.557
     },
     {
      "word": "Forget",
-     "start": 52.287,
-     "end": 52.487
+     "start": 52.337,
+     "end": 52.537
     },
     {
      "word": "inflation",
-     "start": 52.487,
-     "end": 52.867
+     "start": 52.537,
+     "end": 52.917
     },
     {
      "word": "for",
-     "start": 52.867,
-     "end": 53.127
+     "start": 52.917,
+     "end": 53.177
     },
     {
      "word": "a",
-     "start": 53.127,
-     "end": 53.247
+     "start": 53.177,
+     "end": 53.297
     },
     {
      "word": "second,",
-     "start": 53.247,
-     "end": 53.447
+     "start": 53.297,
+     "end": 53.497
     },
     {
      "word": "and",
-     "start": 53.647,
-     "end": 53.767
+     "start": 53.697,
+     "end": 53.817
     },
     {
      "word": "that's",
-     "start": 53.767,
-     "end": 54.047
+     "start": 53.817,
+     "end": 54.097
     },
     {
      "word": "ten",
-     "start": 54.047,
-     "end": 54.207
+     "start": 54.097,
+     "end": 54.257
     },
     {
      "word": "times",
-     "start": 54.207,
-     "end": 54.447
+     "start": 54.257,
+     "end": 54.497
     },
     {
      "word": "the",
-     "start": 54.447,
-     "end": 54.647
+     "start": 54.497,
+     "end": 54.697
     },
     {
      "word": "number",
-     "start": 54.647,
-     "end": 54.827
+     "start": 54.697,
+     "end": 54.877
     },
     {
      "word": "on",
-     "start": 54.827,
-     "end": 55.167
+     "start": 54.877,
+     "end": 55.217
     },
     {
      "word": "the",
-     "start": 55.167,
-     "end": 55.267
+     "start": 55.217,
+     "end": 55.317
     },
     {
      "word": "sticker",
-     "start": 55.267,
-     "end": 55.487
+     "start": 55.317,
+     "end": 55.537
     },
     {
      "word": "in",
-     "start": 55.487,
-     "end": 55.667
+     "start": 55.537,
+     "end": 55.717
     },
     {
      "word": "the",
-     "start": 55.667,
-     "end": 55.787
+     "start": 55.717,
+     "end": 55.837
     },
     {
      "word": "eighties.",
-     "start": 55.787,
-     "end": 57.087
+     "start": 55.837,
+     "end": 57.137
     },
     {
      "word": "And",
-     "start": 57.087,
-     "end": 57.307
+     "start": 57.137,
+     "end": 57.357
     },
     {
      "word": "that",
-     "start": 57.307,
-     "end": 57.507
+     "start": 57.357,
+     "end": 57.557
     },
     {
      "word": "one's",
-     "start": 57.507,
-     "end": 57.827
+     "start": 57.557,
+     "end": 57.877
     },
     {
      "word": "the",
-     "start": 57.827,
-     "end": 57.967
+     "start": 57.877,
+     "end": 58.017
     },
     {
      "word": "Levin.",
-     "start": 57.967,
-     "end": 58.61
+     "start": 58.017,
+     "end": 58.66
     }
    ]
   },
@@ -4742,7 +4742,7 @@
    "scene": "07-the-other-side",
    "file": "07-the-other-side.flac",
    "sha256": "7bbeabc7d1d5618ef11c6efd4d9b99c334453529e8b01213759a996f4eba0cab",
-   "start": 299.384,
+   "start": 299.434,
    "duration": 32.201,
    "words": [
     {
@@ -5246,7 +5246,7 @@
    "scene": "08-the-tofu-car",
    "file": "08-the-tofu-car.flac",
    "sha256": "12ba814861255d616d9e62bc3281e4bd4dfb37097463704f03c0b2dfde0cb339",
-   "start": 332.385,
+   "start": 332.435,
    "duration": 39.707,
    "words": [
     {

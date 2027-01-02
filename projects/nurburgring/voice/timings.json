@@ -1,5 +1,5 @@
 {
- "duration": 373.937,
+ "duration": 374.153,
  "checks": 2,
  "review": [
   {
@@ -138,17 +138,6 @@
    "script": "Formula One didn't walk away that day. It took until March 1977, when the drivers' own representatives came back, inspected the track, and decided that was it. Lauda's crash wasn't the only reason. The argument had been going on for years. In the eighties, a shorter, safer one was built next door.",
    "heard": "Formula One didn't walk away that day. It took until March 1977, when the driver's own representatives came back, inspected the track, and decided that was it. Lotus Crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door.",
    "heard_again": "Formula One didn't walk away that day. It took until March 1977, when the driver's own representatives came back, inspected the track, and decided that was it. Lotus crash wasn't the only reason. The argument had been going on for years. In the 80s, a shorter, safer one was built next door."
-  },
-  {
-   "paragraph": "08-the-clock.3",
-   "level": "fix",
-   "fix": [
-    "“nothing” heard as “thing”"
-   ],
-   "listen": [],
-   "script": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything the regulations had forced on them. Five minutes and nineteen seconds. It averaged two hundred and thirty five.",
-   "heard": "And this is a Porsche with no rule book at all. They took a Le Mans car and removed everything thing the regulations had forced on them. 5 minutes and 19 seconds. It averaged 235.",
-   "heard_again": "And this is a Porsche with no rulebook at all. They took a Le Mans car and removed every thing-thing the regulations had forced on them. 5 minutes and 19 seconds. It averaged 235."
   },
   {
    "paragraph": "09-he-was-right.1",
@@ -4644,9 +4633,9 @@
   {
    "scene": "08-the-clock",
    "file": "08-the-clock.flac",
-   "sha256": "0a7b3f75525e2176dad670479affa6b230fd45c4d524d257b41b29d7fc76ae18",
+   "sha256": "0cb43104d185195de428d970d1bb8b971b2a6718bb15181ceb85b2fe17481590",
    "start": 292.907,
-   "duration": 53.49,
+   "duration": 53.706,
    "words": [
     {
      "word": "Meanwhile,",
@@ -5151,312 +5140,312 @@
     {
      "word": "And",
      "start": 33.813,
-     "end": 34.013
+     "end": 34.213
     },
     {
      "word": "this",
-     "start": 34.013,
-     "end": 34.293
+     "start": 34.213,
+     "end": 34.473
     },
     {
      "word": "is",
-     "start": 34.293,
-     "end": 34.433
+     "start": 34.473,
+     "end": 34.713
     },
     {
      "word": "a",
-     "start": 34.433,
-     "end": 34.613
+     "start": 34.713,
+     "end": 34.873
     },
     {
      "word": "Porsche",
-     "start": 34.613,
-     "end": 34.853
+     "start": 34.873,
+     "end": 35.093
     },
     {
      "word": "with",
-     "start": 34.853,
-     "end": 35.173
+     "start": 35.093,
+     "end": 35.433
     },
     {
      "word": "no",
-     "start": 35.173,
-     "end": 35.413
+     "start": 35.433,
+     "end": 35.733
     },
     {
      "word": "rule",
-     "start": 35.413,
-     "end": 35.653
+     "start": 35.733,
+     "end": 36.013
     },
     {
      "word": "book",
-     "start": 35.653,
-     "end": 35.833
-    },
-    {
-     "word": "at",
-     "start": 35.833,
-     "end": 35.953
-    },
-    {
-     "word": "all.",
-     "start": 35.953,
+     "start": 36.013,
      "end": 36.253
     },
     {
+     "word": "at",
+     "start": 36.253,
+     "end": 36.393
+    },
+    {
+     "word": "all.",
+     "start": 36.393,
+     "end": 36.673
+    },
+    {
      "word": "They",
-     "start": 36.773,
-     "end": 36.913
+     "start": 37.013,
+     "end": 37.113
     },
     {
      "word": "took",
-     "start": 36.913,
-     "end": 37.073
+     "start": 37.113,
+     "end": 37.273
     },
     {
      "word": "a",
-     "start": 37.073,
-     "end": 37.213
+     "start": 37.273,
+     "end": 37.433
     },
     {
      "word": "Le",
-     "start": 37.213,
-     "end": 37.293
+     "start": 37.433,
+     "end": 37.513
     },
     {
      "word": "Mans",
-     "start": 37.293,
-     "end": 37.473
+     "start": 37.513,
+     "end": 37.733
     },
     {
      "word": "car",
-     "start": 37.473,
-     "end": 37.833
+     "start": 37.733,
+     "end": 38.033
     },
     {
      "word": "and",
-     "start": 37.833,
-     "end": 38.073
+     "start": 38.033,
+     "end": 38.253
     },
     {
      "word": "removed",
-     "start": 38.073,
-     "end": 38.333
+     "start": 38.253,
+     "end": 38.673
     },
     {
      "word": "everything",
-     "start": 38.333,
-     "end": 38.773
+     "start": 38.673,
+     "end": 39.313
     },
     {
      "word": "the",
-     "start": 39.253,
-     "end": 39.393
+     "start": 39.313,
+     "end": 39.493
     },
     {
      "word": "regulations",
-     "start": 39.393,
-     "end": 39.753
+     "start": 39.493,
+     "end": 39.993
     },
     {
      "word": "had",
-     "start": 39.753,
-     "end": 40.053
-    },
-    {
-     "word": "forced",
-     "start": 40.053,
+     "start": 39.993,
      "end": 40.333
     },
     {
-     "word": "on",
+     "word": "forced",
      "start": 40.333,
-     "end": 40.593
+     "end": 40.613
+    },
+    {
+     "word": "on",
+     "start": 40.613,
+     "end": 40.833
     },
     {
      "word": "them.",
-     "start": 40.593,
-     "end": 40.893
+     "start": 40.833,
+     "end": 41.033
     },
     {
      "word": "Five",
-     "start": 40.893,
-     "end": 41.613
+     "start": 41.453,
+     "end": 41.673
     },
     {
      "word": "minutes",
-     "start": 41.613,
-     "end": 41.813
+     "start": 41.673,
+     "end": 41.933
     },
     {
      "word": "and",
-     "start": 41.813,
-     "end": 42.133
+     "start": 41.933,
+     "end": 42.193
     },
     {
      "word": "nineteen",
-     "start": 42.133,
-     "end": 42.533
+     "start": 42.193,
+     "end": 42.653
     },
     {
      "word": "seconds.",
-     "start": 42.533,
-     "end": 42.993
+     "start": 42.653,
+     "end": 43.193
     },
     {
      "word": "It",
-     "start": 43.413,
-     "end": 43.493
+     "start": 43.713,
+     "end": 43.793
     },
     {
      "word": "averaged",
-     "start": 43.493,
-     "end": 43.893
+     "start": 43.793,
+     "end": 44.253
     },
     {
      "word": "two",
-     "start": 43.893,
-     "end": 44.293
+     "start": 44.253,
+     "end": 44.673
     },
     {
      "word": "hundred",
-     "start": 44.293,
-     "end": 44.693
+     "start": 44.673,
+     "end": 44.953
     },
     {
      "word": "and",
-     "start": 44.693,
-     "end": 45.094
+     "start": 44.953,
+     "end": 45.113
     },
     {
      "word": "thirty",
-     "start": 45.094,
-     "end": 45.494
+     "start": 45.113,
+     "end": 45.612
     },
     {
      "word": "five.",
-     "start": 45.494,
-     "end": 45.894
+     "start": 45.612,
+     "end": 46.11
     },
     {
      "word": "And",
-     "start": 46.344,
-     "end": 46.504
+     "start": 46.56,
+     "end": 46.72
     },
     {
      "word": "that's",
-     "start": 46.504,
-     "end": 46.724
+     "start": 46.72,
+     "end": 46.94
     },
     {
      "word": "you,",
-     "start": 46.724,
-     "end": 46.964
+     "start": 46.94,
+     "end": 47.18
     },
     {
      "word": "in",
-     "start": 46.964,
-     "end": 47.344
+     "start": 47.18,
+     "end": 47.56
     },
     {
      "word": "a",
-     "start": 47.344,
-     "end": 47.444
+     "start": 47.56,
+     "end": 47.66
     },
     {
      "word": "hatchback,",
-     "start": 47.444,
-     "end": 47.844
+     "start": 47.66,
+     "end": 48.06
     },
     {
      "word": "for",
-     "start": 47.844,
-     "end": 48.144
+     "start": 48.06,
+     "end": 48.36
     },
     {
      "word": "thirty",
-     "start": 48.144,
-     "end": 48.444
+     "start": 48.36,
+     "end": 48.66
     },
     {
      "word": "euros.",
-     "start": 48.444,
-     "end": 48.764
+     "start": 48.66,
+     "end": 48.98
     },
     {
      "word": "Nobody's",
-     "start": 49.484,
-     "end": 49.804
+     "start": 49.7,
+     "end": 50.02
     },
     {
      "word": "timing",
-     "start": 49.804,
-     "end": 50.004
+     "start": 50.02,
+     "end": 50.22
     },
     {
      "word": "you,",
-     "start": 50.004,
-     "end": 50.304
+     "start": 50.22,
+     "end": 50.52
     },
     {
      "word": "and",
-     "start": 50.304,
-     "end": 50.684
+     "start": 50.52,
+     "end": 50.9
     },
     {
      "word": "you've",
-     "start": 50.684,
-     "end": 50.844
+     "start": 50.9,
+     "end": 51.06
     },
     {
      "word": "got",
-     "start": 50.844,
-     "end": 50.964
+     "start": 51.06,
+     "end": 51.18
     },
     {
      "word": "a",
-     "start": 50.964,
-     "end": 51.104
+     "start": 51.18,
+     "end": 51.32
     },
     {
      "word": "bus",
-     "start": 51.104,
-     "end": 51.324
+     "start": 51.32,
+     "end": 51.54
     },
     {
      "word": "behind",
-     "start": 51.324,
-     "end": 51.684
+     "start": 51.54,
+     "end": 51.9
     },
     {
      "word": "you.",
-     "start": 51.684,
-     "end": 52.084
+     "start": 51.9,
+     "end": 52.3
     },
     {
      "word": "But",
-     "start": 52.144,
-     "end": 52.564
+     "start": 52.36,
+     "end": 52.78
     },
     {
      "word": "it's",
-     "start": 52.564,
-     "end": 52.704
+     "start": 52.78,
+     "end": 52.92
     },
     {
      "word": "the",
-     "start": 52.704,
-     "end": 52.824
+     "start": 52.92,
+     "end": 53.04
     },
     {
      "word": "same",
-     "start": 52.824,
-     "end": 52.964
+     "start": 53.04,
+     "end": 53.18
     },
     {
      "word": "road.",
-     "start": 52.964,
-     "end": 53.204
+     "start": 53.18,
+     "end": 53.42
     }
    ]
   },
@@ -5464,7 +5453,7 @@
    "scene": "09-he-was-right",
    "file": "09-he-was-right.flac",
    "sha256": "77766b7c8d9141c7fb69e80f8d7fa0197c4d27d69afc76907342b31151b01419",
-   "start": 347.197,
+   "start": 347.413,
    "duration": 26.74,
    "words": [
     {

@@ -1,5 +1,5 @@
 {
- "duration": 354.697,
+ "duration": 354.331,
  "checks": 2,
  "review": [
   {
@@ -49,17 +49,6 @@
    "script": "So they fixed that. Which is why your gauge is dropping like it is. A hundred litres, and it burns about a hundred and twenty five every hundred kilometres. You do the sum, and it's eighty kilometres. At this speed, that's just under twelve minutes.",
    "heard": "So they fixed that. Which is why your gauge is dropping like it is. A hundred liters and it burns about 125 every hundred kilometers. You do the sum and it's 80 kilometers. At this speed, that's just under 12 minutes.",
    "heard_again": "So they fixed that. Which is why your gauge is dropping like it is. 100 liters, and it burns about 125 every 100 kilometers. You do the sum, and it's 80 kilometers. At this speed, that's just under 12 minutes."
-  },
-  {
-   "paragraph": "04-problem-two-cool-it.2",
-   "level": "fix",
-   "fix": [
-    "“ones” heard as “dunes”"
-   ],
-   "listen": [],
-   "script": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new ones. And that's in a building. Now put it in a car, right behind two people's heads.",
-   "heard": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new dunes, and that's in a building. Now put it in a car right behind two people's heads.",
-   "heard_again": "There was so much of it that the normal rooms for testing engines couldn't cope. They had to design new duns. And that's in a building. Now put it in a car, right behind two people's heads."
   },
   {
    "paragraph": "04-problem-two-cool-it.3",
@@ -1905,9 +1894,9 @@
   {
    "scene": "04-problem-two-cool-it",
    "file": "04-problem-two-cool-it.flac",
-   "sha256": "9e75ef1ede40a286298f0960ed3bc45fb228aedb2981031285aa40a9e4dbe0dd",
+   "sha256": "fea168108a491bf65d1230cc707a6a99fc86ab9c4ea5378d7de33babd7c3ccc1",
    "start": 114.783,
-   "duration": 36.563,
+   "duration": 36.197,
    "words": [
     {
      "word": "Second",
@@ -2002,512 +1991,512 @@
     {
      "word": "There",
      "start": 5.921,
-     "end": 6.061
+     "end": 6.301
     },
     {
      "word": "was",
-     "start": 6.061,
-     "end": 6.161
+     "start": 6.301,
+     "end": 6.401
     },
     {
      "word": "so",
-     "start": 6.161,
-     "end": 6.481
+     "start": 6.401,
+     "end": 6.641
     },
     {
      "word": "much",
-     "start": 6.481,
-     "end": 6.721
+     "start": 6.641,
+     "end": 6.861
     },
     {
      "word": "of",
-     "start": 6.721,
-     "end": 6.881
+     "start": 6.861,
+     "end": 7.001
     },
     {
      "word": "it",
-     "start": 6.881,
-     "end": 7.041
+     "start": 7.001,
+     "end": 7.101
     },
     {
      "word": "that",
-     "start": 7.041,
-     "end": 7.201
+     "start": 7.101,
+     "end": 7.221
     },
     {
      "word": "the",
-     "start": 7.201,
+     "start": 7.221,
      "end": 7.341
     },
     {
      "word": "normal",
      "start": 7.341,
-     "end": 7.661
+     "end": 7.561
     },
     {
      "word": "rooms",
-     "start": 7.661,
-     "end": 8.081
+     "start": 7.561,
+     "end": 7.821
     },
     {
      "word": "for",
-     "start": 8.081,
-     "end": 8.361
+     "start": 7.821,
+     "end": 8.021
     },
     {
      "word": "testing",
-     "start": 8.361,
-     "end": 8.681
+     "start": 8.021,
+     "end": 8.341
     },
     {
      "word": "engines",
-     "start": 8.681,
-     "end": 9.081
+     "start": 8.341,
+     "end": 8.701
     },
     {
      "word": "couldn't",
-     "start": 9.081,
-     "end": 9.541
+     "start": 8.701,
+     "end": 9.081
     },
     {
      "word": "cope.",
-     "start": 9.541,
-     "end": 9.881
+     "start": 9.081,
+     "end": 9.321
     },
     {
      "word": "They",
-     "start": 10.341,
-     "end": 10.421
+     "start": 9.921,
+     "end": 10.041
     },
     {
      "word": "had",
-     "start": 10.421,
-     "end": 10.541
+     "start": 10.041,
+     "end": 10.201
     },
     {
      "word": "to",
-     "start": 10.541,
-     "end": 10.661
+     "start": 10.201,
+     "end": 10.321
     },
     {
      "word": "design",
-     "start": 10.661,
-     "end": 10.921
+     "start": 10.321,
+     "end": 10.621
     },
     {
      "word": "new",
-     "start": 10.921,
-     "end": 11.101
+     "start": 10.621,
+     "end": 10.841
     },
     {
      "word": "ones.",
-     "start": 11.101,
-     "end": 11.841
+     "start": 10.841,
+     "end": 11.121
     },
     {
      "word": "And",
-     "start": 11.841,
-     "end": 12.041
+     "start": 11.621,
+     "end": 11.781
     },
     {
      "word": "that's",
-     "start": 12.041,
-     "end": 12.341
+     "start": 11.781,
+     "end": 11.981
     },
     {
      "word": "in",
-     "start": 12.341,
-     "end": 12.481
+     "start": 11.981,
+     "end": 12.081
     },
     {
      "word": "a",
-     "start": 12.481,
-     "end": 12.621
+     "start": 12.081,
+     "end": 12.161
     },
     {
      "word": "building.",
-     "start": 12.621,
-     "end": 12.861
+     "start": 12.161,
+     "end": 12.401
     },
     {
      "word": "Now",
-     "start": 13.381,
-     "end": 13.441
+     "start": 13.401,
+     "end": 13.561
     },
     {
      "word": "put",
-     "start": 13.441,
-     "end": 13.641
+     "start": 13.561,
+     "end": 13.741
     },
     {
      "word": "it",
-     "start": 13.641,
-     "end": 13.761
+     "start": 13.741,
+     "end": 13.861
     },
     {
      "word": "in",
-     "start": 13.761,
-     "end": 13.881
+     "start": 13.861,
+     "end": 13.961
     },
     {
      "word": "a",
-     "start": 13.881,
-     "end": 14.181
+     "start": 13.961,
+     "end": 14.101
     },
     {
      "word": "car,",
-     "start": 14.181,
-     "end": 14.581
+     "start": 14.101,
+     "end": 14.301
     },
     {
      "word": "right",
-     "start": 14.581,
-     "end": 15.081
+     "start": 14.721,
+     "end": 14.961
     },
     {
      "word": "behind",
-     "start": 15.081,
-     "end": 15.401
+     "start": 14.961,
+     "end": 15.301
     },
     {
      "word": "two",
-     "start": 15.401,
-     "end": 15.741
+     "start": 15.301,
+     "end": 15.581
     },
     {
      "word": "people's",
-     "start": 15.741,
-     "end": 16.221
+     "start": 15.581,
+     "end": 15.961
     },
     {
      "word": "heads.",
-     "start": 16.221,
-     "end": 16.481
+     "start": 15.961,
+     "end": 16.141
     },
     {
      "word": "Everything",
-     "start": 17.376,
-     "end": 17.876
+     "start": 17.011,
+     "end": 17.511
     },
     {
      "word": "ran",
-     "start": 17.876,
-     "end": 18.116
+     "start": 17.511,
+     "end": 17.751
     },
     {
      "word": "too",
-     "start": 18.116,
-     "end": 18.336
+     "start": 17.751,
+     "end": 17.971
     },
     {
      "word": "hot.",
-     "start": 18.336,
-     "end": 18.676
+     "start": 17.971,
+     "end": 18.311
     },
     {
      "word": "A",
-     "start": 19.176,
-     "end": 19.176
+     "start": 18.811,
+     "end": 18.811
     },
     {
      "word": "normal",
-     "start": 19.176,
-     "end": 19.436
+     "start": 18.811,
+     "end": 19.071
     },
     {
      "word": "car",
-     "start": 19.436,
-     "end": 19.736
+     "start": 19.071,
+     "end": 19.371
     },
     {
      "word": "has",
-     "start": 19.736,
-     "end": 19.976
+     "start": 19.371,
+     "end": 19.611
     },
     {
      "word": "one",
-     "start": 19.976,
-     "end": 20.296
+     "start": 19.611,
+     "end": 19.931
     },
     {
      "word": "or",
-     "start": 20.296,
-     "end": 20.536
+     "start": 19.931,
+     "end": 20.171
     },
     {
      "word": "two",
-     "start": 20.536,
-     "end": 20.756
+     "start": 20.171,
+     "end": 20.391
     },
     {
      "word": "radiators.",
-     "start": 20.756,
-     "end": 21.396
+     "start": 20.391,
+     "end": 21.031
     },
     {
      "word": "They",
-     "start": 21.896,
-     "end": 22.036
+     "start": 21.531,
+     "end": 21.671
     },
     {
      "word": "ended",
-     "start": 22.036,
-     "end": 22.176
+     "start": 21.671,
+     "end": 21.811
     },
     {
      "word": "up",
-     "start": 22.176,
-     "end": 22.336
+     "start": 21.811,
+     "end": 21.971
     },
     {
      "word": "with",
-     "start": 22.336,
-     "end": 22.476
+     "start": 21.971,
+     "end": 22.111
     },
     {
      "word": "ten.",
-     "start": 22.476,
-     "end": 23.376
+     "start": 22.111,
+     "end": 23.011
     },
     {
      "word": "For",
-     "start": 23.376,
-     "end": 23.516
+     "start": 23.011,
+     "end": 23.151
     },
     {
      "word": "the",
-     "start": 23.516,
-     "end": 23.616
+     "start": 23.151,
+     "end": 23.251
     },
     {
      "word": "water,",
-     "start": 23.616,
-     "end": 23.896
+     "start": 23.251,
+     "end": 23.531
     },
     {
      "word": "for",
-     "start": 24.136,
-     "end": 24.216
+     "start": 23.771,
+     "end": 23.851
     },
     {
      "word": "the",
-     "start": 24.216,
-     "end": 24.336
+     "start": 23.851,
+     "end": 23.971
     },
     {
      "word": "air",
-     "start": 24.336,
-     "end": 24.576
+     "start": 23.971,
+     "end": 24.211
     },
     {
      "word": "coming",
-     "start": 24.576,
-     "end": 24.816
+     "start": 24.211,
+     "end": 24.451
     },
     {
      "word": "out",
-     "start": 24.816,
-     "end": 25.016
+     "start": 24.451,
+     "end": 24.651
     },
     {
      "word": "of",
-     "start": 25.016,
-     "end": 25.116
+     "start": 24.651,
+     "end": 24.751
     },
     {
      "word": "the",
-     "start": 25.116,
-     "end": 25.236
+     "start": 24.751,
+     "end": 24.871
     },
     {
      "word": "turbos,",
-     "start": 25.236,
-     "end": 25.776
+     "start": 24.871,
+     "end": 25.411
     },
     {
      "word": "for",
-     "start": 25.956,
-     "end": 26.156
+     "start": 25.591,
+     "end": 25.791
     },
     {
      "word": "the",
-     "start": 26.156,
-     "end": 26.276
+     "start": 25.791,
+     "end": 25.911
     },
     {
      "word": "oil",
-     "start": 26.276,
-     "end": 26.576
+     "start": 25.911,
+     "end": 26.211
     },
     {
      "word": "in",
-     "start": 26.576,
-     "end": 26.776
+     "start": 26.211,
+     "end": 26.411
     },
     {
      "word": "the",
-     "start": 26.776,
-     "end": 26.896
+     "start": 26.411,
+     "end": 26.531
     },
     {
      "word": "engine,",
-     "start": 26.896,
-     "end": 27.216
+     "start": 26.531,
+     "end": 26.851
     },
     {
      "word": "the",
-     "start": 27.596,
-     "end": 27.716
+     "start": 27.211,
+     "end": 27.351
     },
     {
      "word": "gearbox",
-     "start": 27.716,
-     "end": 28.156
+     "start": 27.351,
+     "end": 27.791
     },
     {
      "word": "and",
-     "start": 28.156,
-     "end": 28.336
+     "start": 27.791,
+     "end": 27.971
     },
     {
      "word": "the",
-     "start": 28.336,
-     "end": 28.436
+     "start": 27.971,
+     "end": 28.071
     },
     {
      "word": "back",
-     "start": 28.436,
-     "end": 28.656
+     "start": 28.071,
+     "end": 28.291
     },
     {
      "word": "axle.",
-     "start": 28.656,
-     "end": 28.996
+     "start": 28.291,
+     "end": 28.631
     },
     {
      "word": "A",
-     "start": 29.736,
-     "end": 29.896
+     "start": 29.371,
+     "end": 29.531
     },
     {
      "word": "lot",
-     "start": 29.896,
-     "end": 30.036
+     "start": 29.531,
+     "end": 29.671
     },
     {
      "word": "of",
-     "start": 30.036,
-     "end": 30.156
+     "start": 29.671,
+     "end": 29.791
     },
     {
      "word": "what",
-     "start": 30.156,
-     "end": 30.316
+     "start": 29.791,
+     "end": 29.951
     },
     {
      "word": "looks",
-     "start": 30.316,
-     "end": 30.556
+     "start": 29.951,
+     "end": 30.191
     },
     {
      "word": "like",
-     "start": 30.556,
-     "end": 30.776
+     "start": 30.191,
+     "end": 30.411
     },
     {
      "word": "styling",
-     "start": 30.776,
-     "end": 31.136
+     "start": 30.411,
+     "end": 30.771
     },
     {
      "word": "on",
-     "start": 31.136,
-     "end": 31.356
+     "start": 30.771,
+     "end": 30.991
     },
     {
      "word": "a",
-     "start": 31.356,
-     "end": 31.476
+     "start": 30.991,
+     "end": 31.111
     },
     {
      "word": "Veyron",
-     "start": 31.476,
-     "end": 31.816
+     "start": 31.111,
+     "end": 31.451
     },
     {
      "word": "is",
-     "start": 31.816,
-     "end": 32.116
+     "start": 31.451,
+     "end": 31.751
     },
     {
      "word": "a",
-     "start": 32.116,
-     "end": 32.296
+     "start": 31.751,
+     "end": 31.931
     },
     {
      "word": "hole",
-     "start": 32.296,
-     "end": 32.536
+     "start": 31.931,
+     "end": 32.171
     },
     {
      "word": "for",
-     "start": 32.536,
-     "end": 32.756
+     "start": 32.171,
+     "end": 32.371
     },
     {
      "word": "something",
-     "start": 32.756,
-     "end": 32.996
+     "start": 32.371,
+     "end": 32.631
     },
     {
      "word": "to",
-     "start": 32.996,
-     "end": 33.216
+     "start": 32.631,
+     "end": 32.851
     },
     {
      "word": "breathe",
-     "start": 33.216,
-     "end": 33.436
+     "start": 32.851,
+     "end": 33.071
     },
     {
      "word": "through.",
-     "start": 33.436,
-     "end": 33.756
+     "start": 33.071,
+     "end": 33.391
     },
     {
      "word": "Cross",
-     "start": 34.48,
-     "end": 34.72
+     "start": 34.114,
+     "end": 34.354
     },
     {
      "word": "it",
-     "start": 34.72,
-     "end": 34.88
+     "start": 34.354,
+     "end": 34.514
     },
     {
      "word": "off.",
-     "start": 34.88,
-     "end": 35.14
+     "start": 34.514,
+     "end": 34.794
     },
     {
      "word": "And",
-     "start": 35.14,
-     "end": 35.68
+     "start": 34.794,
+     "end": 35.334
     },
     {
      "word": "check",
-     "start": 35.68,
-     "end": 35.84
+     "start": 35.334,
+     "end": 35.474
     },
     {
      "word": "your",
-     "start": 35.84,
-     "end": 36.0
+     "start": 35.474,
+     "end": 35.634
     },
     {
      "word": "gauge.",
-     "start": 36.0,
-     "end": 36.22
+     "start": 35.634,
+     "end": 35.854
     }
    ]
   },
@@ -2515,7 +2504,7 @@
    "scene": "05-problem-three-the-air",
    "file": "05-problem-three-the-air.flac",
    "sha256": "7e18fa7f7e9c9aae308e9f57ed67b661dc6022f2cb43d7a0edba199ded7bda2f",
-   "start": 152.146,
+   "start": 151.78,
    "duration": 34.388,
    "words": [
     {
@@ -3089,7 +3078,7 @@
    "scene": "06-problem-four-it-wants-to-fly",
    "file": "06-problem-four-it-wants-to-fly.flac",
    "sha256": "6f4573f9fa5c8f156a0a61b593636e0390d7156a475211ceba37ed7eec64be07",
-   "start": 187.334,
+   "start": 186.968,
    "duration": 38.473,
    "words": [
     {
@@ -3768,7 +3757,7 @@
    "scene": "07-the-key",
    "file": "07-the-key.flac",
    "sha256": "a40b30788a59ceeb4e194620f393648796cb3322330dcff486e2d152f3cbf50a",
-   "start": 226.607,
+   "start": 226.241,
    "duration": 34.041,
    "words": [
     {
@@ -4352,7 +4341,7 @@
    "scene": "08-the-run",
    "file": "08-the-run.flac",
    "sha256": "e2256206337b2c37125db5e2a197dc4fb919a33c069947f9b8cd0fe1717eeb16",
-   "start": 261.448,
+   "start": 261.082,
    "duration": 30.926,
    "words": [
     {
@@ -4791,7 +4780,7 @@
    "scene": "09-the-last-problem",
    "file": "09-the-last-problem.flac",
    "sha256": "1efc27f00ed86caf5498b14f37a8892c04f8d7ae942363c34db841e1293250cb",
-   "start": 293.174,
+   "start": 292.808,
    "duration": 61.523,
    "words": [
     {
