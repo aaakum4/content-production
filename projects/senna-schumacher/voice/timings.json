@@ -7,7 +7,7 @@
    "level": "listen",
    "fix": [],
    "listen": [
-    "“senna” heard as “senator”"
+    "“sennas” heard as “senator is”"
    ],
    "script": "Go back to 1992. Senna's a three-time world champion, and for a lot of people he's the best there's ever been. Schumacher's twenty three. It's his first full season.",
    "heard": "Go back to 1992. Sen is a three-time world champion, and for a lot of people, he's the best there's ever been. Schumacher's 23. It's his first full season.",
@@ -37,24 +37,12 @@
    "heard_again": "On Friday, Rubens Barrichello hit a wall so hard that he was knocked out. He lived. He was a friend of Senna's and a fellow Brazilian."
   },
   {
-   "paragraph": "07-imola.3",
-   "level": "listen",
-   "fix": [],
-   "listen": [
-    "“sport is” heard as “sports”"
-   ],
-   "script": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sport's doctor, Sid Watkins, said that Senna cried on his shoulder.",
-   "heard": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",
-   "heard_again": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder.",
-   "heard_third": "On Saturday, an Austrian driver called Roland Ratzenberger was killed in qualifying. It was only his third Grand Prix weekend. The sports doctor, Sid Watkins, said that Senna cried on his shoulder."
-  },
-  {
    "paragraph": "07-imola.5",
    "level": "listen",
    "fix": [],
    "listen": [
     "“they are” heard as “their”",
-    "“senna” heard as “sena”"
+    "“sennas” heard as “senas”"
    ],
    "script": "On Sunday, they're first and second. Senna's leading, and Schumacher's right behind him. It's the fight that everybody had been waiting for.",
    "heard": "On Sunday, their first and second, Sena's leading and Schumacher's right behind him. It's the fight that everybody had been waiting for.",
