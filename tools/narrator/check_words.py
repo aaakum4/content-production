@@ -228,13 +228,13 @@ def settle(project):
     return left
 
 
-def check(project):
+def check(project, afresh=False):
     import whisper
     from whisper.normalizers import EnglishTextNormalizer
 
     narration = load(project / "voice/narration.json")
     earlier = load(project / "voice/timings.json") or {"scenes": [], "review": []}
-    done = {scene["sha256"]: scene for scene in earlier["scenes"]} if earlier.get("checks") == CHECKS else {}
+    done = {scene["sha256"]: scene for scene in earlier["scenes"]} if earlier.get("checks") == CHECKS and not afresh else {}
     names = known_names(project)
     model = second = None
     scenes, review = [], []
@@ -292,6 +292,7 @@ def main():
     parser.add_argument("project", nargs="?", type=Path)
     parser.add_argument("--pending", action="store_true",
                         help="list the projects whose narration still needs checking")
+    parser.add_argument("--afresh", action="store_true", help="hear every scene again, even unchanged ones")
     parser.add_argument("--settle", action="store_true", help="only hear paragraphs marked fix a third time")
     options = parser.parse_args()
     if options.pending:
@@ -301,7 +302,7 @@ def main():
     elif options.project and options.settle:
         settle(options.project)
     elif options.project:
-        check(options.project)
+        check(options.project, options.afresh)
     else:
         parser.error("give a project folder, for example projects/clutch")
 

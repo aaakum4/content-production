@@ -68,10 +68,10 @@ jobs:
       - name: Check words
         if: steps.find.outputs.count != '0'
         env:
-          SETTLE: ${{ inputs.settle && '--settle' || '' }}
+          HOW: ${{ inputs.settle && '--settle' || inputs.project && '--afresh' || '' }}
         run: |
           while read -r project; do
-            python tools/narrator/check_words.py $SETTLE "projects/$project" \
+            python tools/narrator/check_words.py $HOW "projects/$project" \
               | tee -a "$GITHUB_STEP_SUMMARY"
           done < pending.txt
 
@@ -83,5 +83,4 @@ jobs:
           git add projects/*/voice/timings.json
           git diff --cached --quiet && exit 0
           git commit --message "Time narration words"
-          git pull --rebase
-          git push
+          for try in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
