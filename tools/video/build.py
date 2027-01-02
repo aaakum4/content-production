@@ -39,6 +39,7 @@ WORDS_PER_SECOND = 163 / 60  # only for estimating before the narration exists
 QUALITY = {"draft": {"fps": 15, "render": "draft", "minutes": 14}, "final": {"fps": 30, "render": "delivery", "minutes": 32}}
 LOUDNESS = -14  # LUFS, the level YouTube plays at
 PART = 10       # seconds; longer scenes are rendered in parts, each on its own machine
+PART_3D = 4     # the same for scenes with live 3D, which take far longer to draw
 ROOM = -62      # dB; quiet room sound that hides the voice engine's gaps of total silence
 
 
@@ -138,6 +139,8 @@ def read_timeline(name, fps):
     ends = starts[1:] + [round(end * fps)]
     for scene, first, last in zip(scenes, starts, ends):
         scene["frames"], scene["first_frame"] = last - first, first
+        page = scene_file(name, scene["scene"])
+        scene["part"] = PART_3D if page.exists() and "models/board.js" in page.read_text(encoding="utf-8") and "assets/three.js" in page.read_text(encoding="utf-8") else PART
     return scenes, bool(narration)
 
 
@@ -242,7 +245,7 @@ def fingerprint(folder, quality):
 
 def parts(scene, quality):
     """Splits a scene into (first frame, frame count) parts of about PART seconds."""
-    count = max(1, round(scene["frames"] / QUALITY[quality]["fps"] / PART))
+    count = max(1, round(scene["frames"] / QUALITY[quality]["fps"] / scene.get("part", PART)))
     edges = [round(scene["frames"] * i / count) for i in range(count + 1)]
     return [(a, b - a) for a, b in zip(edges, edges[1:])]
 
