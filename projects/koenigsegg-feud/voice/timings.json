@@ -7,11 +7,23 @@
    "level": "listen",
    "fix": [],
    "listen": [
-    "“2200000 us dollars” heard as “us$2.2 1000000”"
+    "“nothing” heard as “us”",
+    "“us dollars” heard as “nothing”"
    ],
    "script": "This man bought a car, for a reported two point two million US dollars, so that somebody could break it.",
    "heard": "This man bought a car for a reported US$2.2 million so that somebody could break it.",
    "heard_again": "This man bought a car for a reported 2.2 million US dollars so that somebody could break it."
+  },
+  {
+   "paragraph": "02-the-first-car.1",
+   "level": "listen",
+   "fix": [],
+   "listen": [
+    "“names” heard as “name is”"
+   ],
+   "script": "The thing most people miss is that there are two cars. His name's Steve Hamilton, he collects supercars, and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old, and second-hand.",
+   "heard": "The thing most people miss is that there are two cars. His name is Steve Hamilton. He collects supercars and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old and secondhand.",
+   "heard_again": "The thing most people miss is that there are two cars. His name's Steve Hamilton. He collects supercars, and he films all of it. In 2024, he bought his first Koenigsegg Regera. It was five years old and secondhand."
   },
   {
    "paragraph": "03-the-argument.1",
@@ -92,17 +104,6 @@
    "heard_again": "He handed it over to a YouTuber called Whistling Diesel, who breaks expensive things for a living. And it wasn't a loan. On camera, he signed the papers and sold it to him. For two days."
   },
   {
-   "paragraph": "06-what-it-proved.2",
-   "level": "listen",
-   "fix": [],
-   "listen": [
-    "“owner is” heard as “owners”"
-   ],
-   "script": "But it wasn't a test, was it? No owner's ever going to do that. A car that cuts out after you've driven it through a field doesn't tell you much about one that's been driven to work. It was a stunt, by two people who make videos.",
-   "heard": "But it wasn't a test, was it? No owners ever going to do that. A car that cuts out after you've driven it through a field doesn't tell you much about one that's been driven to work. It was a stunt by two people who make videos.",
-   "heard_again": "But it wasn't a test, was it? No owner's ever going to do that. A car that cuts out after you've driven it through a field doesn't tell you much about one that's been driven to work. It was a stunt by two people who make videos."
-  },
-  {
    "paragraph": "06-what-it-proved.3",
    "level": "listen",
    "fix": [],
@@ -122,8 +123,7 @@
    ],
    "script": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Regeras for a living.",
    "heard": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rijeras for a living.",
-   "heard_again": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living.",
-   "heard_third": "Then they took it to pieces. And this is where it stops looking like revenge. Because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living."
+   "heard_again": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living."
   },
   {
    "paragraph": "08-the-miata.3",
@@ -144,7 +144,7 @@
    "level": "listen",
    "fix": [],
    "listen": [
-    "“he is rebuilding one of their cars and copying the boss is favorite one” heard as “nothing”"
+    "“he is rebuilding one of their cars and copying the bosss favorite one” heard as “nothing”"
    ],
    "script": "And look at what he's actually doing with his anger. He's rebuilding one of their cars, and copying the boss's favourite one.",
    "heard": "and look at what he's actually doing with his anger.",
