@@ -30,7 +30,7 @@ After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` 
 | The Racetrack That Got Too Dangerous for F1 | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267656951/artifacts/18456931628) (101 MB, until 2027-01-16) | [Details](projects/nurburgring/publish.md) |
 | The Rivalry F1 Never Got to Finish | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267662147/artifacts/18455309747) (89 MB, until 2027-01-16) | [Details](projects/senna-schumacher/publish.md) |
 | Why Everyone Uses the Same Engine | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267631017/artifacts/18455643791) (183 MB, until 2027-01-16) | [Details](projects/ls-engine/publish.md) |
-| Why Japan's Gangsters, Truckers and Teenagers All Modify Cars | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267646894/artifacts/18455867340) (143 MB, until 2027-01-16) | [Details](projects/japan-car-scenes/publish.md) |
+| Why Japan's Gangsters, Truckers and Teenagers All Modify Cars | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53290232916/artifacts/18462157987) (143 MB, until 2027-01-16) | [Details](projects/japan-car-scenes/publish.md) |
 
 ## Paused (1)
 
