@@ -1,1 +1,4 @@
-{"file": "this-car-empties-its-tank-in-about-12-minutes-thumbnail.jpg", "photo": "veyron-side.jpg", "words": "Empty in<br><b>12 minutes</b>", "label": "407 km/h", "size": 165, "zoom": 1.0, "x": 60, "y": 60}
+{
+  "A": {"photo": "veyron-nose.jpg", "x": 50, "y": 62, "zoom": 1.35, "tone": "saturate(1.18) contrast(1.06)", "words": "407<br><b>KM/H</b>", "at": "left top", "size": 300, "shade": "left", "dark": 0.5},
+  "B": {"photo": "veyron-wheel.jpg", "x": 50, "y": 50, "zoom": 1.0, "tone": "saturate(1.25)", "words": "TYRES LAST<br><b>15 MINUTES?</b>", "style": "plate", "at": "left top", "size": 200, "shade": "none", "ink": "#ff3b30"}
+}

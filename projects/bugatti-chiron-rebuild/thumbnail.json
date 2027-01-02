@@ -1,1 +1,4 @@
-{"file": "bugatti-refused-to-help-fix-this-car-thumbnail.jpg", "photo": "title.jpg", "words": "Bugatti<br>said <b>no</b>", "label": "So they built it", "size": 180, "zoom": 1.0, "x": 60, "y": 50}
+{
+  "A": {"photo": "chiron-pur-sport.jpg", "x": 50, "y": 70, "zoom": 1.08, "tone": "saturate(1.18) contrast(1.06)", "words": "THEY SAID<br><b>NO</b>", "at": "left top", "size": 265, "shade": "top", "dark": 0.75, "ink": "#ff3b30"},
+  "B": {"photo": "chiron-pur-sport.jpg", "x": 34, "y": 74, "zoom": 2.35, "tone": "saturate(1.18) contrast(1.06)", "words": "FIXED WITH<br><b>VW PARTS?</b>", "style": "plate", "at": "right top", "size": 190, "shade": "none", "arrow": [74, 46, 52, 66]}
+}

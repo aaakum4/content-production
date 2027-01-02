@@ -53,12 +53,32 @@ engine should find nothing wrong with it.
 
 ## Pace
 
-- Open on a claim or question in the first line. No greeting. In long-form videos the channel intro
-  and title card play before that line. Shorts and reels have no intro.
+- Open on a claim or question in the first line, from the first frame. No greeting, channel intro, logo, title card
+  or name card, and never introduce the channel or its creator. The hook runs straight into the content.
 - Something is nearly always moving, usually a slow camera move.
 - Hold and move slowly to explain. Cut faster, about every 3 to 5 seconds, for real footage.
 - Visuals follow the narrator's words, using `timings.json`.
 - The last line answers the first.
+
+## Titles and thumbnails
+
+Agreed on 2 January 2027. Every long video and every Roblox or Reddit story reel gets one strong title and two thumbnails.
+
+- **Title:** makes someone curious enough to click, and the video answers it. Under about 60 characters where possible.
+- **Title and thumbnail work together.** The thumbnail adds something the title leaves out. Never print the title on it.
+- **A and B are different ideas**, not the same picture recoloured: a different photo, subject, layout and phrase.
+  Usually A is the main subject with a few bold words, and B a second hook: a comparison, a close-up, a number, a person.
+- **One dominant subject**, large and recognisable at phone size. At most three things to look at: subject, words, one cue.
+- **3 to 5 words**, heavy capitals, with a black outline (`outline`) or a solid block behind them (`plate`). Never thin text on a busy photo.
+- **One cue at most:** an arrow, a circle or a cross, pointing at the thing the words are about.
+- **Strong contrast:** white or black words with one bright colour (yellow, orange or red) against the picture.
+- **Curious, never misleading.** Every number, claim and picture is true and in the video. A question mark is for real questions.
+- Nothing important in the bottom right corner, where YouTube prints the length.
+- **Story reels** are upright (1080 x 1920) and go further with the clickbait: a face or character reacting, the unfair moment,
+  and words that stop just before the twist. Never give the ending away.
+- Shrink both to 320 pixels wide and check them next to each other before sending them.
+
+Designs are written in `projects/<name>/thumbnail.json`. `tools/video/thumbnail.py` explains every setting.
 
 ## Credits
 

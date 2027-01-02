@@ -1,1 +1,4 @@
-{"file": "the-anime-that-made-a-cheap-toyota-expensive-thumbnail.jpg", "photo": "trueno-montlhery.jpg", "words": "The anime<br><b>tax</b>", "label": "Toyota AE86", "size": 170, "zoom": 1.0, "x": 60, "y": 60}
+{
+  "A": {"photo": "trueno-montlhery.jpg", "x": 40, "y": 62, "zoom": 1.35, "tone": "saturate(1.18) contrast(1.06)", "words": "130 HP.<br><b>$26,000?</b>", "at": "right top", "size": 215, "shade": "top", "dark": 0.7},
+  "B": {"color": "linear-gradient(90deg,#1b4dff 50%,#ff5a00 50%)", "inset": [{"file": "levin-green.jpg", "x": 25.5, "y": 38, "w": 45, "h": 62, "turn": -2}, {"file": "trueno-front.jpg", "x": 74.5, "y": 38, "w": 45, "h": 62, "turn": 2}], "words": "SAME CAR. <b>30% MORE</b>", "at": "center bottom", "size": 142}
+}

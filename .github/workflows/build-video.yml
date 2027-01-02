@@ -202,17 +202,35 @@ jobs:
           fi
           command -v ffmpeg
 
-      - name: Join, add sound and check
+      # The two thumbnails are drawn here, with the same tools as the scenes.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install tools
+        run: |
+          npm ci
+          npx --no-install hyperframes browser ensure
+
+      - name: Join, add sound, make thumbnails and check
         run: |
           /usr/bin/python3 tools/video/build.py finish "$PROJECT" --quality "$QUALITY"
 
+      - name: List the download
+        id: download
+        run: |
+          echo "title=$(python3 tools/video/build.py title "$PROJECT")$([ "$QUALITY" = final ] || echo ' - DRAFT')" | tee -a "$GITHUB_OUTPUT"
+          cd "build/$PROJECT/output" && find . -type f -printf '%10s bytes  %P\n' | sort -k3
+          file ./*.png 2>/dev/null || true
+
       - name: Show report
         if: always()
-        run: cat "build/$PROJECT/output/report.md" >> "$GITHUB_STEP_SUMMARY" || true
+        run: cat "build/$PROJECT/output/Checks/report.md" >> "$GITHUB_STEP_SUMMARY" || true
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: ${{ matrix.project }}-${{ env.QUALITY }}
+          name: ${{ steps.download.outputs.title }}
           path: build/${{ matrix.project }}/output/
           if-no-files-found: error
           retention-days: ${{ env.QUALITY == 'final' && 90 || 14 }}

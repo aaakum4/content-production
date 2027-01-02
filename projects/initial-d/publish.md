@@ -11,17 +11,16 @@
 It had about 130 horsepower, and it was an ordinary old Toyota. Then it starred in Initial D, and people started paying more for it.
 Toyota sold a near-identical twin, so we can check how much of the price really comes from the story.
 
-How drifting went from the mountains to a stadium: LINK TO THE DRIFTING VIDEO
+How drifting went from the mountains to a stadium: LINK TO THE DRIFTING VIDEO (paste it once that video is public)
 
-0:00 Intro
-0:08 Hook
-0:32 A boy and some tofu
-1:29 The real car
-2:10 The real driver
-2:45 The twin
-4:08 The tax
-5:08 The other side
-5:41 The tofu car
+0:00 Why this old Toyota costs more
+0:23 A boy and some tofu
+1:20 The real car
+2:02 The real driver
+2:36 The twin
+3:59 The tax
+4:59 The other side
+5:32 The tofu car
 
 The narration uses an AI voice, used with permission.
 
@@ -45,7 +44,7 @@ The narrator says "I've told it in another video", so this video needs a button 
 
 - **Links to:** How Drifting Went From Illegal to a Pro Sport (`projects/drifting-history`)
 - **Video link:** add it here once it is published
-- **When it appears:** section 04, as the narrator says "I've told it in another video". Time: 2:21, which includes the intro
+- **When it appears:** section 04, as the narrator says "I've told it in another video". Time: 2:12
 
 **Publish the drifting video first.** A card can only link to a public video, and the line says it is already out.
 
@@ -60,10 +59,10 @@ The narrator says "I've told it in another video", so this video needs a button 
 If the drifting video is not public yet, hold this one back, or cut that sentence and voice the paragraph again.
 Cards do not show on videos set as Made for Kids. Guide: https://support.google.com/youtube/answer/6140493
 
-**Settings**
-- Video: `initial-d-final.mp4`, from the final download
-- Thumbnail: [the-anime-that-made-a-cheap-toyota-expensive-thumbnail.jpg](the-anime-that-made-a-cheap-toyota-expensive-thumbnail.jpg)
-- Captions: upload the `.srt` file from the final download
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Anime That Made a Cheap Toyota Expensive.mp4`
+- Thumbnails: `The Anime That Made a Cheap Toyota Expensive - Thumbnail A.png` and `The Anime That Made a Cheap Toyota Expensive - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Anime That Made a Cheap Toyota Expensive.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Autos & Vehicles

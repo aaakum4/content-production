@@ -15,7 +15,7 @@ Claude handles ideas, research, scripts and image sourcing.
    narration, captions and quality checks (`tools/video/build.py`).
 6. **Final render**: the same workflow, started by hand with quality set to `final`.
 
-Built so far: all except Shorts.
+All of these are built, for long videos and upright Shorts.
 
 ## Decisions
 - The repository is public, which makes standard GitHub machines free.
@@ -26,8 +26,14 @@ Built so far: all except Shorts.
   `CLAUDE.md` and `AGENTS.md` that `hyperframes init` creates.
 - Final renders are started by hand, which is the approval. They stop if any scene still lacks
   graphics or narration, or if the script changed after it was voiced.
-- Every long-form video opens with the channel intro (`assets/intro/`), then its own title card, unless the
-  owner says otherwise. Add `scenes/00-title.html` and the builder puts both in. Shorts and reels have no intro.
+- No video has a channel intro, title card or name card. They were removed for good on 2 January 2027, and the builder
+  no longer has a way to add them. Every video goes from its hook straight into the content.
+- Every long video and story reel has two thumbnail designs in `thumbnail.json`. The builder draws them as PNGs during
+  the build, so they always match the words and title in the repository. A final build stops if either is missing.
+- File names come from the `**Title:**` line in `publish.md`. Characters that Windows, macOS or GitHub refuse
+  (such as `?` and `:`) are left out. The download is a zip named by the title, holding `<Title>.mp4`, `<Title>.srt`,
+  `<Title> - Thumbnail A.png`, `<Title> - Thumbnail B.png`, `<Title> - Upload details.txt` and a `Checks` folder.
+- Upright videos start with `short-`, or `story-` for Roblox and Reddit story reels, which also need thumbnails.
 - Photos come from the library in `assets/library/`. Only public domain, CC0 and CC BY are used.
 - No music. Sound effects are generated from the numbers on screen, so nothing needs a licence
   and no audio files are stored. They sit under the narration and dip while he speaks.

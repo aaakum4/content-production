@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["engine.js", "film.js", "drawings.js"], "frame": "{engine: 'full', view: 'home', spin: 100, warm: 1, size: 7.7, ox: -205}"}, "words": "320 HP?<br><b>700 HP</b>", "size": 215, "ink": "#ff7a00"},
+  "B": {"photo": "toyota-supra-07.jpg", "x": 50, "y": 62, "zoom": 1.15, "tone": "saturate(1.18) contrast(1.06)", "words": "STOCK<br><b>INSIDE?</b>", "style": "plate", "at": "right top", "size": 215, "shade": "none", "ink": "#ffd60a"}
+}

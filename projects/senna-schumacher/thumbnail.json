@@ -1,1 +1,4 @@
-{"file": "the-rivalry-f1-never-got-to-finish-thumbnail.jpg", "photo": "senna-podium.jpg", "words": "Never<br><b>finished</b>", "label": "Senna v Schumacher", "size": 175, "zoom": 1.0, "x": 60, "y": 40}
+{
+  "A": {"photo": "senna-podium.jpg", "x": 62, "y": 30, "zoom": 1.0, "tone": "saturate(1.18) contrast(1.06)", "words": "41<br><b>WINS</b>", "at": "left bottom", "size": 300, "shade": "left", "dark": 0.55},
+  "B": {"color": "#0e1216", "inset": [{"file": "williams-fw16.jpg", "x": 25, "y": 38, "w": 47, "h": 64, "fit": "45% 60%", "line": "#1b4dff"}, {"file": "benetton-b194.jpg", "x": 75, "y": 38, "w": 47, "h": 64, "fit": "50% 80%", "line": "#19c15b"}], "words": "NEVER <b>SETTLED</b>", "at": "center bottom", "size": 190}
+}

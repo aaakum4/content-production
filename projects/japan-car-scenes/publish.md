@@ -11,17 +11,16 @@
 Hundreds of trucks covered in lights, a teenage biker gang, a silent black saloon. They look like strangers, but they want the same thing.
 Then an earthquake hits, and you find out what the lights are for.
 
-0:00 Intro
-0:08 Hook
-0:55 The boy
-1:21 The teenagers
-2:02 The racers
-2:37 Ten friends
-3:43 The gangsters
-4:34 The club
-5:42 The fans
-6:16 The truck
-6:42 New years day
+0:00 Three gangs, one idea
+0:46 The boy
+1:12 The teenagers
+1:53 The racers
+2:28 Ten friends
+3:34 The gangsters
+4:25 The club
+5:33 The fans
+6:07 The truck
+6:33 New Year's Day
 
 The narration uses an AI voice, used with permission.
 
@@ -40,11 +39,11 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 dekotora, bosozoku, kaido racer, itasha, vip style, japanese car culture, utamarokai, torakku yaro, noto earthquake, modified trucks, japan documentary, jdm
 
-**Settings**
-- Video: `japan-car-scenes-final.mp4`, from the final download
-- Thumbnail: [why-japans-gangsters-truckers-and-teenagers-all-modify-cars-thumbnail.jpg](why-japans-gangsters-truckers-and-teenagers-all-modify-cars-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `Why Japan's Gangsters, Truckers and Teenagers All Modify Cars.mp4`
+- Thumbnails: `Why Japan's Gangsters, Truckers and Teenagers All Modify Cars - Thumbnail A.png` and `Why Japan's Gangsters, Truckers and Teenagers All Modify Cars - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `Why Japan's Gangsters, Truckers and Teenagers All Modify Cars.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

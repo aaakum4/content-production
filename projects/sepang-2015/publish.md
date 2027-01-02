@@ -39,11 +39,11 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
 sepang 2015, sepang clash, valentino rossi, marc marquez, rossi marquez, rossi kick marquez, motogp 2015, jorge lorenzo, motogp documentary, motogp history, malaysian grand prix 2015, phillip island 2015, valencia 2015, motogp controversy, motogp rivalry, vr46, mm93, yamaha, repsol honda, motorsport documentary
 
-**Settings**
-- Video: `sepang-2015-with-race-clips.mp4`, kept out of this repo
-- Thumbnail: [the-corner-that-ended-rossis-last-title-fight-thumbnail.jpg](the-corner-that-ended-rossis-last-title-fight-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Corner That Ended Rossi's Last Title Fight.mp4`
+- Thumbnails: `The Corner That Ended Rossi's Last Title Fight - Thumbnail A.png` and `The Corner That Ended Rossi's Last Title Fight - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Corner That Ended Rossi's Last Title Fight.srt`
 - Altered or synthetic content: Yes
-- Captions: upload `sepang-2015.srt`
 - Made for kids: No
 - Category: Sports
 - Upload as unlisted first, and check for copyright claims before making it public

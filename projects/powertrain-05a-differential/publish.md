@@ -14,12 +14,12 @@ This is how a differential lets them disagree, explained with a stick and two ro
 Part 5 of Powertrain (differential, 1 of 2), a series that follows the power from the engine to the tyres.
 
 0:00 Your wheels argue
-0:51 What if you just joined them?
-1:53 Opening it up
-3:08 The trick
-4:34 The rule it always follows
-5:34 Stuck on ice
-6:56 The short version
+0:42 What if you just joined them?
+1:44 Opening it up
+3:00 The trick
+4:25 The rule it always follows
+5:25 Stuck on ice
+6:48 The short version
 
 The grip figures are examples, and the torque figures are on paper.
 
@@ -38,9 +38,10 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 how a differential works, differential explained, open differential, what does a differential do, spider gears, ring and pinion, hypoid gear, rear differential, stuck on ice, one wheel spinning, Around the Corner 1937, why wheels turn at different speeds, go kart solid axle, differential animation, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [05a-differential-1of2-your-wheels-never-agree.jpg](../powertrain/thumbnails/05a-differential-1of2-your-wheels-never-agree.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `Your Wheels Never Agree (How a Differential Works).mp4`
+- Thumbnails: `Your Wheels Never Agree (How a Differential Works) - Thumbnail A.png` and `Your Wheels Never Agree (How a Differential Works) - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `Your Wheels Never Agree (How a Differential Works).srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["stage.js", "joint.js", "film.js", "drawings.js"], "frame": "{joint: {a1: 28, two: 0, turn: 35}, view: 'home', spin: 0, size: 5.4, tx: -1.1, ty: -.6, ox: -190, oy: -130}"}, "words": "SMOOTH IN.<br><b>WOBBLY OUT.</b>", "size": 185},
+  "B": {"photo": "cv-shaft.jpg", "x": 40, "y": 45, "zoom": 1.3, "tone": "saturate(1.1) contrast(1.15) brightness(1.05)", "words": "WHAT'S IN<br><b>THE RUBBER?</b>", "style": "plate", "at": "left top", "size": 195, "shade": "none", "ink": "#ffd60a", "arrow": [22, 52, 40, 60], "bend": -0.25}
+}

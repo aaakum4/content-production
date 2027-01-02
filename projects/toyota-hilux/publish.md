@@ -47,11 +47,11 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 toyota hilux, hilux, indestructible truck, unbreakable hilux, toyota war, ladder frame, body on frame, why is the hilux so reliable, pickup truck, ute, toyota reliability, chad libya 1987, arctic trucks, south pole hilux, hilux dpf, toyota documentary, car history, car documentary, hilux history, how trucks work
 
-**Settings**
-- Video: `toyota-hilux-final.mp4`, from the final download
-- Thumbnail: [the-truck-that-refuses-to-die-thumbnail.jpg](the-truck-that-refuses-to-die-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Truck That Refuses to Die Was Broken in Half.mp4`
+- Thumbnails: `The Truck That Refuses to Die Was Broken in Half - Thumbnail A.png` and `The Truck That Refuses to Die Was Broken in Half - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Truck That Refuses to Die Was Broken in Half.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

@@ -14,15 +14,15 @@ Locking differentials, limited slip, Torsen, brakes run by a computer, four whee
 Part 5 of Powertrain (differential, 2 of 2), a series that follows the power from the engine to the tyres.
 
 0:00 One wheel spins, one does nothing
-1:01 Lock it
-1:46 Limited slip
-2:41 The Torsen in our Supra
-4:05 Let the brakes do it
-4:44 Four wheel drive
-6:28 4WD or AWD?
-7:28 Torque vectoring
-8:34 How it's made, and how it fails
-9:25 The short version
+0:52 Lock it
+1:38 Limited slip
+2:32 The Torsen in our Supra
+3:56 Let the brakes do it
+4:35 Four wheel drive
+6:19 4WD or AWD?
+7:20 Torque vectoring
+8:25 How it's made, and how it fails
+9:16 The short version
 
 The grip figures are examples, to compare one design with another.
 
@@ -43,9 +43,10 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 limited slip differential, LSD explained, Torsen differential, locking differential, diff lock, how to stop wheelspin, 4WD vs AWD, four wheel drive explained, Audi quattro, torque vectoring, transfer case, low range, 2H 4H 4L, traction control, Toyota Supra, welded diff, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [05b-differential-2of2-stop-one-wheel-spinning.jpg](../powertrain/thumbnails/05b-differential-2of2-stop-one-wheel-spinning.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `How Do You Stop One Wheel Spinning.mp4`
+- Thumbnails: `How Do You Stop One Wheel Spinning - Thumbnail A.png` and `How Do You Stop One Wheel Spinning - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `How Do You Stop One Wheel Spinning.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

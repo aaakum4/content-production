@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 48 seconds. No channel intro.
+An upright Short, 48 seconds.
 
 **Title:** You Can Smell Rain Because of Bacteria
 
@@ -21,9 +21,9 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 petrichor, smell of rain, geosmin, why does rain smell, bacteria, science facts
 
-**Settings**
-- Video: `short-rain-smell-final.mp4`, from the final download
-- Cover: [you-can-smell-rain-because-of-bacteria-thumbnail.jpg](you-can-smell-rain-because-of-bacteria-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `You Can Smell Rain Because of Bacteria.mp4`
+- Captions: `You Can Smell Rain Because of Bacteria.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

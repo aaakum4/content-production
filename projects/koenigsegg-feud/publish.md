@@ -11,16 +11,15 @@
 An owner fell out with Koenigsegg, in public, and then handed his car to someone who breaks things for a living.
 We keep score: what each side said, and what anybody has actually shown. Checked on 1 January 2027.
 
-0:00 Intro
-0:08 Hook
-0:39 The first car
-1:16 The argument
-2:12 It gets better
-2:56 The second car
-4:08 What it proved
-4:46 Taking it apart
-5:23 The miata
-6:09 The score
+0:00 He bought it to break it
+0:30 The first car
+1:08 The argument
+2:03 It gets better
+2:47 The second car
+3:59 What it proved
+4:38 Taking it apart
+5:14 The Miata
+6:01 The score
 
 The narration uses an AI voice, used with permission.
 
@@ -39,11 +38,11 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 koenigsegg, koenigsegg regera, regera, jesko, whistlindiesel, hypercar, christian von koenigsegg, supercar destroyed, miata, car feud, koenigsegg owner, car documentary
 
-**Settings**
-- Video: `koenigsegg-feud-final.mp4`, from the final download
-- Thumbnail: [he-bought-a-2-2m-koenigsegg-to-destroy-it-thumbnail.jpg](he-bought-a-2-2m-koenigsegg-to-destroy-it-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `He Bought a $2.2M Koenigsegg to Destroy It.mp4`
+- Thumbnails: `He Bought a $2.2M Koenigsegg to Destroy It - Thumbnail A.png` and `He Bought a $2.2M Koenigsegg to Destroy It - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `He Bought a $2.2M Koenigsegg to Destroy It.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

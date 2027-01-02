@@ -11,16 +11,15 @@
 Monza, September 2000. Someone reads out a number, and the toughest man in Formula One breaks down.
 This is what was behind it: two years of arguments with Ayrton Senna, and a rivalry that never got to finish.
 
-0:00 Intro
-0:08 Hook
-0:34 The new kid
-1:01 The finger
-1:44 Nineteen ninety three
-2:13 Twenty nil
-2:52 What he heard
-3:35 Imola
-4:23 What was left
-4:47 Forty one
+0:00 The number that broke him
+0:25 The new kid
+0:52 The finger
+1:36 1993
+2:04 20 points to nil
+2:43 What he heard
+3:27 Imola
+4:14 What was left
+4:38 41
 
 The narration uses an AI voice, used with permission.
 
@@ -45,11 +44,11 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 ayrton senna, michael schumacher, f1 history, imola 1994, monza 2000, formula 1, benetton 1994, williams fw16, f1 rivalry, roland ratzenberger, interlagos 1994, f1 documentary
 
-**Settings**
-- Video: `senna-schumacher-final.mp4`, from the final download
-- Thumbnail: [the-rivalry-f1-never-got-to-finish-thumbnail.jpg](the-rivalry-f1-never-got-to-finish-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Rivalry F1 Never Got to Finish.mp4`
+- Thumbnails: `The Rivalry F1 Never Got to Finish - Thumbnail A.png` and `The Rivalry F1 Never Got to Finish - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Rivalry F1 Never Got to Finish.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

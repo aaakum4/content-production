@@ -14,17 +14,17 @@ This is how a car carries its torque to wheels that never sit still: hollow shaf
 Part 4 of Powertrain, a series that follows the power from the engine to the tyres.
 
 0:00 Steady in, unsteady out
-0:42 The gap to the wheels
-2:08 Why the shaft is hollow
-3:20 The universal joint
-4:44 How two wobbles cancel
-5:59 The CV joint
-7:49 Front, rear or all four
-9:07 The shaft is a spring
-9:43 The speed that destroys it
-11:20 How it's made
-12:21 What goes wrong
-13:10 The short version
+0:33 The gap to the wheels
+1:59 Why the shaft is hollow
+3:12 The universal joint
+4:36 How two wobbles cancel
+5:51 The CV joint
+7:40 Front, rear or all four
+8:58 The shaft is a spring
+9:34 The speed that destroys it
+11:11 How it's made
+12:12 What goes wrong
+13:02 The short version
 
 Some figures for our car are our own estimates, and are labelled in the video.
 
@@ -45,9 +45,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 how a driveshaft works, driveshaft explained, universal joint, U joint, CV joint explained, constant velocity joint, prop shaft, half shaft, front wheel drive vs rear wheel drive, transaxle, critical speed, wheel hop, clicking when turning, CV boot, driveshaft vibration, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [04-driveshaft-a-wheel-that-wont-stay-still.jpg](../powertrain/thumbnails/04-driveshaft-a-wheel-that-wont-stay-still.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `How Do You Drive a Wheel That Won't Stay Still.mp4`
+- Thumbnails: `How Do You Drive a Wheel That Won't Stay Still - Thumbnail A.png` and `How Do You Drive a Wheel That Won't Stay Still - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `How Do You Drive a Wheel That Won't Stay Still.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

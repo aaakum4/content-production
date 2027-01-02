@@ -11,15 +11,14 @@
 The fastest cars ever made are awful at being cars. So let's use one for a week: shopping, traffic, a speed bump, and the bill.
 Prices come from one owner's published list, in US dollars.
 
-0:00 Intro
-0:08 Hook
-0:29 The number
-1:22 A normal week
-2:10 The bill
-3:04 The tyres
-4:08 Who buys them
-4:35 The electric one
-4:58 The one that was used
+0:00 Fast, and terrible
+0:20 The number
+1:13 A normal week
+2:02 The bill
+2:55 The tyres
+4:00 Who buys them
+4:26 The electric one
+4:49 The one that was used
 
 The narration uses an AI voice, used with permission.
 
@@ -36,11 +35,11 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 fastest car in the world, bugatti chiron, hypercar, bugatti maintenance cost, ssc tuatara, koenigsegg, yangwang u9, top speed record, car running costs, bugatti tyres, michelin, supercar problems
 
-**Settings**
-- Video: `worst-best-cars-final.mp4`, from the final download
-- Thumbnail: [the-fastest-cars-in-the-world-are-terrible-cars-thumbnail.jpg](the-fastest-cars-in-the-world-are-terrible-cars-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Fastest Cars in the World Are Terrible Cars.mp4`
+- Thumbnails: `The Fastest Cars in the World Are Terrible Cars - Thumbnail A.png` and `The Fastest Cars in the World Are Terrible Cars - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Fastest Cars in the World Are Terrible Cars.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

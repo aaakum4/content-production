@@ -1,1 +1,4 @@
-{"file": "how-drifting-went-from-illegal-to-a-pro-sport-thumbnail.jpg", "photo": "silvia-road-atlanta.jpg", "words": "Illegal to<br><b>sold out</b>", "label": "Drifting", "size": 175, "zoom": 1.15, "x": 45, "y": 60}
+{
+  "A": {"photo": "silvia-road-atlanta.jpg", "x": 37, "y": 58, "zoom": 1.75, "tone": "saturate(1.18) contrast(1.06)", "words": "SLOWER<br><b>WINS?</b>", "at": "right top", "size": 270, "shade": "right", "dark": 0.5},
+  "B": {"photo": "mountain-pass.jpg", "x": 40, "y": 62, "zoom": 1.1, "tone": "brightness(.55) saturate(1.1)", "inset": {"file": "silvia-s14-side.jpg", "x": 70, "y": 62, "w": 50, "h": 62, "turn": 3, "line": "#ffd60a", "fit": "45% 50%"}, "words": "IT STARTED<br>AS A <b>CRIME</b>", "at": "left top", "size": 205, "shade": "none", "arrow": [14, 58, 40, 72], "bend": -0.2}
+}

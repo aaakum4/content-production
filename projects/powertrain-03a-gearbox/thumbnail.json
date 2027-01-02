@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["stage.js", "gearbox.js", "film.js", "drawings.js"], "frame": "{gearbox: {s12: 1, path: 0}, view: 'home', hide: 'case', spin: 0, size: 6.6, ox: -330}"}, "words": "WHY<br><b>SIX</b><br>GEARS?", "size": 230},
+  "B": {"photo": "manual-cutaway.jpg", "x": 45, "y": 45, "zoom": 1.0, "tone": "saturate(1.3) contrast(1.1)", "words": "ONE WRONG<br><b>SHIFT</b>", "style": "plate", "at": "left bottom", "size": 215, "shade": "none", "ink": "#ff3b30"}
+}

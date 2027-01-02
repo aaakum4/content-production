@@ -1,1 +1,4 @@
-{"file": "he-bought-a-2-2m-koenigsegg-to-destroy-it-thumbnail.jpg", "photo": "regera-show.jpg", "words": "$2.2M<br><b>destroyed</b>", "label": "Koenigsegg", "size": 170, "zoom": 1.0, "x": 70, "y": 50}
+{
+  "A": {"photo": "regera-white-side.jpg", "x": 35, "y": 70, "zoom": 1.15, "tone": "saturate(1.18) contrast(1.06)", "words": "SMASHED<br><b>ON PURPOSE</b>", "at": "left top", "size": 215, "shade": "top", "dark": 0.7, "ink": "#ff3b30"},
+  "B": {"photo": "christian.jpg", "x": 100, "y": 40, "zoom": 1.35, "tone": "saturate(1.1)", "words": "WHO'S<br><b>RIGHT?</b>", "style": "plate", "at": "left bottom", "size": 200, "shade": "none"}
+}

@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"models": ["film.js", "drawings.js", "driveline.js"], "frame": "{draw: d => P2.planetary(1370, 540, 430, {hold: 'none', turn: .5, ink: d.ink})}"}, "words": "NO<br>CLUTCH<br><b>PEDAL?</b>", "size": 215},
+  "B": {"photo": "broken-teeth.jpg", "x": 60, "y": 35, "zoom": 1.25, "tone": "contrast(1.2) brightness(.95)", "words": "WHAT BROKE<br><b>THIS?</b>", "style": "plate", "at": "left bottom", "size": 215, "shade": "none", "ink": "#ff3b30", "circle": [63, 26, 40, 40]}
+}

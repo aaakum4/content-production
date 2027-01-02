@@ -14,14 +14,14 @@ So how do you get more grip? Weight, heat, softer rubber, tread and water: what 
 The last part of Powertrain (wheels, 2 of 2), a series that follows the power from the engine to the tyres.
 
 0:00 320 or 1,000 horsepower?
-0:54 Press down harder
-2:15 When a tyre lets go
-3:11 Why tyres need heat
-3:57 The price: rolling
-4:57 Tread, water and aquaplaning
-6:19 What's inside a tyre
-7:37 The whole car, one last time
-8:13 Four hands, holding on
+0:45 Press down harder
+2:06 When a tyre lets go
+3:02 Why tyres need heat
+3:48 The price: rolling
+4:48 Tread, water and aquaplaning
+6:11 What's inside a tyre
+7:28 The whole car, one last time
+8:04 Four hands, holding on
 
 The weight, push and grip figures for our Toyota Supra are our own estimates.
 
@@ -39,9 +39,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 how to get more grip, tyre grip explained, how tires work, weight transfer, traction control, tyre temperature, burnout, dragster tyres, aquaplaning, hydroplaning, winter tyres, rolling resistance, tyre pressure, how tyres are made, why are tyres black, FWD vs RWD vs AWD, wheelspin, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [06b-wheels-2of2-more-grip.jpg](../powertrain/thumbnails/06b-wheels-2of2-more-grip.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `How Do You Get More Grip (Power Won't Help).mp4`
+- Thumbnails: `How Do You Get More Grip (Power Won't Help) - Thumbnail A.png` and `How Do You Get More Grip (Power Won't Help) - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `How Do You Get More Grip (Power Won't Help).srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

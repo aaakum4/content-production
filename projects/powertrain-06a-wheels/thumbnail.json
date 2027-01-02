@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["stage.js", "tyre.js", "film.js", "drawings.js"], "frame": "{tyre: {patch: 1, turn: 10}, view: 'home', spin: 0, size: 8.4, ox: -430}"}, "words": "THIS<br><b>ISN'T</b><br>MOVING", "size": 225, "arrow": [36, 82, 55, 88], "bend": -0.25},
+  "B": {"film": {"models": ["film.js", "drawings.js", "driveline.js"], "frame": "{bg: '#3a424a', draw: d => { let s = P2.topcar(1180, 540, 1.9, {}); return s + [[1,1],[1,-1],[-1,1],[-1,-1]].map(([a,b]) => D.box(1180 + a * 167 - 30, 540 + b * 242 - 42, 60, 84, '#ff7a00', {r: 14})).join(''); }}"}, "words": "4 PATCHES.<br><b>THAT'S IT.</b>", "style": "plate", "at": "left bottom", "size": 185, "ink": "#ff7a00"}
+}

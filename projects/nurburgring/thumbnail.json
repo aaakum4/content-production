@@ -1,1 +1,4 @@
-{"file": "what-makes-the-nurburgring-so-special-thumbnail.jpg", "photo": "gt3-brunnchen.jpg", "words": "The Green<br><b>Hell</b>", "label": "Nürburgring", "size": 180, "zoom": 1.0, "x": 60, "y": 50}
+{
+  "A": {"photo": "lauda-british-1976.jpg", "x": 52, "y": 45, "zoom": 1.55, "tone": "contrast(1.15)", "words": "HE SAID<br><b>DON'T RACE</b>", "at": "left bottom", "size": 220, "shade": "bottom", "dark": 0.75, "ink": "#ff3b30"},
+  "B": {"photo": "gt3-brunnchen.jpg", "x": 62, "y": 60, "zoom": 1.15, "tone": "saturate(1.18) contrast(1.06)", "words": "YOU CAN<br><b>DRIVE IT</b>", "style": "plate", "at": "left top", "size": 215, "shade": "none", "ink": "#ffd60a"}
+}

@@ -7,7 +7,8 @@ Runs on GitHub Actions (build-video.yml). Needs Python 3.10+, FFmpeg and `npm ci
     python tools/video/build.py finish clutch           joins scenes, adds sound and checks
 
 Reads   projects/NAME/script.md, voice/, scenes/<scene>.html, media/
-Writes  build/NAME/ (never committed)
+Writes  build/NAME/ (never committed). Its output folder is the download: the video, captions,
+        two thumbnails and upload details, all named by the title in publish.md
 
 A scene without an HTML file becomes a storyboard card showing its visual notes, so a
 whole video can be previewed before its graphics exist. Without narration, timings are
@@ -30,7 +31,6 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools/narrator"))
 from script_text import NarrationError, read_script  # noqa: E402
 
-INTRO = ROOT / "assets/intro/channel-intro.html"
 VOICE = json.loads((ROOT / "tools/narrator/voice.json").read_text(encoding="utf-8"))
 LEAD = 0.3   # each scene appears this long before its first word
 TAIL = 1.2   # picture held after the last word of the video
@@ -47,8 +47,29 @@ SHORT_CSS = "<style>html,body,#root,#scene{width:1080px;height:1920px}</style>"
 
 
 def is_short(name):
-    """Shorts are upright, 1080 x 1920. Their project names start with short-."""
-    return name.startswith("short-")
+    """Shorts are upright, 1080 x 1920. Their project names start with short-, or story- for Reddit and Roblox stories."""
+    return name.startswith(("short-", "story-"))
+
+
+def thumbnails_wanted(name):
+    """Long videos and story reels need two thumbnails to test. Engineering and science Shorts need none."""
+    return not name.startswith("short-")
+
+
+def title_of(name):
+    """The video's YouTube title: the Title line in publish.md, or the script's heading until that exists."""
+    project = ROOT / "projects" / name
+    for file, pattern in ((project / "publish.md", r"^\*\*Title:\*\*\s*(.+)$"), (project / "script.md", r"^# (.+)$")):
+        found = file.exists() and re.search(pattern, file.read_text(encoding="utf-8"), re.M)
+        if found:
+            return found[1].strip()
+    return name
+
+
+def file_title(name):
+    """The title as a file name. Windows, macOS and GitHub refuse some characters, so those are left out."""
+    title = re.sub(r"\s*[:|]\s+", " - ", title_of(name))
+    return re.sub(r"\s+", " ", re.sub(r'[\\/:*?"<>|#%\x00-\x1f]', "", title)).strip(" .")[:120] or name
 
 
 class BuildError(Exception):
@@ -103,11 +124,7 @@ def estimate(script):
 
 
 def scene_file(name, scene):
-    return INTRO if scene == "00-intro" else ROOT / "projects" / name / "scenes" / f"{scene}.html"
-
-
-def seconds_of(page):
-    return float(re.search(r'data-seconds="([\d.]+)"', page.read_text(encoding="utf-8"))[1])
+    return ROOT / "projects" / name / "scenes" / f"{scene}.html"
 
 
 def read_timeline(name, fps):
@@ -126,13 +143,6 @@ def read_timeline(name, fps):
         scenes = timings["scenes"]
     else:
         scenes = estimate(script)
-    # A project with scenes/00-title.html opens with the channel intro, then that title. Neither
-    # has narration, so each gives its own length in a data-seconds attribute.
-    if (project / "scenes/00-title.html").exists():
-        for opening in ("00-title", "00-intro"):
-            seconds = seconds_of(scene_file(name, opening))
-            scenes = [{**scene, "start": scene["start"] + seconds} for scene in scenes]
-            scenes.insert(0, {"scene": opening, "start": 0.0, "duration": seconds, "words": []})
     # Whole-number frame positions, so rounding never builds up over a long video.
     starts = [round(scene["start"] * fps) for scene in scenes]
     end = scenes[-1]["start"] + scenes[-1]["duration"] + LEAD + TAIL
@@ -428,6 +438,25 @@ def check_narration(project):
                          "or list them in voice/accepted.csv after listening.")
 
 
+def pack(name, title, output):
+    """Adds the two thumbnails and the upload details to the download. Returns what is missing."""
+    project, missing = ROOT / "projects" / name, []
+    details = project / "publish.md"
+    if details.exists():
+        text = re.sub(r"\[([^\]]+)\]\((?!http)[^)]+\)", r"\1", details.read_text(encoding="utf-8"))  # links into the repository
+        text = re.sub(r"^#+ (?=\w)", "", text, flags=re.M).replace("**", "").replace("`", "")
+        (output / f"{title} - Upload details.txt").write_text(text, encoding="utf-8")
+    else:
+        missing.append("There is no publish.md")
+    if thumbnails_wanted(name):
+        from thumbnail import make
+        try:
+            make(name, output)
+        except (OSError, KeyError, ValueError, BuildError) as error:
+            missing.append(f"The two thumbnails could not be made: {error}")
+    return missing
+
+
 def finish(name, quality):
     fps, project, work = QUALITY[quality]["fps"], ROOT / "projects" / name, ROOT / "build" / name
     scenes, voiced = read_timeline(name, fps)
@@ -435,12 +464,13 @@ def finish(name, quality):
     absent = [clip.name for clip in clips if not clip.exists()]
     if absent:
         raise BuildError("Not rendered: " + ", ".join(absent))
-    output = work / "output"
+    title = file_title(name)
+    output, checks = work / "output", work / "output/Checks"
     shutil.rmtree(output, ignore_errors=True)
-    output.mkdir()
+    checks.mkdir(parents=True)
     listing = work / "clips.txt"
     listing.write_text("".join(f"file '{clip.as_posix()}'\n" for clip in clips), encoding="utf-8")
-    video = output / f"{name}-{quality}.mp4"
+    video = output / (f"{title}.mp4" if quality == "final" else f"{title} - DRAFT.mp4")
     total = sum(scene["frames"] for scene in scenes)
     command = ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing]
     if voiced:
@@ -452,11 +482,11 @@ def finish(name, quality):
     if count_frames(video) != total:
         raise BuildError(f"The joined video has {count_frames(video)} frames, but needs {total}.")
     if voiced:
-        (output / f"{name}.srt").write_text(captions(scenes), encoding="utf-8")
+        (output / f"{title}.srt").write_text(captions(scenes), encoding="utf-8")
     every = max(1, total / fps / 40)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf",
          f"fps=1/{every:.3f},scale={270 if is_short(name) else 480}:-1,tile={'8x5' if is_short(name) else '5x8'}:padding=6", "-frames:v", "1", "-q:v", "4",
-         output / "overview.jpg"])
+         checks / "overview.jpg"])
 
     cards = [s["scene"] for s in scenes if not scene_file(name, s["scene"]).exists()]
     found, warnings = inspect(video, fps, scenes, cards, voiced)
@@ -468,57 +498,40 @@ def finish(name, quality):
         if (row["paragraph"], row["heard"]) not in accepted(project):
             warnings.append(f"Possible misreading in {row['paragraph']}: heard \"{row['heard']}\"")
     warnings += [f"No credit logged for media/{file}" for file in missing_credits(project)]
+    missing = pack(name, title, output)
+    warnings += missing
     length = total / fps
-    lines = [f"## {name}: {quality}", "",
+    lines = [f"## {title_of(name)}", "", f"Project `{name}`, {quality}", "",
              f"- Length: {int(length // 60)}:{int(length % 60):02d}, {len(scenes)} scenes, {fps} frames a second"]
     if voiced:
         lines.append(f"- Sound: {found['loudness_lufs']} LUFS, peak {found['peak_dbtp']} dB")
+    lines.append("- In the download: " + "; ".join(sorted(f.name for f in output.iterdir() if f.is_file())))
     lines += ["", "**Check these**" if warnings else "**No problems found**", ""]
     lines += [f"- {warning}" for warning in warnings]
     report = "\n".join(lines) + "\n"
-    (output / "report.md").write_text(report, encoding="utf-8")
+    (checks / "report.md").write_text(report, encoding="utf-8")
     print(report)
     if quality == "final" and (cards or not voiced):
         raise BuildError("A final video needs narration and graphics for every scene.")
-
-
-def export_intro():
-    """Makes the channel intro as a video of its own, at 60 frames a second."""
-    import wave
-
-    from sound import RATE, scene_sound
-    QUALITY["intro"] = {"fps": 60, "render": "delivery", "minutes": 10}
-    seconds = seconds_of(INTRO)
-    scene = {"scene": "00-intro", "frames": round(seconds * 60), "words": []}
-    folder = prepare("channel-intro", scene, "intro")
-    render(folder, scene, "intro", 0, folder.with_suffix(".mp4"))
-    made = scene_sound(INTRO.read_text(encoding="utf-8"), [], seconds)
-    with wave.open(str(folder.with_suffix(".wav")), "wb") as file:
-        file.setnchannels(1)
-        file.setsampwidth(2)
-        file.setframerate(RATE)
-        file.writeframes((made.clip(-1, 1) * 32767).astype("<i2").tobytes())
-    output = folder.with_name("channel-intro.mp4")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", folder.with_suffix(".mp4"), "-i", folder.with_suffix(".wav"),
-         "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ac", "2", "-movflags", "+faststart", output])
-    print(output)
+    if quality == "final" and missing:
+        raise BuildError("A final download needs everything for the upload. " + ". ".join(missing))
 
 
 # ---------------------------------------------------------------- command line
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("step", choices=["plan", "prepare", "render", "scene", "finish", "intro"])
-    parser.add_argument("project", nargs="?", default="channel-intro")
+    parser.add_argument("step", choices=["plan", "prepare", "render", "scene", "finish", "title"])
+    parser.add_argument("project")
     parser.add_argument("scene", nargs="?")
     parser.add_argument("--part", type=int, help="render only this part, counting from 0")
     parser.add_argument("--quality", choices=QUALITY, default="draft")
     options = parser.parse_args()
-    if options.step == "intro":
-        return export_intro()
     name = options.project.removeprefix("projects/").strip("/")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", name):
         raise BuildError("Give the project folder's name, for example powertrain-02-clutch")
+    if options.step == "title":
+        return print(file_title(name))
     if options.step == "finish":
         return finish(name, options.quality)
     scenes, _ = read_timeline(name, QUALITY[options.quality]["fps"])

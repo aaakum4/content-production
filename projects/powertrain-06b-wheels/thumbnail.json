@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["stage.js", "tyre.js", "film.js", "drawings.js"], "frame": "{tyre: {patch: 1, hot: 1, turn: 10}, view: 'under', spin: 0, ox: -300}"}, "words": "1,000 HP.<br><b>NO GRIP.</b>", "size": 200, "ink": "#ff7a00"},
+  "B": {"photo": "winter-tread.jpg", "x": 50, "y": 55, "zoom": 1.0, "tone": "contrast(1.2) brightness(.9)", "words": "WHY THE<br><b>GROOVES?</b>", "style": "plate", "at": "left top", "size": 230, "shade": "none", "ink": "#ffd60a"}
+}

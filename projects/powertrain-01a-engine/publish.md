@@ -14,23 +14,23 @@ We start with an empty block of iron, a Toyota 2JZ, and add each part only when 
 This is part 1 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
 
 0:00 Why doesn't it melt?
-1:37 One cylinder
-2:50 The four strokes
-4:24 The block
-6:56 The crankshaft
-8:44 Pistons and rods
-11:13 Oil
-12:24 The head and gasket
-13:35 Valves and camshafts
-15:37 Air
-16:40 Fuel
-17:59 Spark
-19:03 The computer
-20:02 Cooling
-22:25 Exhaust
-23:25 Belts, starter and alternator
-24:37 All six together
-26:13 First start
+1:28 One cylinder
+2:41 The four strokes
+4:16 The block
+6:47 The crankshaft
+8:35 Pistons and rods
+11:04 Oil
+12:16 The head and gasket
+13:26 Valves and camshafts
+15:28 Air
+16:31 Fuel
+17:50 Spark
+18:55 The computer
+19:53 Cooling
+22:17 Exhaust
+23:17 Belts, starter and alternator
+24:29 All six together
+26:04 First start
 
 The narration uses an AI voice, used with permission.
 
@@ -46,9 +46,10 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
 how an engine works, car engine explained, engine parts explained, four stroke engine, 2JZ, Toyota 2JZ, engine animation, 3D engine, crankshaft, pistons, camshaft, engine cooling, engine oil, how does a car engine work, internal combustion engine, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [01a-engine-1of4-building-a-car-engine.jpg](../powertrain/thumbnails/01a-engine-1of4-building-a-car-engine.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `Building a Car Engine, One Part at a Time.mp4`
+- Thumbnails: `Building a Car Engine, One Part at a Time - Thumbnail A.png` and `Building a Car Engine, One Part at a Time - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `Building a Car Engine, One Part at a Time.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

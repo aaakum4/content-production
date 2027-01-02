@@ -40,11 +40,11 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 abu dhabi 2021, f1 2021, hamilton vs verstappen, lewis hamilton, max verstappen, michael masi, safety car, latifi crash, lapped cars, f1 documentary, f1 explained, silverstone 2021, monza 2021, jeddah 2021, brazil 2021, f1 controversy, formula 1, red bull, mercedes, last lap abu dhabi
 
-**Settings**
-- Video: `abu-dhabi-2021-with-race-clips.mp4`, kept out of this repo
-- Thumbnail: [the-crash-that-decided-the-2021-f1-title-thumbnail.jpg](the-crash-that-decided-the-2021-f1-title-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Crash That Decided the 2021 F1 Title.mp4`
+- Thumbnails: `The Crash That Decided the 2021 F1 Title - Thumbnail A.png` and `The Crash That Decided the 2021 F1 Title - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Crash That Decided the 2021 F1 Title.srt`
 - Altered or synthetic content: Yes
-- Captions: upload `abu-dhabi-2021.srt`
 - Made for kids: No
 - Category: Sports
 - Upload as unlisted first, and check for copyright claims before making it public

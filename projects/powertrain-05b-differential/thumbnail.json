@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"models": ["film.js", "drawings.js", "driveline.js"], "frame": "{draw: d => { let s = D.shape('M1560,-20 H1940 V1100 H1500 Z', '#bfe0ff'); s += P2.topcar(1400, 560, 1.5, {});\n for (let i = 0; i < 5; i++) s += D.circ(1572, 760, 130 + i * 26, 'none', {line: '#ff7a00', lw: 9, o: .9 - i * .17}); return s; }}"}, "words": "WHY ONLY<br><b>ONE WHEEL?</b>", "size": 185},
+  "B": {"photo": "jeep-rock.jpg", "x": 48, "y": 60, "zoom": 1.5, "tone": "saturate(1.18) contrast(1.06)", "words": "STUCK.<br><b>NOW WHAT?</b>", "style": "plate", "at": "left top", "size": 215, "shade": "none", "ink": "#ffd60a"}
+}

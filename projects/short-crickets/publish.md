@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 41 seconds. No channel intro.
+An upright Short, 41 seconds.
 
 **Title:** You Can Tell the Temperature From a Cricket
 
@@ -16,9 +16,9 @@ The narration uses an AI voice, used with permission.
 
 cricket thermometer, dolbears law, crickets, snowy tree cricket, temperature, science facts
 
-**Settings**
-- Video: `short-crickets-final.mp4`, from the final download
-- Cover: [you-can-tell-the-temperature-from-a-cricket-thumbnail.jpg](you-can-tell-the-temperature-from-a-cricket-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `You Can Tell the Temperature From a Cricket.mp4`
+- Captions: `You Can Tell the Temperature From a Cricket.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

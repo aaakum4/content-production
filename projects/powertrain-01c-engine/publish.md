@@ -14,12 +14,12 @@ This is why nobody agrees on what an engine should look like, and what each kind
 This is part 3 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
 
 0:00 Same job, different engines
-0:37 Straight six, V6, V8 and flat
-2:31 Diesel
-3:56 Rotary
-5:49 Hybrids
-7:03 From 4 percent to 50 percent
-8:10 So which is best?
+0:28 Straight six, V6, V8 and flat
+2:23 Diesel
+3:47 Rotary
+5:40 Hybrids
+6:54 From 4 percent to 50 percent
+8:01 So which is best?
 
 The narration uses an AI voice, used with permission.
 
@@ -36,9 +36,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 engine types explained, V8 vs straight six, boxer engine, flat plane crank, V8 burble, how a diesel engine works, diesel vs petrol, rotary engine explained, Wankel engine, Mazda rotary, hybrid engine, V6 engine, inline 6, engine efficiency, Formula 1 engine, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [01c-engine-3of4-so-many-shapes.jpg](../powertrain/thumbnails/01c-engine-3of4-so-many-shapes.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `Why Car Engines Come in So Many Shapes.mp4`
+- Thumbnails: `Why Car Engines Come in So Many Shapes - Thumbnail A.png` and `Why Car Engines Come in So Many Shapes - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `Why Car Engines Come in So Many Shapes.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

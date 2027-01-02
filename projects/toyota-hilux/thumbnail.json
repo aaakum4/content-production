@@ -1,1 +1,4 @@
-{"file": "the-truck-that-refuses-to-die-thumbnail.jpg", "photo": "topgear-wreck.jpg", "words": "It still<br><b>started</b>", "label": "Toyota HiLux", "size": 175, "zoom": 1.0, "x": 50, "y": 62}
+{
+  "A": {"photo": "topgear-wreck.jpg", "x": 50, "y": 62, "zoom": 1.12, "tone": "saturate(1.18) contrast(1.06)", "words": "IT STILL<br><b>STARTED</b>", "at": "left top", "size": 225, "shade": "top", "dark": 0.7},
+  "B": {"photo": "hilux-1980s.jpg", "x": 50, "y": 55, "zoom": 1.05, "tone": "brightness(.95) saturate(1.1)", "words": "GO ON.<br><b>KILL IT.</b>", "style": "plate", "at": "left top", "size": 225, "shade": "none", "ink": "#ff3b30", "inset": {"file": "implosion-2.jpg", "x": 81, "y": 26, "w": 32, "h": 42, "turn": 4, "fit": "30% 40%"}}
+}

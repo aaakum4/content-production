@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 44 seconds. No channel intro.
+An upright Short, 44 seconds.
 
 **Title:** You've Seen a Baby Pigeon. You Just Didn't Know
 
@@ -22,9 +22,9 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 baby pigeons, why do you never see baby pigeons, squab, birds, nature facts
 
-**Settings**
-- Video: `short-baby-pigeons-final.mp4`, from the final download
-- Cover: [youve-seen-a-baby-pigeon-you-just-didnt-know-thumbnail.jpg](youve-seen-a-baby-pigeon-you-just-didnt-know-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `You've Seen a Baby Pigeon. You Just Didn't Know.mp4`
+- Captions: `You've Seen a Baby Pigeon. You Just Didn't Know.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

@@ -53,10 +53,22 @@ GitHub makes a draft by itself after new narration passes the word check, and wh
 Scenes without graphics yet appear as storyboard cards. Only changed scenes are rendered again.
 
 1. On GitHub, open **Actions**, then **Build video**, then the newest run.
-2. Read the report, then download the draft at the bottom of the page. It holds the video,
-   captions and an overview picture.
+2. Read the report, then download the draft at the bottom of the page.
 3. When you are happy, open **Actions**, **Build video**, **Run workflow**. Enter the project name and
-   choose **final**. That makes the full-quality file for YouTube, kept for 90 days.
+   choose **final**. That makes the full-quality download for YouTube, kept for 90 days.
+
+The download is one zip named by the video's title, with everything needed to publish:
+
+| File | What it is |
+| --- | --- |
+| `<Title>.mp4` | The video. YouTube fills in the title from this name |
+| `<Title> - Thumbnail A.png` and `<Title> - Thumbnail B.png` | Two designs for YouTube's "Test & compare" |
+| `<Title>.srt` | Captions |
+| `<Title> - Upload details.txt` | Title, description, chapters, tags and settings to paste |
+| `Checks` | The quality report and an overview picture |
+
+To rename everything, change the `**Title:**` line in `publish.md` and build again. To change a thumbnail, edit
+`thumbnail.json`, then run `python3 tools/video/thumbnail.py <name>` to see both.
 
 ## What has been set up
 
@@ -70,6 +82,7 @@ Scenes without graphics yet appear as storyboard cards. Only changed scenes are 
 - **Evidence:** `references/longform/what-works.md` records what the reference videos do well.
 - **Video builder:** `tools/video/build.py` and `build-video.yml`.
 - **Style guide:** `.agents/rules/style-guide.md`. Reusable 3D models are in `assets/models/`.
+- **Thumbnails:** `tools/video/thumbnail.py` draws designs A and B for every long video and story reel.
 - **Test project:** `projects/narration-test/` has been through the GitHub word check.
 
 ## Main rules

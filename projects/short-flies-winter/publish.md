@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 50 seconds. No channel intro.
+An upright Short, 50 seconds.
 
 **Title:** Where Flies Go in Winter
 
@@ -21,9 +21,9 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 where do flies go in winter, cluster flies, flies, insects in winter, nature facts
 
-**Settings**
-- Video: `short-flies-winter-final.mp4`, from the final download
-- Cover: [where-flies-go-in-winter-thumbnail.jpg](where-flies-go-in-winter-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `Where Flies Go in Winter.mp4`
+- Captions: `Where Flies Go in Winter.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

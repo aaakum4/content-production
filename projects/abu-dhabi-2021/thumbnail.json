@@ -1,1 +1,4 @@
-{"file": "the-crash-that-decided-the-2021-f1-title-thumbnail.jpg", "photo": "austin-battle.jpg", "words": "One lap<br><b>left</b>", "label": "F1 2021", "size": 185, "zoom": 1.5, "x": 42, "y": 64}
+{
+  "A": {"photo": "mercedes-close.jpg", "x": 45, "y": 75, "zoom": 1.15, "tone": "saturate(1.18) contrast(1.06)", "words": "11 SECONDS<br><b>AHEAD</b>", "at": "left top", "size": 225, "shade": "top", "dark": 0.6},
+  "B": {"photo": "austin-battle.jpg", "x": 52, "y": 68, "zoom": 1.75, "tone": "saturate(1.18) contrast(1.06)", "words": "1 LAP<br><b>LEFT</b>", "style": "plate", "at": "left top", "size": 250, "shade": "none", "ink": "#ffd60a"}
+}

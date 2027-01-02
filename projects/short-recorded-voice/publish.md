@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 39 seconds. No channel intro.
+An upright Short, 39 seconds.
 
 **Title:** Nobody Hears Your Voice Like You Do
 
@@ -16,9 +16,9 @@ The narration uses an AI voice, used with permission.
 
 why does my voice sound different, recorded voice, bone conduction, hearing, science facts
 
-**Settings**
-- Video: `short-recorded-voice-final.mp4`, from the final download
-- Cover: [nobody-hears-your-voice-like-you-do-thumbnail.jpg](nobody-hears-your-voice-like-you-do-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `Nobody Hears Your Voice Like You Do.mp4`
+- Captions: `Nobody Hears Your Voice Like You Do.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

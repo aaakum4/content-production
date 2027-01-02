@@ -1,1 +1,4 @@
-{"file": "why-everyone-uses-the-same-engine-thumbnail.jpg", "photo": "title.jpg", "words": "Same<br><b>engine</b>", "label": "LS V8", "size": 185, "zoom": 1.0, "x": 60, "y": 50}
+{
+  "A": {"photo": "defender-ls.jpg", "x": 50, "y": 45, "zoom": 1.0, "tone": "saturate(1.18) contrast(1.06)", "words": "WRONG<br><b>ENGINE?</b>", "at": "left top", "size": 230, "shade": "left", "dark": 0.6, "arrow": [36, 60, 46, 47], "bend": -0.2},
+  "B": {"color": "radial-gradient(circle at 66% 50%,#ffb000 0,#ff5a00 45%,#a82400 100%)", "subject": {"file": "thumb-ls2.webp", "x": 68, "y": 53, "w": 58, "glow": "#fff"}, "words": "EVERY<br>SINGLE<br>TIME", "at": "left middle", "size": 250}
+}

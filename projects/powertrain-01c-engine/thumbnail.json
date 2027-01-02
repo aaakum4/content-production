@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["machines.js", "film.js", "drawings.js"], "frame": "{draw: d => `<g transform=\"translate(1440 540) scale(1.06) translate(-1240 -540)\">` + M2.rotary(1240, 540, 46, 2.4, {}) + '</g>'}"}, "words": "NO<br><b>PISTONS?</b>", "size": 230},
+  "B": {"photo": "diesel-07.jpg", "x": 40, "y": 60, "zoom": 1.0, "tone": "saturate(1.25) contrast(1.1)", "words": "NO SPARK<br><b>PLUGS?</b>", "style": "plate", "at": "right top", "size": 215, "shade": "none", "ink": "#ff3b30"}
+}

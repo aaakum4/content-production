@@ -1,6 +1,6 @@
 # Publishing details
 
-An upright Short, 54 seconds. No channel intro.
+An upright Short, 54 seconds.
 
 **Title:** These Ants Will Walk Until They Die
 
@@ -21,9 +21,9 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 ant mill, ant death spiral, army ants, ants in a circle, nature facts
 
-**Settings**
-- Video: `short-ant-line-final.mp4`, from the final download
-- Cover: [these-ants-will-walk-until-they-die-thumbnail.jpg](these-ants-will-walk-until-they-die-thumbnail.jpg). On a phone you can also pick a frame while uploading
+**Settings** (every file is in the final download from GitHub)
+- Video: `These Ants Will Walk Until They Die.mp4`
+- Captions: `These Ants Will Walk Until They Die.srt`
 - Altered or synthetic content: Yes
 - Made for kids: No
 - Category: Science & Technology

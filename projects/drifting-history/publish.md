@@ -11,16 +11,15 @@
 In this sport, the fastest car can lose. It started on Japanese mountain roads, nearly cost a racing driver his licence, and now fills a stadium.
 Don't do this on a public road. People die doing it.
 
-0:00 Intro
-0:08 Hook
-0:43 The bike racer
-1:34 What a drift is
-2:11 The mountain
-3:04 The cost
-3:54 Three thousand people
-4:32 How you win
-5:27 The stadium
-6:01 Back to the mountain
+0:00 The slower car wins
+0:34 The bike racer
+1:25 What a drift is
+2:02 The mountain
+2:55 The cost
+3:45 Three thousand people
+4:23 How you win
+5:18 The stadium
+5:52 Back to the mountain
 
 The narration uses an AI voice, used with permission.
 
@@ -40,11 +39,11 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
 drifting, history of drifting, d1 grand prix, keiichi tsuchiya, kunimitsu takahashi, touge, drift masters, how drifting is judged, formula drift, japanese cars, motorsport documentary, tandem drift
 
-**Settings**
-- Video: `drifting-history-final.mp4`, from the final download
-- Thumbnail: [how-drifting-went-from-illegal-to-a-pro-sport-thumbnail.jpg](how-drifting-went-from-illegal-to-a-pro-sport-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `How Drifting Went From Illegal to a Pro Sport.mp4`
+- Thumbnails: `How Drifting Went From Illegal to a Pro Sport - Thumbnail A.png` and `How Drifting Went From Illegal to a Pro Sport - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `How Drifting Went From Illegal to a Pro Sport.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

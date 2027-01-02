@@ -1,1 +1,4 @@
-{"file": "why-japans-gangsters-truckers-and-teenagers-all-modify-cars-thumbnail.jpg", "photo": "dekotora-street.jpg", "words": "Why they<br>all <b>do it</b>", "label": "Japan", "size": 175, "zoom": 1.0, "x": 60, "y": 50}
+{
+  "A": {"photo": "dekotora-blue.jpg", "x": 52, "y": 62, "zoom": 1.35, "tone": "saturate(1.5) contrast(1.1) brightness(1.15)", "words": "WHY THE<br><b>LIGHTS?</b>", "at": "left top", "size": 230, "shade": "top", "dark": 0.55, "arrow": [30, 52, 44, 72], "bend": 0.25},
+  "B": {"photo": "itasha-street.jpg", "x": 70, "y": 70, "zoom": 1.2, "tone": "saturate(1.18) contrast(1.06)", "words": "LOUD ON<br><b>PURPOSE</b>", "style": "plate", "at": "left top", "size": 230, "shade": "none"}
+}

@@ -14,12 +14,12 @@ This is what grip really is, how a patch of rubber the size of your hand holds a
 Part 6 of Powertrain (wheels, 1 of 2), a series that follows the power from the engine to the tyres.
 
 0:00 The part that isn't moving
-0:44 The road pushes you
-2:08 Four hands of rubber
-3:18 How rubber holds on
-4:34 The last clutch
-6:18 Too much power
-7:57 The short version
+0:36 The road pushes you
+1:59 Four hands of rubber
+3:09 How rubber holds on
+4:25 The last clutch
+6:09 Too much power
+7:49 The short version
 
 The push and speed figures for our Toyota Supra are our own estimates, for a grip of 1 on a dry road.
 
@@ -34,9 +34,10 @@ Photo credits
 
 what pushes a car forward, how tyres work, how tires grip, tire grip explained, contact patch, tyre slip, slip ratio, coefficient of friction, Newton's third law, wheelspin, 1000 horsepower, Toyota Supra, traction, rubber friction, tyre physics, why cars move, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [06a-wheels-1of2-what-pushes-a-car.jpg](../powertrain/thumbnails/06a-wheels-1of2-what-pushes-a-car.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `What Actually Pushes a Car (It Isn't the Engine).mp4`
+- Thumbnails: `What Actually Pushes a Car (It Isn't the Engine) - Thumbnail A.png` and `What Actually Pushes a Car (It Isn't the Engine) - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `What Actually Pushes a Car (It Isn't the Engine).srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

@@ -18,4 +18,4 @@ over to the next part along.
   Publish in the order above.
 - **Reuse:** the engine, flywheel, clutch and shaft models carry through the whole series, so the
   full powertrain can be shown joined together at the end.
-- **Thumbnails:** already made for every episode, in [thumbnails](thumbnails/README.md). Link the matching one from `publish.md`.
+- **Thumbnails:** two designs for every episode, in each project's `thumbnail.json`, with previews beside it.

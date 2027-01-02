@@ -1,1 +1,4 @@
-{"file": "the-corner-that-ended-rossis-last-title-fight-thumbnail.jpg", "photo": "sepang-battle.jpg", "words": "Did he<br><b>kick</b> him?", "label": "MotoGP 2015", "size": 150, "zoom": 1.02, "x": 40, "y": 20}
+{
+  "A": {"photo": "sepang-battle.jpg", "x": 45, "y": 45, "zoom": 1.2, "tone": "saturate(1.18) contrast(1.06)", "words": "DID HE<br><b>KICK HIM?</b>", "at": "left top", "size": 200, "shade": "top", "dark": 0.55, "circle": [62, 58, 26, 44]},
+  "B": {"photo": "austin-friends.jpg", "x": 40, "y": 35, "zoom": 1.25, "tone": "saturate(1.18) contrast(1.06)", "words": "THEY WERE<br><b>FRIENDS</b>", "style": "plate", "at": "right bottom", "size": 190, "shade": "none"}
+}

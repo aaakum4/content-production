@@ -14,13 +14,13 @@ Then we look at what the Toyota 2JZ does differently, and which of the legends a
 This is part 4 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
 
 0:00 A hole from the inside
-0:38 How engines die
-2:12 Iron or aluminium
-3:17 Open and closed decks
-4:22 Forged or cast pistons
-5:44 Why the 2JZ is a legend
-7:17 The other legends
-8:14 So how does it survive?
+0:30 How engines die
+2:04 Iron or aluminium
+3:08 Open and closed decks
+4:13 Forged or cast pistons
+5:35 Why the 2JZ is a legend
+7:09 The other legends
+8:05 So how does it survive?
 
 The narration uses an AI voice, used with permission.
 
@@ -37,9 +37,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 what kills an engine, engine failure, blown head gasket, rod knock, thrown rod, timing belt snapped, 2JZ, why the 2JZ is so strong, Toyota Supra, forged vs cast pistons, iron vs aluminium block, closed deck block, LS V8, Honda S2000 F20C, engine explained, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [01d-engine-4of4-what-kills-an-engine.jpg](../powertrain/thumbnails/01d-engine-4of4-what-kills-an-engine.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `What Really Kills an Engine (and Why the 2JZ Survives).mp4`
+- Thumbnails: `What Really Kills an Engine (and Why the 2JZ Survives) - Thumbnail A.png` and `What Really Kills an Engine (and Why the 2JZ Survives) - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `What Really Kills an Engine (and Why the 2JZ Survives).srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

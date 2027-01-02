@@ -13,19 +13,20 @@ evidence behind these rules. Use the `narration` skill to voice the script.
 Each step ends with files in `projects/<name>/`. **Stop for the owner's approval where marked.**
 
 1. **Idea.** One sentence: the question the viewer will have answered. Draft the title and
-   thumbnail now. If they are not interesting, change the idea. **Approval.**
+   two different thumbnails now. If they are not interesting, change the idea. **Approval.**
 2. **Research.** `claims.csv` with `claim,source_url,checked`. Use at least two good sources for
    anything technical. A claim without a source stays out of the script.
 3. **Script.** `script.md`, with a `>` line saying what is on screen for every paragraph. **Approval.**
 4. **Find visuals.** Search open footage first and log it in `credits.csv`. If a 3D model is a main part of the video,
    write `model.md` and follow "3D finish" in the style guide. **Approval** of the model before any scene uses it.
 5. **Narration.** `narration` skill.
-6. **Build scenes** to `timings.json`, then a preview. **Approval.** Long-form videos always include
-   `scenes/00-title.html`, which also adds the channel intro, unless the owner says otherwise. Shorts never do.
+6. **Build scenes** to `timings.json`, then a preview. **Approval.** The first scene is the hook. Never add an
+   intro, logo, title card or name card, and never introduce the channel or its creator.
 7. **Final render, then publishing details:** title, description with chapters, credits and
-   three hashtags, tags (under 500 characters), thumbnail, and "AI use" set to Yes.
-   Always save them as `publish.md` and `<video-title>-thumbnail.jpg` in the project folder, and push both.
-   For a photo thumbnail, write `thumbnail.json` and run `tools/video/thumbnail.py`.
+   three hashtags, tags (under 500 characters), and "AI use" set to Yes, saved as `publish.md`. Then two different
+   thumbnail designs in `thumbnail.json`, following "Titles and thumbnails" in the style guide. Run
+   `tools/video/thumbnail.py <name>` and look at both at phone size. Push them all. The final download holds everything
+   for the upload, named by the title. Shorts need no thumbnails, except Roblox and Reddit story reels (`story-...`).
 
 ## Script
 
@@ -72,7 +73,7 @@ The builder adds the page, fonts, colours and timeline (`tools/video/kit.css`, `
 
 Length is set by what the subject needs, and never padded:
 
-- **Single-topic videos** (a car, a race, a story, one engine): under 10 minutes, intro included.
+- **Single-topic videos** (a car, a race, a story, one engine): under 10 minutes.
 - **Deep mechanism series** like Powertrain: up to 20 minutes, using the order below.
 
 The narrator speaks about 182 words a minute, so 10 minutes is about 1,750 words. For the deep series, take the viewer down in this order:
@@ -106,7 +107,7 @@ step 3 when there are fewer than four parts to name.
 
 ## Is it good enough?
 
-Score each from 0 to 2 while watching the preview. Fix every 0. Do not publish below 14 out of 18.
+Score each from 0 to 2 while watching the preview. Fix every 0. Do not publish below 16 out of 20.
 
 | Check | 2 means |
 | --- | --- |
@@ -119,6 +120,7 @@ Score each from 0 to 2 while watching the preview. Fix every 0. Do not publish b
 | Sound | The voice is clear, every word is right, and music stays underneath |
 | Originality | It has an angle, example or picture no other video has |
 | Ending | It answers the opening question and stops |
+| Title and thumbnails | Two different designs, readable at phone size, that add to the title and are true |
 
 Also check: no black or broken frames, labels readable on a phone, credits complete.
 

@@ -14,14 +14,14 @@ This is where the extra power comes from: air, turbos, superchargers, and the th
 This is part 2 of 4 on the engine, in Powertrain, a series that follows the power from the engine to the tyres.
 
 0:00 320 to 700 horsepower
-0:48 Why it's all about air
-1:37 More air without a turbo
-3:24 How a turbo works
-5:10 Wastegate, intercooler, blow-off valve
-6:23 Turbo lag
-7:15 Superchargers
-8:24 Knock: what stops you
-10:21 What's next
+0:39 Why it's all about air
+1:28 More air without a turbo
+3:15 How a turbo works
+5:01 Wastegate, intercooler, blow-off valve
+6:14 Turbo lag
+7:06 Superchargers
+8:15 Knock: what stops you
+10:12 What's next
 
 The narration uses an AI voice, used with permission.
 
@@ -38,9 +38,10 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 how a turbo works, turbocharger explained, supercharger vs turbo, supercharger explained, turbo lag, wastegate, intercooler, blow off valve, engine knock, boost, more horsepower, 2JZ, 700 horsepower, Toyota Supra, VTEC explained, how cars work, car engineering, mechanical engineering, powertrain, aaakuma
 
-**Settings**
-- Thumbnail: [01b-engine-2of4-700-horsepower.jpg](../powertrain/thumbnails/01b-engine-2of4-700-horsepower.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `How a Car Engine Gets to 700 Horsepower.mp4`
+- Thumbnails: `How a Car Engine Gets to 700 Horsepower - Thumbnail A.png` and `How a Car Engine Gets to 700 Horsepower - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `How a Car Engine Gets to 700 Horsepower.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Education

@@ -1,9 +1,9 @@
 # Publishing details
 
-**Title:** What Makes the Nürburgring So Special
+**Title:** The Racetrack That Got Too Dangerous for F1
 
 **Other titles to test**
-- The Racetrack Too Dangerous for F1
+- What Makes the Nürburgring So Special
 - The Racing Driver Who Tried to Stop the Race
 
 **Description**
@@ -11,16 +11,15 @@
 He asked the other drivers not to race here. They voted to go ahead. What happened next is the reason the Nürburgring is famous, and you can still drive it for €30.
 The circuit outline is traced from a painted map made in 1927.
 
-0:00 Intro
-0:08 Hook
-0:33 Why it exists
-1:07 One lap
-1:54 The man who mastered it
-2:34 The vote
-3:09 First of august
-4:00 It should have closed
-5:01 The clock
-5:56 He was right
+0:00 The vote
+0:24 Why it exists
+0:58 One lap
+1:45 The man who mastered it
+2:26 The vote
+3:00 1 August 1976
+3:51 It should have closed
+4:52 The clock
+5:47 He was right
 
 The narration uses an AI voice, used with permission.
 
@@ -39,11 +38,11 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 
 nurburgring, nordschleife, niki lauda, 1976 german grand prix, green hell, f1 history, porsche 919 evo, lap record, touristenfahrten, karussell, racing documentary, most dangerous track
 
-**Settings**
-- Video: `nurburgring-final.mp4`, from the final download
-- Thumbnail: [what-makes-the-nurburgring-so-special-thumbnail.jpg](what-makes-the-nurburgring-so-special-thumbnail.jpg)
+**Settings** (every file is in the final download from GitHub)
+- Video: `The Racetrack That Got Too Dangerous for F1.mp4`
+- Thumbnails: `The Racetrack That Got Too Dangerous for F1 - Thumbnail A.png` and `The Racetrack That Got Too Dangerous for F1 - Thumbnail B.png`. Upload both with **Test & compare** in YouTube Studio
+- Captions: `The Racetrack That Got Too Dangerous for F1.srt`
 - Altered or synthetic content: Yes
-- Captions: upload the `.srt` file from the final download
 - Made for kids: No
 - Category: Autos & Vehicles
 - Upload as unlisted first, and check for copyright claims before making it public

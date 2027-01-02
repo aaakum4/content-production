@@ -15,6 +15,15 @@ The full guides, with six original stories and five Roblox episodes ready to scr
 - End small and sweet, with a last line that loops into the first.
 - Our town is Lowbell. Don't use Renn, Rubi, Pip, their looks, their plots or the True Aura track without permission.
 
+## Projects and thumbnails
+
+- Name the project `story-<name>`. The builder then makes it upright and expects two thumbnails.
+- Every Roblox or Reddit story reel needs **two clickbait thumbnails**, 1080 x 1920, in `thumbnail.json`: one big character or
+  face reacting, 3 to 5 words, one arrow or circle. Show the unfair moment and stop before the twist.
+  Full rules are under "Titles and thumbnails" in `.agents/rules/style-guide.md`. Engineering and science Shorts don't need them.
+- No channel intro, title card or name card. Start on the unfair thing.
+- Use our own characters. Don't show real Reddit or Roblox screenshots, logos or other people's characters.
+
 ## What YouTube's own rules say
 
 Read on 1 January 2027 on [YouTube's monetisation page](https://support.google.com/youtube/answer/1311392). They matter once the channel earns money.

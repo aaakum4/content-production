@@ -1,0 +1,4 @@
+{
+  "A": {"film": {"three": true, "models": ["engine.js", "film.js", "drawings.js"], "frame": "{engine: 'longblock', view: 'home', cut: 1, fire: 1, water: 1, spin: 150, size: 7.6, ox: -225}"}, "words": "WHY DOESN'T<br>IT <b>MELT?</b>", "size": 190, "ink": "#ff7a00"},
+  "B": {"photo": "engine-14.jpg", "x": 50, "y": 60, "zoom": 1.15, "tone": "saturate(1.18) contrast(1.06)", "words": "2,000°C<br><b>INSIDE</b>", "style": "plate", "size": 235, "shade": "none", "ink": "#ff3b30", "arrow": [66, 20, 58, 44]}
+}
