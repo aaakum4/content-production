@@ -5,12 +5,13 @@ Made by GitHub after every build, so don't edit it by hand. Click **Download** t
 
 After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` to that video's details page.
 
-## Ready to upload (6)
+## Ready to upload (7)
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
 | Nobody Hears Your Voice Like You Do | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267710908/artifacts/18455943143) (13 MB, until 2027-04-02) | [Details](projects/short-recorded-voice/publish.md) |
 | These Ants Will Walk Until They Die | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267691554/artifacts/18455954666) (56 MB, until 2027-04-02) | [Details](projects/short-ant-line/publish.md) |
+| Where Flies Go in Winter | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286382486/artifacts/18461381453) (17 MB, until 2027-04-02) | [Details](projects/short-flies-winter/publish.md) |
 | Why Does Every Car End Up With This Engine? | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267686424/artifacts/18456617783) (53 MB, until 2027-04-02) | [Details](projects/short-ls2/publish.md) |
 | You Can Smell Rain Because of Bacteria | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267706174/artifacts/18456009535) (28 MB, until 2027-04-02) | [Details](projects/short-rain-smell/publish.md) |
 | You Can Tell the Temperature From a Cricket | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267701470/artifacts/18455179803) (12 MB, until 2027-04-02) | [Details](projects/short-crickets/publish.md) |
@@ -36,12 +37,6 @@ After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
 | I Built the Perfect 79 Series. Then I Weighed It | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267620252/artifacts/18454438597) (195 MB, until 2027-01-16) | [Details](projects/ultimate-off-roader/publish.md) |
-
-## Not built yet (1)
-
-| Video | Type | Get it | Upload details |
-| --- | --- | --- | --- |
-| Where Flies Go in Winter | Short |  | [Details](projects/short-flies-winter/publish.md) |
 
 ## Uploaded (15)
 
