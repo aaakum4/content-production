@@ -5,10 +5,13 @@ Made by GitHub after every build, so don't edit it by hand. Click **Download** t
 
 After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` to that video's details page.
 
-## Ready to upload (7)
+## Ready to upload (10)
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
+| Bugatti Refused to Help Fix This Car | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286388031/artifacts/18461995146) (138 MB, until 2027-04-02) | [Details](projects/bugatti-chiron-rebuild/publish.md) |
+| How Drifting Went From Illegal to a Pro Sport | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286404129/artifacts/18460763955) (192 MB, until 2027-04-02) | [Details](projects/drifting-history/publish.md) |
+| This Car Empties Its Tank in About 12 Minutes | Long | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286409228/artifacts/18461496733) (171 MB, until 2027-04-02) | [Details](projects/veyron-flat-out/publish.md) |
 | Nobody Hears Your Voice Like You Do | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267710908/artifacts/18455943143) (13 MB, until 2027-04-02) | [Details](projects/short-recorded-voice/publish.md) |
 | These Ants Will Walk Until They Die | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267691554/artifacts/18455954666) (56 MB, until 2027-04-02) | [Details](projects/short-ant-line/publish.md) |
 | Where Flies Go in Winter | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53286382486/artifacts/18461381453) (17 MB, until 2027-04-02) | [Details](projects/short-flies-winter/publish.md) |
@@ -17,18 +20,15 @@ After uploading, tell Claude, or add a line like `**Uploaded:** 2 January 2027` 
 | You Can Tell the Temperature From a Cricket | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267701470/artifacts/18455179803) (12 MB, until 2027-04-02) | [Details](projects/short-crickets/publish.md) |
 | You've Seen a Baby Pigeon. You Just Didn't Know | Short | [**Download**](https://github.com/aaakum4/content-production/actions/runs/53267696596/artifacts/18457270248) (40 MB, until 2027-04-02) | [Details](projects/short-baby-pigeons/publish.md) |
 
-## Drafts to review (10)
+## Drafts to review (7)
 
 | Video | Type | Get it | Upload details |
 | --- | --- | --- | --- |
-| Bugatti Refused to Help Fix This Car | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53286239727/artifacts/18460553028) (78 MB, until 2027-01-16) | [Details](projects/bugatti-chiron-rebuild/publish.md) |
 | He Bought a $2.2M Koenigsegg to Destroy It | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267651891/artifacts/18457155221) (106 MB, until 2027-01-16) | [Details](projects/koenigsegg-feud/publish.md) |
-| How Drifting Went From Illegal to a Pro Sport | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267641836/artifacts/18454162624) (90 MB, until 2027-01-16) | [Details](projects/drifting-history/publish.md) |
 | The Anime That Made a Cheap Toyota Expensive | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53271349937/artifacts/18456643306) (111 MB, until 2027-01-16) | [Details](projects/initial-d/publish.md) |
 | The Fastest Cars in the World Are Terrible Cars | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267672575/artifacts/18455623890) (102 MB, until 2027-01-16) | [Details](projects/worst-best-cars/publish.md) |
 | The Racetrack That Got Too Dangerous for F1 | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267656951/artifacts/18456931628) (101 MB, until 2027-01-16) | [Details](projects/nurburgring/publish.md) |
 | The Rivalry F1 Never Got to Finish | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267662147/artifacts/18455309747) (89 MB, until 2027-01-16) | [Details](projects/senna-schumacher/publish.md) |
-| This Car Empties Its Tank in About 12 Minutes | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267667411/artifacts/18457011311) (85 MB, until 2027-01-16) | [Details](projects/veyron-flat-out/publish.md) |
 | Why Everyone Uses the Same Engine | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267631017/artifacts/18455643791) (183 MB, until 2027-01-16) | [Details](projects/ls-engine/publish.md) |
 | Why Japan's Gangsters, Truckers and Teenagers All Modify Cars | Long | [Draft](https://github.com/aaakum4/content-production/actions/runs/53267646894/artifacts/18455867340) (143 MB, until 2027-01-16) | [Details](projects/japan-car-scenes/publish.md) |
 
