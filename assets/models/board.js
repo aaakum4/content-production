@@ -3,7 +3,7 @@
 // n      words in the paragraph, so a new take moves everything by itself
 // th     'dark' or 'pale' page
 // e      pieces of the drawing in the order they appear: {s: svg, m: how it arrives, w: word it arrives on, or t: 0 to 1}
-//        m: bg stays, rise, pop, draw (a line draws itself), count (a number climbs), up / across (a bar grows), car, top, fade
+//        m: bg stays, rise, pop, draw (a line draws itself), count (a number climbs), up / across (a bar grows), car, top, fade, spin round cx, cy
 // img    [{src, pos, z: [from, to]}, ...] photos that fill the frame, cut evenly
 // three  {m: 'LS2' | 'Ute79' | 'Cars' | 'Deko', o: options, a: {...}, b: {...}, t: [from, to], rate}  a live 3D shot. a and b hold
 //        cam [x, y, z, look x, y, z, size], only, away, look, ghost, kit and any number in the model's S.
@@ -48,7 +48,7 @@ function Board(frames, {tall = 0, at0 = 0, captions = tall} = {}) {
     for (const q of L.els) { const a = local - q.at, m = q.e.m, g = q.g, o = clamp01(a / .22), set = (tr, op = o) => { g.setAttribute('transform', tr); g.style.opacity = op; };
       if (m === 'bg') { set('', 1); continue; } if (a < 0) { g.style.opacity = 0; continue; }
       const c = (sx, sy = sx, x = q.cx, y = q.cy) => `translate(${x} ${y}) scale(${Math.max(.0001, sx)} ${Math.max(.0001, sy)}) translate(${-x} ${-y})`;
-      if (m === 'rise') set(`translate(0 ${(14 * (1 - out3(a / .5))).toFixed(2)})`); else if (m === 'pop') { const live = 1 + .008 * Math.sin(local * 1.9 + q.cx); set(c((.7 + .3 * back(a / .5)) * live)); } else if (m === 'up') set(c(1, out3(a / .9), q.cx, q.b.y + q.b.height), 1); else if (m === 'across') set(c(out3(a / .9), 1, q.b.x, q.cy), 1); else if (m === 'fade') set('', clamp01(a / .6));
+      if (m === 'spin') set(`rotate(${(local * 11).toFixed(2)} ${q.e.cx} ${q.e.cy})`); else if (m === 'rise') set(`translate(0 ${(14 * (1 - out3(a / .5))).toFixed(2)})`); else if (m === 'pop') { const live = 1 + .008 * Math.sin(local * 1.9 + q.cx); set(c((.7 + .3 * back(a / .5)) * live)); } else if (m === 'up') set(c(1, out3(a / .9), q.cx, q.b.y + q.b.height), 1); else if (m === 'across') set(c(out3(a / .9), 1, q.b.x, q.cy), 1); else if (m === 'fade') set('', clamp01(a / .6));
       else if (m === 'draw') { set('', 1); const p = smooth(a / (q.e.d || .9)); for (const l of q.lines) { l.p.style.strokeDasharray = `${l.n * p} ${l.n + 20}`; l.p.style.strokeOpacity = p > .002 ? 1 : 0; if (l.end) l.p.setAttribute('marker-end', p > .93 ? l.end : ''); } }
       else if (m === 'count') { set(`translate(0 ${(10 * (1 - out3(a / .4))).toFixed(2)})`); const v = q.num * out3(a / 1.1), s = v.toFixed(q.dec); q.t.textContent = q.pre + (q.sep ? Number(s).toLocaleString('en', {minimumFractionDigits: q.dec}) : s) + q.post; }
       else if (m === 'car') { const d = +(q.v.dataset.d || 1), run = 130 * (1 - out3(a / 1.25)), roll = L.f.roll ? local * (L.f.roll === true ? 520 : L.f.roll) : 0; const bob = L.f.roll ? .5 * Math.sin(local * 11) + .35 * Math.sin(local * 17.3) : 0; set(`translate(${(-d * run + (L.f.roll ? d * 9 * (k - .5) : d * 3 * k)).toFixed(2)} 0)`, clamp01(a / .3)); for (const w of q.wh) w.im.setAttribute('transform', `rotate(${(((130 - run) * K + roll + (L.f.roll ? 0 : 3 * k * K)) / w.r * 57.3).toFixed(1)})`); const bd = q.g.querySelector('.bd'); if (bd && L.f.roll) { if (!bd.dataset.t) bd.dataset.t = bd.getAttribute('transform'); bd.setAttribute('transform', `${bd.dataset.t} translate(0 ${bob.toFixed(2)})`); } }
