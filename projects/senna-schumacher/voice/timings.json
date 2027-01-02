@@ -1,5 +1,5 @@
 {
- "duration": 330.68,
+ "duration": 330.727,
  "checks": 2,
  "review": [
   {
@@ -14,24 +14,10 @@
    "heard_again": "Go back to 1992. Senna's a three-time world champion, and for a lot of people, he's the best there's ever been. Schumacher's 23. It's his first full season."
   },
   {
-   "paragraph": "04-nineteen-ninety-three.1",
-   "level": "fix",
-   "fix": [
-    "“was” heard as “nothing”"
-   ],
-   "listen": [
-    "“prost” heard as “pross”"
-   ],
-   "script": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna was second. Schumacher was fourth.",
-   "heard": "In 1993, neither of them had the best car. Alain Pross did, and he won the title. Senna, second. Schumacher was fourth.",
-   "heard_again": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna, second. Schumacher was fourth.",
-   "heard_third": "In 1993, neither of them had the best car. Alain Prost did, and he won the title. Senna, the second. Schumacher was fourth."
-  },
-  {
    "paragraph": "06-what-he-heard.2",
    "level": "fix",
    "fix": [
-    "“is” heard as “nothing”"
+    "“benettons” heard as “benetton”"
    ],
    "listen": [],
    "script": "He thought it might be using something banned. Here's what we know. Later that year, investigators went through the Benetton's software. They found a system for automatic starts, which was banned that year, hidden in a menu where you couldn't see it.",
@@ -1550,444 +1536,444 @@
   {
    "scene": "04-nineteen-ninety-three",
    "file": "04-nineteen-ninety-three.flac",
-   "sha256": "330261ad436fbccb4b15d44ccd2bfcdb3b9b918f8a13b16d75380413c17d91fd",
+   "sha256": "07320962bcf54ef63f8cda8aaaedac0954c2f12d0cb4794494a9e3e13b4603c7",
    "start": 96.071,
-   "duration": 27.577,
+   "duration": 27.624,
    "words": [
     {
      "word": "In",
      "start": 0.0,
-     "end": 0.16
+     "end": 0.2
     },
     {
      "word": "1993,",
-     "start": 0.16,
-     "end": 0.98
+     "start": 0.2,
+     "end": 1.0
     },
     {
      "word": "neither",
-     "start": 1.28,
-     "end": 1.38
+     "start": 1.22,
+     "end": 1.32
     },
     {
      "word": "of",
-     "start": 1.38,
-     "end": 1.6
+     "start": 1.32,
+     "end": 1.56
     },
     {
      "word": "them",
-     "start": 1.6,
-     "end": 1.7
+     "start": 1.56,
+     "end": 1.68
     },
     {
      "word": "had",
-     "start": 1.7,
-     "end": 1.86
+     "start": 1.68,
+     "end": 1.88
     },
     {
      "word": "the",
-     "start": 1.86,
-     "end": 1.98
+     "start": 1.88,
+     "end": 2.02
     },
     {
      "word": "best",
-     "start": 1.98,
-     "end": 2.16
+     "start": 2.02,
+     "end": 2.22
     },
     {
      "word": "car.",
-     "start": 2.16,
+     "start": 2.22,
      "end": 2.54
     },
     {
      "word": "Alain",
-     "start": 3.3,
-     "end": 3.48
+     "start": 3.24,
+     "end": 3.46
     },
     {
      "word": "Prost",
-     "start": 3.48,
-     "end": 3.78
+     "start": 3.46,
+     "end": 3.82
     },
     {
      "word": "did,",
-     "start": 3.78,
-     "end": 4.08
+     "start": 3.82,
+     "end": 4.06
     },
     {
      "word": "and",
-     "start": 4.32,
-     "end": 4.4
+     "start": 4.36,
+     "end": 4.5
     },
     {
      "word": "he",
-     "start": 4.4,
-     "end": 4.48
-    },
-    {
-     "word": "won",
-     "start": 4.48,
+     "start": 4.5,
      "end": 4.64
     },
     {
-     "word": "the",
+     "word": "won",
      "start": 4.64,
-     "end": 4.76
+     "end": 4.8
+    },
+    {
+     "word": "the",
+     "start": 4.8,
+     "end": 4.96
     },
     {
      "word": "title.",
-     "start": 4.76,
-     "end": 5.06
+     "start": 4.96,
+     "end": 5.26
     },
     {
      "word": "Senna",
-     "start": 5.44,
-     "end": 5.56
+     "start": 6.04,
+     "end": 6.12
     },
     {
      "word": "was",
-     "start": 5.56,
-     "end": 5.78
+     "start": 6.12,
+     "end": 6.3
     },
     {
      "word": "second.",
-     "start": 5.78,
-     "end": 5.98
+     "start": 6.3,
+     "end": 6.64
     },
     {
      "word": "Schumacher",
-     "start": 6.8,
-     "end": 7.18
-    },
-    {
-     "word": "was",
-     "start": 7.18,
+     "start": 7.16,
      "end": 7.42
     },
     {
-     "word": "fourth.",
+     "word": "was",
      "start": 7.42,
-     "end": 7.8
+     "end": 7.66
+    },
+    {
+     "word": "fourth.",
+     "start": 7.66,
+     "end": 8.02
     },
     {
      "word": "In",
-     "start": 8.748,
-     "end": 8.908
+     "start": 8.795,
+     "end": 8.955
     },
     {
      "word": "races,",
-     "start": 8.908,
-     "end": 9.208
+     "start": 8.955,
+     "end": 9.255
     },
     {
      "word": "it",
-     "start": 9.528,
-     "end": 9.608
+     "start": 9.575,
+     "end": 9.655
     },
     {
      "word": "wasn't",
-     "start": 9.608,
-     "end": 9.908
+     "start": 9.655,
+     "end": 9.955
     },
     {
      "word": "close.",
-     "start": 9.908,
-     "end": 10.228
+     "start": 9.955,
+     "end": 10.275
     },
     {
      "word": "Senna",
-     "start": 10.668,
-     "end": 10.728
+     "start": 10.715,
+     "end": 10.775
     },
     {
      "word": "won",
-     "start": 10.728,
-     "end": 10.908
+     "start": 10.775,
+     "end": 10.955
     },
     {
      "word": "five,",
-     "start": 10.908,
-     "end": 11.248
+     "start": 10.955,
+     "end": 11.295
     },
     {
      "word": "and",
-     "start": 11.248,
-     "end": 11.568
+     "start": 11.295,
+     "end": 11.615
     },
     {
      "word": "Schumacher",
-     "start": 11.568,
-     "end": 12.008
+     "start": 11.615,
+     "end": 12.055
     },
     {
      "word": "won",
-     "start": 12.008,
-     "end": 12.268
+     "start": 12.055,
+     "end": 12.315
     },
     {
      "word": "one.",
-     "start": 12.268,
-     "end": 12.828
+     "start": 12.315,
+     "end": 12.875
     },
     {
      "word": "But",
-     "start": 12.828,
-     "end": 13.148
+     "start": 12.875,
+     "end": 13.195
     },
     {
      "word": "look",
-     "start": 13.148,
-     "end": 13.488
+     "start": 13.195,
+     "end": 13.535
     },
     {
      "word": "at",
-     "start": 13.488,
-     "end": 13.628
+     "start": 13.535,
+     "end": 13.675
     },
     {
      "word": "qualifying,",
-     "start": 13.628,
-     "end": 14.108
+     "start": 13.675,
+     "end": 14.155
     },
     {
      "word": "which",
-     "start": 14.348,
-     "end": 14.428
+     "start": 14.395,
+     "end": 14.475
     },
     {
      "word": "is",
-     "start": 14.428,
-     "end": 14.548
+     "start": 14.475,
+     "end": 14.595
     },
     {
      "word": "one",
-     "start": 14.548,
-     "end": 14.748
+     "start": 14.595,
+     "end": 14.795
     },
     {
      "word": "lap,",
-     "start": 14.748,
-     "end": 14.928
+     "start": 14.795,
+     "end": 14.975
     },
     {
      "word": "as",
-     "start": 14.928,
-     "end": 15.108
+     "start": 14.975,
+     "end": 15.155
     },
     {
      "word": "fast",
-     "start": 15.108,
-     "end": 15.288
+     "start": 15.155,
+     "end": 15.335
     },
     {
      "word": "as",
-     "start": 15.288,
-     "end": 15.448
+     "start": 15.335,
+     "end": 15.495
     },
     {
      "word": "you",
-     "start": 15.448,
-     "end": 15.548
+     "start": 15.495,
+     "end": 15.595
     },
     {
      "word": "can",
-     "start": 15.548,
-     "end": 15.688
+     "start": 15.595,
+     "end": 15.735
     },
     {
      "word": "go.",
-     "start": 15.688,
-     "end": 15.948
+     "start": 15.735,
+     "end": 15.995
     },
     {
      "word": "Over",
-     "start": 16.408,
-     "end": 16.568
+     "start": 16.455,
+     "end": 16.615
     },
     {
      "word": "the",
-     "start": 16.568,
-     "end": 16.708
+     "start": 16.615,
+     "end": 16.755
     },
     {
      "word": "season,",
-     "start": 16.708,
-     "end": 17.008
+     "start": 16.755,
+     "end": 17.055
     },
     {
      "word": "it",
-     "start": 17.228,
-     "end": 17.328
+     "start": 17.275,
+     "end": 17.375
     },
     {
      "word": "was",
-     "start": 17.328,
-     "end": 17.408
+     "start": 17.375,
+     "end": 17.455
     },
     {
      "word": "eight",
-     "start": 17.408,
-     "end": 17.628
+     "start": 17.455,
+     "end": 17.675
     },
     {
      "word": "each.",
-     "start": 17.628,
-     "end": 17.888
+     "start": 17.675,
+     "end": 17.935
     },
     {
      "word": "So",
-     "start": 18.678,
-     "end": 18.898
+     "start": 18.725,
+     "end": 18.945
     },
     {
      "word": "they",
-     "start": 18.898,
-     "end": 19.038
+     "start": 18.945,
+     "end": 19.085
     },
     {
      "word": "weren't",
-     "start": 19.038,
-     "end": 19.338
+     "start": 19.085,
+     "end": 19.385
     },
     {
      "word": "equals.",
-     "start": 19.338,
-     "end": 19.738
+     "start": 19.385,
+     "end": 19.785
     },
     {
      "word": "Not",
-     "start": 20.398,
-     "end": 20.578
+     "start": 20.445,
+     "end": 20.625
     },
     {
      "word": "yet.",
-     "start": 20.578,
-     "end": 20.838
+     "start": 20.625,
+     "end": 20.885
     },
     {
      "word": "Senna",
-     "start": 21.378,
-     "end": 21.538
+     "start": 21.425,
+     "end": 21.585
     },
     {
      "word": "was",
-     "start": 21.538,
-     "end": 21.678
+     "start": 21.585,
+     "end": 21.725
     },
     {
      "word": "still",
-     "start": 21.678,
-     "end": 21.898
+     "start": 21.725,
+     "end": 21.945
     },
     {
      "word": "the",
-     "start": 21.898,
-     "end": 22.038
+     "start": 21.945,
+     "end": 22.085
     },
     {
      "word": "best",
-     "start": 22.038,
-     "end": 22.238
+     "start": 22.085,
+     "end": 22.285
     },
     {
      "word": "there",
-     "start": 22.238,
-     "end": 22.418
+     "start": 22.285,
+     "end": 22.465
     },
     {
      "word": "was.",
-     "start": 22.418,
-     "end": 22.778
+     "start": 22.465,
+     "end": 22.825
     },
     {
      "word": "But",
-     "start": 23.178,
-     "end": 23.318
+     "start": 23.225,
+     "end": 23.365
     },
     {
      "word": "you",
-     "start": 23.318,
-     "end": 23.438
+     "start": 23.365,
+     "end": 23.485
     },
     {
      "word": "could",
-     "start": 23.438,
-     "end": 23.578
+     "start": 23.485,
+     "end": 23.625
     },
     {
      "word": "see",
-     "start": 23.578,
-     "end": 23.878
+     "start": 23.625,
+     "end": 23.925
     },
     {
      "word": "who",
-     "start": 23.878,
-     "end": 24.078
+     "start": 23.925,
+     "end": 24.125
     },
     {
      "word": "was",
-     "start": 24.078,
-     "end": 24.238
+     "start": 24.125,
+     "end": 24.285
     },
     {
      "word": "coming",
-     "start": 24.238,
-     "end": 24.478
+     "start": 24.285,
+     "end": 24.525
     },
     {
      "word": "next.",
-     "start": 24.478,
-     "end": 24.838
+     "start": 24.525,
+     "end": 24.885
     },
     {
      "word": "All",
-     "start": 25.258,
-     "end": 25.418
+     "start": 25.305,
+     "end": 25.465
     },
     {
      "word": "they",
-     "start": 25.418,
-     "end": 25.598
+     "start": 25.465,
+     "end": 25.645
     },
     {
      "word": "needed",
-     "start": 25.598,
-     "end": 25.898
+     "start": 25.645,
+     "end": 25.945
     },
     {
      "word": "was",
-     "start": 25.898,
-     "end": 26.218
+     "start": 25.945,
+     "end": 26.265
     },
     {
      "word": "the",
-     "start": 26.218,
-     "end": 26.378
+     "start": 26.265,
+     "end": 26.425
     },
     {
      "word": "chance",
-     "start": 26.378,
-     "end": 26.578
+     "start": 26.425,
+     "end": 26.625
     },
     {
      "word": "to",
-     "start": 26.578,
-     "end": 26.798
+     "start": 26.625,
+     "end": 26.845
     },
     {
      "word": "sort",
-     "start": 26.798,
-     "end": 26.998
+     "start": 26.845,
+     "end": 27.045
     },
     {
      "word": "it",
-     "start": 26.998,
-     "end": 27.118
+     "start": 27.045,
+     "end": 27.165
     },
     {
      "word": "out.",
-     "start": 27.118,
-     "end": 27.318
+     "start": 27.165,
+     "end": 27.365
     }
    ]
   },
@@ -1995,7 +1981,7 @@
    "scene": "05-twenty-nil",
    "file": "05-twenty-nil.flac",
    "sha256": "b413e81deb9db48e2c69e138901939fcad1a718f63292d0db52b4c235c7791c8",
-   "start": 124.448,
+   "start": 124.495,
    "duration": 38.269,
    "words": [
     {
@@ -2584,7 +2570,7 @@
    "scene": "06-what-he-heard",
    "file": "06-what-he-heard.flac",
    "sha256": "2b0d28513d3bb40819ceeed12e3ea4a0263fe21cce991fb352da05305178e842",
-   "start": 163.517,
+   "start": 163.564,
    "duration": 42.732,
    "words": [
     {
@@ -3238,7 +3224,7 @@
    "scene": "07-imola",
    "file": "07-imola.flac",
    "sha256": "59cea9af6441af8b7dadda4e513a5ece36be9a07772d01a8410c66d34cc22475",
-   "start": 207.049,
+   "start": 207.096,
    "duration": 47.123,
    "words": [
     {
@@ -3932,7 +3918,7 @@
    "scene": "08-what-was-left",
    "file": "08-what-was-left.flac",
    "sha256": "9c896e61cff40d26afe6552964c66f406dc408eebf4b092fd6862c1d7ad37bc2",
-   "start": 254.972,
+   "start": 255.019,
    "duration": 22.772,
    "words": [
     {
@@ -4301,7 +4287,7 @@
    "scene": "09-forty-one",
    "file": "09-forty-one.flac",
    "sha256": "2eccb1c4a8db0e033a2077305732853a72e8923f3235cd54f1777dbae9d7c205",
-   "start": 278.544,
+   "start": 278.591,
    "duration": 52.136,
    "words": [
     {

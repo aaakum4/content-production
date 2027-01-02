@@ -1,5 +1,5 @@
 {
- "duration": 391.053,
+ "duration": 391.023,
  "checks": 2,
  "review": [
   {
@@ -115,11 +115,11 @@
   },
   {
    "paragraph": "07-taking-it-apart.1",
-   "level": "fix",
-   "fix": [
+   "level": "listen",
+   "fix": [],
+   "listen": [
     "“regeras” heard as “rijeras”"
    ],
-   "listen": [],
    "script": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Regeras for a living.",
    "heard": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rijeras for a living.",
    "heard_again": "Then they took it to pieces. And this is where it stops looking like revenge, because he didn't hire people who hate the car. He hired two technicians. One says Koenigsegg trained him. The other used to work on Rogeras for a living.",
@@ -132,13 +132,12 @@
     "“is” heard as “nothing”"
    ],
    "listen": [
-    "“koenigsegg” heard as “cournigsegg”",
-    "“is” heard as “nothing”"
+    "“koenigsegg” heard as “konigsegg”"
    ],
    "script": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was nineteen, and he's still got it. He's said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
-   "heard": "And there's a reason that's funny. Christian von Cournigsegg has one. He bought it when he was 19, and he still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior.",
-   "heard_again": "And there's a reason that's funny. Christian von Coeur Nigg Seg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior.",
-   "heard_third": "And there's a reason that's funny. Christian von Kornigsegg has one. He bought it when he was 19, and he still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black with a tan interior."
+   "heard": "And there's a reason that's funny. Christian von Königsegg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
+   "heard_again": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior.",
+   "heard_third": "And there's a reason that's funny. Christian von Koenigsegg has one. He bought it when he was 19, and he's still got it. He said that if there was one tank of fuel left in the world, that's the car he'd put it in. It's black, with a tan interior."
   },
   {
    "paragraph": "09-the-score.2",
@@ -5129,9 +5128,9 @@
   {
    "scene": "08-the-miata",
    "file": "08-the-miata.flac",
-   "sha256": "aad48f0ff480e3f746ae565472f70236dbc21219b6555a6e2b0e8c569dd36bf0",
+   "sha256": "d9fbcb3866ca71a8cd622f6f80283e5315f97288d0da1ceedabb1352a27675bd",
    "start": 314.563,
-   "duration": 45.749,
+   "duration": 45.719,
    "words": [
     {
      "word": "Which",
@@ -5386,472 +5385,472 @@
     {
      "word": "And",
      "start": 16.805,
-     "end": 16.985
+     "end": 16.965
     },
     {
      "word": "there's",
-     "start": 16.985,
-     "end": 17.205
+     "start": 16.965,
+     "end": 17.165
     },
     {
      "word": "a",
-     "start": 17.205,
-     "end": 17.265
+     "start": 17.165,
+     "end": 17.245
     },
     {
      "word": "reason",
-     "start": 17.265,
-     "end": 17.505
+     "start": 17.245,
+     "end": 17.465
     },
     {
      "word": "that's",
-     "start": 17.505,
-     "end": 17.845
+     "start": 17.465,
+     "end": 17.745
     },
     {
      "word": "funny.",
-     "start": 17.845,
-     "end": 18.105
+     "start": 17.745,
+     "end": 17.985
     },
     {
      "word": "Christian",
-     "start": 18.985,
-     "end": 19.085
+     "start": 18.865,
+     "end": 19.045
     },
     {
      "word": "von",
-     "start": 19.085,
-     "end": 19.285
+     "start": 19.045,
+     "end": 19.265
     },
     {
      "word": "Koenigsegg",
-     "start": 19.285,
-     "end": 20.125
+     "start": 19.265,
+     "end": 19.925
     },
     {
      "word": "has",
-     "start": 20.125,
-     "end": 20.325
+     "start": 19.925,
+     "end": 20.225
     },
     {
      "word": "one.",
-     "start": 20.325,
-     "end": 20.585
+     "start": 20.225,
+     "end": 20.505
     },
     {
      "word": "He",
-     "start": 21.105,
-     "end": 21.445
+     "start": 21.005,
+     "end": 21.185
     },
     {
      "word": "bought",
-     "start": 21.445,
-     "end": 21.665
+     "start": 21.185,
+     "end": 21.385
     },
     {
      "word": "it",
-     "start": 21.665,
-     "end": 21.785
+     "start": 21.385,
+     "end": 21.505
     },
     {
      "word": "when",
-     "start": 21.785,
-     "end": 21.905
+     "start": 21.505,
+     "end": 21.625
     },
     {
      "word": "he",
-     "start": 21.905,
-     "end": 21.985
+     "start": 21.625,
+     "end": 21.725
     },
     {
      "word": "was",
-     "start": 21.985,
-     "end": 22.085
+     "start": 21.725,
+     "end": 21.805
     },
     {
      "word": "nineteen,",
-     "start": 22.085,
-     "end": 22.945
+     "start": 21.805,
+     "end": 22.565
     },
     {
      "word": "and",
-     "start": 22.945,
-     "end": 23.125
+     "start": 22.565,
+     "end": 22.685
     },
     {
      "word": "he's",
-     "start": 23.125,
-     "end": 23.225
+     "start": 22.685,
+     "end": 22.885
     },
     {
      "word": "still",
-     "start": 23.225,
-     "end": 23.465
+     "start": 22.885,
+     "end": 23.245
     },
     {
      "word": "got",
-     "start": 23.465,
-     "end": 23.705
+     "start": 23.245,
+     "end": 23.485
     },
     {
      "word": "it.",
-     "start": 23.705,
-     "end": 23.965
+     "start": 23.485,
+     "end": 23.685
     },
     {
      "word": "He's",
-     "start": 23.965,
-     "end": 24.505
+     "start": 23.685,
+     "end": 24.005
     },
     {
      "word": "said",
-     "start": 24.505,
-     "end": 24.705
+     "start": 24.005,
+     "end": 24.245
     },
     {
      "word": "that",
-     "start": 24.705,
-     "end": 24.805
+     "start": 24.245,
+     "end": 24.625
     },
     {
      "word": "if",
-     "start": 24.805,
-     "end": 24.905
+     "start": 24.625,
+     "end": 24.865
     },
     {
      "word": "there",
-     "start": 24.905,
-     "end": 25.005
+     "start": 24.865,
+     "end": 25.185
     },
     {
      "word": "was",
-     "start": 25.005,
-     "end": 25.105
+     "start": 25.185,
+     "end": 25.405
     },
     {
      "word": "one",
-     "start": 25.105,
-     "end": 25.365
+     "start": 25.405,
+     "end": 25.625
     },
     {
      "word": "tank",
-     "start": 25.365,
-     "end": 25.605
+     "start": 25.625,
+     "end": 25.865
     },
     {
      "word": "of",
-     "start": 25.605,
-     "end": 25.785
+     "start": 25.865,
+     "end": 26.065
     },
     {
      "word": "fuel",
-     "start": 25.785,
-     "end": 26.025
+     "start": 26.065,
+     "end": 26.365
     },
     {
      "word": "left",
-     "start": 26.025,
-     "end": 26.325
+     "start": 26.365,
+     "end": 26.665
     },
     {
      "word": "in",
-     "start": 26.325,
-     "end": 26.505
+     "start": 26.665,
+     "end": 26.825
     },
     {
      "word": "the",
-     "start": 26.505,
-     "end": 26.585
+     "start": 26.825,
+     "end": 26.905
     },
     {
      "word": "world,",
-     "start": 26.585,
-     "end": 26.925
+     "start": 26.905,
+     "end": 27.225
     },
     {
      "word": "that's",
-     "start": 27.225,
-     "end": 27.605
+     "start": 27.425,
+     "end": 27.705
     },
     {
      "word": "the",
-     "start": 27.605,
-     "end": 27.745
+     "start": 27.705,
+     "end": 27.845
     },
     {
      "word": "car",
-     "start": 27.745,
-     "end": 27.985
+     "start": 27.845,
+     "end": 28.085
     },
     {
      "word": "he'd",
-     "start": 27.985,
-     "end": 28.245
+     "start": 28.085,
+     "end": 28.285
     },
     {
      "word": "put",
-     "start": 28.245,
-     "end": 28.385
+     "start": 28.285,
+     "end": 28.405
     },
     {
      "word": "it",
-     "start": 28.385,
+     "start": 28.405,
      "end": 28.525
     },
     {
      "word": "in.",
      "start": 28.525,
-     "end": 28.785
+     "end": 28.765
     },
     {
      "word": "It's",
-     "start": 29.185,
-     "end": 29.445
+     "start": 29.085,
+     "end": 29.325
     },
     {
      "word": "black,",
-     "start": 29.445,
-     "end": 29.805
+     "start": 29.325,
+     "end": 29.625
     },
     {
      "word": "with",
-     "start": 29.805,
-     "end": 30.165
+     "start": 29.905,
+     "end": 30.045
     },
     {
      "word": "a",
-     "start": 30.165,
-     "end": 30.285
+     "start": 30.045,
+     "end": 30.205
     },
     {
      "word": "tan",
-     "start": 30.285,
-     "end": 30.485
+     "start": 30.205,
+     "end": 30.445
     },
     {
      "word": "interior.",
-     "start": 30.485,
-     "end": 30.845
+     "start": 30.445,
+     "end": 30.805
     },
     {
      "word": "So",
-     "start": 31.72,
-     "end": 31.92
+     "start": 31.69,
+     "end": 31.89
     },
     {
      "word": "Hamilton",
-     "start": 31.92,
-     "end": 32.28
+     "start": 31.89,
+     "end": 32.25
     },
     {
      "word": "went",
-     "start": 32.28,
-     "end": 32.54
+     "start": 32.25,
+     "end": 32.51
     },
     {
      "word": "and",
-     "start": 32.54,
-     "end": 32.68
+     "start": 32.51,
+     "end": 32.65
     },
     {
      "word": "found",
-     "start": 32.68,
-     "end": 32.88
+     "start": 32.65,
+     "end": 32.85
     },
     {
      "word": "one",
-     "start": 32.88,
-     "end": 33.14
+     "start": 32.85,
+     "end": 33.11
     },
     {
      "word": "to",
-     "start": 33.14,
-     "end": 33.3
+     "start": 33.11,
+     "end": 33.27
     },
     {
      "word": "match.",
-     "start": 33.3,
-     "end": 33.6
+     "start": 33.27,
+     "end": 33.57
     },
     {
      "word": "Black,",
-     "start": 34.22,
-     "end": 34.24
+     "start": 34.19,
+     "end": 34.21
     },
     {
      "word": "tan",
-     "start": 34.24,
-     "end": 34.68
+     "start": 34.21,
+     "end": 34.65
     },
     {
      "word": "interior.",
-     "start": 34.68,
-     "end": 35.1
+     "start": 34.65,
+     "end": 35.07
     },
     {
      "word": "He",
-     "start": 35.66,
-     "end": 35.9
+     "start": 35.63,
+     "end": 35.85
     },
     {
      "word": "paid",
-     "start": 35.9,
-     "end": 36.12
+     "start": 35.85,
+     "end": 36.09
     },
     {
      "word": "sixteen",
-     "start": 36.12,
-     "end": 36.293
+     "start": 36.09,
+     "end": 36.263
     },
     {
      "word": "and",
-     "start": 36.293,
-     "end": 36.467
+     "start": 36.263,
+     "end": 36.437
     },
     {
      "word": "a",
-     "start": 36.467,
-     "end": 36.64
+     "start": 36.437,
+     "end": 36.61
     },
     {
      "word": "half",
-     "start": 36.64,
-     "end": 36.813
+     "start": 36.61,
+     "end": 36.783
     },
     {
      "word": "thousand",
-     "start": 36.813,
-     "end": 36.987
+     "start": 36.783,
+     "end": 36.957
     },
     {
      "word": "dollars",
-     "start": 36.987,
-     "end": 37.16
+     "start": 36.957,
+     "end": 37.13
     },
     {
      "word": "for",
-     "start": 37.16,
-     "end": 37.92
+     "start": 37.13,
+     "end": 37.89
     },
     {
      "word": "it.",
-     "start": 37.92,
-     "end": 38.12
+     "start": 37.89,
+     "end": 38.09
     },
     {
      "word": "As",
-     "start": 38.44,
-     "end": 38.62
+     "start": 38.41,
+     "end": 38.59
     },
     {
      "word": "I'm",
-     "start": 38.62,
-     "end": 38.78
+     "start": 38.59,
+     "end": 38.75
     },
     {
      "word": "recording",
-     "start": 38.78,
-     "end": 39.06
+     "start": 38.75,
+     "end": 39.03
     },
     {
      "word": "this,",
-     "start": 39.06,
-     "end": 39.38
+     "start": 39.03,
+     "end": 39.35
     },
     {
      "word": "they've",
-     "start": 39.76,
-     "end": 39.98
+     "start": 39.73,
+     "end": 39.95
     },
     {
      "word": "only",
-     "start": 39.98,
-     "end": 40.2
+     "start": 39.95,
+     "end": 40.17
     },
     {
      "word": "tested",
-     "start": 40.2,
-     "end": 40.6
+     "start": 40.17,
+     "end": 40.57
     },
     {
      "word": "that",
-     "start": 40.6,
-     "end": 40.9
+     "start": 40.57,
+     "end": 40.87
     },
     {
      "word": "the",
-     "start": 40.9,
-     "end": 41.04
+     "start": 40.87,
+     "end": 41.01
     },
     {
      "word": "engine",
-     "start": 41.04,
-     "end": 41.34
+     "start": 41.01,
+     "end": 41.29
     },
     {
      "word": "fits.",
-     "start": 41.34,
-     "end": 41.7
+     "start": 41.29,
+     "end": 41.67
     },
     {
      "word": "It",
-     "start": 42.16,
-     "end": 42.26
+     "start": 42.13,
+     "end": 42.23
     },
     {
      "word": "isn't",
-     "start": 42.26,
-     "end": 42.54
+     "start": 42.23,
+     "end": 42.51
     },
     {
      "word": "finished,",
-     "start": 42.54,
-     "end": 42.88
+     "start": 42.51,
+     "end": 42.83
     },
     {
      "word": "and",
-     "start": 42.88,
-     "end": 43.24
+     "start": 42.83,
+     "end": 43.21
     },
     {
      "word": "it",
-     "start": 43.24,
-     "end": 43.32
+     "start": 43.21,
+     "end": 43.29
     },
     {
      "word": "hasn't",
-     "start": 43.32,
-     "end": 43.66
+     "start": 43.29,
+     "end": 43.63
     },
     {
      "word": "run.",
-     "start": 43.66,
-     "end": 43.88
+     "start": 43.63,
+     "end": 43.85
     },
     {
      "word": "But",
-     "start": 44.4,
-     "end": 44.48
+     "start": 44.37,
+     "end": 44.45
     },
     {
      "word": "it",
-     "start": 44.48,
-     "end": 44.6
+     "start": 44.45,
+     "end": 44.57
     },
     {
      "word": "does",
-     "start": 44.6,
-     "end": 44.76
+     "start": 44.57,
+     "end": 44.73
     },
     {
      "word": "fit,",
-     "start": 44.76,
-     "end": 45.06
+     "start": 44.73,
+     "end": 45.03
     },
     {
      "word": "just.",
-     "start": 45.16,
-     "end": 45.4
+     "start": 45.13,
+     "end": 45.37
     }
    ]
   },
@@ -5859,7 +5858,7 @@
    "scene": "09-the-score",
    "file": "09-the-score.flac",
    "sha256": "e2da6766968644d181dc8b89ee9340b911eaefee570a041bc6b5eef85e360ced",
-   "start": 361.112,
+   "start": 361.082,
    "duration": 29.941,
    "words": [
     {
