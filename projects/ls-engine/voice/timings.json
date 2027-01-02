@@ -12,18 +12,6 @@
    "script": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for five hundred US dollars.",
    "heard": "People crash pickups, they rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500 US dollars.",
    "heard_again": "People crash pickups. They rust, and they get scrapped, and the engine's usually fine. One American parts company bought one for a project, in pieces, for $500."
-  },
-  {
-   "paragraph": "07-australia.3",
-   "level": "listen",
-   "fix": [],
-   "listen": [
-    "“10” heard as “10000”"
-   ],
-   "script": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia that's ten to twenty thousand dollars. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.",
-   "heard": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia, that's $10,000 to $20,000. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.",
-   "heard_again": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia, that's $10,000 to $20,000. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road.",
-   "heard_third": "If you don't want someone's old one, you can buy an engine like this brand new, in a crate. In Australia, that's $10,000 to $20,000. And that's only the engine. You still need a gearbox, wiring, mounts, cooling, and brakes that can cope. Then an engineer has to sign it off before it's legal on the road."
   }
  ],
  "scenes": [
